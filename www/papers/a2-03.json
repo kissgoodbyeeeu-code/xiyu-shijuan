@@ -1,0 +1,471 @@
+{
+ "id": "a2-03",
+ "level": "A2",
+ "no": 3,
+ "title": "aespa 特辑",
+ "theme": "女团",
+ "focus": "比较级与宾语代词",
+ "minutes": 60,
+ "units": [
+  "a2-07",
+  "a2-06",
+  "a2-01",
+  "a1-03"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Para mí, «Supernova» es ___ pegadiza que «Next Level».",
+     "o": [
+      "tan",
+      "más",
+      "muy",
+      "mejor"
+     ],
+     "a": 1,
+     "e": "más … que 比较级。"
+    },
+    {
+     "s": "—¿Has escuchado el nuevo álbum? —Sí, ___ escuché anoche.",
+     "o": [
+      "la",
+      "lo",
+      "le",
+      "los"
+     ],
+     "a": 1,
+     "e": "el álbum 阳性单数 → lo。"
+    },
+    {
+     "s": "Winter canta ___ bien como Karina.",
+     "o": [
+      "tan",
+      "tanto",
+      "más",
+      "muy"
+     ],
+     "a": 0,
+     "e": "tan + 副词 + como。"
+    },
+    {
+     "s": "Es la canción ___ famosa del grupo.",
+     "o": [
+      "más",
+      "muy",
+      "tan",
+      "mejor"
+     ],
+     "a": 0,
+     "e": "最高级：la canción más famosa de…"
+    },
+    {
+     "s": "Mi hermana tiene ___ álbumes como yo.",
+     "o": [
+      "tan",
+      "tantos",
+      "tantas",
+      "más"
+     ],
+     "a": 1,
+     "e": "tanto 修饰名词时要性数一致：tantos álbumes。"
+    },
+    {
+     "s": "—¿Le diste el póster a tu amiga? —Sí, ___ di ayer.",
+     "o": [
+      "se lo",
+      "le lo",
+      "lo le",
+      "se la"
+     ],
+     "a": 0,
+     "e": "le + lo → se lo（el póster 阳性）。"
+    },
+    {
+     "s": "Las coreografías de aespa son ___ difíciles.",
+     "o": [
+      "muy",
+      "mucho",
+      "muchas",
+      "tan como"
+     ],
+     "a": 0,
+     "e": "muy + 形容词。"
+    },
+    {
+     "s": "Ningning es ___ joven del grupo.",
+     "o": [
+      "la más",
+      "el más",
+      "más",
+      "la mejor"
+     ],
+     "a": 0,
+     "e": "最高级 la más joven；也可以说 la menor。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "aespa {0} en noviembre de 2020 con la canción «Black Mamba». El grupo tiene cuatro miembros: Karina, Giselle, Winter y Ningning. Ningning es china y las otras tres {1} de Corea o de Japón.",
+    "Su estilo es muy especial porque mezcla el mundo real con un mundo virtual. En 2021 sacaron «Next Level» y muchos fans dicen que es su canción más {2}.",
+    "En 2024 llegaron «Supernova» y «Whiplash». A mí me gustan las dos, pero «Supernova» me parece {3} pegadiza. La {4} muchas veces al día: en el autobús, en casa y antes de dormir.",
+    "Mi amiga Lucía también es fan. Ella {5} conoce desde el principio y tiene {6} fotos del grupo como yo. ¡Las dos queremos ir a {7} concierto algún día!"
+   ],
+   "items": [
+    {
+     "o": [
+      "debutó",
+      "debutaba",
+      "ha debutado",
+      "debuta"
+     ],
+     "a": 0,
+     "e": "en noviembre de 2020 具体时间，简单过去时。"
+    },
+    {
+     "o": [
+      "son",
+      "están",
+      "hay",
+      "es"
+     ],
+     "a": 0,
+     "e": "来源用 ser：son de…"
+    },
+    {
+     "o": [
+      "famosa",
+      "famoso",
+      "fama",
+      "famosamente"
+     ],
+     "a": 0,
+     "e": "canción 阴性，形容词 famosa。"
+    },
+    {
+     "o": [
+      "más",
+      "tan",
+      "muy más",
+      "tanto"
+     ],
+     "a": 0,
+     "e": "比较两首歌：más pegadiza。"
+    },
+    {
+     "o": [
+      "escucho",
+      "escuché",
+      "escuchaba",
+      "escuchar"
+     ],
+     "a": 0,
+     "e": "现在的习惯（muchas veces al día），用现在时；la 指 la canción。"
+    },
+    {
+     "o": [
+      "las",
+      "los",
+      "les",
+      "la"
+     ],
+     "a": 0,
+     "e": "直接宾语指 las chicas（四个女生），用 las。"
+    },
+    {
+     "o": [
+      "tantas",
+      "tantos",
+      "tan",
+      "tanta"
+     ],
+     "a": 0,
+     "e": "fotos 阴性复数 → tantas。"
+    },
+    {
+     "o": [
+      "su",
+      "sus",
+      "suyo",
+      "sí"
+     ],
+     "a": 0,
+     "e": "物主形容词 su + 单数名词 concierto。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "团体合照",
+     "imgQuery": "aespa group photo",
+     "body": [
+      "aespa es un grupo de SM Entertainment. El nombre mezcla «ae» (avatar y experiencia) y «aspect» (aspecto). Desde el principio, el grupo presentó a sus miembros junto con sus versiones virtuales, llamadas «ae».",
+      "Cada miembro tiene un estilo diferente. Karina es la líder y es famosa por su baile. Winter tiene una voz muy fuerte y clara. Giselle rapea en inglés, coreano y japonés. Ningning, la más joven, es conocida por sus notas altas.",
+      "Gracias a canciones como «Next Level», «Supernova» y «Whiplash», aespa se ha convertido en uno de los grupos femeninos más populares de su generación (一代)."
+     ],
+     "items": [
+      {
+       "s": "¿Qué es «ae» en el texto?",
+       "o": [
+        "Una canción.",
+        "La versión virtual de cada miembro.",
+        "El nombre de la agencia.",
+        "Un concierto."
+       ],
+       "a": 1,
+       "e": "sus versiones virtuales, llamadas «ae»。",
+       "ev": "sus versiones virtuales, llamadas «ae»"
+      },
+      {
+       "s": "¿Quién es la líder del grupo?",
+       "o": [
+        "Winter.",
+        "Giselle.",
+        "Karina.",
+        "Ningning."
+       ],
+       "a": 2,
+       "e": "Karina es la líder。",
+       "ev": "Karina es la líder"
+      },
+      {
+       "s": "¿En qué idiomas rapea Giselle?",
+       "o": [
+        "Solo en coreano.",
+        "En inglés, coreano y japonés.",
+        "En chino y coreano.",
+        "En español."
+       ],
+       "a": 1,
+       "e": "rapea en inglés, coreano y japonés。",
+       "ev": "rapea en inglés, coreano y japonés"
+      },
+      {
+       "s": "¿Qué frase es VERDADERA?",
+       "o": [
+        "Ningning es la mayor del grupo.",
+        "Winter es la líder.",
+        "Ningning es la más joven.",
+        "aespa es de JYP."
+       ],
+       "a": 2,
+       "e": "Ningning, la más joven。",
+       "ev": "Ningning, la más joven"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "应援物照片",
+     "imgQuery": "kpop lightstick merchandise",
+     "body": [
+      "Ayer fui a una tienda de K-pop en el centro con mi amigo Diego. Yo quería comprar el último álbum de aespa y él buscaba un regalo para su hermana.",
+      "La tienda era más grande que la otra tienda del barrio y tenía muchísimas cosas. El álbum costaba 25 euros; el lightstick, 50. Al final compré el álbum y Diego compró una camiseta para su hermana. Se la dio por la noche y a ella le encantó.",
+      "Cuando llegué a casa, abrí el álbum. Dentro había una foto de Winter. ¡Era la que yo quería! Mi hermano menor también quería verla, así que se la enseñé.",
+      "<span style=\"float:right\">—Clara（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué buscaba Diego?",
+       "o": [
+        "Un álbum para él.",
+        "Un regalo para su hermana.",
+        "Un lightstick.",
+        "Una foto de Winter."
+       ],
+       "a": 1,
+       "e": "él buscaba un regalo para su hermana。",
+       "ev": "él buscaba un regalo para su hermana"
+      },
+      {
+       "s": "¿Cuánto costaba el lightstick?",
+       "o": [
+        "25 euros.",
+        "50 euros.",
+        "75 euros.",
+        "No se dice."
+       ],
+       "a": 1,
+       "e": "el lightstick, 50。",
+       "ev": "el lightstick, 50"
+      },
+      {
+       "s": "En «Se la dio por la noche», «la» se refiere a ___.",
+       "o": [
+        "la tienda",
+        "la camiseta",
+        "la foto",
+        "la hermana"
+       ],
+       "a": 1,
+       "e": "la = la camiseta，se = a su hermana。",
+       "ev": "Se la dio por la noche"
+      },
+      {
+       "s": "¿Cómo se sintió Clara al abrir el álbum?",
+       "o": [
+        "Triste.",
+        "Enfadada.",
+        "Contenta.",
+        "Aburrida."
+       ],
+       "a": 2,
+       "e": "¡Era la que yo quería! 说明她很开心。",
+       "ev": "¡Era la que yo quería!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Para mí, el baile de aespa es el {0} de todos los grupos actuales. Cuando sale un nuevo vídeo, lo veo muchas {1} para aprender la coreografía.",
+    "Mi amiga Ana es más alta {2} yo, pero yo bailo más rápido. El sábado {3} un vídeo bailando «Whiplash» y lo subimos a internet. Tuvo más {4} de lo que pensábamos: ¡quinientas visitas! Mi madre lo vio y dijo que estaba muy {5} de nosotras."
+   ],
+   "words": [
+    "mejor",
+    "veces",
+    "que",
+    "grabamos",
+    "éxito",
+    "orgullosa"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "请给你的西班牙朋友 Pablo 写一封邮件,比较你最喜欢的两个 K-pop 组合(或两首歌),内容包括:<br>(1) 它们是谁(或是什么歌);<br>(2) 在风格、舞蹈、声音等方面的比较;<br>(3) 你更喜欢哪个,为什么。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 至少使用三种比较结构(más … que, tan … como, el/la más …)。",
+   "opening": "Hola, Pablo:",
+   "closing": "Un saludo,<br>(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "比较级",
+   "q": "1、3、5、12、25、26",
+   "r": "más/menos … que，tan … como（形容词、副词），tanto/a/os/as + 名词 + como。",
+   "l": [
+    "bueno → mejor，malo → peor"
+   ]
+  },
+  {
+   "t": "最高级",
+   "q": "4、8、11",
+   "r": "el / la / los / las + más + 形容词 + de：la canción más famosa del grupo。",
+   "l": []
+  },
+  {
+   "t": "直接宾语代词",
+   "q": "2、13、14",
+   "r": "lo / la / los / las 代替前面提到的东西或人，放在变位动词前。",
+   "l": []
+  },
+  {
+   "t": "双宾语 se lo / se la",
+   "q": "6、23",
+   "r": "le / les 遇到 lo / la / los / las 时变成 se。",
+   "l": []
+  },
+  {
+   "t": "简单过去时",
+   "q": "9、28",
+   "r": "具体时间点的过去动作：debutó en 2020，grabamos un vídeo。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "pegadizo, -a",
+   "adj.",
+   "洗脑的，好记的",
+   "Es una canción muy pegadiza."
+  ],
+  [
+   "el / la líder",
+   "n.",
+   "队长",
+   "Karina es la líder."
+  ],
+  [
+   "la voz",
+   "n.f.",
+   "嗓音",
+   "Tiene una voz muy fuerte."
+  ],
+  [
+   "rapear",
+   "v.",
+   "说唱",
+   "Giselle rapea en tres idiomas."
+  ],
+  [
+   "virtual",
+   "adj.",
+   "虚拟的",
+   "Tienen versiones virtuales."
+  ],
+  [
+   "la generación",
+   "n.f.",
+   "一代",
+   "Es un grupo de la cuarta generación."
+  ],
+  [
+   "convertirse en",
+   "v.",
+   "变成",
+   "Se ha convertido en un grupo famoso."
+  ],
+  [
+   "costar",
+   "v.",
+   "价值，花费",
+   "El álbum costaba 25 euros."
+  ],
+  [
+   "enseñar",
+   "v.",
+   "给……看；教",
+   "Se la enseñé a mi hermano."
+  ],
+  [
+   "grabar",
+   "v.",
+   "录制",
+   "Grabamos un vídeo bailando."
+  ],
+  [
+   "la visita",
+   "n.f.",
+   "浏览量；访问",
+   "¡Quinientas visitas!"
+  ],
+  [
+   "orgulloso, -a",
+   "adj.",
+   "骄傲的",
+   "Estaba muy orgullosa."
+  ]
+ ]
+}

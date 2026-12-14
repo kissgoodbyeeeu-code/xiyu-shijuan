@@ -1,0 +1,467 @@
+{
+ "id": "a2-06",
+ "level": "A2",
+ "no": 6,
+ "title": "IVE 特辑",
+ "theme": "女团",
+ "focus": "ser vs estar 与代词式动词",
+ "minutes": 60,
+ "units": [
+  "a2-08",
+  "a2-11",
+  "a1-06",
+  "a2-03"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "IVE ___ un grupo de Starship Entertainment.",
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "身份用 ser。"
+    },
+    {
+     "s": "El fanmeeting ___ en un teatro de Madrid.",
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "活动地点用 ser。"
+    },
+    {
+     "s": "Las entradas ya ___ agotadas.",
+     "o": [
+      "son",
+      "están",
+      "hay",
+      "es"
+     ],
+     "a": 1,
+     "e": "结果状态用 estar。"
+    },
+    {
+     "s": "Rei es de Japón, pero ahora ___ en Corea.",
+     "o": [
+      "vive",
+      "es",
+      "hay",
+      "está a"
+     ],
+     "a": 0,
+     "e": "居住地：vive en…"
+    },
+    {
+     "s": "Cuando era pequeña, Wonyoung ya ___ muy alta.",
+     "o": [
+      "era",
+      "estaba",
+      "fue",
+      "es"
+     ],
+     "a": 0,
+     "e": "外貌特征用 ser，过去背景用未完成过去时。"
+    },
+    {
+     "s": "Mi hermana ___ de Yujin cuando la vio en un programa.",
+     "o": [
+      "se enamoró",
+      "enamoró",
+      "se enamoraba",
+      "enamoraba"
+     ],
+     "a": 0,
+     "e": "enamorarse de 代词式，一次性事件。"
+    },
+    {
+     "s": "Después del concierto, nosotras ___ en el hotel.",
+     "o": [
+      "nos quedamos",
+      "quedamos",
+      "se quedaron",
+      "quedaron"
+     ],
+     "a": 0,
+     "e": "quedarse = 留下，nos 随主语。"
+    },
+    {
+     "s": "¡Qué rica ___ esta tarta! (今天吃的)",
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 1,
+     "e": "estar rico = 好吃。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "IVE {0} el 1 de diciembre de 2021 con la canción «Eleven». El grupo tiene seis miembros: Yujin, Gaeul, Rei, Wonyoung, Liz y Leeseo. Yujin {1} la líder y Leeseo es la más joven.",
+    "Muchas fans las admiran porque {2} muy seguras de sí mismas. Su canción «I AM» habla de quererse a una misma. Cuando la escuché por primera vez, yo {3} muy triste por un examen, pero la canción me ayudó mucho.",
+    "El año pasado mi amiga Paula y yo {4} a ver a IVE en un festival. El festival {5} en un parque enorme. {6} allí desde las diez de la mañana hasta medianoche. Al día siguiente, Paula {7} en la cama todo el día porque estaba agotada."
+   ],
+   "items": [
+    {
+     "o": [
+      "debutó",
+      "debutaba",
+      "ha debutado",
+      "debuta"
+     ],
+     "a": 0,
+     "e": "具体日期，简单过去时。"
+    },
+    {
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "身份：es la líder。"
+    },
+    {
+     "o": [
+      "parecen",
+      "son parecen",
+      "están parecido",
+      "parece"
+     ],
+     "a": 0,
+     "e": "parecer = 看起来，主语复数 parecen。"
+    },
+    {
+     "o": [
+      "estaba",
+      "era",
+      "estuve",
+      "fui"
+     ],
+     "a": 0,
+     "e": "过去暂时的心情，背景用 estaba。"
+    },
+    {
+     "o": [
+      "fuimos",
+      "íbamos",
+      "hemos ido",
+      "vamos"
+     ],
+     "a": 0,
+     "e": "el año pasado 的一次性事件。"
+    },
+    {
+     "o": [
+      "fue",
+      "estuvo",
+      "era",
+      "estaba"
+     ],
+     "a": 0,
+     "e": "活动在哪里举行用 ser，简单过去时 fue。"
+    },
+    {
+     "o": [
+      "Estuvimos",
+      "Fuimos",
+      "Éramos",
+      "Hemos"
+     ],
+     "a": 0,
+     "e": "在某地待了多久：estuvimos（estar 不规则简单过去时）。"
+    },
+    {
+     "o": [
+      "se quedó",
+      "quedó",
+      "se quedaba",
+      "quedaba"
+     ],
+     "a": 0,
+     "e": "quedarse en la cama = 待在床上。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "舞台照",
+     "imgQuery": "IVE stage performance",
+     "body": [
+      "IVE es uno de los grupos femeninos más populares de la cuarta generación del K-pop. Debutó en 2021 con «Eleven» y un año después tuvo un gran éxito con «Love Dive».",
+      "El grupo es famoso por su imagen elegante y segura. En sus canciones, las chicas no esperan a que alguien las quiera: se quieren a sí mismas primero. Por eso muchas jóvenes dicen que IVE les da confianza.",
+      "Además de cantar, varias miembros participan en programas de televisión. Liz es conocida por su voz dulce y Gaeul, por su baile."
+     ],
+     "items": [
+      {
+       "s": "¿Con qué canción debutó IVE?",
+       "o": [
+        "«Love Dive».",
+        "«Eleven».",
+        "«I AM».",
+        "«Kitsch»."
+       ],
+       "a": 1,
+       "e": "Debutó en 2021 con «Eleven»。",
+       "ev": "Debutó en 2021 con «Eleven»"
+      },
+      {
+       "s": "¿Cuál fue su gran éxito un año después?",
+       "o": [
+        "«Eleven».",
+        "«Love Dive».",
+        "«Next Level».",
+        "«Supernova»."
+       ],
+       "a": 1,
+       "e": "un año después tuvo un gran éxito con «Love Dive»。",
+       "ev": "tuvo un gran éxito con «Love Dive»"
+      },
+      {
+       "s": "Según el texto, IVE da a muchas jóvenes ___.",
+       "o": [
+        "miedo",
+        "confianza",
+        "trabajo",
+        "dinero"
+       ],
+       "a": 1,
+       "e": "IVE les da confianza。",
+       "ev": "IVE les da confianza"
+      },
+      {
+       "s": "¿Por qué es conocida Liz?",
+       "o": [
+        "Por su baile.",
+        "Por su voz dulce.",
+        "Por ser la líder.",
+        "Por ser la más joven."
+       ],
+       "a": 1,
+       "e": "Liz es conocida por su voz dulce。",
+       "ev": "Liz es conocida por su voz dulce"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "粉丝见面会门票",
+     "imgQuery": "kpop fanmeeting ticket",
+     "body": [
+      "Mi primer fanmeeting fue el año pasado. Era invierno y hacía mucho frío, pero yo estaba tan emocionada que no lo sentía. La cola era larguísima: había fans de Francia, Italia y Portugal.",
+      "Dentro, el teatro era pequeño y muy bonito. Las chicas jugaron con nosotros, cantaron tres canciones y contestaron preguntas. Cuando Rei dijo «¡Os quiero!» en español, todo el público gritó.",
+      "Después me quedé un rato fuera con otras fans. Nos hicimos fotos y nos dimos los números de teléfono. Desde entonces somos amigas y nos llamamos casi todos los días.",
+      "<span style=\"float:right\">—Noa（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Cómo estaba Noa aquel día?",
+       "o": [
+        "Cansada.",
+        "Muy emocionada.",
+        "Enfadada.",
+        "Enferma."
+       ],
+       "a": 1,
+       "e": "yo estaba tan emocionada。",
+       "ev": "yo estaba tan emocionada"
+      },
+      {
+       "s": "¿Cómo era el teatro?",
+       "o": [
+        "Grande y moderno.",
+        "Pequeño y muy bonito.",
+        "Sucio.",
+        "Al aire libre."
+       ],
+       "a": 1,
+       "e": "el teatro era pequeño y muy bonito。",
+       "ev": "el teatro era pequeño y muy bonito"
+      },
+      {
+       "s": "¿Qué hizo el público cuando Rei habló en español?",
+       "o": [
+        "Se fue.",
+        "Gritó.",
+        "Lloró en silencio.",
+        "Se sentó."
+       ],
+       "a": 1,
+       "e": "todo el público gritó。",
+       "ev": "todo el público gritó"
+      },
+      {
+       "s": "¿Qué pasó después del fanmeeting?",
+       "o": [
+        "Noa se perdió.",
+        "Noa hizo nuevas amigas.",
+        "Noa conoció a Rei.",
+        "Noa volvió a entrar."
+       ],
+       "a": 1,
+       "e": "Desde entonces somos amigas。",
+       "ev": "Desde entonces somos amigas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "El concierto {0} el sábado en el estadio de la ciudad. Yo estaba muy {1} porque era mi primera vez. Mi madre me dijo: «Si te pierdes, {2} tranquila y llámame».",
+    "Al final todo salió bien. Las chicas {3} guapísimas con sus vestidos blancos. Cuando terminó, mis amigas y yo nos {4} en una cafetería cerca del estadio hasta las doce. Al día siguiente me {5} en la cama hasta mediodía."
+   ],
+   "words": [
+    "fue",
+    "nerviosa",
+    "quédate",
+    "estaban",
+    "quedamos",
+    "quedé"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "假如你叫 Sara,上个月参加了一次活动(粉丝见面会、签售会、演唱会或线上活动)。请给西班牙朋友 Martina 写一封邮件,内容包括:<br>(1) 活动在哪里、什么时候举行;<br>(2) 当时的情况和你的心情;<br>(3) 活动之后你做了什么。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 正确使用 ser 和 estar,并至少用一个代词式动词(quedarse, irse 等)。",
+   "opening": "Querida Martina:",
+   "closing": "Besos,<br>Sara"
+  }
+ ],
+ "points": [
+  {
+   "t": "ser vs estar 进阶",
+   "q": "1、2、3、5、8、10、14、23、28",
+   "r": "事件地点用 ser（el concierto fue en…）；物体位置、结果状态、心情用 estar（agotadas, emocionada）。",
+   "l": [
+    "estar guapa = 今天很漂亮",
+    "estar rico = 好吃"
+   ]
+  },
+  {
+   "t": "代词式动词",
+   "q": "6、7、16、27、29、30",
+   "r": "quedarse（留下）、enamorarse de（爱上）、irse（离开）：se 随主语变。",
+   "l": [
+    "命令式连写：quédate"
+   ]
+  },
+  {
+   "t": "未完成过去时：描写",
+   "q": "12、21",
+   "r": "天气、心情、场景：hacía frío, estaba emocionada, el teatro era pequeño。",
+   "l": []
+  },
+  {
+   "t": "estar 的不规则简单过去时",
+   "q": "15",
+   "r": "estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "admirar",
+   "v.",
+   "欣赏，钦佩",
+   "Muchas fans las admiran."
+  ],
+  [
+   "seguro, -a de sí mismo, -a",
+   "短语",
+   "自信的",
+   "Parecen muy seguras de sí mismas."
+  ],
+  [
+   "quererse",
+   "v.",
+   "爱自己；相爱",
+   "Habla de quererse a una misma."
+  ],
+  [
+   "la confianza",
+   "n.f.",
+   "自信；信任",
+   "IVE les da confianza."
+  ],
+  [
+   "elegante",
+   "adj.",
+   "优雅的",
+   "Tienen una imagen elegante."
+  ],
+  [
+   "el fanmeeting",
+   "n.m.",
+   "粉丝见面会",
+   "Mi primer fanmeeting fue en invierno."
+  ],
+  [
+   "la cola",
+   "n.f.",
+   "队伍",
+   "La cola era larguísima."
+  ],
+  [
+   "quedarse",
+   "v.",
+   "留下",
+   "Me quedé un rato fuera."
+  ],
+  [
+   "hacerse fotos",
+   "短语",
+   "拍照",
+   "Nos hicimos fotos."
+  ],
+  [
+   "agotado, -a",
+   "adj.",
+   "筋疲力尽的；售罄的",
+   "Estaba agotada."
+  ],
+  [
+   "enamorarse de",
+   "v.",
+   "爱上",
+   "Se enamoró de Yujin."
+  ],
+  [
+   "el teatro",
+   "n.m.",
+   "剧院",
+   "El teatro era pequeño."
+  ]
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "id": "a2-02",
+ "level": "A2",
+ "no": 2,
+ "title": "《暴君的厨师》特辑",
+ "theme": "韩剧",
+ "focus": "未完成过去时与现在完成时",
+ "minutes": 60,
+ "units": [
+  "a2-03",
+  "a2-04",
+  "a2-05",
+  "a1-09",
+  "a2-10"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Cuando era niña, mi abuela ___ todos los domingos.",
+     "o": [
+      "cocinó",
+      "cocinaba",
+      "ha cocinado",
+      "cocina"
+     ],
+     "a": 1,
+     "e": "过去的习惯（todos los domingos），用未完成过去时。"
+    },
+    {
+     "s": "Esta semana ___ tres capítulos de la serie.",
+     "o": [
+      "vi",
+      "veía",
+      "he visto",
+      "veo"
+     ],
+     "a": 2,
+     "e": "esta semana 还没结束，用现在完成时。"
+    },
+    {
+     "s": "¿___ alguna vez comida coreana?",
+     "o": [
+      "Has probado",
+      "Probabas",
+      "Probaste ya",
+      "Pruebas"
+     ],
+     "a": 0,
+     "e": "alguna vez 问经历，用现在完成时。"
+    },
+    {
+     "s": "A los protagonistas les ___ mucho la cocina.",
+     "o": [
+      "gusta",
+      "gustan",
+      "gusto",
+      "gustamos"
+     ],
+     "a": 0,
+     "e": "la cocina 单数，用 gusta。"
+    },
+    {
+     "s": "Mientras la chef ___, el rey la miraba en silencio.",
+     "o": [
+      "cocinó",
+      "cocinaba",
+      "ha cocinado",
+      "cocinará"
+     ],
+     "a": 1,
+     "e": "mientras 连接同时进行的动作，用未完成过去时。"
+    },
+    {
+     "s": "Ahora mismo mi hermana ___ el último episodio.",
+     "o": [
+      "está viendo",
+      "estaba viendo",
+      "ha visto",
+      "veía"
+     ],
+     "a": 0,
+     "e": "ahora mismo + 进行时。"
+    },
+    {
+     "s": "Todavía no ___ el final. ¡No me lo cuentes!",
+     "o": [
+      "vi",
+      "he visto",
+      "veía",
+      "veré"
+     ],
+     "a": 1,
+     "e": "todavía no 常和现在完成时连用。"
+    },
+    {
+     "s": "El drama tuvo mucho éxito ___ todo el mundo.",
+     "o": [
+      "para",
+      "en",
+      "de",
+      "desde"
+     ],
+     "a": 1,
+     "e": "en todo el mundo = 在全世界。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "Ayer por la noche {0} el primer episodio de «Bon Appétit, Your Majesty». La historia es muy original: una chef moderna {1} al pasado y tiene que cocinar para un rey muy difícil.",
+    "Mientras {2} la serie, yo tenía mucha hambre, porque los platos {3} preciosos. En cada capítulo la protagonista {4} recetas nuevas con ingredientes antiguos.",
+    "Este mes {5} ya diez episodios y todavía quiero más. Mi madre también la ve conmigo y dice que la actriz cocina {6} bien como una chef de verdad. Para nosotras es una serie {7}."
+   ],
+   "items": [
+    {
+     "o": [
+      "vi",
+      "veía",
+      "he visto",
+      "veo"
+     ],
+     "a": 0,
+     "e": "ayer por la noche 是过去的具体时间，用简单过去时。"
+    },
+    {
+     "o": [
+      "viaja",
+      "viajaba",
+      "ha viajado",
+      "viajará"
+     ],
+     "a": 0,
+     "e": "介绍剧情一般用现在时。"
+    },
+    {
+     "o": [
+      "veía",
+      "vi",
+      "veo",
+      "he visto"
+     ],
+     "a": 0,
+     "e": "mientras 后是持续的背景动作。"
+    },
+    {
+     "o": [
+      "parecían",
+      "parecieron",
+      "parecen",
+      "han parecido"
+     ],
+     "a": 0,
+     "e": "描写当时的样子，用未完成过去时。"
+    },
+    {
+     "o": [
+      "prepara",
+      "preparaba",
+      "preparó",
+      "preparar"
+     ],
+     "a": 0,
+     "e": "介绍剧情用现在时，主语单数。"
+    },
+    {
+     "o": [
+      "he visto",
+      "vi",
+      "veía",
+      "veré"
+     ],
+     "a": 0,
+     "e": "este mes 还没结束 + ya，用现在完成时。"
+    },
+    {
+     "o": [
+      "tan",
+      "más",
+      "tanto",
+      "muy"
+     ],
+     "a": 0,
+     "e": "tan + 副词 + como：和……一样。"
+    },
+    {
+     "o": [
+      "especial",
+      "especialmente",
+      "especiales",
+      "especializar"
+     ],
+     "a": 0,
+     "e": "修饰名词 serie，用单数形容词。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "剧照：古代厨房",
+     "imgQuery": "Bon Appétit Your Majesty kitchen",
+     "body": [
+      "Hola, soy Marta y tengo dieciséis años. Antes no veía series coreanas, pero el verano pasado mi prima me recomendó «Bon Appétit, Your Majesty». Al principio no quería verla porque era una serie histórica (历史的).",
+      "Sin embargo, después del primer episodio no pude parar. Me encantaba ver a la chef en la cocina del palacio. Cada vez que preparaba un plato, el rey cambiaba un poco. Yo pensaba: «¡La comida puede cambiar a las personas!».",
+      "Desde entonces he aprendido a cocinar tres platos coreanos y he empezado a estudiar coreano los fines de semana. Mi plato favorito es el bibimbap porque es fácil y tiene muchos colores.",
+      "<span style=\"float:right\">—Marta（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Quién le recomendó la serie a Marta?",
+       "o": [
+        "Su madre.",
+        "Su prima.",
+        "Una amiga.",
+        "Su profesora."
+       ],
+       "a": 1,
+       "e": "原文：mi prima me recomendó…",
+       "ev": "mi prima me recomendó"
+      },
+      {
+       "s": "¿Por qué al principio no quería verla?",
+       "o": [
+        "Porque era muy larga.",
+        "Porque era histórica.",
+        "Porque estaba en coreano.",
+        "Porque no tenía tiempo."
+       ],
+       "a": 1,
+       "e": "porque era una serie histórica。",
+       "ev": "porque era una serie histórica"
+      },
+      {
+       "s": "¿Qué ha hecho Marta desde entonces?",
+       "o": [
+        "Ha viajado a Corea.",
+        "Ha aprendido a cocinar platos coreanos.",
+        "Ha visto la serie diez veces.",
+        "Ha abierto un restaurante."
+       ],
+       "a": 1,
+       "e": "he aprendido a cocinar tres platos coreanos。",
+       "ev": "he aprendido a cocinar tres platos coreanos"
+      },
+      {
+       "s": "¿Por qué le gusta el bibimbap?",
+       "o": [
+        "Es picante y barato.",
+        "Es fácil y tiene muchos colores.",
+        "Lo come el rey.",
+        "Lo prepara su prima."
+       ],
+       "a": 1,
+       "e": "porque es fácil y tiene muchos colores。",
+       "ev": "porque es fácil y tiene muchos colores"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "剧集海报",
+     "imgQuery": "Bon Appetit Your Majesty poster",
+     "body": [
+      "«Bon Appétit, Your Majesty» es una serie surcoreana de 2025 protagonizada por Lim Yoon-a y Lee Chae-min. Se emitió en la cadena tvN y también se pudo ver en Netflix en muchos países.",
+      "La historia mezcla comedia, romance y cocina. Una joven chef viaja en el tiempo a la época Joseon y tiene que cocinar para un rey famoso por su mal carácter. Con sus recetas modernas, ella sorprende a todo el palacio.",
+      "La serie fue una de las más vistas del año en Netflix entre los dramas coreanos semanales. Muchos espectadores dijeron en las redes sociales que tenían hambre después de cada episodio."
+     ],
+     "items": [
+      {
+       "s": "¿En qué año salió la serie?",
+       "o": [
+        "En 2023.",
+        "En 2024.",
+        "En 2025.",
+        "En 2026."
+       ],
+       "a": 2,
+       "e": "es una serie surcoreana de 2025。",
+       "ev": "de 2025"
+      },
+      {
+       "s": "¿Qué géneros mezcla la historia?",
+       "o": [
+        "Terror y misterio.",
+        "Comedia, romance y cocina.",
+        "Acción y deporte.",
+        "Ciencia ficción y música."
+       ],
+       "a": 1,
+       "e": "mezcla comedia, romance y cocina。",
+       "ev": "mezcla comedia, romance y cocina"
+      },
+      {
+       "s": "¿Cómo era el rey?",
+       "o": [
+        "Muy simpático.",
+        "Muy joven y tímido.",
+        "Famoso por su mal carácter.",
+        "Un gran cocinero."
+       ],
+       "a": 2,
+       "e": "un rey famoso por su mal carácter。",
+       "ev": "famoso por su mal carácter"
+      },
+      {
+       "s": "Según el texto, ¿qué les pasaba a muchos espectadores?",
+       "o": [
+        "Se aburrían.",
+        "Tenían hambre después de cada episodio.",
+        "No entendían la historia.",
+        "Querían ser reyes."
+       ],
+       "a": 1,
+       "e": "tenían hambre después de cada episodio。",
+       "ev": "tenían hambre después de cada episodio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Me encanta la cocina coreana. El fin de semana pasado mi hermano y yo {0} kimchi en casa por primera vez. Primero compramos los {1} en un supermercado asiático.",
+    "Mi hermano cortó la verdura y yo preparé la salsa. Al final la {2} estaba un poco salada, pero muy rica. Mis padres la probaron y dijeron: «¡Está {3}!». Hoy he {4} a hacerla otra vez porque mis amigos quieren {5} el resultado."
+   ],
+   "words": [
+    "hicimos",
+    "ingredientes",
+    "comida",
+    "buenísima",
+    "vuelto",
+    "probar"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "假如你叫 Lucas,最近在看一部关于美食的剧。请给你的西班牙朋友 Paula 写一封邮件,内容包括:<br>(1) 剧名和大概内容;<br>(2) 你以前和现在的饮食或做饭习惯有什么变化;<br>(3) 邀请她一起做一道菜。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用未完成过去时和现在完成时。",
+   "opening": "Hola, Paula:",
+   "closing": "Un abrazo,<br>Lucas"
+  }
+ ],
+ "points": [
+  {
+   "t": "未完成过去时：过去的习惯与描写",
+   "q": "1、5、9、11、12",
+   "r": "描写过去的状态、习惯和同时进行的动作：cuando era niña, mientras, todos los domingos。",
+   "l": [
+    "ver 的未完成过去时：veía, veías, veía…"
+   ]
+  },
+  {
+   "t": "现在完成时：到现在为止",
+   "q": "2、3、7、14、作文",
+   "r": "和 hoy, esta semana, este mes, ya, todavía no, alguna vez 连用。",
+   "l": [
+    "ver → visto，volver → vuelto，hacer → hecho"
+   ]
+  },
+  {
+   "t": "简单过去时 vs 现在完成时",
+   "q": "9、14",
+   "r": "ayer, el verano pasado 用简单过去时；esta semana, este mes 用现在完成时。",
+   "l": []
+  },
+  {
+   "t": "gustar 与 encantar",
+   "q": "4",
+   "r": "被喜欢的东西作主语：les gusta la cocina。",
+   "l": []
+  },
+  {
+   "t": "tan … como",
+   "q": "15",
+   "r": "比较“一样”：cocina tan bien como una chef。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la cocina",
+   "n.f.",
+   "厨房；烹饪",
+   "Me encantaba ver la cocina del palacio."
+  ],
+  [
+   "el plato",
+   "n.m.",
+   "菜；盘子",
+   "Mi plato favorito es el bibimbap."
+  ],
+  [
+   "la receta",
+   "n.f.",
+   "食谱",
+   "Prepara recetas nuevas."
+  ],
+  [
+   "el ingrediente",
+   "n.m.",
+   "食材",
+   "Compramos los ingredientes."
+  ],
+  [
+   "probar",
+   "v.",
+   "尝；试",
+   "¿Has probado la comida coreana?"
+  ],
+  [
+   "salado, -a",
+   "adj.",
+   "咸的",
+   "La salsa estaba un poco salada."
+  ],
+  [
+   "el rey",
+   "n.m.",
+   "国王",
+   "Tiene que cocinar para el rey."
+  ],
+  [
+   "el palacio",
+   "n.m.",
+   "宫殿",
+   "Sorprende a todo el palacio."
+  ],
+  [
+   "viajar en el tiempo",
+   "短语",
+   "穿越",
+   "Una chef viaja en el tiempo."
+  ],
+  [
+   "emitirse",
+   "v.",
+   "播出",
+   "Se emitió en tvN."
+  ],
+  [
+   "el / la espectador, -a",
+   "n.",
+   "观众",
+   "Muchos espectadores tenían hambre."
+  ],
+  [
+   "volver a + inf.",
+   "短语",
+   "再次做",
+   "He vuelto a hacer kimchi."
+  ]
+ ]
+}

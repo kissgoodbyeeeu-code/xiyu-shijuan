@@ -1,0 +1,465 @@
+{
+ "id": "a2-07",
+ "level": "A2",
+ "no": 7,
+ "title": "《逐玉》特辑",
+ "theme": "国剧",
+ "focus": "两种过去时对比与宾语代词",
+ "minutes": 60,
+ "units": [
+  "a2-04",
+  "a2-06",
+  "a2-03",
+  "a2-02"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Cuando Fan Changyu ___ al joven en la nieve, él estaba casi muerto.",
+     "o": [
+      "encontró",
+      "encontraba",
+      "ha encontrado",
+      "encuentra"
+     ],
+     "a": 0,
+     "e": "背景 + 突发事件：找到是一次性事件。"
+    },
+    {
+     "s": "El joven ___ un nombre falso porque tenía enemigos.",
+     "o": [
+      "usaba",
+      "usó",
+      "usa",
+      "usará"
+     ],
+     "a": 0,
+     "e": "过去持续的状态/做法，用未完成过去时。"
+    },
+    {
+     "s": "—¿Viste el último episodio? —Sí, ___ vi anoche.",
+     "o": [
+      "lo",
+      "la",
+      "le",
+      "los"
+     ],
+     "a": 0,
+     "e": "el episodio 阳性单数 → lo。"
+    },
+    {
+     "s": "—¿Le diste el regalo a tu madre? —Sí, ___ di ayer.",
+     "o": [
+      "se lo",
+      "le lo",
+      "lo le",
+      "se la"
+     ],
+     "a": 0,
+     "e": "le + lo → se lo。"
+    },
+    {
+     "s": "Antes Tian Xiwei ___ papeles muy dulces.",
+     "o": [
+      "hacía",
+      "hizo",
+      "ha hecho",
+      "hace"
+     ],
+     "a": 0,
+     "e": "antes + 过去的习惯/常态，用未完成过去时。"
+    },
+    {
+     "s": "Mientras ellos ___, alguien entró en la tienda.",
+     "o": [
+      "hablaban",
+      "hablaron",
+      "han hablado",
+      "hablan"
+     ],
+     "a": 0,
+     "e": "mientras 引导背景动作。"
+    },
+    {
+     "s": "La serie ___ en marzo de 2026.",
+     "o": [
+      "se estrenó",
+      "se estrenaba",
+      "se ha estrenado",
+      "estrenó se"
+     ],
+     "a": 0,
+     "e": "具体时间的一次性事件。"
+    },
+    {
+     "s": "Mis amigas no conocían la serie, así que ___ la recomendé.",
+     "o": [
+      "les",
+      "los",
+      "las",
+      "le"
+     ],
+     "a": 0,
+     "e": "“推荐给她们”：间接宾语 les。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "«Pursuit of Jade» (《逐玉》) es una serie china que se estrenó en marzo de 2026. Los protagonistas son Zhang Linghe y Tian Xiwei. Al principio de la historia, Fan Changyu {0} una joven fuerte que vendía carne en un pueblo.",
+    "Un día de invierno, {1} mucho y ella encontró a un joven herido en la nieve. Lo {2} a su casa y lo cuidó. El joven decía que {3} un estudiante pobre, pero en realidad era un marqués (侯爷) que se escondía.",
+    "Para proteger su casa, Changyu le propuso un matrimonio falso y él {4}. Al principio solo eran compañeros, pero poco a poco {5} enamorando.",
+    "Yo vi la serie con mi hermano. Al principio él no {6} quería ver, pero después del tercer episodio me pidió: «¡Pon el siguiente!». Al final {7} vimos entera en una semana."
+   ],
+   "items": [
+    {
+     "o": [
+      "era",
+      "fue",
+      "estaba",
+      "es siendo"
+     ],
+     "a": 0,
+     "e": "介绍人物身份背景，用未完成过去时 era。"
+    },
+    {
+     "o": [
+      "nevaba",
+      "nevó",
+      "ha nevado",
+      "nieva"
+     ],
+     "a": 0,
+     "e": "天气描写是背景。"
+    },
+    {
+     "o": [
+      "llevó",
+      "llevaba",
+      "lleva",
+      "ha llevado"
+     ],
+     "a": 0,
+     "e": "一连串完成的动作：encontró → llevó → cuidó。"
+    },
+    {
+     "o": [
+      "era",
+      "fue",
+      "es",
+      "será"
+     ],
+     "a": 0,
+     "e": "他当时自称的身份，背景用 era。"
+    },
+    {
+     "o": [
+      "aceptó",
+      "aceptaba",
+      "acepta",
+      "ha aceptado"
+     ],
+     "a": 0,
+     "e": "一次性的回应，用简单过去时。"
+    },
+    {
+     "o": [
+      "se fueron",
+      "se iban",
+      "iban",
+      "fueron"
+     ],
+     "a": 1,
+     "e": "irse + 副动词表示逐渐：se iban enamorando（过程，未完成过去时）。"
+    },
+    {
+     "o": [
+      "la",
+      "lo",
+      "le",
+      "las"
+     ],
+     "a": 0,
+     "e": "la 指 la serie。"
+    },
+    {
+     "o": [
+      "la",
+      "lo",
+      "las",
+      "le"
+     ],
+     "a": 0,
+     "e": "la 仍然指 la serie：la vimos entera。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "剧照：雪中相遇",
+     "imgQuery": "Pursuit of Jade Zhang Linghe Tian Xiwei",
+     "body": [
+      "«Pursuit of Jade» (《逐玉》) se estrenó el 6 de marzo de 2026 en Tencent Video y Netflix la emitió al mismo tiempo en todo el mundo. Tiene 40 episodios.",
+      "La protagonista, Fan Changyu, es hija de un carnicero (屠户). Después de perder a sus padres, trabaja sola en el puesto de carne de la familia. Un día salva a un joven en la nieve: dice llamarse Yan Zheng, pero en realidad es el marqués Xie Zheng.",
+      "Más tarde llega la guerra. Changyu coge el cuchillo de su tienda y se va con el ejército para buscar a su hermana. Con su valor, se convierte en una general famosa."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde se pudo ver la serie desde el primer día?",
+       "o": [
+        "Solo en la televisión.",
+        "En Tencent Video y Netflix.",
+        "Solo en el cine.",
+        "En YouTube."
+       ],
+       "a": 1,
+       "e": "Tencent Video y Netflix la emitió al mismo tiempo。",
+       "ev": "Netflix la emitió al mismo tiempo"
+      },
+      {
+       "s": "¿Cuál era el trabajo de la familia de Changyu?",
+       "o": [
+        "Vendían ropa.",
+        "Vendían carne.",
+        "Eran soldados.",
+        "Eran médicos."
+       ],
+       "a": 1,
+       "e": "hija de un carnicero … el puesto de carne。",
+       "ev": "trabaja sola en el puesto de carne"
+      },
+      {
+       "s": "¿Quién es en realidad Yan Zheng?",
+       "o": [
+        "Un estudiante pobre.",
+        "El marqués Xie Zheng.",
+        "El hermano de Changyu.",
+        "Un carnicero."
+       ],
+       "a": 1,
+       "e": "en realidad es el marqués Xie Zheng。",
+       "ev": "en realidad es el marqués Xie Zheng"
+      },
+      {
+       "s": "¿Por qué se va Changyu con el ejército?",
+       "o": [
+        "Para buscar a su hermana.",
+        "Para ganar dinero.",
+        "Porque la obligan.",
+        "Para vender carne."
+       ],
+       "a": 0,
+       "e": "para buscar a su hermana。",
+       "ev": "para buscar a su hermana"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "追剧聊天截图",
+     "imgQuery": "chat messages drama fans",
+     "body": [
+      "Hoy he hablado con mi amiga Iris sobre «Pursuit of Jade». A ella le encanta Changyu porque no es una princesa débil: es fuerte, divertida y trabaja mucho.",
+      "Yo prefiero a Xie Zheng. Al principio parecía frágil y tranquilo, pero escondía un pasado muy triste. Cuando por fin supimos la verdad sobre su familia, Iris y yo lloramos por teléfono durante media hora.",
+      "Iris me ha dicho que Zhang Linghe adelgazó varios kilos para el papel. Yo no lo sabía. ¡Ahora lo admiro todavía más!",
+      "<span style=\"float:right\">—Carla（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Por qué le gusta Changyu a Iris?",
+       "o": [
+        "Porque es una princesa.",
+        "Porque es fuerte, divertida y trabajadora.",
+        "Porque es rica.",
+        "Porque canta bien."
+       ],
+       "a": 1,
+       "e": "es fuerte, divertida y trabaja mucho。",
+       "ev": "es fuerte, divertida y trabaja mucho"
+      },
+      {
+       "s": "¿Cómo parecía Xie Zheng al principio?",
+       "o": [
+        "Fuerte y enfadado.",
+        "Frágil y tranquilo.",
+        "Rico y feliz.",
+        "Malo y cruel."
+       ],
+       "a": 1,
+       "e": "parecía frágil y tranquilo。",
+       "ev": "parecía frágil y tranquilo"
+      },
+      {
+       "s": "¿Qué hicieron Iris y Carla cuando supieron la verdad?",
+       "o": [
+        "Se rieron.",
+        "Lloraron por teléfono.",
+        "Dejaron de ver la serie.",
+        "Escribieron a los actores."
+       ],
+       "a": 1,
+       "e": "lloramos por teléfono durante media hora。",
+       "ev": "lloramos por teléfono durante media hora"
+      },
+      {
+       "s": "En «Yo no lo sabía», «lo» se refiere a ___.",
+       "o": [
+        "el papel",
+        "que el actor adelgazó para el papel",
+        "el teléfono",
+        "el pasado de Xie Zheng"
+       ],
+       "a": 1,
+       "e": "lo 可以代替前面整句话的内容。",
+       "ev": "Yo no lo sabía"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "El sábado pasado {0} mucho frío, así que me quedé en casa viendo «Pursuit of Jade». Mi hermana menor me preguntó de qué {1} la serie.",
+    "Se lo expliqué: «Es la historia de una chica que vende carne y salva a un joven {2} en la nieve». Ella dijo que parecía aburrida, pero después de un episodio no quería {3}. Al final vimos cinco episodios {4}. Cuando nuestra madre nos llamó para cenar, le {5}: «¡Cinco minutos más!»."
+   ],
+   "words": [
+    "hacía",
+    "trataba",
+    "herido",
+    "parar",
+    "seguidos",
+    "contestamos"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "请给西班牙朋友 Álvaro 写一封邮件,讲一讲你最近看过的一部剧的开头,内容包括:<br>(1) 主角是谁,当时的生活是什么样的(背景);<br>(2) 某一天发生了什么事;<br>(3) 你看完的感受。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 用未完成过去时写背景,用简单过去时写事件,并至少用两个宾语代词。",
+   "opening": "Hola, Álvaro:",
+   "closing": "Saludos,<br>(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "背景 vs 事件",
+   "q": "1、2、6、9、10、11、13、25、26",
+   "r": "讲故事时：人物、天气、状态用未完成过去时；一连串的动作用简单过去时。",
+   "l": [
+    "Un día de invierno, nevaba mucho y ella encontró…"
+   ]
+  },
+  {
+   "t": "宾语代词",
+   "q": "3、4、8、15、16、24",
+   "r": "lo/la/los/las 代替东西或整句话；le/les “给某人”；le + lo → se lo。",
+   "l": []
+  },
+  {
+   "t": "irse + 副动词",
+   "q": "14",
+   "r": "表示逐渐地：se iban enamorando（逐渐相爱）。",
+   "l": []
+  },
+  {
+   "t": "trataba de",
+   "q": "26",
+   "r": "tratar de = 讲的是……：¿De qué trata la serie?",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el / la carnicero, -a",
+   "n.",
+   "屠户",
+   "Es hija de un carnicero."
+  ],
+  [
+   "el puesto",
+   "n.m.",
+   "摊位；职位",
+   "Trabaja en el puesto de carne."
+  ],
+  [
+   "herido, -a",
+   "adj.",
+   "受伤的",
+   "Encontró a un joven herido."
+  ],
+  [
+   "la nieve",
+   "n.f.",
+   "雪",
+   "Lo encontró en la nieve."
+  ],
+  [
+   "cuidar",
+   "v.",
+   "照顾",
+   "Lo cuidó en su casa."
+  ],
+  [
+   "el marqués",
+   "n.m.",
+   "侯爵，侯爷",
+   "En realidad es un marqués."
+  ],
+  [
+   "esconderse",
+   "v.",
+   "躲藏",
+   "Se escondía de sus enemigos."
+  ],
+  [
+   "el matrimonio",
+   "n.m.",
+   "婚姻",
+   "Le propuso un matrimonio falso."
+  ],
+  [
+   "falso, -a",
+   "adj.",
+   "假的",
+   "Usaba un nombre falso."
+  ],
+  [
+   "el ejército",
+   "n.m.",
+   "军队",
+   "Se fue con el ejército."
+  ],
+  [
+   "el valor",
+   "n.m.",
+   "勇气",
+   "Con su valor, se hizo general."
+  ],
+  [
+   "frágil",
+   "adj.",
+   "脆弱的",
+   "Parecía frágil."
+  ]
+ ]
+}

@@ -1,0 +1,463 @@
+{
+ "id": "a2-08",
+ "level": "A2",
+ "no": 8,
+ "title": "ITZY 特辑",
+ "theme": "女团",
+ "focus": "时间介词、por / para 与规则简单过去时",
+ "minutes": 60,
+ "units": [
+  "a2-09",
+  "a2-01",
+  "a2-07",
+  "a1-11"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Soy fan de ITZY ___ 2019.",
+     "o": [
+      "desde",
+      "durante",
+      "hace",
+      "para"
+     ],
+     "a": 0,
+     "e": "从某年起到现在：desde。"
+    },
+    {
+     "s": "ITZY debutó ___ más de siete años.",
+     "o": [
+      "hace",
+      "desde",
+      "durante",
+      "por"
+     ],
+     "a": 0,
+     "e": "hace + 时段 = ……之前。"
+    },
+    {
+     "s": "Practicamos el baile ___ tres horas sin parar.",
+     "o": [
+      "durante",
+      "desde",
+      "hace",
+      "hasta"
+     ],
+     "a": 0,
+     "e": "持续多久：durante。"
+    },
+    {
+     "s": "Estudio coreano ___ entender sus canciones.",
+     "o": [
+      "para",
+      "por",
+      "desde",
+      "hasta"
+     ],
+     "a": 0,
+     "e": "目的：para + 原形。"
+    },
+    {
+     "s": "Gracias ___ venir a nuestro concierto.",
+     "o": [
+      "por",
+      "para",
+      "de",
+      "a"
+     ],
+     "a": 0,
+     "e": "gracias por + 原因。"
+    },
+    {
+     "s": "Ayer ___ (yo) la coreografía de «Dalla Dalla».",
+     "o": [
+      "aprendí",
+      "aprendía",
+      "aprendo",
+      "he aprendido"
+     ],
+     "a": 0,
+     "e": "ayer + 一次性完成，-er 动词 yo：-í。"
+    },
+    {
+     "s": "El concierto terminó ___ las once de la noche.",
+     "o": [
+      "a",
+      "en",
+      "por",
+      "desde"
+     ],
+     "a": 0,
+     "e": "在几点：a las once。"
+    },
+    {
+     "s": "Esta camiseta es ___ ti. ¡Feliz cumpleaños!",
+     "o": [
+      "para",
+      "por",
+      "de",
+      "a"
+     ],
+     "a": 0,
+     "e": "给某人（对象）：para ti。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "ITZY es un grupo de JYP Entertainment que {0} el 12 de febrero de 2019 con «Dalla Dalla». Sus miembros son Yeji, Lia, Ryujin, Chaeryeong y Yuna. Yeji es la líder y Yuna, la más joven.",
+    "Su mensaje principal es quererse a uno mismo. Por eso muchos fans dicen que sus canciones les {1} en los momentos difíciles.",
+    "Yo las conocí {2} mi prima. Un día me mandó el vídeo de «Wannabe» y me {3} muchísimo. {4} esa semana aprendí toda la coreografía. Practicaba {5} la mañana en mi habitación, antes de ir al instituto.",
+    "El mes pasado bailé «Wannabe» en la fiesta del instituto {6} mis compañeros. Al final, todos me aplaudieron y mi profesora me dijo: «¡Has bailado {7} que nunca!»."
+   ],
+   "items": [
+    {
+     "o": [
+      "debutó",
+      "debutaba",
+      "debuta",
+      "ha debutado"
+     ],
+     "a": 0,
+     "e": "具体日期，简单过去时。"
+    },
+    {
+     "o": [
+      "ayudan",
+      "ayudaron",
+      "ayudaba",
+      "ayudar"
+     ],
+     "a": 0,
+     "e": "现在仍然成立的事实，现在时复数。"
+    },
+    {
+     "o": [
+      "por",
+      "para",
+      "desde",
+      "hasta"
+     ],
+     "a": 0,
+     "e": "通过某人（途径）：por mi prima。"
+    },
+    {
+     "o": [
+      "gustó",
+      "gustaron",
+      "gustaba",
+      "gusta"
+     ],
+     "a": 0,
+     "e": "me gustó（那个视频，单数，一次性）。"
+    },
+    {
+     "o": [
+      "Durante",
+      "Desde",
+      "Hace",
+      "Para"
+     ],
+     "a": 0,
+     "e": "在那一周期间：durante esa semana。"
+    },
+    {
+     "o": [
+      "por",
+      "para",
+      "en",
+      "desde"
+     ],
+     "a": 0,
+     "e": "por la mañana = 在早上。"
+    },
+    {
+     "o": [
+      "para",
+      "por",
+      "hasta",
+      "desde"
+     ],
+     "a": 0,
+     "e": "为了/给同学们跳：para mis compañeros。"
+    },
+    {
+     "o": [
+      "mejor",
+      "más bien",
+      "más bueno",
+      "el mejor"
+     ],
+     "a": 0,
+     "e": "bien 的比较级 mejor。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "舞蹈练习室",
+     "imgQuery": "ITZY dance practice",
+     "body": [
+      "ITZY es famoso por su energía en el escenario. Sus bailes son rápidos y potentes, y las cinco miembros bailan perfectamente juntas. Por eso sus vídeos de práctica de baile tienen millones de visitas.",
+      "Cada miembro tiene su encanto. Yeji, la líder, es conocida por sus movimientos elegantes. Ryujin tiene un estilo muy seguro y una voz grave. Lia es conocida por su voz clara. Chaeryeong es una gran bailarina desde niña y Yuna, la más joven, tiene una sonrisa enorme.",
+      "Sus fans se llaman MIDZY. Para muchos de ellos, ITZY es un ejemplo de seguridad y amistad."
+     ],
+     "items": [
+      {
+       "s": "¿Por qué es famoso ITZY?",
+       "o": [
+        "Por su energía en el escenario.",
+        "Por sus películas.",
+        "Por sus programas de cocina.",
+        "Por sus libros."
+       ],
+       "a": 0,
+       "e": "famoso por su energía en el escenario。",
+       "ev": "famoso por su energía en el escenario"
+      },
+      {
+       "s": "¿Quién tiene una voz grave?",
+       "o": [
+        "Yeji.",
+        "Ryujin.",
+        "Lia.",
+        "Yuna."
+       ],
+       "a": 1,
+       "e": "Ryujin … una voz grave。",
+       "ev": "Ryujin tiene un estilo muy seguro y una voz grave"
+      },
+      {
+       "s": "¿Cómo se llaman sus fans?",
+       "o": [
+        "ARMY.",
+        "BLINK.",
+        "MIDZY.",
+        "DIVE."
+       ],
+       "a": 2,
+       "e": "Sus fans se llaman MIDZY。",
+       "ev": "Sus fans se llaman MIDZY"
+      },
+      {
+       "s": "Según el texto, Chaeryeong ___.",
+       "o": [
+        "es la líder",
+        "baila muy bien desde niña",
+        "canta las notas más difíciles",
+        "es la mayor"
+       ],
+       "a": 1,
+       "e": "es una gran bailarina desde niña。",
+       "ev": "es una gran bailarina desde niña"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "舞蹈比赛海报",
+     "imgQuery": "kpop dance cover contest poster",
+     "body": [
+      "¡Concurso de baile K-pop en el centro cultural! Si te gusta bailar, esta es tu oportunidad.",
+      "Fecha: sábado 14 de marzo, de 17:00 a 21:00. Pueden participar grupos de dos a seis personas. Cada grupo baila una canción durante un máximo de cuatro minutos.",
+      "Inscripción: por internet hasta el 1 de marzo. Precio: 10 euros por grupo. Premios: el primer grupo gana 300 euros y entradas para un concierto. El segundo gana 150 euros. Todos los participantes reciben una camiseta.",
+      "Para más información, escríbenos por correo. ¡Te esperamos!"
+     ],
+     "items": [
+      {
+       "s": "¿Cuánto tiempo puede bailar cada grupo como máximo?",
+       "o": [
+        "Dos minutos.",
+        "Cuatro minutos.",
+        "Seis minutos.",
+        "Diez minutos."
+       ],
+       "a": 1,
+       "e": "durante un máximo de cuatro minutos。",
+       "ev": "durante un máximo de cuatro minutos"
+      },
+      {
+       "s": "¿Cómo se hace la inscripción?",
+       "o": [
+        "Por teléfono.",
+        "Por internet.",
+        "En el centro cultural.",
+        "Por carta."
+       ],
+       "a": 1,
+       "e": "Inscripción: por internet。",
+       "ev": "Inscripción: por internet"
+      },
+      {
+       "s": "¿Qué recibe el segundo grupo?",
+       "o": [
+        "300 euros y entradas.",
+        "150 euros.",
+        "Solo una camiseta.",
+        "Un viaje."
+       ],
+       "a": 1,
+       "e": "El segundo gana 150 euros。",
+       "ev": "El segundo gana 150 euros"
+      },
+      {
+       "s": "¿Qué frase es VERDADERA?",
+       "o": [
+        "Pueden participar personas solas.",
+        "La inscripción es gratis.",
+        "Todos los participantes reciben una camiseta.",
+        "El concurso es por la mañana."
+       ],
+       "a": 2,
+       "e": "Todos los participantes reciben una camiseta。",
+       "ev": "Todos los participantes reciben una camiseta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Mi grupo de baile se llama «Mint». Somos cinco chicas y bailamos juntas {0} hace dos años. El mes pasado nos {1} en el concurso del centro cultural y pagamos diez euros por internet.",
+    "Ensayamos {2} tres semanas, todos los días después de clase. El día del concurso bailamos «Wannabe» y {3} muy bien, aunque estábamos nerviosas. No ganamos el {4} premio, pero quedamos segundas. Con el dinero compramos camisetas nuevas {5} todo el grupo."
+   ],
+   "words": [
+    "desde",
+    "inscribimos",
+    "durante",
+    "salió",
+    "primer",
+    "para"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "你所在的城市要举办一场 K-pop 舞蹈比赛。请给西班牙朋友 Teresa 写一封邮件,邀请她和你组队参加,内容包括:<br>(1) 比赛的时间、地点和报名方式;<br>(2) 你们怎么准备(多久练一次、练什么歌);<br>(3) 为什么想和她一起参加。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 正确使用 desde / durante / hace 和 por / para。",
+   "opening": "Hola, Teresa:",
+   "closing": "¡Hasta pronto!<br>(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "时间介词",
+   "q": "1、2、3、7、13、25、27",
+   "r": "desde（从……起）、durante（持续）、hace（……之前）、hasta（直到）、a las…（在几点）。",
+   "l": []
+  },
+  {
+   "t": "por 和 para",
+   "q": "4、5、8、11、14、15、30",
+   "r": "para：目的、对象；por：原因、途径、por la mañana（时段）。",
+   "l": []
+  },
+  {
+   "t": "规则简单过去时",
+   "q": "6、9、12",
+   "r": "-ar：-é, -aste, -ó…；-er/-ir：-í, -iste, -ió…",
+   "l": []
+  },
+  {
+   "t": "阅读：海报与通知",
+   "q": "21–24",
+   "r": "先看题目里的关键词（tiempo, inscripción, premio），再到海报里找对应的一行。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la energía",
+   "n.f.",
+   "能量，活力",
+   "Tienen mucha energía."
+  ],
+  [
+   "potente",
+   "adj.",
+   "有力的",
+   "Sus bailes son potentes."
+  ],
+  [
+   "el encanto",
+   "n.m.",
+   "魅力",
+   "Cada miembro tiene su encanto."
+  ],
+  [
+   "grave",
+   "adj.",
+   "低沉的；严重的",
+   "Tiene una voz grave."
+  ],
+  [
+   "el concurso",
+   "n.m.",
+   "比赛",
+   "Hay un concurso de baile."
+  ],
+  [
+   "participar",
+   "v.",
+   "参加",
+   "Pueden participar grupos."
+  ],
+  [
+   "la inscripción",
+   "n.f.",
+   "报名",
+   "La inscripción es por internet."
+  ],
+  [
+   "inscribirse",
+   "v.",
+   "报名",
+   "Nos inscribimos el mes pasado."
+  ],
+  [
+   "el premio",
+   "n.m.",
+   "奖品，奖",
+   "El primer premio son 300 euros."
+  ],
+  [
+   "ensayar",
+   "v.",
+   "排练",
+   "Ensayamos durante tres semanas."
+  ],
+  [
+   "aplaudir",
+   "v.",
+   "鼓掌",
+   "Todos me aplaudieron."
+  ],
+  [
+   "quedar segundo, -a",
+   "短语",
+   "得第二名",
+   "Quedamos segundas."
+  ]
+ ]
+}

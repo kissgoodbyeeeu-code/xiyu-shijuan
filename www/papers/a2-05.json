@@ -1,0 +1,473 @@
+{
+ "id": "a2-05",
+ "level": "A2",
+ "no": 5,
+ "title": "《入青云》特辑",
+ "theme": "国剧",
+ "focus": "进行时与肯定命令式",
+ "minutes": 60,
+ "units": [
+  "a2-10",
+  "a2-12",
+  "a2-04",
+  "a2-08"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "—¿Qué haces? —___ el nuevo episodio de «Love in the Clouds».",
+     "o": [
+      "Estoy viendo",
+      "Estoy visto",
+      "Soy viendo",
+      "Estaba ver"
+     ],
+     "a": 0,
+     "e": "estar + 副动词表示正在做。"
+    },
+    {
+     "s": "¡___ (tú) esta serie, te va a encantar!",
+     "o": [
+      "Mira",
+      "Miras",
+      "Mirar",
+      "Mire"
+     ],
+     "a": 0,
+     "e": "tú 的肯定命令式 = 第三人称单数现在时。"
+    },
+    {
+     "s": "Cuando llegué, mi hermana ___ y no me oyó.",
+     "o": [
+      "estaba llorando",
+      "está llorando",
+      "lloró",
+      "ha llorado"
+     ],
+     "a": 0,
+     "e": "过去某时刻正在进行：estaba + 副动词。"
+    },
+    {
+     "s": "¡___ aquí y siéntate conmigo! (venir)",
+     "o": [
+      "Ven",
+      "Viene",
+      "Vienes",
+      "Venga"
+     ],
+     "a": 0,
+     "e": "venir 的 tú 命令式不规则：ven。"
+    },
+    {
+     "s": "La protagonista ___ una gran guerrera antes del veneno.",
+     "o": [
+      "era",
+      "estaba",
+      "fue siendo",
+      "está"
+     ],
+     "a": 0,
+     "e": "过去的身份背景用 ser 的未完成过去时。"
+    },
+    {
+     "s": "¡No me lo cuentes! ___ (decírmelo) mañana.",
+     "o": [
+      "Dímelo",
+      "Me lo di",
+      "Me lo dices",
+      "Dilo me"
+     ],
+     "a": 0,
+     "e": "代词连写在命令式后：di + me + lo → dímelo。"
+    },
+    {
+     "s": "El estreno ___ el 8 de octubre de 2025.",
+     "o": [
+      "fue",
+      "estuvo",
+      "era",
+      "estaba"
+     ],
+     "a": 0,
+     "e": "事件发生用 ser：el estreno fue…"
+    },
+    {
+     "s": "Leer el capítulo final me ___ (poner) muy nerviosa.",
+     "o": [
+      "puso",
+      "ponía",
+      "pone a",
+      "pusé"
+     ],
+     "a": 0,
+     "e": "poner 的简单过去时 puso。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "Anoche, mientras mi madre {0} la cena, yo veía «Love in the Clouds» (《入青云》) en el móvil. Es una serie china de fantasía protagonizada por Hou Minghao y Lu Yuxiao.",
+    "En la historia, Ming Yi es una diosa de la guerra que {1} siete años seguidos en una gran competición. Pero un día pierde contra Ji Bozai, un luchador que viene de un lugar de prisioneros.",
+    "Después descubre que alguien la {2}: tiene veneno en el cuerpo y ha perdido su fuerza. Para encontrar el antídoto (解药), {3} esconder quién es y se acerca a Ji Bozai como bailarina.",
+    "Mi madre entró en la habitación y me dijo: «¡{4} la tele, la cena está lista!». Yo le contesté: «¡Un momento! Ellos {5} a punto de besarse». Al final mi madre se sentó a mi lado y {6} el episodio conmigo. Ahora ella también {7} la serie."
+   ],
+   "items": [
+    {
+     "o": [
+      "preparaba",
+      "preparó",
+      "ha preparado",
+      "prepara"
+     ],
+     "a": 0,
+     "e": "mientras 后的持续动作，用未完成过去时。"
+    },
+    {
+     "o": [
+      "ganó",
+      "ganaba",
+      "gana",
+      "ganará"
+     ],
+     "a": 0,
+     "e": "“连续七年获胜”是已完成的整体事实，用简单过去时。"
+    },
+    {
+     "o": [
+      "ha envenenado",
+      "envenena",
+      "envenenará",
+      "envenenaba"
+     ],
+     "a": 0,
+     "e": "对现在有影响的刚发生的事，用现在完成时。"
+    },
+    {
+     "o": [
+      "decide",
+      "decidía",
+      "decidió",
+      "decidido"
+     ],
+     "a": 0,
+     "e": "介绍剧情用现在时。"
+    },
+    {
+     "o": [
+      "Apaga",
+      "Apagas",
+      "Apagar",
+      "Apague"
+     ],
+     "a": 0,
+     "e": "tú 的肯定命令式：apaga。"
+    },
+    {
+     "o": [
+      "están",
+      "son",
+      "hay",
+      "estaban"
+     ],
+     "a": 0,
+     "e": "estar a punto de = 正要；此刻正在播，用现在时。"
+    },
+    {
+     "o": [
+      "vio",
+      "veía",
+      "ha visto",
+      "ve"
+     ],
+     "a": 0,
+     "e": "一次性完成的动作，简单过去时。"
+    },
+    {
+     "o": [
+      "está siguiendo",
+      "es siguiendo",
+      "estaba seguido",
+      "sigue a"
+     ],
+     "a": 0,
+     "e": "现在正在追剧：estar + siguiendo。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "剧照：青云大会",
+     "imgQuery": "Love in the Clouds Hou Minghao Lu Yuxiao",
+     "body": [
+      "«Love in the Clouds» (入青云) es una serie china de fantasía y romance que se estrenó en Youku el 8 de octubre de 2025. Tiene 36 episodios y está basada en una novela con el mismo nombre.",
+      "Los protagonistas son Hou Minghao y Lu Yuxiao. Antes de esta serie, Hou Minghao ya era conocido por dramas históricos como «Dashing Youth» (少年白马醉春风). En la serie, Lu Yuxiao interpreta a una guerrera muy fuerte y Hou Minghao, a un luchador misterioso.",
+      "La serie se puede ver también en otras plataformas internacionales, por eso tiene seguidores en muchos países de Asia y de América."
+     ],
+     "items": [
+      {
+       "s": "¿Cuándo se estrenó la serie?",
+       "o": [
+        "En octubre de 2025.",
+        "En marzo de 2026.",
+        "En diciembre de 2024.",
+        "En agosto de 2025."
+       ],
+       "a": 0,
+       "e": "se estrenó en Youku el 8 de octubre de 2025。",
+       "ev": "el 8 de octubre de 2025"
+      },
+      {
+       "s": "¿Cuántos episodios tiene?",
+       "o": [
+        "24.",
+        "36.",
+        "40.",
+        "48."
+       ],
+       "a": 1,
+       "e": "Tiene 36 episodios。",
+       "ev": "Tiene 36 episodios"
+      },
+      {
+       "s": "¿En qué está basada la serie?",
+       "o": [
+        "En un videojuego.",
+        "En una novela.",
+        "En una película.",
+        "En una historia real."
+       ],
+       "a": 1,
+       "e": "está basada en una novela。",
+       "ev": "está basada en una novela"
+      },
+      {
+       "s": "¿Por qué tiene seguidores en muchos países?",
+       "o": [
+        "Porque es gratis.",
+        "Porque se puede ver en otras plataformas internacionales.",
+        "Porque está en español.",
+        "Porque los actores son extranjeros."
+       ],
+       "a": 1,
+       "e": "se puede ver también en otras plataformas internacionales。",
+       "ev": "se puede ver también en otras plataformas internacionales"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "追剧笔记",
+     "imgQuery": "chinese drama fan notebook",
+     "body": [
+      "Querida Lin: ¿Todavía no has visto «Love in the Clouds»? ¡Empieza hoy mismo! Te doy unos consejos para disfrutarla más.",
+      "Primero, mira el primer episodio entero: al principio hay muchos nombres y lugares, pero luego todo es más claro. Segundo, pon los subtítulos en español; así aprendes palabras nuevas. Tercero, ten pañuelos cerca, porque hay escenas muy tristes.",
+      "Y lo más importante: no busques el final en internet. Yo lo hice y me arrepentí. Escríbeme cuando termines, ¡quiero hablar contigo de Ji Bozai!",
+      "<span style=\"float:right\">—Elena（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué le recomienda Elena a Lin sobre el primer episodio?",
+       "o": [
+        "Saltarlo.",
+        "Verlo entero.",
+        "Verlo dos veces.",
+        "Verlo sin sonido."
+       ],
+       "a": 1,
+       "e": "mira el primer episodio entero。",
+       "ev": "mira el primer episodio entero"
+      },
+      {
+       "s": "¿Para qué sirven los subtítulos en español?",
+       "o": [
+        "Para dormir mejor.",
+        "Para aprender palabras nuevas.",
+        "Para ver más rápido.",
+        "Para entender el chino."
+       ],
+       "a": 1,
+       "e": "así aprendes palabras nuevas。",
+       "ev": "así aprendes palabras nuevas"
+      },
+      {
+       "s": "¿Por qué necesita pañuelos?",
+       "o": [
+        "Porque hace frío.",
+        "Porque hay escenas muy tristes.",
+        "Porque está enferma.",
+        "Porque come mientras mira."
+       ],
+       "a": 1,
+       "e": "porque hay escenas muy tristes。",
+       "ev": "porque hay escenas muy tristes"
+      },
+      {
+       "s": "¿Qué hizo Elena y luego lo lamentó?",
+       "o": [
+        "Buscó el final en internet.",
+        "Vio la serie sin subtítulos.",
+        "Se durmió en el último episodio.",
+        "Le contó el final a Lin."
+       ],
+       "a": 0,
+       "e": "no busques el final en internet. Yo lo hice y me arrepentí。",
+       "ev": "Yo lo hice y me arrepentí"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Mi profesora de español siempre nos dice: «{0} series con subtítulos y aprenderéis más rápido». Por eso ahora estoy {1} un drama chino con subtítulos en español.",
+    "Ayer, cuando mi padre llegó a casa, yo estaba {2} las palabras nuevas en un cuaderno. Me preguntó qué hacía y le expliqué: «La {3} principal es una guerrera, pero pierde su poder». Él me dijo: «{4} mucho, pero no te acuestes tarde». ¡Pero el final del episodio era tan {5} que no pude dormir!"
+   ],
+   "words": [
+    "Mirad",
+    "viendo",
+    "escribiendo",
+    "protagonista",
+    "Estudia",
+    "emocionante"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "你的西班牙朋友 Diego 想开始看中国电视剧。请给他写一封邮件,内容包括:<br>(1) 推荐一部你喜欢的剧并简单介绍;<br>(2) 告诉他你现在正在追的剧;<br>(3) 给他至少三条追剧建议。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用进行时(estar + gerundio)和 tú 的肯定命令式。",
+   "opening": "Hola, Diego:",
+   "closing": "Un abrazo,<br>(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "进行时",
+   "q": "1、3、14、22、23、作文",
+   "r": "estar + 副动词表示正在做；过去正在做用 estaba + 副动词。",
+   "l": [
+    "ver → viendo，escribir → escribiendo，seguir → siguiendo"
+   ]
+  },
+  {
+   "t": "tú 的肯定命令式",
+   "q": "2、4、6、13、21、25",
+   "r": "规则动词 = 现在时第三人称单数（mira, apaga）；不规则：ven, pon, di, haz, sal, ten, ve, sé。",
+   "l": [
+    "代词连写在后：dímelo, siéntate"
+   ]
+  },
+  {
+   "t": "ser vs estar",
+   "q": "5、7、14",
+   "r": "事件发生用 ser；estar a punto de = 正要。",
+   "l": []
+  },
+  {
+   "t": "三种过去时的选择",
+   "q": "8、9、10、11、15",
+   "r": "背景（未完成）、一次性事件（简单过去）、对现在有影响（现在完成）。",
+   "l": []
+  },
+  {
+   "t": "阅读：建议类文章",
+   "q": "21–24",
+   "r": "Primero / Segundo / Tercero / Lo más importante 是建议的标志词。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "estrenarse",
+   "v.",
+   "首播",
+   "La serie se estrenó en octubre."
+  ],
+  [
+   "la fantasía",
+   "n.f.",
+   "奇幻",
+   "Es una serie de fantasía."
+  ],
+  [
+   "la diosa",
+   "n.f.",
+   "女神",
+   "Es una diosa de la guerra."
+  ],
+  [
+   "el / la guerrero, -a",
+   "n.",
+   "战士",
+   "Interpreta a una guerrera."
+  ],
+  [
+   "el veneno",
+   "n.m.",
+   "毒药",
+   "Tiene veneno en el cuerpo."
+  ],
+  [
+   "esconder",
+   "v.",
+   "隐藏",
+   "Decide esconder quién es."
+  ],
+  [
+   "acercarse a",
+   "v.",
+   "接近",
+   "Se acerca a Ji Bozai."
+  ],
+  [
+   "el / la bailarín, -ina",
+   "n.",
+   "舞者",
+   "Se disfraza de bailarina."
+  ],
+  [
+   "interpretar",
+   "v.",
+   "饰演",
+   "Interpreta a una guerrera."
+  ],
+  [
+   "estar a punto de",
+   "短语",
+   "正要",
+   "Están a punto de besarse."
+  ],
+  [
+   "el pañuelo",
+   "n.m.",
+   "纸巾；手帕",
+   "Ten pañuelos cerca."
+  ],
+  [
+   "arrepentirse",
+   "v.",
+   "后悔",
+   "Lo hice y me arrepentí."
+  ]
+ ]
+}
