@@ -1,0 +1,464 @@
+{
+ "id": "a2-14",
+ "level": "A2",
+ "no": 14,
+ "title": "《炽夏》特辑",
+ "theme": "国剧",
+ "focus": "两种过去时对比与代词式动词",
+ "minutes": 60,
+ "units": [
+  "a2-04",
+  "a2-11",
+  "a2-05",
+  "a2-07"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Cuando Zhou Wan ___ a Lu Xixiao, tenía diecisiete años.",
+     "o": [
+      "conoció",
+      "conocía",
+      "ha conocido",
+      "conoce"
+     ],
+     "a": 0,
+     "e": "结识是一次性事件：conoció。"
+    },
+    {
+     "s": "Su abuela ___ enferma y necesitaba dinero.",
+     "o": [
+      "estaba",
+      "era",
+      "estuvo a",
+      "es"
+     ],
+     "a": 0,
+     "e": "过去的状态背景：estaba enferma。"
+    },
+    {
+     "s": "Los dos ___ de vista durante diez años.",
+     "o": [
+      "se perdieron",
+      "perdieron",
+      "se perdían",
+      "perdía"
+     ],
+     "a": 0,
+     "e": "perderse de vista = 失去联系；时段整体完成。"
+    },
+    {
+     "s": "Mi hermana ___ del protagonista desde el primer capítulo.",
+     "o": [
+      "se enamoró",
+      "enamoró",
+      "se enamora de",
+      "enamoraba"
+     ],
+     "a": 0,
+     "e": "enamorarse de，一次性事件。"
+    },
+    {
+     "s": "Cuando terminó el último episodio, ___ (yo) a llorar.",
+     "o": [
+      "me puse",
+      "puse",
+      "me ponía",
+      "pongo"
+     ],
+     "a": 0,
+     "e": "ponerse a + 原形 = 突然开始。"
+    },
+    {
+     "s": "En el instituto, Lu Xixiao ___ un chico rebelde.",
+     "o": [
+      "era",
+      "estaba",
+      "fue siendo",
+      "es"
+     ],
+     "a": 0,
+     "e": "过去的性格特点，用 era。"
+    },
+    {
+     "s": "¿Por qué no ___ (tú) a ver el estreno anoche?",
+     "o": [
+      "te quedaste",
+      "quedaste",
+      "te quedabas",
+      "te quedas"
+     ],
+     "a": 0,
+     "e": "quedarse = 留下；anoche 一次性。"
+    },
+    {
+     "s": "Mi hermana es ___ joven que yo.",
+     "o": [
+      "más",
+      "tan",
+      "muy",
+      "mejor"
+     ],
+     "a": 0,
+     "e": "más + 形容词 + que。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "«炽夏» es una serie china de 2026 protagonizada por Zhou Keyu y Bao Shangen. Está basada en la novela «坠落». La historia {0} cuando los protagonistas eran estudiantes de instituto.",
+    "Zhou Wan era una chica fuerte, pero tenía un problema: su abuela {1} enferma y ella necesitaba ayuda. Por eso {2} a Lu Xixiao, un chico rebelde y popular, con un plan secreto.",
+    "Poco a poco, los dos {3} enamorando y se ayudaron a salir de sus problemas. Pero la vida los separó. Diez años después, {4} a encontrarse.",
+    "La vi con mi mejor amiga. Ella {5} de Lu Xixiao enseguida, pero a mí me gustó más Zhou Wan. Cuando terminó, las dos {6} en silencio cinco minutos. Después mi amiga me dijo: «Es la serie {7} triste que he visto este año»."
+   ],
+   "items": [
+    {
+     "o": [
+      "empieza",
+      "empezaba",
+      "empezó",
+      "empezará"
+     ],
+     "a": 0,
+     "e": "介绍剧情用现在时。"
+    },
+    {
+     "o": [
+      "estaba",
+      "era",
+      "estuvo",
+      "está"
+     ],
+     "a": 0,
+     "e": "背景状态 + estar enferma。"
+    },
+    {
+     "o": [
+      "se acercó",
+      "se acercaba",
+      "acercó",
+      "se acerca a"
+     ],
+     "a": 0,
+     "e": "acercarse a = 接近；一次性行动。"
+    },
+    {
+     "o": [
+      "se fueron",
+      "fueron",
+      "iban",
+      "se iban"
+     ],
+     "a": 3,
+     "e": "irse + 副动词 = 逐渐：se iban enamorando。"
+    },
+    {
+     "o": [
+      "volvieron",
+      "volvían",
+      "vuelven a",
+      "han vuelto"
+     ],
+     "a": 0,
+     "e": "十年后的一次性事件：volvieron a encontrarse。"
+    },
+    {
+     "o": [
+      "se enamoró",
+      "enamoró",
+      "se enamoraba",
+      "se enamora"
+     ],
+     "a": 0,
+     "e": "enamorarse de，一次性。"
+    },
+    {
+     "o": [
+      "nos quedamos",
+      "quedamos",
+      "se quedaron",
+      "nos quedábamos"
+     ],
+     "a": 0,
+     "e": "quedarse en silencio，主语 las dos（包括我）→ nos。"
+    },
+    {
+     "o": [
+      "más",
+      "mejor",
+      "tan",
+      "muy"
+     ],
+     "a": 0,
+     "e": "最高级：la serie más triste que…"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "剧集海报",
+     "imgQuery": "Zhou Keyu Bao Shangen drama poster",
+     "body": [
+      "«炽夏» es una serie romántica de 2026 que se emitió en Mango TV. Los protagonistas son Zhou Keyu, que también es cantante, y Bao Shangen. El director es el taiwanés Hsu Chao-jen.",
+      "Cuenta la historia de Zhou Wan, una chica que se acerca a un chico rebelde, Lu Xixiao, porque necesita ayuda para su abuela. Al principio es un plan, pero luego nace un amor de verdad. Diez años después, la vida los vuelve a juntar.",
+      "Las opiniones sobre la serie fueron muy diferentes: a algunos espectadores les encantó y a otros no. Aun así, la serie estuvo varias semanas entre las diez más vistas de Netflix."
+     ],
+     "items": [
+      {
+       "s": "¿En qué plataforma se emitió en China?",
+       "o": [
+        "Youku.",
+        "Mango TV.",
+        "iQIYI.",
+        "Tencent Video."
+       ],
+       "a": 1,
+       "e": "se emitió en Mango TV。",
+       "ev": "se emitió en Mango TV"
+      },
+      {
+       "s": "¿Por qué se acerca Zhou Wan a Lu Xixiao al principio?",
+       "o": [
+        "Porque le gusta mucho.",
+        "Porque necesita ayuda para su abuela.",
+        "Porque son vecinos.",
+        "Porque él es su profesor."
+       ],
+       "a": 1,
+       "e": "porque necesita ayuda para su abuela。",
+       "ev": "porque necesita ayuda para su abuela"
+      },
+      {
+       "s": "¿Qué pasa diez años después?",
+       "o": [
+        "Se casan.",
+        "La vida los vuelve a juntar.",
+        "Ella se va al extranjero.",
+        "Él gana un premio."
+       ],
+       "a": 1,
+       "e": "la vida los vuelve a juntar。",
+       "ev": "la vida los vuelve a juntar"
+      },
+      {
+       "s": "¿Qué dice el texto sobre las opiniones?",
+       "o": [
+        "A todos les encantó.",
+        "A nadie le gustó.",
+        "Fueron muy diferentes.",
+        "No hubo opiniones."
+       ],
+       "a": 2,
+       "e": "Las opiniones … fueron muy diferentes。",
+       "ev": "Las opiniones sobre la serie fueron muy diferentes"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "论坛帖子",
+     "imgQuery": "online forum post",
+     "body": [
+      "Pregunta de Lucía_15: ¿Las series tristes son buenas para nosotros? Yo lloro con todas y mi madre dice que no debería verlas.",
+      "Respuesta de Pablo_R: Yo creo que sí son buenas. Cuando era pequeño no me gustaban, pero ahora pienso que nos enseñan a entender a los demás. Eso sí, no veas cinco episodios seguidos a las dos de la mañana.",
+      "Respuesta de Marta.Zhou: Estoy de acuerdo con Pablo. El año pasado vi una serie muy triste cuando estaba mal por un examen y me sentí menos sola. A veces llorar ayuda."
+     ],
+     "items": [
+      {
+       "s": "¿Qué le dice la madre a Lucía?",
+       "o": [
+        "Que vea más series.",
+        "Que no debería ver series tristes.",
+        "Que estudie coreano.",
+        "Que llore más."
+       ],
+       "a": 1,
+       "e": "mi madre dice que no debería verlas。",
+       "ev": "mi madre dice que no debería verlas"
+      },
+      {
+       "s": "¿Qué pensaba Pablo cuando era pequeño?",
+       "o": [
+        "Que las series tristes le gustaban.",
+        "Que no le gustaban las series tristes.",
+        "Que eran para adultos.",
+        "Que eran cortas."
+       ],
+       "a": 1,
+       "e": "Cuando era pequeño no me gustaban。",
+       "ev": "Cuando era pequeño no me gustaban"
+      },
+      {
+       "s": "¿Qué consejo da Pablo?",
+       "o": [
+        "No ver series de noche muchas horas seguidas.",
+        "No ver series nunca.",
+        "Ver series solo con la familia.",
+        "Llorar en silencio."
+       ],
+       "a": 0,
+       "e": "no veas cinco episodios seguidos a las dos de la mañana。",
+       "ev": "no veas cinco episodios seguidos"
+      },
+      {
+       "s": "¿Cómo se sintió Marta al ver la serie triste?",
+       "o": [
+        "Más sola.",
+        "Menos sola.",
+        "Enfadada.",
+        "Aburrida."
+       ],
+       "a": 1,
+       "e": "me sentí menos sola。",
+       "ev": "me sentí menos sola"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "El verano pasado me {0} de un chico que conocí en la playa. Se llamaba Leo y {1} de Valencia.",
+    "Todos los días nos veíamos en el mismo sitio y {2} durante horas. Cuando terminó el verano, él se {3} a su ciudad y yo me {4} muy triste. Ahora seguimos hablando por mensajes. Dice que el año que viene va a {5} a mi pueblo."
+   ],
+   "words": [
+    "enamoré",
+    "era",
+    "hablábamos",
+    "fue",
+    "quedé",
+    "volver"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "请写一篇短文,介绍一部让你印象深刻的剧或电影的故事,内容包括:<br>(1) 主角是谁,故事开始时他们的生活怎样;<br>(2) 后来发生了什么重要的事;<br>(3) 你的评价。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 用两种过去时讲故事,并至少用两个代词式动词(enamorarse, quedarse, irse…)。",
+   "opening": "Una historia que me gustó",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "简单过去时 vs 未完成过去时",
+   "q": "1、2、6、9、10、11、13、25、26、27",
+   "r": "era / estaba / tenía 写背景；conoció / se acercó / volvieron 推进剧情。",
+   "l": []
+  },
+  {
+   "t": "代词式动词",
+   "q": "3、4、5、7、11、14、15、25、28、29",
+   "r": "enamorarse de, quedarse, irse, acercarse a, ponerse a, perderse：se 随主语。",
+   "l": [
+    "irse + 副动词 = 逐渐"
+   ]
+  },
+  {
+   "t": "最高级",
+   "q": "8、16",
+   "r": "la serie más triste que he visto este año。",
+   "l": []
+  },
+  {
+   "t": "阅读：论坛",
+   "q": "21–24",
+   "r": "分清每个回答者的观点；estoy de acuerdo con… 表示同意。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "rebelde",
+   "adj.",
+   "叛逆的",
+   "Era un chico rebelde."
+  ],
+  [
+   "secreto, -a",
+   "adj.",
+   "秘密的",
+   "Tenía un plan secreto."
+  ],
+  [
+   "separar",
+   "v.",
+   "分开",
+   "La vida los separó."
+  ],
+  [
+   "juntar",
+   "v.",
+   "使重聚",
+   "La vida los vuelve a juntar."
+  ],
+  [
+   "nacer",
+   "v.",
+   "诞生",
+   "Nace un amor de verdad."
+  ],
+  [
+   "la opinión",
+   "n.f.",
+   "意见，看法",
+   "Las opiniones fueron diferentes."
+  ],
+  [
+   "aun así",
+   "短语",
+   "尽管如此",
+   "Aun así, fue un éxito."
+  ],
+  [
+   "entender a los demás",
+   "短语",
+   "理解他人",
+   "Nos enseñan a entender a los demás."
+  ],
+  [
+   "estar mal",
+   "短语",
+   "状态不好",
+   "Estaba mal por un examen."
+  ],
+  [
+   "seguido, -a",
+   "adj.",
+   "连续的",
+   "Vi cinco episodios seguidos."
+  ],
+  [
+   "enseguida",
+   "adv.",
+   "立刻",
+   "Se enamoró enseguida."
+  ],
+  [
+   "en silencio",
+   "短语",
+   "默默地",
+   "Nos quedamos en silencio."
+  ]
+ ]
+}

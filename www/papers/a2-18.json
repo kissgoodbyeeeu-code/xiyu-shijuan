@@ -1,0 +1,464 @@
+{
+ "id": "a2-18",
+ "level": "A2",
+ "no": 18,
+ "title": "内娱新生代演员特辑",
+ "theme": "国剧",
+ "focus": "综合复习：过去时、ser/estar 与比较",
+ "minutes": 60,
+ "units": [
+  "a2-04",
+  "a2-08",
+  "a2-07",
+  "a2-05",
+  "a1-09"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Zhang Linghe ___ muy famoso en 2026 gracias a «Pursuit of Jade».",
+     "o": [
+      "se hizo",
+      "se hacía",
+      "hizo",
+      "se ha hecho ayer"
+     ],
+     "a": 0,
+     "e": "hacerse famoso = 成名；2026 年的一次性变化。"
+    },
+    {
+     "s": "Hou Minghao y Lu Yuxiao ___ los protagonistas de «Love in the Clouds».",
+     "o": [
+      "son",
+      "están",
+      "hay",
+      "estaban"
+     ],
+     "a": 0,
+     "e": "身份用 ser。"
+    },
+    {
+     "s": "La fiesta de fin de rodaje ___ en un hotel del centro.",
+     "o": [
+      "fue",
+      "estuvo a",
+      "era siendo",
+      "hubo"
+     ],
+     "a": 0,
+     "e": "事件发生的地点用 ser。"
+    },
+    {
+     "s": "Mi hermana ___ muy contenta cuando ganó el premio.",
+     "o": [
+      "estaba",
+      "era",
+      "fue",
+      "es"
+     ],
+     "a": 0,
+     "e": "当时的心情，estar 的未完成过去时。"
+    },
+    {
+     "s": "Este año ___ (yo) tres series de Song Weilong.",
+     "o": [
+      "he visto",
+      "vi",
+      "veía",
+      "he vido"
+     ],
+     "a": 0,
+     "e": "este año，现在完成时。"
+    },
+    {
+     "s": "A mi prima le ___ mucho los dramas históricos.",
+     "o": [
+      "gustan",
+      "gusta",
+      "gustaba ya",
+      "gustamos"
+     ],
+     "a": 0,
+     "e": "los dramas 复数，gustan。"
+    },
+    {
+     "s": "Para mí, Bao Shangen actúa ___ bien como las actrices mayores.",
+     "o": [
+      "tan",
+      "tanto",
+      "más",
+      "muy"
+     ],
+     "a": 0,
+     "e": "tan + 副词 + como。"
+    },
+    {
+     "s": "Wang Anyu ___ rodando una nueva serie con Zhang Ruonan.",
+     "o": [
+      "estaba",
+      "era",
+      "fue",
+      "ha"
+     ],
+     "a": 0,
+     "e": "过去某时正在进行：estaba rodando。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "En los últimos años, muchos actores jóvenes chinos {0} muy populares, también fuera de China. Gracias a plataformas como Netflix, fans de todo el mundo ven sus series con subtítulos.",
+    "Por ejemplo, Hou Minghao protagonizó la serie de fantasía «Love in the Clouds» en 2025. Song Weilong {1} con Zhao Jinmai en «骄阳似我», que se estrenó en diciembre de ese año. Y en 2026 Zhang Linghe y Tian Xiwei {2} un gran éxito con «Pursuit of Jade».",
+    "Mi actor favorito es Zhang Linghe. Antes no lo {3}, pero mi amiga me recomendó su serie. Cuando vi el primer episodio, {4} enganchada. Para mí, actúa {5} que muchos actores mayores.",
+    "Este año {6} todas sus series y he aprendido muchas palabras en chino. Mi madre dice que estoy obsesionada, pero yo creo que {7} aprendiendo mucho."
+   ],
+   "items": [
+    {
+     "o": [
+      "se han hecho",
+      "se hicieron ya",
+      "se hacen ya",
+      "hacen"
+     ],
+     "a": 0,
+     "e": "en los últimos años（到现在为止），现在完成时。"
+    },
+    {
+     "o": [
+      "trabajó",
+      "trabajaba",
+      "trabaja",
+      "ha trabajado"
+     ],
+     "a": 0,
+     "e": "具体作品（2025 年），简单过去时。"
+    },
+    {
+     "o": [
+      "tuvieron",
+      "tenían",
+      "han tenido ya",
+      "tienen"
+     ],
+     "a": 0,
+     "e": "en 2026 + 一次性成功，简单过去时。"
+    },
+    {
+     "o": [
+      "conocía",
+      "conocí",
+      "conozco",
+      "he conocido"
+     ],
+     "a": 0,
+     "e": "“以前不认识他”是状态，未完成过去时。"
+    },
+    {
+     "o": [
+      "me quedé",
+      "me quedaba",
+      "quedé",
+      "me quedo"
+     ],
+     "a": 0,
+     "e": "quedarse enganchada = 一下子入迷了（一次性变化）。"
+    },
+    {
+     "o": [
+      "mejor",
+      "más bien",
+      "más bueno",
+      "tan bien"
+     ],
+     "a": 0,
+     "e": "bien 的比较级：mejor que。"
+    },
+    {
+     "o": [
+      "he visto",
+      "vi",
+      "veía",
+      "veré"
+     ],
+     "a": 0,
+     "e": "este año，现在完成时。"
+    },
+    {
+     "o": [
+      "estoy",
+      "soy",
+      "he",
+      "hay"
+     ],
+     "a": 0,
+     "e": "进行时：estoy aprendiendo。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "杂志内页",
+     "imgQuery": "entertainment magazine page",
+     "body": [
+      "Revista «Joven»: cinco actores chinos que debes conocer.",
+      "Hou Minghao: protagonista de «Love in the Clouds» (2025), una serie de fantasía con 36 episodios. Antes ya era famoso por dramas históricos.",
+      "Song Weilong: en diciembre de 2025 estrenó «骄阳似我» con Zhao Jinmai, una serie romántica moderna. Zhang Linghe y Tian Xiwei: protagonistas de «Pursuit of Jade» (2026), una historia de amor entre un marqués y una chica que vende carne. Bao Shangen: actriz de «炽夏» (2026), una historia de amor juvenil."
+     ],
+     "items": [
+      {
+       "s": "¿Qué tipo de serie es «Love in the Clouds»?",
+       "o": [
+        "Moderna.",
+        "De fantasía.",
+        "De terror.",
+        "Policíaca."
+       ],
+       "a": 1,
+       "e": "una serie de fantasía。",
+       "ev": "una serie de fantasía"
+      },
+      {
+       "s": "¿Con quién protagoniza Song Weilong «骄阳似我»?",
+       "o": [
+        "Con Tian Xiwei.",
+        "Con Zhao Jinmai.",
+        "Con Bao Shangen.",
+        "Con Lu Yuxiao."
+       ],
+       "a": 1,
+       "e": "con Zhao Jinmai。",
+       "ev": "con Zhao Jinmai"
+      },
+      {
+       "s": "¿Qué historia cuenta «Pursuit of Jade»?",
+       "o": [
+        "La de dos estudiantes.",
+        "La de un marqués y una chica que vende carne.",
+        "La de una cantante.",
+        "La de dos policías."
+       ],
+       "a": 1,
+       "e": "entre un marqués y una chica que vende carne。",
+       "ev": "entre un marqués y una chica que vende carne"
+      },
+      {
+       "s": "¿Cuántos actores presenta la revista?",
+       "o": [
+        "Tres.",
+        "Cuatro.",
+        "Cinco.",
+        "Seis."
+       ],
+       "a": 2,
+       "e": "cinco actores chinos。",
+       "ev": "cinco actores chinos"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "追星日记",
+     "imgQuery": "fan diary desk",
+     "body": [
+      "Querido diario: hoy ha sido un día perfecto. Esta mañana he visto en internet que mi actor favorito va a venir a un evento en Shanghái, donde vive mi tía.",
+      "Mi tía me ha dicho que puedo quedarme en su casa. Mis padres al principio no querían, porque estoy en época de exámenes. Pero les he prometido estudiar mucho y al final han dicho que sí.",
+      "Ahora estoy muy nerviosa. Cuando era pequeña, siempre soñaba con ver a un actor famoso en persona. ¡Y por fin va a pasar!",
+      "<span style=\"float:right\">—Xiaoyu（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Dónde va a ser el evento?",
+       "o": [
+        "En Pekín.",
+        "En Shanghái.",
+        "En Madrid.",
+        "En Seúl."
+       ],
+       "a": 1,
+       "e": "un evento en Shanghái。",
+       "ev": "un evento en Shanghái"
+      },
+      {
+       "s": "¿Por qué no querían sus padres al principio?",
+       "o": [
+        "Porque era caro.",
+        "Porque está en época de exámenes.",
+        "Porque no conocen a la tía.",
+        "Porque está enferma."
+       ],
+       "a": 1,
+       "e": "porque estoy en época de exámenes。",
+       "ev": "porque estoy en época de exámenes"
+      },
+      {
+       "s": "¿Qué prometió Xiaoyu?",
+       "o": [
+        "Estudiar mucho.",
+        "Volver temprano.",
+        "Llamar cada día.",
+        "No gastar dinero."
+       ],
+       "a": 0,
+       "e": "les he prometido estudiar mucho。",
+       "ev": "les he prometido estudiar mucho"
+      },
+      {
+       "s": "¿Con qué soñaba de pequeña?",
+       "o": [
+        "Con ser actriz.",
+        "Con ver a un actor famoso en persona.",
+        "Con vivir en Shanghái.",
+        "Con viajar a Corea."
+       ],
+       "a": 1,
+       "e": "soñaba con ver a un actor famoso en persona。",
+       "ev": "soñaba con ver a un actor famoso en persona"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Cuando era pequeña, {0} ver dramas con mi madre todas las noches. Mi actor favorito era el {1} guapo de la tele, según yo.",
+    "Hoy las cosas han {2}: ahora veo las series en el móvil y muchas veces con subtítulos en español. Este año he {3} más de diez series chinas. Mi madre dice que soy una experta, y es {4}: ¡sé el nombre de todos los actores! Pero todavía no he {5} a ninguno en persona."
+   ],
+   "words": [
+    "solía",
+    "más",
+    "cambiado",
+    "visto",
+    "verdad",
+    "visto"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "学校西语杂志要做一期“Mi actor / actriz favorito/a”专栏。请写一篇短文,介绍你喜欢的一位演员或歌手,内容包括:<br>(1) 他/她是谁,演过或唱过什么作品;<br>(2) 你是怎么喜欢上他/她的;<br>(3) 你为什么喜欢他/她(可以和别人比较)。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 综合使用本册学过的过去时、ser/estar 和比较级。",
+   "opening": "Mi actor / actriz favorito/a",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "三种过去时综合",
+   "q": "1、5、8、9、10、11、12、13、15、22、23、27、28",
+   "r": "简单过去时（2025 年拍了、那一刻入迷）；未完成过去时（以前不认识、小时候常常）；现在完成时（este año, en los últimos años）。",
+   "l": []
+  },
+  {
+   "t": "ser vs estar",
+   "q": "2、3、4、16",
+   "r": "身份、事件用 ser；心情、进行时用 estar。",
+   "l": []
+  },
+  {
+   "t": "比较级",
+   "q": "7、14",
+   "r": "tan bien como, mejor que。",
+   "l": []
+  },
+  {
+   "t": "soler + 原形",
+   "q": "25",
+   "r": "习惯做：solía ver dramas（以前常常看剧）。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "hacerse famoso, -a",
+   "短语",
+   "成名",
+   "Se hizo famoso en 2026."
+  ],
+  [
+   "protagonizar",
+   "v.",
+   "主演",
+   "Protagonizó una serie de fantasía."
+  ],
+  [
+   "el rodaje",
+   "n.m.",
+   "拍摄",
+   "La fiesta de fin de rodaje fue en un hotel."
+  ],
+  [
+   "rodar",
+   "v.",
+   "拍摄（影视）",
+   "Está rodando una serie."
+  ],
+  [
+   "actuar",
+   "v.",
+   "表演",
+   "Actúa muy bien."
+  ],
+  [
+   "quedarse enganchado, -a",
+   "短语",
+   "入迷",
+   "Me quedé enganchada."
+  ],
+  [
+   "obsesionado, -a",
+   "adj.",
+   "着迷的",
+   "Dice que estoy obsesionada."
+  ],
+  [
+   "el evento",
+   "n.m.",
+   "活动",
+   "Va a venir a un evento."
+  ],
+  [
+   "en persona",
+   "短语",
+   "亲眼，本人",
+   "Quiero verlo en persona."
+  ],
+  [
+   "prometer",
+   "v.",
+   "承诺",
+   "Les he prometido estudiar."
+  ],
+  [
+   "soler",
+   "v.",
+   "习惯于",
+   "Solía ver dramas con mi madre."
+  ],
+  [
+   "la época de exámenes",
+   "n.f.",
+   "考试季",
+   "Estoy en época de exámenes."
+  ]
+ ]
+}
