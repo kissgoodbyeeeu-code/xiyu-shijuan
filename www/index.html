@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>西语试卷</title>
+<meta name="claude:search" content="A Spanish-learning app with realistic printed-style exam papers from A1 to B2, themed on K-pop and dramas. You pick a level from a bookshelf of colourful exercise books, answer on A4 pages or in a split-screen mode, then get red-pen marking, AI essay grading and per-question explanations, plus a mistakes book, flashcard word book and custom backgrounds.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Tinos:ital,wght@0,400;0,700;1,400&family=Noto+Serif+SC:wght@400;700;900&family=Noto+Sans+SC:wght@400;500;700;900&family=Caveat:wght@500&family=Ma+Shan+Zheng&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="bgl"></div><div id="bgv"></div>
+<div id="splash" aria-hidden="true">
+  <div class="sp">
+    <div class="sp-paper"><b>Ñ</b><i></i><i></i><i></i><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="22"/></svg></div>
+    <div class="sp-name">西语试卷</div>
+    <div class="sp-sub">¡Vamos a estudiar!</div>
+  </div>
+</div>
+<div id="app"></div>
+<nav class="tabbar" id="tabbar">
+  <span class="ind" id="tind"></span>
+  <a href="#home" data-t="home" data-n="0"><svg viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5H13z"/></svg>试卷</a>
+  <a href="#learn" data-t="learn" data-n="1"><svg viewBox="0 0 24 24"><path d="M2 8.5L12 4l10 4.5-10 4.5z"/><path d="M6 10.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-5.5M22 8.5V14"/></svg>学习</a>
+  <a href="#wrong" data-t="wrong" data-n="1"><svg viewBox="0 0 24 24"><path d="M6.5 3h11c.8 0 1.5.7 1.5 1.5V21l-7-4.2L5 21V4.5C5 3.7 5.7 3 6.5 3z"/></svg>错题本</a>
+  <a href="#words" data-t="words" data-n="2"><svg viewBox="0 0 24 24"><path d="M12 3.2l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.6l-5.2 2.8 1-5.9L3.5 9.4l5.9-.8z"/></svg>生词本</a>
+  <a href="#settings" data-t="settings" data-n="3"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>设置</a>
+</nav>
+<canvas id="confetti"></canvas>
+<script src="app.js"></script>
+</body>
+</html>

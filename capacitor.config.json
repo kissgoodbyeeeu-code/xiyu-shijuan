@@ -1,0 +1,12 @@
+{
+  "appId": "com.xiyu.shijuan",
+  "appName": "西语试卷",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#efede9"
+  },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}

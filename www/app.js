@@ -1,0 +1,934 @@
+(() => {
+'use strict';
+const L = 'ABCDEFG', CN = '一二三四五六七八九十', LV = ['A1', 'A2', 'B1', 'B2'], PER = 18;
+const $ = s => document.querySelector(s);
+const app = $('#app');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const strip = s => String(s ?? '').replace(/<br\s*\/?>/g, '\n').replace(/<[^>]+>/g, '');
+const norm = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[.,;!¡?¿]/g, '').trim();
+const choice = t => ['mc', 'cloze', 'reading', 'seven'].includes(t);
+
+/* ---------- storage ---------- */
+const DB = 'sx1';
+let S; try { S = JSON.parse(localStorage.getItem(DB)) || {}; } catch { S = {}; }
+S.rec ??= {}; S.wrong ??= {}; S.words ??= {}; S.set ??= {}; S.set.model ??= 'deepseek-flash'; S.lv ??= 'A2';
+const save = () => { try { localStorage.setItem(DB, JSON.stringify(S)); } catch { toast('存储空间不足，部分数据没保存'); } };
+let saveT; const saveSoon = () => { clearTimeout(saveT); saveT = setTimeout(save, 400); };
+const imgKey = (pid, l) => `img:${pid}:${l}`;
+const getImg = (pid, l) => { try { return localStorage.getItem(imgKey(pid, l)); } catch { return null; } };
+function toast(t) { document.querySelectorAll('.toast').forEach(x => x.remove()); const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.classList.add('out'), 2400); setTimeout(() => d.remove(), 2800); }
+
+/* ---------- papers ---------- */
+let INDEX = null; const PC = {};
+const getIndex = async () => INDEX ??= await (await fetch('papers/index.json')).json();
+const getPaper = async id => PC[id] ??= await (await fetch(`papers/${id}.json`)).json();
+function index(P) {
+  const K = [], KM = {}; let n = 0;
+  P.sections.forEach((s, si) => {
+    const add = (k, q, x = {}) => { const o = { k, si, s, q, num: ++n, ...x }; K.push(o); KM[k] = o; };
+    if (s.type === 'mc' || s.type === 'cloze') s.items.forEach((q, i) => add(`${si}-${i}`, q));
+    if (s.type === 'reading') s.passages.forEach((p, pi) => p.items.forEach((q, i) => add(`${si}-${pi}-${i}`, q, { pi })));
+    if (s.type === 'seven') s.items.forEach((q, i) => add(`${si}-${i}`, { ...q, o: s.options }));
+    if (s.type === 'vocab') s.words.forEach((w, i) => add(`${si}-${i}`, { w }));
+    if (s.type === 'wordbank' || s.type === 'qa') s.items.forEach((q, i) => add(`${si}-${i}`, q));
+    if (s.type === 'essay') s.num = ++n;
+  });
+  return { K, KM };
+}
+const rightTxt = o => choice(o.s.type) ? L[o.q.a] : o.s.type === 'vocab' ? o.q.w : [].concat(o.q.a)[0];
+const yourTxt = (o, r) => { const a = r.ans?.[o.k]; if (a == null || a === '') return '未作答'; return choice(o.s.type) ? L[a] : a; };
+const blankText = (s, si, numOf, cur) => strip(s.text.join('\n')).replace(/\{(\d+)\}/g, (_, d) => { const n = numOf(`${si}-${d}`); return `${si}-${d}` === cur ? `【${n}】` : `(${n})`; });
+function qText(P, KM, o, r) {
+  const s = o.s, t = s.type, num = k => KM[k]?.num;
+  const x = { id: o.k, num: o.num, section: s.title, correct: rightTxt(o), student: yourTxt(o, r) };
+  if (choice(t)) x.options = o.q.o.map((v, i) => L[i] + '. ' + strip(v));
+  if (t === 'mc' || t === 'reading' || t === 'wordbank' || t === 'qa') x.question = strip(o.q.s);
+  if (t === 'cloze' || t === 'seven' || t === 'vocab') x.context = blankText(s, o.si, num, o.k);
+  if (t === 'reading') x.passage = strip(s.passages[o.pi].body.join('\n'));
+  if (t === 'vocab') x.firstLetter = o.q.w[0];
+  if (t === 'wordbank') x.bank = s.bank;
+  if (t === 'qa') x.passage = strip(s.body.join('\n'));
+  return x;
+}
+function qShort(o) {
+  const s = o.s, t = s.type;
+  if (t === 'mc' || t === 'reading') return (o.q.s || '').replace('___', '<span class="ul"></span>') + '<br><small>' + o.q.o.map((v, i) => `${L[i]}. ${v}`).join('　') + '</small>';
+  if (t === 'cloze') return `完形第 ${o.num} 空：` + o.q.o.map((v, i) => `${L[i]}. ${v}`).join('　');
+  if (t === 'seven') return `七选五第 ${o.num} 空`;
+  if (t === 'vocab') return `词汇运用：首字母 ${esc(o.q.w[0])}`;
+  return esc(o.q.s).replace('___', '<span class="ul"></span>');
+}
+
+/* ---------- AI ---------- */
+async function ai(messages) {
+  if (!S.set.key) throw new Error('请先在「设置」里填写 DeepSeek API key');
+  const send = extra => fetch('https://api.deepseek.com/chat/completions', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + S.set.key },
+    body: JSON.stringify({ model: S.set.model || 'deepseek-flash', messages, temperature: 0.3, stream: false, response_format: { type: 'json_object' }, ...extra })
+  });
+  let r = await send({ thinking: { type: 'disabled' } });
+  if (r.status === 400) r = await send({});
+  if (!r.ok) { let m = ''; try { m = (await r.json()).error?.message || ''; } catch {} throw new Error(`DeepSeek 请求失败（${r.status}）${m ? '：' + m : ''}`); }
+  const j = await r.json(); const c = j.choices?.[0]?.message?.content || '';
+  try { return JSON.parse(c); } catch { const m = c.match(/\{[\s\S]*\}/); if (m) return JSON.parse(m[0]); throw new Error('AI 返回的格式不对，请再试一次'); }
+}
+
+/* ---------- router ---------- */
+let P = null, R = null, K = [], KM = {}, uz = 1, tick = null, t0 = 0, ft = 0, fi = 0, xf = 'bad', xk = null, aiBusy = false, armed = false;
+window.addEventListener('hashchange', route);
+let booted = false;
+async function route() {
+  const [v, arg] = (location.hash.slice(1) || 'home').split('/');
+  leavePaper();
+  document.body.classList.toggle('inpaper', v === 'paper');
+  const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt') ? 'learn' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
+  document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.t === tv));
+  $('#tind').style.transform = `translateX(${tn * 100}%)`;
+  scrollTo(0, 0);
+  try {
+    if (v === 'paper') await openPaper(arg);
+    else if (v === 'learn') await vLearn();
+    else if (v === 'unit') await vUnit(arg);
+    else if (v === 'vt') await vVocabTheme(arg);
+    else if (v === 'wrong') await vWrong();
+    else if (v === 'words') vWords();
+    else if (v === 'settings') vSettings();
+    else await vHome();
+  } catch (e) { app.innerHTML = `<div class="empty view">加载失败：${esc(e.message)}</div>`; }
+  if (!booted) { booted = true; setTimeout(() => $('#splash').classList.add('out'), RM ? 0 : Math.max(0, 1500 - performance.now())); }
+}
+const setLv = l => document.documentElement.style.setProperty('--lv', `var(--${l})`);
+
+/* ---------- icons, motion, appearance ---------- */
+const I = {
+  back: '<path d="M15 18l-6-6 6-6"/>', lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+  flame: '<path d="M12 2c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5 1-8.5z" fill="currentColor" stroke="none"/>',
+  play: '<path d="M8 5l11 7-11 7z" fill="currentColor" stroke="none"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', trash: '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',
+  copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/>',
+  key: '<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/>', cpu: '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+  image: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>', moon: '<path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/>',
+  drop: '<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>', desk: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+  plug: '<path d="M9 2v6M15 2v6M7 8h10v4a5 5 0 0 1-10 0zM12 17v5"/>', spark: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>', book: '<path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5H13z"/>',
+  bookmark: '<path d="M6.5 3h11c.8 0 1.5.7 1.5 1.5V21l-7-4.2L5 21V4.5C5 3.7 5.7 3 6.5 3z"/>', star: '<path d="M12 3.2l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.6l-5.2 2.8 1-5.9L3.5 9.4l5.9-.8z"/>',
+  x: '<path d="M6 6l12 12M18 6L6 18"/>', chev: '<path d="M9 18l6-6-6-6"/>', crop: '<path d="M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14"/>', layers: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>', down: '<path d="M6 9l6 6 6-6"/>'
+};
+const ic = (n, cls = 'i') => `<svg class="${cls}" viewBox="0 0 24 24">${I[n]}</svg>`;
+const hap = (s = 'LIGHT') => { try { window.Capacitor?.Plugins?.Haptics?.impact({ style: s }); } catch {} };
+const hapOk = () => { try { window.Capacitor?.Plugins?.Haptics?.notification({ type: 'SUCCESS' }); } catch {} };
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pad2 = n => String(n).padStart(2, '0');
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`; };
+S.days ??= {};
+const markDay = () => { const t = today(); if (!S.days[t]) { S.days[t] = 1; saveSoon(); } };
+function streak() {
+  const d = new Date(); let n = 0;
+  const key = x => `${x.getFullYear()}-${pad2(x.getMonth() + 1)}-${pad2(x.getDate())}`;
+  if (!S.days[key(d)]) d.setDate(d.getDate() - 1);
+  while (S.days[key(d)]) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+function countUp(root) {
+  root.querySelectorAll('[data-count]').forEach(el => {
+    const to = +el.dataset.count; if (RM || !to) { el.textContent = el.dataset.count; return; }
+    const st = performance.now();
+    const f = t => { const p = Math.min(1, (t - st) / 900); el.textContent = Math.round(to * (1 - (1 - p) ** 3)); if (p < 1) requestAnimationFrame(f); };
+    requestAnimationFrame(f);
+  });
+}
+function confetti() {
+  if (RM) return;
+  const c = $('#confetti'), x = c.getContext('2d'), dpr = devicePixelRatio || 1;
+  c.width = innerWidth * dpr; c.height = innerHeight * dpr; x.scale(dpr, dpr);
+  const cols = ['#ff4f9a', '#3a8dff', '#ffd23f', '#22b58a', '#8b5cf6', '#ff6a4d'];
+  const ps = Array.from({ length: 140 }, () => ({ x: innerWidth / 2, y: innerHeight * .55, vx: (Math.random() - .5) * 14, vy: -Math.random() * 15 - 6, r: Math.random() * 6 + 4, a: Math.random() * 6, va: (Math.random() - .5) * .3, c: cols[Math.random() * cols.length | 0] }));
+  const st = performance.now();
+  const f = t => {
+    x.clearRect(0, 0, innerWidth, innerHeight);
+    ps.forEach(p => { p.vy += .42; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.a += p.va; x.save(); x.translate(p.x, p.y); x.rotate(p.a); x.fillStyle = p.c; x.fillRect(-p.r / 2, -p.r / 4, p.r, p.r / 2); x.restore(); });
+    if (t - st < 2600) requestAnimationFrame(f); else x.clearRect(0, 0, innerWidth, innerHeight);
+  };
+  requestAnimationFrame(f);
+}
+const stars = (() => { let s = 7, r = () => (s = (s * 9301 + 49297) % 233280) / 233280, o = []; for (let i = 0; i < 46; i++) { const z = (r() * 1.6 + .6).toFixed(1); o.push(`radial-gradient(${z}px ${z}px at ${(r() * 100).toFixed(1)}% ${(r() * 70).toFixed(1)}%,#fff 50%,transparent 51%)`); } return o.join(','); })();
+const BG = {
+  cream: { n: '奶油纸', s: 'light', v: 'radial-gradient(at 12% 8%,#ffe0bd 0,transparent 45%),radial-gradient(at 92% 18%,#ffd0de 0,transparent 42%),radial-gradient(at 40% 100%,#d6eaff 0,transparent 55%),#fbf6ee' },
+  sakura: { n: '樱花', s: 'light', v: 'radial-gradient(at 18% 0%,#ffb9d4 0,transparent 50%),radial-gradient(at 100% 38%,#ffd6b3 0,transparent 45%),radial-gradient(at 0% 100%,#e6d1ff 0,transparent 55%),#fff0f6' },
+  mint: { n: '薄荷苏打', s: 'light', v: 'radial-gradient(at 8% 8%,#b2f2d8 0,transparent 50%),radial-gradient(at 92% 28%,#c4e6ff 0,transparent 45%),radial-gradient(at 50% 100%,#fff1a8 0,transparent 55%),#eefaf5' },
+  lilac: { n: '雾紫', s: 'light', v: 'radial-gradient(at 0% 0%,#d4c6ff 0,transparent 52%),radial-gradient(at 100% 22%,#ffcdee 0,transparent 45%),radial-gradient(at 60% 100%,#c4e3ff 0,transparent 58%),#f4f0ff' },
+  sea: { n: '海盐', s: 'light', v: 'radial-gradient(at 80% 0%,#a9dcff 0,transparent 50%),radial-gradient(at 0% 40%,#d3f5ff 0,transparent 45%),radial-gradient(at 70% 100%,#fff0d6 0,transparent 55%),#eef7ff' },
+  sunset: { n: '晚霞', s: 'dark', v: 'radial-gradient(at 15% 0%,#ff8a5c 0,transparent 48%),radial-gradient(at 95% 12%,#ff3f8e 0,transparent 45%),radial-gradient(at 40% 100%,#3b1f7a 0,transparent 65%),#24123d' },
+  night: { n: '夜空', s: 'dark', v: stars + ',radial-gradient(at 85% 0%,#4b3a9a 0,transparent 55%),linear-gradient(180deg,#0a0d2a,#1a1745 62%,#3a2554)' },
+  ink: { n: '墨黑', s: 'dark', v: 'radial-gradient(at 85% 0%,#2c2a40 0,transparent 50%),radial-gradient(at 0% 100%,#1f2a3a 0,transparent 50%),#111116' }
+};
+S.ap ??= { bg: 'cream', blur: 0, dim: 20, theme: 'auto', desk: true };
+S.ap.ui ??= 'glass';
+if (S.ap.photo) { try { localStorage.setItem('sxbg', S.ap.photo); delete S.ap.photo; save(); } catch {} }
+let PHOTO = null; try { PHOTO = localStorage.getItem('sxbg'); } catch {}
+let apLast = '';
+function applyAp() {
+  const a = S.ap, b = BG[a.bg] || BG.cream, photo = a.bg === 'photo' && PHOTO, el = $('#bgl');
+  const bgv = photo ? 'photo' : a.bg;
+  if (bgv !== apLast) { el.style.background = photo ? `center / cover no-repeat url("${PHOTO}")` : b.v; apLast = bgv; }
+  el.style.setProperty('--blur', (photo ? a.blur : 0) + 'px');
+  $('#bgv').style.setProperty('--dim', photo ? a.dim / 100 : 0);
+  const th = a.theme !== 'auto' ? a.theme : photo ? null : b.s;
+  const root = document.documentElement;
+  if (th) { if (root.dataset.theme !== th) root.dataset.theme = th; } else delete root.dataset.theme;
+  root.dataset.ui = a.ui;
+  document.body.classList.toggle('nodesk', !a.desk);
+}
+const PHR = [['¡Ánimo!', '加油！'], ['Poco a poco se va lejos.', '一步一步，走得更远。'], ['Más vale tarde que nunca.', '迟做总比不做好。'], ['El que la sigue, la consigue.', '坚持就能成功。'], ['Querer es poder.', '有志者事竟成。'], ['La práctica hace al maestro.', '熟能生巧。'], ['Cada día un poco mejor.', '每天进步一点点。'], ['A mal tiempo, buena cara.', '坏天气也要笑脸相迎。'], ['Sueña en grande.', '把梦做大。'], ['Paso a paso.', '一步一步来。'], ['Hoy es un buen día para aprender.', '今天是学习的好日子。'], ['Donde hay ganas, hay camino.', '有心就有路。'], ['El saber no ocupa lugar.', '知识不占地方，多学无妨。'], ['Nunca es tarde para aprender.', '学习永远不嫌晚。'], ['Mañana será otro día.', '明天又是新的一天。'], ['Vísteme despacio, que tengo prisa.', '欲速则不达。'], ['Hablando se entiende la gente.', '有话好好说。'], ['Con paciencia se gana el cielo.', '有耐心就能成功。'], ['No hay mal que por bien no venga.', '塞翁失马，焉知非福。'], ['Quien no arriesga, no gana.', '不入虎穴，焉得虎子。']];
+const LVN = { A1: '入门', A2: '基础', B1: '进阶', B2: '高阶' };
+
+/* ---------- home ---------- */
+const MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+const DIA = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+const lvSeg = (cur, attr) => `<div class="lvseg glass" style="--x:${LV.indexOf(cur)}"><span class="ind" style="background:var(--${cur})"></span>${LV.map(l => `<button ${attr}="${l}" aria-pressed="${l === cur}"><b>${l}</b><small>${LVN[l]}</small></button>`).join('')}</div>`;
+function slideLv(seg, l, attr) {
+  const i = LV.indexOf(l), ind = seg.querySelector('.ind');
+  seg.style.setProperty('--x', i); ind.style.background = `var(--${l})`;
+  seg.querySelectorAll(`[${attr}]`).forEach(b => b.setAttribute('aria-pressed', b.getAttribute(attr) === l));
+}
+async function swapIn(el, html, dir) {
+  if (RM) { el.innerHTML = html; return; }
+  el.classList.remove('sw-in-l', 'sw-in-r'); el.classList.add(dir > 0 ? 'sw-out-l' : 'sw-out-r');
+  await new Promise(r => setTimeout(r, 160));
+  el.innerHTML = html; el.classList.remove('sw-out-l', 'sw-out-r'); void el.offsetWidth; el.classList.add(dir > 0 ? 'sw-in-l' : 'sw-in-r');
+}
+async function shelfHtml(lv) {
+  const idx = await getIndex(), list = (idx[lv] || []).map(p => ({ ...p, level: lv }));
+  const books = [];
+  for (let i = 1; i <= PER; i++) {
+    const p = list.find(x => x.no === i), no = pad2(i);
+    if (!p) { books.push(`<div class="book lock" style="--c:var(--${lv});--n:${i}"><span class="no">${no}</span><h3>${ic('lock')}待出题</h3></div>`); continue; }
+    const r = S.rec[p.id];
+    let foot;
+    if (r?.done && r.sc) foot = `<span class="score">${r.sc.tot}</span><span class="stx">${ic('check')}已完成</span>`;
+    else if (r && Object.keys(r.ans || {}).length) { const n = index(await getPaper(p.id)).K.length, a = Object.values(r.ans).filter(v => v !== '' && v != null).length; foot = `<div class="bar" style="--w:${a / n * 100}%"></div><span class="stx">${ic('clock')}进行中 ${a}/${n}</span>`; }
+    else { const need = (p.units || []).filter(u => !learned(u)).length; foot = `<span class="stx">${need ? `${ic('book')}先学 ${need} 个知识点` : '未开始'}</span>`; }
+    books.push(`<button class="book" style="--c:var(--${lv});--n:${i}" data-open="${esc(p.id)}"><span class="th">${esc(p.theme)}</span><span class="no">${no}</span><h3>${esc(p.title)}</h3><span class="fc2">${esc(p.focus || '')}</span>${foot}</button>`);
+  }
+  const done = list.filter(p => S.rec[p.id]?.done).length;
+  return `<div class="sec-h"><h2>${lv} 练习册</h2><span>已出 ${list.length} / ${PER} · 完成 ${done}</span></div><div class="shelf">${books.join('')}</div>`;
+}
+async function vHome() {
+  const idx = await getIndex(), lv = S.lv; setLv(lv);
+  const all = LV.flatMap(l => (idx[l] || []).map(p => ({ ...p, level: l })));
+  const doneAll = all.map(p => S.rec[p.id]).filter(r => r?.done && r.sc);
+  const avg = doneAll.length ? Math.round(doneAll.reduce((a, r) => a + r.sc.tot, 0) / doneAll.length) : 0;
+  const now = new Date(), h = now.getHours(), greet = h < 12 ? ['早上好', '¡Buenos días!'] : h < 19 ? ['下午好', '¡Buenas tardes!'] : ['晚上好', '¡Buenas noches!'];
+  const doy = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 864e5), ph = PHR[doy % PHR.length];
+  const ld = await getLearn(lv), nu = ld.units.find(u => !learned(u.id)), ln = ld.units.filter(u => learned(u.id)).length;
+  let hp = all.find(p => p.id === S.last && !S.rec[p.id]?.done) || all.find(p => p.level === lv && !S.rec[p.id]?.done) || all.find(p => !S.rec[p.id]?.done), hero;
+  if (hp) {
+    const n = index(await getPaper(hp.id)).K.length, r = S.rec[hp.id], a = r ? Object.values(r.ans || {}).filter(v => v !== '' && v != null).length : 0, f = a / n;
+    const need = (hp.units || []).filter(u => !learned(u)).length;
+    hero = `<button class="hero press" style="--lv:var(--${hp.level})" data-open="${esc(hp.id)}">
+      <div class="hp"><small>${ic(a ? 'clock' : 'spark')}${a ? '上次做到这里' : '下一张推荐'}</small><h3>${hp.level} 第 ${hp.no} 卷<br>${esc(hp.title)}</h3><p>${need && !a ? `考前建议先学 ${need} 个知识点` : esc(hp.focus || '')}</p><span class="go">${ic('play')}${a ? '继续作答' : '开始作答'}</span></div>
+      <div class="hstack"><span></span><span></span><div class="ring"><svg viewBox="0 0 84 84"><circle class="bgc" cx="42" cy="42" r="36"/><circle class="fgc" cx="42" cy="42" r="36" data-f="${f}"/></svg><b>${Math.round(f * 100)}%</b></div></div></button>`;
+  } else hero = `<div class="hero"><div class="hp"><small>${ic('check')}全部完成</small><h3>已出的卷子都做完啦</h3><p>新卷子上线后会出现在书架上</p></div></div>`;
+  const kc = {};
+  for (const e of Object.values(S.wrong)) { try { const p = await getPaper(e.pid), x = S.rec[e.pid]?.ex?.[e.k] || p.explain?.[e.k]; const t = x?.kp?.[0]; if (t) kc[t] = (kc[t] || 0) + 1; } catch {} }
+  const weak = Object.entries(kc).sort((a, b) => b[1] - a[1]).slice(0, 4);
+  app.innerHTML = `<div class="view">
+  <header class="hd"><div class="day st"><b>${now.getDate()}</b><span><i>${DIA[now.getDay()]}</i>${MES[now.getMonth()]}</span></div><div class="gr st" style="--i:1"><h1>${greet[0]}</h1><small>${greet[1]}</small></div></header>
+  <div class="wrapc">
+    <div class="st" style="--i:1">${hero}</div>
+    <div class="bento">
+      <button class="glass bt b-learn st press" style="--i:2" data-go="#learn"><span class="bi" style="background:var(--lv)">${ic('book')}</span><b>${nu ? esc(nu.title) : '本级知识点已学完'}</b><small>${nu ? '下一课 · ' : ''}${lv} 已掌握 ${ln}/${ld.units.length}</small><i style="--w:${ln / ld.units.length * 100}%"></i></button>
+      <div class="glass bt b-streak st" style="--i:3"><span class="bi" style="background:#ff7a1a">${ic('flame')}</span><b data-count="${streak()}">0</b><small>连续天数</small></div>
+      <div class="glass bt b-avg st" style="--i:4"><span class="bi" style="background:#8b5cf6">${ic('spark')}</span><b data-count="${avg}">0</b><small>平均分 · 完成 ${doneAll.length}</small></div>
+      <button class="glass bt b-wrong st press" style="--i:5" data-go="#wrong"><span class="bi" style="background:var(--red)">${ic('bookmark')}</span><b data-count="${Object.keys(S.wrong).length}">0</b><small>${weak.length ? '最弱：' + esc(weak[0][0]) : '错题'}</small></button>
+      <button class="glass bt b-words st press" style="--i:6" data-go="#words"><span class="bi" style="background:#e0a400">${ic('star')}</span><b data-count="${Object.keys(S.words).length}">0</b><small>生词本</small></button>
+      <div class="glass bt b-phrase st" style="--i:7"><span class="qq2">“</span><b>${ph[0]}</b><small>${ph[1]}</small></div>
+    </div>
+    <div class="sec-h"><h2>等级</h2><span>${LVN[lv]}</span></div>
+    ${lvSeg(lv, 'data-lv')}
+    <div id="lvdyn">${await shelfHtml(lv)}</div>
+  </div></div>`;
+  countUp(app); ringGo();
+}
+async function switchHomeLv(l) {
+  const old = LV.indexOf(S.lv); if (l === S.lv) return;
+  S.lv = l; save(); setLv(l); hap();
+  slideLv(document.querySelector('.lvseg'), l, 'data-lv');
+  const h = document.querySelector('.sec-h span');
+  await swapIn($('#lvdyn'), await shelfHtml(l), LV.indexOf(l) - old);
+}
+
+/* ---------- learn ---------- */
+const LC = {};
+const getLearn = async lv => LC[lv] ??= await (await fetch(`learn/${lv.toLowerCase()}.json`)).json();
+S.learn ??= {};
+const unitLv = id => id.slice(0, 2).toUpperCase();
+async function unitById(id) { const d = await getLearn(unitLv(id)); const i = d.units.findIndex(u => u.id === id); return { d, u: d.units[i], i }; }
+async function papersFor(uid) { const idx = await getIndex(); return LV.flatMap(l => (idx[l] || []).filter(p => (p.units || []).includes(uid)).map(p => ({ ...p, level: l }))); }
+const learned = id => !!S.learn[id]?.done;
+
+async function learnDyn(lv) {
+  const d = await getLearn(lv), idx = await getIndex();
+  const n = d.units.filter(u => learned(u.id)).length, f = n / d.units.length;
+  const wn = d.vocab.reduce((a, t) => a + t.w.length, 0), ws = Object.keys(S.words).filter(k => k.startsWith('L|' + lv + '|')).length;
+  const next = d.units.find(u => !learned(u.id));
+  const used = {}; LV.forEach(l => (idx[l] || []).forEach(p => (p.units || []).forEach(u => (used[u] ??= []).push((l === lv ? '' : l + ' ') + p.no))));
+  return `<div class="glass lprog"><div class="ring sm"><svg viewBox="0 0 84 84"><circle class="bgc" cx="42" cy="42" r="36"/><circle class="fgc" cx="42" cy="42" r="36" data-f="${f}"/></svg><b>${n}<small>/${d.units.length}</small></b></div>
+    <div class="lp-t"><b>${lv} ${LVN[lv]}</b><span>已掌握 ${n} 个知识点 · 词汇 ${wn} 个，已收藏 ${ws}</span>${next ? `<button class="sbtn pri" data-unit="${next.id}">${ic('play')}${n ? '继续' : '开始'}：${esc(next.title)}</button>` : `<span style="color:var(--green)">${ic('check')} 全部掌握，去做卷子吧</span>`}</div></div>
+  <div class="sec-h"><h2>学习路线</h2><span>学完再去做卷子</span></div>
+  <div class="path">${d.units.map((u, i) => { const ok = learned(u.id), nx = next && u.id === next.id; return `<button class="pnode${ok ? ' ok' : ''}${nx ? ' nx' : ''}" data-unit="${u.id}" style="--i:${i}">
+    <span class="dot2">${ok ? ic('check') : pad2(i + 1)}</span>
+    <span class="glass pc2"><b>${esc(u.title)}</b><i>${esc(u.es)}</i><span class="um"><em>${esc(u.cat)}</em>${(used[u.id] || []).map(x => `<em class="pp2">卷 ${x}</em>`).join('')}${nx ? '<em class="nx2">下一课</em>' : ''}</span></span></button>`; }).join('')}</div>
+  <div class="sec-h"><h2>主题词汇</h2><span>${wn} 个词</span></div>
+  <div class="vgrid">${d.vocab.map((t, i) => { const c = t.w.filter((_, j) => S.words[`L|${lv}|${i}|${j}`]).length; return `<button class="vcard press" style="--h:${i * 47}" data-vt="${lv}-${i}"><b>${esc(t.th)}</b><span>${t.w.length} 个词</span><i style="--w:${c / t.w.length * 100}%"></i><small>${c ? `已收藏 ${c}` : '点开学习'}</small></button>`; }).join('')}</div>`;
+}
+async function vLearn() {
+  const lv = S.lv; setLv(lv);
+  app.innerHTML = `<div class="view"><header class="ph"><div class="tt"><small>Aprender</small><h1>学习</h1></div></header><div class="wrapc">
+  <div class="st">${lvSeg(lv, 'data-llv')}</div>
+  <div id="ldyn" class="st" style="--i:1">${await learnDyn(lv)}</div></div></div>`;
+  ringGo();
+}
+async function switchLearnLv(l) {
+  const old = LV.indexOf(S.lv); if (l === S.lv) return;
+  S.lv = l; save(); setLv(l); hap();
+  slideLv(document.querySelector('.lvseg'), l, 'data-llv');
+  await swapIn($('#ldyn'), await learnDyn(l), LV.indexOf(l) - old); ringGo();
+}
+function ringGo() { requestAnimationFrame(() => requestAnimationFrame(() => app.querySelectorAll('.fgc').forEach(c => c.style.strokeDashoffset = 226 * (1 - c.dataset.f)))); }
+
+const renderBlock = b => b.h ? `<h3 class="bh">${esc(b.h)}</h3>`
+  : b.p ? `<p class="bp">${esc(b.p)}</p>`
+  : b.t ? `<div class="tbw"><table class="lt${b.t[0].length > 2 ? ' k' : ''}">${b.t.map((r, i) => `<tr>${r.map(c => i === 0 ? `<th>${esc(c)}</th>` : `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`
+  : b.ex ? `<div class="exl">${b.ex.map(e => `<div><b>${esc(e[0])}</b><span>${esc(e[1])}</span></div>`).join('')}</div>`
+  : b.tip ? `<div class="ltip"><b>易错提醒</b>${esc(b.tip)}</div>` : '';
+let uq = {};
+async function vUnit(id) {
+  const { d, u, i } = await unitById(id); setLv(d.level);
+  const pps = await papersFor(id), prev = d.units[i - 1], next = d.units[i + 1];
+  uq = S.learn[id]?.ans ? { ...S.learn[id].ans } : {};
+  app.innerHTML = `<div class="view">
+  <header class="top"><div class="row"><button class="back" data-go="#learn" aria-label="返回">${ic('back')}</button><span class="chip">${d.level}</span><h1>知识点 ${i + 1} / ${d.units.length}</h1>${learned(id) ? `<span class="kbtn" style="color:var(--green);background:light-dark(#eafaf1,#173023)">${ic('check')} 已掌握</span>` : ''}</div></header>
+  <div class="wrapc">
+    <div class="uhero st"><em>${esc(u.cat)}</em><h2>${esc(u.title)}</h2><i>${esc(u.es)}</i><div class="usum"><b>一句话总结</b>${esc(u.sum)}</div></div>
+    <div class="glass ubody st" style="--i:1">${u.body.map(renderBlock).join('')}</div>
+    <div class="sec-h"><h2>小测</h2><span id="uqs"></span></div>
+    <div id="uq">${u.q.map((q, j) => uqHtml(u, q, j)).join('')}</div>
+    ${pps.length ? `<div class="sec-h"><h2>考这个知识点的卷子</h2></div><div class="glass list">${pps.map(p => `<button class="row rowbtn" data-open="${esc(p.id)}"><span class="ic" style="background:var(--${p.level})">${ic('book')}</span><span class="lb">${p.level} 第 ${p.no} 卷 · ${esc(p.title)}<small>${S.rec[p.id]?.done ? '已完成 · ' + S.rec[p.id].sc.tot + ' 分' : '去做卷子检验一下'}</small></span>${ic('chev')}</button>`).join('')}</div>` : ''}
+    <button class="bigbtn${learned(id) ? ' done' : ''}" data-ldone="${id}">${learned(id) ? ic('check') + ' 已掌握（点一下取消）' : ic('check') + ' 学完了，标记为掌握'}</button>
+    <div class="unav">${prev ? `<button class="sbtn" data-unit="${prev.id}">${ic('back')}${esc(prev.title)}</button>` : '<span></span>'}${next ? `<button class="sbtn" data-unit="${next.id}">${esc(next.title)}${ic('chev')}</button>` : ''}</div>
+  </div></div>`;
+  uqScore(u);
+}
+const uqHtml = (u, q, j) => { const a = uq[j]; return `<div class="glass uqi st" style="--i:${j + 2}"><p>${j + 1}. ${esc(q.s)}</p><div class="uqo">${q.o.map((o, k) => `<button data-uq="${u.id}|${j}|${k}" class="${a != null ? (k === q.a ? 'rt' : k === a ? 'wr' : '') : ''}" ${a != null ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>${a != null ? `<p class="uqe ${a === q.a ? 'ok' : ''}">${a === q.a ? '答对了！' : '正确答案：' + esc(q.o[q.a]) + '。'}${esc(q.e)}</p>` : ''}</div>`; };
+function uqScore(u) { const n = Object.keys(uq).length, c = Object.entries(uq).filter(([j, a]) => u.q[j].a === a).length; const el = $('#uqs'); if (el) el.textContent = n ? `${c} / ${u.q.length} 正确` : `${u.q.length} 题`; return { n, c }; }
+async function answerUq(uid, j, k) {
+  const { u } = await unitById(uid); if (uq[j] != null) return;
+  uq[j] = k; const ok = u.q[j].a === k; ok ? hapOk() : hap('HEAVY');
+  const box = document.querySelectorAll('.uqi')[j]; box.outerHTML = uqHtml(u, u.q[j], j);
+  const { n, c } = uqScore(u);
+  S.learn[uid] = { ...(S.learn[uid] || {}), ans: { ...uq } };
+  if (n === u.q.length && c >= Math.ceil(u.q.length * 2 / 3) && !learned(uid)) { S.learn[uid].done = true; toast('小测通过，已标记为掌握'); setTimeout(confetti, 200); markDay(); vUnit(uid); }
+  save();
+}
+async function vVocabTheme(key) {
+  const [lv, i] = [key.split('-')[0], +key.split('-')[1]]; setLv(lv);
+  const d = await getLearn(lv), t = d.vocab[i];
+  const all = t.w.every((_, j) => S.words[`L|${lv}|${i}|${j}`]);
+  app.innerHTML = `<div class="view">
+  <header class="top"><div class="row"><button class="back" data-go="#learn" aria-label="返回">${ic('back')}</button><span class="chip">${lv}</span><h1>主题词汇</h1></div></header>
+  <div class="wrapc"><div class="uhero st"><em>${t.w.length} 个词</em><h2>${esc(t.th)}</h2><i>Vocabulario</i></div>
+  <button class="bigbtn${all ? ' done' : ''}" data-vall="${key}" style="margin:14px 0">${ic('star')} ${all ? '已全部加入生词本' : '全部加入生词本'}</button>
+  ${t.w.map((w, j) => { const k = `L|${lv}|${i}|${j}`; return `<div class="glass wd st" style="--i:${Math.min(j + 1, 12)}"><b>${esc(w[0])}<small>${esc(w[1])}</small></b><span class="zh">${esc(w[2])}</span><i>${esc(w[3])}</i><button data-lstar="${k}" aria-pressed="${!!S.words[k]}" aria-label="收藏">${ic('star')}</button></div>`; }).join('')}
+  </div></div>`;
+}
+async function toggleLStar(k, force) {
+  const [, lv, i, j] = k.split('|'), w = (await getLearn(lv)).vocab[+i].w[+j];
+  if (S.words[k] && force !== true) delete S.words[k]; else S.words[k] = { w: w[0], pos: w[1], zh: w[2], eg: w[3], pid: lv, t: Date.now() };
+  save();
+}
+
+/* ---------- wrong book ---------- */
+let wk = '全部';
+async function vWrong() {
+  setLv(S.lv);
+  const ents = Object.values(S.wrong).sort((a, b) => b.t - a.t), rows = [];
+  for (const e of ents) {
+    let p; try { p = await getPaper(e.pid); } catch { continue; }
+    const o = index(p).KM[e.k]; if (!o) continue;
+    const r = S.rec[e.pid] || { ans: {} }, x = r.ex?.[e.k] || p.explain?.[e.k];
+    rows.push({ e, p, o, r, x, kp: x?.kp?.[0] || o.s.title });
+  }
+  const cnt = {}; rows.forEach(w => cnt[w.kp] = (cnt[w.kp] || 0) + 1);
+  const keys = ['全部', ...Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a])];
+  if (!keys.includes(wk)) wk = '全部';
+  const show = rows.filter(w => wk === '全部' || w.kp === wk);
+  app.innerHTML = `<div class="view"><header class="ph"><div class="tt"><small>Mis errores</small><h1>错题本</h1></div><div class="streak" style="color:var(--red)">${ic('bookmark')}<span data-count="${rows.length}">0</span></div></header><div class="wrapc">
+  ${rows.length ? `<div class="filt">${keys.map(k => `<button data-wk="${esc(k)}" aria-pressed="${k === wk}">${esc(k)}<em>${k === '全部' ? rows.length : cnt[k]}</em></button>`).join('')}</div>` : ''}
+  ${rows.length ? show.map(({ e, p, o, r, x, kp }, i) => `<div class="glass item st" style="--i:${Math.min(i, 8)};--c:var(--${p.level})" data-row="${esc(p.id + '|' + o.k)}">
+    <div class="src"><span><span class="tg">${p.level}</span>　第 ${p.no} 卷 · 第 ${o.num} 题 · ${esc(o.s.title)}</span><b>${esc(kp)}</b></div>
+    <div class="mini">${qShort(o)}</div>
+    <div class="ans"><span class="y">${ic('x')}你的 ${esc(yourTxt(o, r))}</span><span class="r">${ic('check')}正确 ${esc(rightTxt(o))}</span></div>
+    ${x || o.q.e ? `<details><summary>${ic('down')}看讲解</summary><p>${esc(x?.t || o.q.e)}</p></details>` : ''}
+    <div class="acts"><a class="sbtn" href="#paper/${esc(p.id)}">${ic('book')}打开试卷</a><button class="sbtn" data-unw="${esc(p.id + '|' + o.k)}">${ic('check')}已掌握</button></div></div>`).join('')
+    : `<div class="empty st">${ic('bookmark')}<b style="color:var(--ink);font-size:17px">还没有错题</b>做完一张卷子，错的题会自动收进这里，按知识点归类。</div>`}
+  </div></div>`;
+  countUp(app);
+}
+
+/* ---------- word book ---------- */
+let wm = 'list', fcI = 0;
+function vWords() {
+  setLv(S.lv);
+  const ws = Object.entries(S.words).sort((a, b) => (a[1].k || 0) - (b[1].k || 0) || b[1].t - a[1].t);
+  const known = ws.filter(w => w[1].k).length;
+  let body;
+  if (!ws.length) body = `<div class="empty st">${ic('star')}<b style="color:var(--ink);font-size:17px">生词本还是空的</b>交卷后打开「考点·词汇」，点 ★ 把重点词收进来。</div>`;
+  else if (wm === 'list') body = ws.map(([k, w], i) => `<div class="glass wd st" style="--i:${Math.min(i, 10)}"><b>${esc(w.w)}<small>${esc(w.pos)}</small></b><span class="zh">${esc(w.zh)}</span><i>${esc(w.eg)}</i><button data-unstar="${esc(k)}" aria-label="移出生词本">${ic('x')}</button></div>`).join('');
+  else {
+    fcI = fcI % ws.length; const [k, w] = ws[fcI];
+    body = `<div class="fcard" id="fcard"><div class="in" data-flip><div class="f"><div><b>${esc(w.w)}</b><small>${esc(w.pos)}${w.k ? ' · 已记住' : ''}</small></div><span class="hint">点卡片翻面</span></div><div class="b glass"><div><span class="zh">${esc(w.zh)}</span><i>${esc(w.eg)}</i></div><span class="hint" style="color:var(--mute)">点卡片翻回去</span></div></div></div>
+    <div class="fnav2"><button class="no" data-fc="0">${ic('x')}还不熟</button><button class="yes" data-fc="1" data-k="${esc(k)}">${ic('check')}记住了</button></div><p class="fcount">${fcI + 1} / ${ws.length} · 已记住 ${known}</p>`;
+  }
+  app.innerHTML = `<div class="view"><header class="ph"><div class="tt"><small>Mi vocabulario</small><h1>生词本</h1></div><div class="streak" style="color:#e0a400">${ic('star')}<span data-count="${ws.length}">0</span></div></header><div class="wrapc">
+  ${ws.length ? `<div class="seg2 glass" style="--n:2;--x:${wm === 'list' ? 0 : 1}"><span class="ind"></span><button data-wm="list" aria-pressed="${wm === 'list'}">列表</button><button data-wm="cards" aria-pressed="${wm === 'cards'}">卡片复习</button></div>` : ''}
+  ${body}</div></div>`;
+  countUp(app);
+}
+
+/* ---------- settings ---------- */
+function vSettings(still) {
+  setLv(S.lv);
+  const a = S.ap, photo = a.bg === 'photo' && PHOTO, y = scrollY;
+  const seg = (attr, cur, opts) => `<div class="seg3">${opts.map(([k, n]) => `<button ${attr}="${k}" aria-pressed="${cur === k}">${n}</button>`).join('')}</div>`;
+  app.innerHTML = `<div class="view${still ? ' still' : ''}"><header class="ph"><div class="tt"><small>Ajustes</small><h1>设置</h1></div></header><div class="wrapc">
+  <p class="grp">壁纸</p>
+  <div class="glass list st" style="--i:0">
+    <div class="bgs">${Object.entries(BG).map(([k, b]) => `<button data-bg="${k}" aria-pressed="${a.bg === k}" style="background:${b.v};--t:${b.s === 'dark' ? '#fff' : '#222'}"><span>${b.n}</span></button>`).join('')}
+      ${PHOTO ? `<button data-bg="photo" aria-pressed="${!!photo}" style="background:center/cover url(&quot;${PHOTO}&quot;);--t:#fff"><span>我的照片</span></button>` : ''}
+      <label class="up" style="display:grid;place-items:center;align-content:center;aspect-ratio:3/4;border-radius:16px;background:light-dark(rgb(0 0 0 / .04),rgb(255 255 255 / .06));color:var(--mute);cursor:pointer;font-size:12px;text-align:center;gap:4px;position:relative">${ic('plus')}<span>${PHOTO ? '换照片' : '用照片'}</span><input type="file" accept="image/*" data-bgup style="position:absolute;opacity:0;width:1px;height:1px"></label></div>
+    ${photo ? `<div class="row"><span class="ic" style="background:#ff9f0a">${ic('crop')}</span><span class="lb">重新裁剪照片</span><button class="lnk" id="recrop">裁剪</button></div>
+    <div class="row"><span class="ic" style="background:#5ac8fa">${ic('drop')}</span><span class="lb">模糊</span><input type="range" min="0" max="30" value="${a.blur}" data-ap="blur"><span class="val">${a.blur}</span></div>
+    <div class="row"><span class="ic" style="background:#8e8e93">${ic('image')}</span><span class="lb">遮罩<small>让文字更清楚</small></span><input type="range" min="0" max="70" value="${a.dim}" data-ap="dim"><span class="val">${a.dim}%</span></div>` : ''}
+  </div>
+  <p class="grp">界面</p>
+  <div class="glass list st" style="--i:1">
+    <div class="row"><span class="ic" style="background:#0a84ff">${ic('layers')}</span><span class="lb">卡片风格<small>${a.ui === 'clear' ? '全透明：完整看到壁纸' : '毛玻璃：文字更清楚'}</small></span>${seg('data-uis', a.ui, [['glass', '毛玻璃'], ['clear', '全透明']])}</div>
+    <div class="row"><span class="ic" style="background:#5856d6">${ic('moon')}</span><span class="lb">外观</span>${seg('data-th', a.theme, [['auto', '自动'], ['light', '浅色'], ['dark', '深色']])}</div>
+    <div class="row"><span class="ic" style="background:#34c759">${ic('desk')}</span><span class="lb">做题时也显示壁纸<small>只在试卷纸外面，纸面不变</small></span><input type="checkbox" class="sw" data-desk ${a.desk ? 'checked' : ''}></div>
+  </div>
+  <p class="grp">AI 批改与讲解</p>
+  <div class="glass list st" style="--i:2">
+    <div class="row"><span class="ic" style="background:#3a8dff">${ic('key')}</span><span class="lb">API key</span><input id="k" type="password" value="${esc(S.set.key || '')}" placeholder="sk-…" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+    <div class="row"><span class="ic" style="background:#af52de">${ic('cpu')}</span><span class="lb">模型</span><input id="md" type="text" value="${esc(S.set.model || 'deepseek-flash')}" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+    <div class="row"><span class="ic" style="background:#ff9f0a">${ic('plug')}</span><span class="lb">测试连接</span><button class="lnk" id="testai">测试</button></div>
+    <p class="msg" id="msg"></p>
+  </div>
+  <p class="grp">数据</p>
+  <div class="glass list st" style="--i:3">
+    <div class="row"><span class="ic" style="background:#30b0c7">${ic('copy')}</span><span class="lb">复制备份<small>做题记录、学习进度、错题、生词</small></span><button class="lnk" id="copyback">复制</button></div>
+    <div class="row"><span class="ic" style="background:#ff3b30">${ic('trash')}</span><span class="lb">清空做题记录</span><button class="lnk danger" id="clearrec">清空</button></div>
+  </div>
+  <p class="about">西语试卷 v1.2 · 数据只保存在这台手机上</p></div></div>`;
+  if (still) scrollTo(0, y);
+}
+
+/* crop */
+let CROP = null;
+async function openCrop(src) {
+  const img = new Image();
+  await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = src; });
+  const box = document.createElement('div'); box.id = 'crop';
+  box.innerHTML = `<div class="cr-h"><button data-cr="cancel">取消</button><b>裁剪壁纸</b><button class="ok" data-cr="ok">完成</button></div><div class="cr-st"><div class="cr-fr"></div></div><div class="cr-f"><span>缩放</span><input type="range" min="1" max="4" step="0.01" value="1" aria-label="缩放"></div>`;
+  document.body.appendChild(box);
+  const st = box.querySelector('.cr-st'), fr = box.querySelector('.cr-fr'), rng = box.querySelector('input');
+  st.appendChild(img);
+  const r = st.getBoundingClientRect(), ar = innerWidth / innerHeight;
+  let fh = r.height * .86, fw = fh * ar; if (fw > r.width * .86) { fw = r.width * .86; fh = fw / ar; }
+  fr.style.width = fw + 'px'; fr.style.height = fh + 'px';
+  const base = Math.max(fw / img.width, fh / img.height);
+  CROP = { img, fw, fh, base, z: 1, x: 0, y: 0 };
+  const clamp = () => { const s = CROP.base * CROP.z, mx = (img.width * s - fw) / 2, my = (img.height * s - fh) / 2; CROP.x = Math.max(-mx, Math.min(mx, CROP.x)); CROP.y = Math.max(-my, Math.min(my, CROP.y)); };
+  const draw = () => { clamp(); const s = CROP.base * CROP.z; img.style.width = img.width * s + 'px'; img.style.transform = `translate(calc(-50% + ${CROP.x}px), calc(-50% + ${CROP.y}px))`; };
+  draw();
+  const pts = new Map(); let d0 = 0, z0 = 1;
+  st.addEventListener('pointerdown', e => { st.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); if (pts.size === 2) { const [a, b] = [...pts.values()]; d0 = Math.hypot(a[0] - b[0], a[1] - b[1]); z0 = CROP.z; } });
+  st.addEventListener('pointermove', e => {
+    if (!pts.has(e.pointerId)) return;
+    const p = pts.get(e.pointerId);
+    if (pts.size === 1) { CROP.x += e.clientX - p[0]; CROP.y += e.clientY - p[1]; }
+    pts.set(e.pointerId, [e.clientX, e.clientY]);
+    if (pts.size === 2) { const [a, b] = [...pts.values()]; CROP.z = Math.max(1, Math.min(4, z0 * Math.hypot(a[0] - b[0], a[1] - b[1]) / d0)); rng.value = CROP.z; }
+    draw();
+  });
+  const up = e => pts.delete(e.pointerId);
+  st.addEventListener('pointerup', up); st.addEventListener('pointercancel', up);
+  rng.addEventListener('input', () => { CROP.z = +rng.value; draw(); });
+}
+function finishCrop(ok) {
+  const box = $('#crop'); if (!box) return;
+  if (ok && CROP) {
+    const { img, fw, fh, base, z, x, y } = CROP, s = base * z;
+    const sw = fw / s, sh = fh / s, sx = img.width / 2 - (fw / 2 + x) / s, sy = img.height / 2 - (fh / 2 + y) / s;
+    const c = document.createElement('canvas');
+    c.width = Math.round(Math.min(1179, sw)); c.height = Math.round(c.width * fh / fw);
+    c.getContext('2d').drawImage(img, sx, sy, sw, sh, 0, 0, c.width, c.height);
+    try { PHOTO = c.toDataURL('image/jpeg', .82); localStorage.setItem('sxbg', PHOTO); S.ap.bg = 'photo'; apLast = ''; save(); applyAp(); hapOk(); }
+    catch { toast('照片太大，存不下'); }
+    vSettings(true);
+  }
+  box.remove(); CROP = null;
+}
+let RAW = null;
+async function setPhoto(file) {
+  try {
+    const url = URL.createObjectURL(file), img = new Image();
+    await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = url; });
+    const sc = Math.min(1, 2400 / Math.max(img.width, img.height)), c = document.createElement('canvas');
+    c.width = Math.round(img.width * sc); c.height = Math.round(img.height * sc);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
+    RAW = c.toDataURL('image/jpeg', .9);
+    openCrop(RAW);
+  } catch { toast('照片读取失败'); }
+}
+
+/* ---------- paper ---------- */
+async function openPaper(id) {
+  app.innerHTML = `<div class="paperload view"><svg class="pencil" viewBox="0 0 64 64"><path d="M6 40c8-14 14-14 18 0s10 14 18 0 12-10 16-4"/></svg>正在铺开试卷…</div>`;
+  const t1 = performance.now();
+  const paper = await getPaper(id);
+  await Promise.race([document.fonts?.ready, new Promise(r => setTimeout(r, 1500))]);
+  await new Promise(r => setTimeout(r, Math.max(0, 450 - (performance.now() - t1))));
+  if (!location.hash.startsWith('#paper/' + id)) return;
+  P = paper; setLv(P.level); S.last = id;
+  ({ K, KM } = index(P));
+  R = S.rec[id] ??= { ans: {}, done: false, essay: '', time: 0 };
+  uz = 1; ft = 0; fi = 0; xk = null; armed = false;
+  app.innerHTML = `
+  <header class="top"><div class="row">
+    <button class="back" id="back" aria-label="返回">${ic('back')}</button><span class="chip">${P.level}</span>
+    <h1>第 ${P.no} 卷 · ${esc(P.title)}</h1><span class="timer" id="timer"></span><button class="kbtn" id="openkd">考点·词汇</button>
+  </div></header>
+  <main id="desk"><div id="book"></div></main>
+  <div class="zm"><button id="zin" aria-label="放大">+</button><button class="z0" id="z0" aria-label="适应宽度">适应</button><button id="zout" aria-label="缩小">−</button></div>
+  <nav class="dock"><div class="row"><div class="prog"><small id="progT"></small><i id="progB"></i></div>
+    <button class="dk al" id="openfx">对照作答</button><button class="dk go" id="submit">${R.done ? '成绩' : '交卷'}</button></div></nav>
+  <div id="fx" class="ov" role="dialog" aria-modal="true" aria-label="对照作答">
+    <div class="xh"><b>对照作答</b><button class="x" id="fxx" aria-label="关闭">✕</button></div>
+    <div class="tabs" id="tabs"></div><div class="fp" id="fp"></div><div class="dr" id="dr" aria-hidden="true"><i></i></div><div class="fc" id="fc"></div>
+  </div>
+  <div id="xp" class="ov" role="dialog" aria-modal="true" aria-label="逐题讲解">
+    <div class="xh"><b>逐题讲解</b><div class="xf" role="group" aria-label="筛选"><button id="xf-bad">只看错题</button><button id="xf-all">全部</button></div><button class="x" id="xpx" aria-label="关闭">✕</button></div>
+    <div class="xb" id="xb"></div>
+  </div>
+  <div id="kd" class="ov" role="dialog" aria-modal="true" aria-label="考点与词汇">
+    <div class="xh"><b>本卷考点 · 重点词汇</b><button class="x" id="kdx" aria-label="关闭">✕</button></div><div class="xb" id="kb"></div>
+  </div>
+  <div class="res" id="res" role="dialog" aria-modal="true" aria-label="成绩"><div class="card">
+    <h3>本卷得分</h3><div class="big"><b id="bigN">0</b><span id="bigM"></span></div><div class="bars" id="bars"></div><p class="mist" id="mist"></p>
+    <div class="btns"><button id="redo">重做</button><button id="review">看卷面</button><button class="pri" id="toxp">逐题讲解</button></div>
+  </div></div>`;
+  paginate(); prog(); dragInit();
+  t0 = Date.now() - (R.time || 0) * 1000; showTime();
+  tick = setInterval(showTime, 1000);
+  document.fonts?.ready.then(() => { if (P) paginate(); });
+}
+function leavePaper() {
+  if (!P) return;
+  clearInterval(tick);
+  if (!R.done) R.time = Math.floor((Date.now() - t0) / 1000);
+  save(); P = null; document.body.style.overflow = '';
+}
+function showTime() { const s = R.done ? (R.time || 0) : Math.floor((Date.now() - t0) / 1000); const el = $('#timer'); if (el) el.textContent = String(s / 60 | 0).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
+const maxSec = si => { const s = P.sections[si]; return s.type === 'essay' ? s.pts : K.filter(o => o.si === si).length * s.pts; };
+const total = () => P.sections.reduce((a, _, si) => a + maxSec(si), 0);
+
+/* render helpers */
+const stem = s => (s || '').replace('___', '<span class="ul"></span>');
+const cols = o => { const m = Math.max(...o.map(x => strip(x).length)); return m <= 11 ? 'c4' : m <= 26 ? 'c2' : 'c1'; };
+const ocl = (k, i) => (R.ans[k] === i ? ' sel' : '') + (R.done && KM[k].q.a === i ? ' rt' : '');
+const opts = (k, o) => `<div class="op ${cols(o)}">` + o.map((x, i) => `<button class="o${ocl(k, i)}" data-k="${k}" data-i="${i}">${L[i]}. ${x}</button>`).join('') + '</div>';
+const letters = (k, n) => `<div class="op c7">` + Array.from({ length: n }, (_, i) => `<button class="o${ocl(k, i)}" data-k="${k}" data-i="${i}">${L[i]}</button>`).join('') + '</div>';
+const ok = k => R.res?.[k] === 1;
+const mk = k => R.done ? `<span class="mk">${ok(k) ? '✓' : R.res?.[k] === .5 ? '½' : '✗'}</span>` : '';
+const ex = k => { const o = KM[k]; return R.done && !ok(k) && choice(o.s.type) ? `<div class="ex">${L[o.q.a]}　${o.q.e || ''}</div>` : ''; };
+const qb = (k, pre = '') => { const o = KM[k]; return `${pre}<div class="q" data-q="${k}"><p><span class="n">${o.num}.</span>${stem(o.q.s)}${mk(k)}</p>${opts(k, o.q.o)}${ex(k)}</div>`; };
+const bin = k => { const o = KM[k], i = R.ans[k]; return i == null ? o.num : `<small>${o.num}</small><span class="pen">${o.s.type === 'seven' ? L[i] : o.q.o[i]}</span>`; };
+const blanks = (p, si, cur) => p.replace(/\{(\d+)\}/g, (_, d) => { const k = `${si}-${d}`; return `<span class="cb${cur === k ? ' cur' : ''}" data-bl="${k}">${bin(k)}</span>`; });
+const inp = (k, cls = '') => `<input class="wi ${cls}" data-k="${k}" value="${esc(R.ans[k])}" ${R.done ? `readonly data-q="${k}"` : ''} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="第${KM[k].num}题">`;
+const fixW = k => R.done ? mk(k) + (ok(k) ? '' : `<span class="fix">${esc(rightTxt(KM[k]))}</span>`) : '';
+const vocabP = (p, si) => p.replace(/\{(\d+)\}/g, (_, d) => { const k = `${si}-${d}`; return `(${KM[k].num}) ${esc(KM[k].q.w[0])}${inp(k)}${fixW(k)}`; });
+const fig = p => { const im = getImg(P.id, p.label); return `<label class="fig">${im ? `<img src="${im}" alt="配图">` : `点击添加配图<br>${esc(p.pic || '')}`}<input type="file" accept="image/*" data-p="${esc(p.label)}"></label>`; };
+const hl = (t, items) => { if (!R.done) return t; items.forEach(q => { if (q.ev) t = t.replace(q.ev, '<mark>' + q.ev + '</mark>'); }); return t; };
+const wordsBox = s => `<div class="box words">${s.bank.map(w => `<span>${esc(w)}</span>`).join('')}</div>`;
+
+function head(s, si) {
+  const c = K.filter(o => o.si === si).length;
+  const sc = s.type === 'essay' ? `(共 1 小题;满分 ${s.pts} 分)` : `(${s.type === 'reading' && s.passages.length > 1 ? `共 ${s.passages.length} 篇,` : '共 '}${c} 小题;每小题 ${s.pts} 分,满分 ${c * s.pts} 分)`;
+  return `<p class="sh"><b>${CN[si]}、${s.title}</b>${sc}</p>${s.instr ? `<p class="si">${s.instr}</p>` : ''}`;
+}
+function blocks() {
+  const B = [];
+  B.push(`<h1 class="ti">西班牙语试题</h1><p class="sub">(${P.level} 水平 · 第 ${P.no} 卷 · ${esc(P.title)}　满分 ${total()} 分　考试时间 ${P.minutes || 60} 分钟)</p>`);
+  P.sections.forEach((s, si) => {
+    let H = head(s, si); const h = () => { const x = H; H = ''; return x; };
+    const ks = K.filter(o => o.si === si).map(o => o.k);
+    switch (s.type) {
+      case 'mc': ks.forEach(k => B.push(qb(k, h()))); break;
+      case 'cloze':
+        s.text.forEach(p => B.push(h() + `<p class="pp">${blanks(p, si)}</p>`));
+        ks.forEach(k => B.push(`<div class="crow" data-q="${k}"><span>${KM[k].num}.</span>${opts(k, KM[k].q.o)}${mk(k)}</div>${ex(k)}`)); break;
+      case 'reading':
+        s.passages.forEach((p, pi) => {
+          p.body.forEach((t, i) => B.push((pi === 0 && i === 0 ? h() : '') + (i === 0 && p.label ? `<p class="ra">${esc(p.label)}</p>` : '') + `<p class="pp">${i === 0 ? fig(p) : ''}${t}</p>`));
+          ks.filter(k => KM[k].pi === pi).forEach(k => B.push(qb(k)));
+        }); break;
+      case 'seven':
+        s.text.forEach(p => B.push(h() + `<p class="pp">${blanks(p, si)}</p>`));
+        B.push(`<div class="box">${s.options.map((x, i) => `${L[i]}. ${x}`).join('<br>')}</div>`);
+        ks.forEach(k => B.push(`<div class="crow" data-q="${k}"><span>${KM[k].num}.</span>${letters(k, s.options.length)}${mk(k)}</div>${ex(k)}`)); break;
+      case 'vocab': s.text.forEach(p => B.push(h() + `<p class="pp">${vocabP(p, si)}</p>`)); break;
+      case 'wordbank':
+        B.push(h() + wordsBox(s));
+        ks.forEach(k => { const o = KM[k]; B.push(`<div class="q"><p><span class="n">${o.num}.</span>${esc(o.q.s).replace('___', inp(k))}${fixW(k)}</p></div>`); }); break;
+      case 'qa':
+        s.body.forEach((t, i) => B.push((i === 0 ? h() : '') + `<p class="pp">${t}</p>`));
+        ks.forEach(k => { const o = KM[k], g = R.qa?.[k]; B.push(`<div class="q"><p><span class="n">${o.num}.</span>${esc(o.q.s)}${R.done && g ? mk(k) : ''}</p><div style="padding-left:1.7em">${inp(k, 'long')}${R.done ? `<div class="ex" style="padding-left:0">${g?.comment ? esc(g.comment) + '　' : ''}参考:${esc(o.q.a)}</div>` : ''}</div></div>`); }); break;
+      case 'essay': essayBlocks(B, s, h()); break;
+    }
+  });
+  return B;
+}
+function markEssay(t, errs) {
+  const txt = t || '', found = []; let pos = 0;
+  (errs || []).forEach(e => { if (!e.orig) return; let i = txt.indexOf(e.orig, pos); if (i < 0) i = txt.indexOf(e.orig); if (i >= 0) found.push([i, e]); });
+  found.sort((a, b) => a[0] - b[0]);
+  let out = '', n = 0; const list = []; pos = 0;
+  for (const [i, e] of found) {
+    if (i < pos) continue;
+    out += esc(txt.slice(pos, i)).replace(/\n/g, '<br>'); n++; list.push(e);
+    out += `<span class="err" style="--d:${n * .45}s"><s>${esc(e.orig)}</s><ins>${esc(e.fix)}</ins><sup>${n}</sup></span>`;
+    pos = i + e.orig.length;
+  }
+  return { html: out + esc(txt.slice(pos)).replace(/\n/g, '<br>'), list };
+}
+function essayBlocks(B, s, H) {
+  B.push(H + `<p class="pmt">${s.num}. ${s.prompt}</p>`);
+  B.push(`${s.opening ? `<p style="margin:6px 0 0">${s.opening}</p>` : ''}<textarea class="lines" id="ess" aria-label="作文" spellcheck="false" autocapitalize="sentences" ${R.eg ? 'readonly' : ''}>${esc(R.essay)}</textarea>${s.closing ? `<p style="margin:0;text-align:right">${s.closing}</p>` : ''}`);
+  if (!R.eg) { B.push(`<button class="aib" id="ai" ${aiBusy ? 'disabled' : ''}>${aiBusy ? '批改中…' : 'AI 批改'}</button><p class="note">${S.set.key ? '由 DeepSeek 批改，大约 10–30 秒' : '先到「设置」里填写 DeepSeek API key'}</p>`); return; }
+  const g = R.eg, m = markEssay(R.essay, g.errors);
+  B.push(`<div class="mkd">${m.html}</div>`);
+  B.push(`<div class="tn">${Object.entries(g.scores || {}).map(([a, b]) => `${esc(a)} ${+b}/25`).join('　')}　→ 本题 ${Math.round(g.total / 100 * s.pts)}/${s.pts}<ol>${m.list.map(e => `<li>${esc(e.orig)} → ${esc(e.fix)}：${esc(e.why)}${e.minor ? '（建议）' : ''}</li>`).join('')}</ol>${esc(g.comment || '')}</div>`);
+  if (g.model) B.push(`<p class="sh" style="margin-top:8px"><b>参考范文</b></p><p class="pp">${esc(g.model)}</p>`);
+  B.push(`<button class="aib" id="reessay" style="margin-top:6px">重写作文</button>`);
+}
+function paginate() {
+  const book = $('#book'); if (!book) return;
+  const y = scrollY; book.innerHTML = ''; let pc, n = 0;
+  const np = () => { n++; const pg = document.createElement('section'); pg.className = 'pg ' + (n % 2 ? 'odd' : 'even') + (R.done ? ' done' : ''); pg.innerHTML = `<div class="pc"></div><div class="pn">— ${n} —</div>`; book.appendChild(pg); pc = pg.firstChild; };
+  np();
+  for (const h of blocks()) {
+    const d = document.createElement('div'); d.className = 'bk'; d.innerHTML = h; pc.appendChild(d);
+    if (pc.scrollHeight > pc.clientHeight + 1 && pc.children.length > 1) { pc.removeChild(d); np(); pc.appendChild(d); }
+  }
+  if (R.done && R.sc) { const s = document.createElement('div'); s.className = 'stamp'; s.textContent = R.sc.tot; book.firstChild.appendChild(s); }
+  fit(); scrollTo(0, y);
+}
+function fit() {
+  const desk = $('#desk'), b = $('#book'); if (!desk || !b) return;
+  const W = desk.clientWidth - 20, two = W >= 1150, bw = two ? 794 * 2 + 28 : 794;
+  b.style.width = bw + 'px'; b.style.zoom = Math.min(1, W / bw) * uz;
+}
+new ResizeObserver(() => fit()).observe(document.body);
+function prog() {
+  const el = $('#progT'); if (!el) return;
+  const c = K.filter(o => R.ans[o.k] != null && R.ans[o.k] !== '').length;
+  el.textContent = `已答 ${c} / ${K.length}` + (R.eg ? ' · 作文已批改' : '');
+  $('#progB').style.setProperty('--w', c / K.length * 100 + '%');
+}
+function pick(k, i) {
+  if (R.done) return;
+  R.ans[k] = i; hap(); markDay();
+  document.querySelectorAll(`.o[data-k="${k}"]`).forEach(b => b.classList.toggle('sel', +b.dataset.i === i));
+  document.querySelectorAll(`[data-bl="${k}"]`).forEach(e => e.innerHTML = bin(k));
+  prog(); saveSoon();
+}
+
+/* grading */
+function grade() {
+  const res = {}, sec = {}; let tot = 0;
+  for (const o of K) {
+    const t = o.s.type, a = R.ans[o.k]; let p = 0;
+    if (choice(t)) p = a === o.q.a ? o.s.pts : 0;
+    else if (t === 'vocab') { const x = norm(a), w = norm(o.q.w); p = x && (x === w || w[0] + x === w) ? o.s.pts : 0; }
+    else if (t === 'wordbank') { const x = norm(a); p = x && [].concat(o.q.a).some(w => norm(w) === x) ? o.s.pts : 0; }
+    else if (t === 'qa') { const g = R.qa?.[o.k]; p = g ? Math.max(0, Math.min(o.s.pts, +g.score || 0)) : 0; }
+    res[o.k] = p >= o.s.pts ? 1 : p > 0 ? .5 : 0;
+    sec[o.si] = (sec[o.si] || 0) + p; tot += p;
+  }
+  P.sections.forEach((s, si) => { if (s.type === 'essay') { const p = R.eg ? Math.round(R.eg.total / 100 * s.pts) : 0; sec[si] = p; tot += p; } });
+  R.res = res; R.sc = { sec, tot };
+}
+function updateWrong() {
+  for (const o of K) {
+    const key = `${P.id}|${o.k}`, pend = o.s.type === 'qa' && !R.qa?.[o.k];
+    if (R.res[o.k] < 1 && !pend) S.wrong[key] = S.wrong[key] || { pid: P.id, k: o.k, t: Date.now() };
+    else if (!pend) delete S.wrong[key];
+  }
+}
+async function submit() {
+  if (R.done) return showRes();
+  const left = K.filter(o => R.ans[o.k] == null || R.ans[o.k] === '').length;
+  if (left && !armed) { armed = true; toast(`还有 ${left} 题没答，再点一次「交卷」确认`); setTimeout(() => armed = false, 4000); return; }
+  document.querySelectorAll('.toast').forEach(x => x.remove());
+  R.time = Math.floor((Date.now() - t0) / 1000); R.done = true;
+  grade(); updateWrong(); save(); paginate(); prog();
+  $('#submit').textContent = '成绩'; showTime();
+  markDay(); hapOk(); showRes();
+  if (R.sc.tot / total() >= .85) setTimeout(confetti, 500);
+  if (K.some(o => o.s.type === 'qa') && S.set.key) gradeQA();
+}
+function showRes() {
+  const s = R.sc;
+  $('#bigM').textContent = '/ ' + total();
+  $('#bars').innerHTML = P.sections.map((x, si) => `<div><span>${esc(x.title)}</span><i style="--w:${(s.sec[si] || 0) / maxSec(si) * 100}%"></i><em>${s.sec[si] || 0} / ${maxSec(si)}</em></div>`).join('');
+  const wrong = K.filter(o => R.res[o.k] < 1).length;
+  const notes = [];
+  if (P.sections.some(x => x.type === 'essay') && !R.eg) notes.push('作文还没批改，批改后计入总分。');
+  if (K.some(o => o.s.type === 'qa') && !R.qa) notes.push(S.set.key ? '阅读表达正在由 AI 批改…' : '阅读表达需要填写 API key 后由 AI 批改。');
+  $('#mist').textContent = (wrong ? `${wrong} 道题没拿满分，已收进错题本。` : '全部正确！') + notes.join('');
+  $('#res').classList.add('on');
+  const N = $('#bigN'), st = performance.now();
+  const step = t => { const p = Math.min(1, (t - st) / 900); N.textContent = Math.round(s.tot * (1 - (1 - p) ** 3)); if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+function redo() {
+  R = S.rec[P.id] = { ans: {}, done: false, essay: '', time: 0 };
+  t0 = Date.now(); $('#submit').textContent = '交卷'; $('#res').classList.remove('on');
+  save(); paginate(); prog(); scrollTo(0, 0);
+}
+
+/* AI features */
+async function runEssay() {
+  if (aiBusy) return;
+  const s = P.sections.find(x => x.type === 'essay'), txt = (R.essay || '').trim();
+  if (!S.set.key) return toast('先到「设置」里填写 DeepSeek API key');
+  if (txt.split(/\s+/).length < 15) return toast('作文太短了，写完再批改');
+  aiBusy = true; paginate();
+  try {
+    const g = await ai([
+      { role: 'system', content: `你是严格又友善的西班牙语老师，批改 CEFR ${P.level} 水平中国学生的作文。只输出 json。` },
+      { role: 'user', content: `题目：${strip(s.prompt)}\n开头（已给出）：${strip(s.opening)}\n结尾（已给出）：${strip(s.closing)}\n学生作文：\n${txt}\n\n按四项打分，每项 0-25 分：内容、语法、词汇、连贯。\n找出所有错误：orig 必须是作文里逐字出现的片段（尽量短，2-5 个词），fix 是改正后的写法，why 用中文简短说明涉及的语法点；纯风格建议标 minor:true。\n输出：{"scores":{"内容":0,"语法":0,"词汇":0,"连贯":0},"errors":[{"orig":"","fix":"","why":"","minor":false}],"comment":"中文总评，2-3 句","model":"保留学生原意、改正后的范文"}` }
+    ]);
+    g.total = Math.min(100, Object.values(g.scores || {}).reduce((a, b) => a + (+b || 0), 0));
+    R.eg = g; if (R.done) { grade(); } save();
+  } catch (e) { toast(e.message); }
+  aiBusy = false; if (P) { paginate(); prog(); }
+}
+async function gradeQA() {
+  const ks = K.filter(o => o.s.type === 'qa');
+  try {
+    const out = await ai([
+      { role: 'system', content: '你是西班牙语老师，批改阅读表达题。只输出 json。' },
+      { role: 'user', content: `每题满分 ${ks[0].s.pts} 分。对照参考答案判断：意思正确且语法基本正确给满分，部分正确给一半，错误或空白给 0。\n输出：{"results":{"题目id":{"score":0,"comment":"中文一句话点评"}}}\n${JSON.stringify(ks.map(o => ({ id: o.k, question: o.q.s, reference: o.q.a, student: R.ans[o.k] || '' })))}` }
+    ]);
+    if (!P) return;
+    R.qa = out.results || {}; grade(); updateWrong(); save(); paginate(); toast('阅读表达已批改');
+  } catch (e) { toast(e.message); }
+}
+const expOf = k => R.ex?.[k] || P.explain?.[k];
+async function genExplain(ks) {
+  aiBusy = true; rxp();
+  try {
+    for (let i = 0; i < ks.length; i += 8) {
+      const part = ks.slice(i, i + 8).map(k => qText(P, KM, KM[k], R));
+      const out = await ai([
+        { role: 'system', content: `你是耐心的西班牙语老师，学生是中文母语者，水平 ${P.level}。为每道题写知识点讲解。只输出 json。` },
+        { role: 'user', content: `试卷主题：${P.title}。为下面每道题写讲解；学生答错时，要具体说明他选的答案为什么不对。\n输出：{"items":{"题目id":{"kp":["知识点"],"t":"讲解，80-150 字","eg":["西语例句","中文翻译"],"tip":"易错提醒，一句话"}}}\n知识点用简短的中文名称，如“简单过去时”“ser vs estar”“细节理解”，同类题用同一个名称。\n题目：${JSON.stringify(part)}` }
+      ]);
+      if (!P) return;
+      R.ex = Object.assign(R.ex || {}, out.items || {}); save(); rxp();
+    }
+  } catch (e) { toast(e.message); }
+  aiBusy = false; if (P) rxp();
+}
+
+/* explanation panel */
+function openOv(id) { $('#' + id).classList.add('on'); document.body.style.overflow = 'hidden'; }
+function closeOv(id) { $('#' + id).classList.remove('on'); if (!document.querySelector('.ov.on')) document.body.style.overflow = ''; }
+function openXp(k) { xk = k || null; if (k) xf = ok(k) ? 'all' : xf; openOv('xp'); $('#xb').scrollTop = 0; rxp(); }
+function rxp() {
+  if (!P || !R.done) return;
+  const list = K.filter(o => xf === 'all' || !ok(o.k) || o.k === xk);
+  const need = list.filter(o => !expOf(o.k)).map(o => o.k);
+  const agg = {};
+  K.forEach(o => { const x = expOf(o.k); if (!x) return; (x.kp || []).forEach(t => { agg[t] ??= [0, 0]; agg[t][1]++; if (ok(o.k)) agg[t][0]++; }); });
+  const kps = Object.entries(agg).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]);
+  const kr = ([t, [a, n]]) => `<div class="kpr${a / n < .6 ? ' weak' : ''}"><span>${esc(t)}</span><i style="--w:${a / n * 100}%"></i><em>${a}/${n}</em></div>`;
+  $('#xf-bad').setAttribute('aria-pressed', xf === 'bad'); $('#xf-all').setAttribute('aria-pressed', xf === 'all');
+  $('#xb').innerHTML =
+    (need.length ? `<div class="gen">${aiBusy ? '<span><span class="spin"></span>　DeepSeek 正在写讲解…</span>' : `还有 ${need.length} 题没有讲解<button class="sbtn pri" id="genx">用 AI 生成讲解</button>`}</div>` : '') +
+    (kps.length ? `<div class="xs"><h4>本卷知识点掌握（最弱的在前）</h4>${kps.slice(0, 6).map(kr).join('')}${kps.length > 6 ? `<details><summary style="font-size:14px;color:var(--mute);min-height:36px;cursor:pointer">展开全部 ${kps.length} 个知识点</summary>${kps.slice(6).map(kr).join('')}</details>` : ''}</div>` : '') +
+    (list.length ? list.map(o => {
+      const x = expOf(o.k), good = ok(o.k);
+      return `<article class="xc${good ? '' : ' bad'}" id="xp-${o.k}"><div class="xt"><b>第 ${o.num} 题　${good ? '✓ 正确' : R.res[o.k] === .5 ? '½ 部分正确' : '✗ 错误'}</b><span>你的答案 ${esc(yourTxt(o, R))} · 正确 ${esc(rightTxt(o))}</span></div>` +
+        (x ? `<div class="tags">${(x.kp || []).map(t => `<span>${esc(t)}</span>`).join('')}</div><p>${esc(x.t)}</p>${x.eg ? `<div class="eg"><i>${esc(x.eg[0])}</i>${esc(x.eg[1] || '')}</div>` : ''}${x.tip ? `<p class="tip">易错：${esc(x.tip)}</p>` : ''}`
+           : `<p>${esc(o.q.e || '还没有讲解，点上面的按钮让 AI 生成。')}</p>`) + `</article>`;
+    }).join('') : '<div class="lock">没有错题，切到「全部」可以看每题的知识点。</div>');
+  if (xk) { const el = document.getElementById('xp-' + xk); if (el) { el.classList.add('hit'); el.scrollIntoView({ block: 'start' }); } }
+}
+async function rkd() {
+  const vs = P.vocab || [], us = [];
+  for (const id of P.units || []) { try { const { u, d, i } = await unitById(id); us.push({ id, u, lv: d.level, i }); } catch {} }
+  const need = us.filter(x => !learned(x.id)).length;
+  $('#kb').innerHTML = (us.length ? `<h4 class="kh" style="margin-top:4px">考前知识点 <small style="font-weight:400;color:var(--mute)">${need ? `还有 ${need} 个没学` : '都学过了'}</small></h4><div class="glass list" style="margin-bottom:6px">${us.map(x => `<button class="row rowbtn" data-kunit="${x.id}"><span class="ic" style="background:${learned(x.id) ? 'var(--green)' : 'var(--' + x.lv + ')'}">${ic(learned(x.id) ? 'check' : 'book')}</span><span class="lb">${esc(x.u.title)}<small>${x.lv} 知识点 ${x.i + 1} · ${esc(x.u.es)}</small></span>${ic('chev')}</button>`).join('')}</div>` : '') +
+    `<h4 class="kh">本卷考点</h4>` +
+    ((P.points || []).map(k => `<div class="kp"><h5>${esc(k.t)}<span>第 ${esc(k.q)} 题</span></h5><p>${esc(k.r)}</p>${k.l?.length ? `<ul>${k.l.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div>`).join('') || '<div class="lock">这张卷子没有整理考点</div>') +
+    `<h4 class="kh">重点词汇（${vs.length}）</h4>` +
+    (R.done ? vs.map((w, i) => `<div class="vw"><b>${esc(w[0])}<small>${esc(w[1])}</small></b><span class="zh">${esc(w[2])}</span><i>${esc(w[3])}</i><button data-star="${i}" aria-pressed="${!!S.words[P.id + '|' + i]}" aria-label="加入生词本">★</button></div>`).join('') + '<p class="xn" style="margin-top:12px">点 ★ 加入生词本</p>'
+      : '<div class="lock">交卷后解锁，避免提前看到答案</div>');
+}
+
+/* focus mode */
+function fxTabs() {
+  const T = [];
+  P.sections.forEach((s, si) => {
+    const ks = K.filter(o => o.si === si).map(o => o.k);
+    if (s.type === 'cloze') T.push({ n: '完形填空', mode: 'card', ks, pass: c => s.text.map(p => `<p class="pp">${blanks(p, si, c)}</p>`).join('') });
+    if (s.type === 'reading') s.passages.forEach((p, pi) => T.push({ n: '阅读 ' + (p.label || pi + 1), mode: 'card', ks: ks.filter(k => KM[k].pi === pi), pass: () => p.body.map(t => `<p class="pp">${hl(t, p.items)}</p>`).join('') }));
+    if (s.type === 'seven') T.push({ n: '七选五', mode: 'card', ks, pass: c => s.text.map(p => `<p class="pp">${blanks(p, si, c)}</p>`).join('') });
+    if (s.type === 'vocab') T.push({ n: '词汇运用', mode: 'only', pass: () => s.text.map(p => `<p class="pp">${vocabP(p, si)}</p>`).join('') });
+    if (s.type === 'wordbank') T.push({ n: '选词填空', mode: 'list', ks, pass: () => wordsBox(s) });
+    if (s.type === 'qa') T.push({ n: '阅读表达', mode: 'list', ks, pass: () => s.body.map(t => `<p class="pp">${t}</p>`).join('') });
+  });
+  return T;
+}
+function rfx(keep) {
+  const T = fxTabs(); if (!T.length) return;
+  if (!T[ft]) ft = 0;
+  const t = T[ft], fx = $('#fx'), fp = $('#fp');
+  fx.classList.toggle('only', t.mode === 'only'); fx.classList.toggle('done', R.done);
+  $('#tabs').innerHTML = T.map((x, i) => `<button data-tab="${i}" aria-pressed="${i === ft}">${x.n}</button>`).join('');
+  const k = t.ks?.[fi], st = fp.scrollTop;
+  fp.innerHTML = t.pass(k); fp.scrollTop = st;
+  const el = fp.querySelector('.cur'); if (el) fp.scrollTo({ top: Math.max(0, el.offsetTop - fp.clientHeight / 3), behavior: keep ? 'auto' : 'smooth' });
+  if (t.mode === 'only') { $('#fc').innerHTML = ''; return; }
+  if (t.mode === 'list') {
+    $('#fc').innerHTML = `<div class="fl">${t.ks.map(k => { const o = KM[k]; return `<label>${o.num}. ${stem(esc(o.q.s))}<input data-k="${k}" value="${esc(R.ans[k])}" ${R.done ? 'readonly' : ''} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">${R.done ? `<span class="fe${ok(k) ? ' ok' : ''}" style="display:block">${ok(k) ? '正确' : '参考：' + esc(rightTxt(o))}${R.qa?.[k]?.comment ? ' · ' + esc(R.qa[k].comment) : ''}</span>` : ''}</label>`; }).join('')}</div>`;
+    return;
+  }
+  const o = KM[k], q = o.q;
+  $('#fc').innerHTML = `<p class="fn"><span>第 ${o.num} 题</span><span>${fi + 1} / ${t.ks.length}</span></p>${q.s ? `<p class="fs">${stem(q.s)}</p>` : ''}
+   <div class="fo">${q.o.map((x, i) => `<button class="o${ocl(k, i)}" data-k="${k}" data-i="${i}"><b>${L[i]}</b><span>${x}</span></button>`).join('')}</div>
+   ${R.done ? `<p class="fe${ok(k) ? ' ok' : ''}">${ok(k) ? '正确' : '答案 ' + L[q.a]}。${q.e || ''}</p><button class="fx-x" data-x="${k}">看这题的知识点讲解</button>` : ''}
+   <div class="fnav"><button data-nav="-1" ${fi ? '' : 'disabled'}>上一题</button><div class="dots">${t.ks.map((kk, j) => `<button class="dot${R.ans[kk] != null ? ' on' : ''}${j === fi ? ' cur' : ''}" data-dot="${j}" aria-label="第${KM[kk].num}题">${KM[kk].num}</button>`).join('')}</div><button data-nav="1" ${fi < t.ks.length - 1 ? '' : 'disabled'}>下一题</button></div>`;
+}
+function dragInit() {
+  const dr = $('#dr'), fx = $('#fx'); let on = false;
+  dr.addEventListener('pointerdown', e => { on = true; dr.setPointerCapture(e.pointerId); });
+  dr.addEventListener('pointermove', e => { if (!on) return; const r = fx.getBoundingClientRect(), top = $('#fp').getBoundingClientRect().top; fx.style.setProperty('--h', Math.min(Math.max(e.clientY - top, 120), r.height - 260) + 'px'); });
+  dr.addEventListener('pointerup', () => on = false);
+}
+async function saveImage(file, label) {
+  try {
+    const url = URL.createObjectURL(file), img = new Image();
+    await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = url; });
+    const sc = Math.min(1, 720 / Math.max(img.width, img.height)), c = document.createElement('canvas');
+    c.width = Math.round(img.width * sc); c.height = Math.round(img.height * sc);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
+    localStorage.setItem(imgKey(P.id, label), c.toDataURL('image/jpeg', .75));
+  } catch { toast('图片保存失败，可能是存储空间不足'); }
+  paginate();
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click', async e => {
+  const t = e.target;
+  const c = s => t.closest(s);
+  let el;
+  if ((el = c('[data-cr]'))) return finishCrop(el.dataset.cr === 'ok');
+  if (c('#recrop')) return openCrop(RAW || PHOTO);
+  if ((el = c('[data-lv]'))) return switchHomeLv(el.dataset.lv);
+  if ((el = c('[data-llv]'))) return switchLearnLv(el.dataset.llv);
+  if ((el = c('[data-unit]'))) { hap(); location.hash = '#unit/' + el.dataset.unit; return; }
+  if ((el = c('[data-vt]'))) { hap(); location.hash = '#vt/' + el.dataset.vt; return; }
+  if ((el = c('[data-go]')) && !P) { hap(); location.hash = el.dataset.go; return; }
+  if ((el = c('[data-uq]'))) { const [u, j, k] = el.dataset.uq.split('|'); return answerUq(u, +j, +k); }
+  if ((el = c('[data-ldone]'))) { const id = el.dataset.ldone; S.learn[id] = { ...(S.learn[id] || {}), done: !learned(id) }; save(); if (learned(id)) { hapOk(); confetti(); markDay(); } else hap(); const y = scrollY; await vUnit(id); app.firstElementChild.classList.add('still'); scrollTo(0, y); return; }
+  if ((el = c('[data-lstar]'))) { hap(); await toggleLStar(el.dataset.lstar); el.setAttribute('aria-pressed', !!S.words[el.dataset.lstar]); return; }
+  if ((el = c('[data-vall]'))) { hapOk(); const [lv, i] = el.dataset.vall.split('-'), t = (await getLearn(lv)).vocab[+i]; for (let j = 0; j < t.w.length; j++) await toggleLStar(`L|${lv}|${i}|${j}`, true); document.querySelectorAll('[data-lstar]').forEach(b => b.setAttribute('aria-pressed', 'true')); el.classList.add('done'); el.innerHTML = ic('star') + ' 已全部加入生词本'; return; }
+  if ((el = c('[data-uis]'))) { hap(); S.ap.ui = el.dataset.uis; save(); applyAp(); return vSettings(true); }
+  if ((el = c('[data-open]'))) { hap('MEDIUM'); const id = el.dataset.open; if (el.classList.contains('book') && !RM) { el.classList.add('opening'); setTimeout(() => location.hash = '#paper/' + id, 260); } else location.hash = '#paper/' + id; return; }
+  if ((el = c('[data-wk]'))) { hap(); wk = el.dataset.wk; await vWrong(); app.firstElementChild.classList.add('still'); return; }
+  if ((el = c('[data-unw]'))) { hap(); const row = el.closest('.item'); delete S.wrong[el.dataset.unw]; save(); if (row && !RM) { row.classList.add('gone'); setTimeout(vWrong, 380); } else vWrong(); return; }
+  if ((el = c('[data-wm]'))) { hap(); wm = el.dataset.wm; fcI = 0; return vWords(); }
+  if ((el = c('[data-unstar]'))) { hap(); delete S.words[el.dataset.unstar]; save(); return vWords(); }
+  if (c('[data-flip]')) { hap(); $('#fcard').classList.toggle('flip'); return; }
+  if ((el = c('[data-fc]'))) { hap(); if (el.dataset.fc === '1') { const w = S.words[el.dataset.k]; if (w) { w.k = 1; save(); } } else fcI++; vWords(); const f = $('#fcard'); if (f) f.classList.add('next'); return; }
+  if ((el = c('[data-bg]'))) { hap(); S.ap.bg = el.dataset.bg; save(); applyAp(); return vSettings(true); }
+  if ((el = c('[data-th]'))) { hap(); S.ap.theme = el.dataset.th; save(); applyAp(); return vSettings(true); }
+  if (c('#testai')) {
+    S.set.key = $('#k').value.trim(); S.set.model = $('#md').value.trim() || 'deepseek-flash'; save();
+    const m = $('#msg'); m.className = 'msg'; m.innerHTML = '<span class="spin"></span>　连接中…';
+    try { const r = await ai([{ role: 'user', content: '只输出 json：{"ok":true,"saludo":"一句西班牙语问候"}' }]); m.className = 'msg ok'; m.textContent = '连接成功：' + (r.saludo || 'OK'); hapOk(); }
+    catch (er) { m.className = 'msg err'; m.textContent = er.message; }
+    return;
+  }
+  if (c('#copyback')) { try { const b = S; await navigator.clipboard.writeText(JSON.stringify(b)); toast('备份已复制，可以粘贴到备忘录保存'); } catch { toast('复制失败'); } return; }
+  if ((el = c('#clearrec'))) { if (el.dataset.arm) { S.rec = {}; S.wrong = {}; S.days = {}; save(); toast('已清空'); el.dataset.arm = ''; el.textContent = '清空'; } else { el.dataset.arm = 1; el.textContent = '再点一次确认'; } return; }
+
+  if (!P) return;
+  if (c('#back')) { location.hash = '#home'; return; }
+  if ((el = c('.o'))) {
+    if (R.done) { if (el.closest('.pg')) openXp(el.dataset.k); return; }
+    pick(el.dataset.k, +el.dataset.i);
+    if (el.closest('#fx')) { const ks = fxTabs()[ft].ks; if (fi < ks.length - 1) setTimeout(() => { fi++; rfx(); }, 260); else rfx(1); }
+    return;
+  }
+  if (c('#ai')) return runEssay();
+  if (c('#reessay')) { R.eg = null; if (R.done) grade(); save(); paginate(); prog(); return; }
+  if ((el = c('.pg.done [data-q]'))) return openXp(el.dataset.q);
+  if ((el = c('.fx-x'))) return openXp(el.dataset.x);
+  if (c('#genx')) return genExplain(K.filter(o => (xf === 'all' || !ok(o.k)) && !expOf(o.k)).map(o => o.k));
+  if ((el = c('[data-tab]'))) { ft = +el.dataset.tab; fi = 0; $('#fp').scrollTop = 0; return rfx(); }
+  if ((el = c('[data-nav]'))) { fi += +el.dataset.nav; return rfx(); }
+  if ((el = c('[data-dot]'))) { fi = +el.dataset.dot; return rfx(); }
+  if ((el = c('[data-star]'))) { const i = +el.dataset.star, key = P.id + '|' + i, w = P.vocab[i]; if (S.words[key]) delete S.words[key]; else S.words[key] = { w: w[0], pos: w[1], zh: w[2], eg: w[3], pid: P.id, t: Date.now() }; el.setAttribute('aria-pressed', !!S.words[key]); save(); return; }
+  if (c('#zin')) { uz = Math.min(3, uz + .5); return fit(); }
+  if (c('#zout')) { uz = Math.max(1, uz - .5); return fit(); }
+  if (c('#z0')) { uz = 1; return fit(); }
+  if (c('#openfx')) { openOv('fx'); return rfx(1); }
+  if (c('#fxx')) return closeOv('fx');
+  if (c('#openkd')) { openOv('kd'); return rkd(); }
+  if ((el = c('[data-kunit]'))) { location.hash = '#unit/' + el.dataset.kunit; return; }
+  if (c('#kdx')) return closeOv('kd');
+  if (c('#xpx')) return closeOv('xp');
+  if (c('#xf-bad')) { xf = 'bad'; xk = null; return rxp(); }
+  if (c('#xf-all')) { xf = 'all'; xk = null; return rxp(); }
+  if (c('#submit')) return submit();
+  if (c('#review')) return $('#res').classList.remove('on');
+  if (c('#toxp')) { $('#res').classList.remove('on'); return openXp(); }
+  if (c('#redo')) return redo();
+  if (t.id === 'res') return $('#res').classList.remove('on');
+});
+document.addEventListener('input', e => {
+  const t = e.target;
+  if (t.id === 'k' || t.id === 'md') { S.set.key = $('#k').value.trim(); S.set.model = $('#md').value.trim() || 'deepseek-flash'; saveSoon(); return; }
+  if (t.dataset.ap) { S.ap[t.dataset.ap] = +t.value; t.nextElementSibling.textContent = t.value + (t.dataset.ap === 'dim' ? '%' : ''); applyAp(); saveSoon(); return; }
+  if (!P) return;
+  markDay();
+  if (t.matches('input[data-k]')) {
+    R.ans[t.dataset.k] = t.value;
+    document.querySelectorAll(`input[data-k="${t.dataset.k}"]`).forEach(x => { if (x !== t) x.value = t.value; });
+    prog(); saveSoon();
+  }
+  if (t.id === 'ess') { R.essay = t.value; saveSoon(); }
+});
+document.addEventListener('change', e => { const f = e.target.files?.[0]; if (f && e.target.matches('[data-bgup]')) return setPhoto(f); if (e.target.matches('[data-desk]')) { S.ap.desk = e.target.checked; hap(); applyAp(); save(); return; } const p = e.target.dataset?.p; if (f && p && P) saveImage(f, p); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && P) { ['fx', 'xp', 'kd'].forEach(id => $('#' + id)?.classList.remove('on')); $('#res')?.classList.remove('on'); document.body.style.overflow = ''; } });
+document.addEventListener('visibilitychange', () => { if (document.hidden) { if (P && !R.done) R.time = Math.floor((Date.now() - t0) / 1000); save(); } });
+
+applyAp();
+route();
+})();
