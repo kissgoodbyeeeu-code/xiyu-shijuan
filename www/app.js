@@ -82,7 +82,7 @@ async function route() {
   const [v, arg] = (location.hash.slice(1) || 'home').split('/');
   leavePaper();
   document.body.classList.toggle('inpaper', v === 'paper');
-  const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt') ? 'learn' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
+  const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt') ? 'learn' : v === 'wall' ? 'settings' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
   document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.t === tv));
   $('#tind').style.transform = `translateX(${tn * 100}%)`;
   scrollTo(0, 0);
@@ -94,6 +94,7 @@ async function route() {
     else if (v === 'wrong') await vWrong();
     else if (v === 'words') vWords();
     else if (v === 'settings') vSettings();
+    else if (v === 'wall') await vWall();
     else await vHome();
   } catch (e) { app.innerHTML = `<div class="empty view">加载失败：${esc(e.message)}</div>`; }
   if (!booted) { booted = true; setTimeout(() => $('#splash').classList.add('out'), RM ? 0 : Math.max(0, 1500 - performance.now())); }
@@ -178,6 +179,7 @@ function applyAp() {
   const root = document.documentElement;
   if (th) { if (root.dataset.theme !== th) root.dataset.theme = th; } else delete root.dataset.theme;
   root.dataset.ui = a.ui;
+  root.dataset.photo = photo ? '1' : '';
   document.body.classList.toggle('nodesk', !a.desk);
 }
 const PHR = [['¡Ánimo!', '加油！'], ['Poco a poco se va lejos.', '一步一步，走得更远。'], ['Más vale tarde que nunca.', '迟做总比不做好。'], ['El que la sigue, la consigue.', '坚持就能成功。'], ['Querer es poder.', '有志者事竟成。'], ['La práctica hace al maestro.', '熟能生巧。'], ['Cada día un poco mejor.', '每天进步一点点。'], ['A mal tiempo, buena cara.', '坏天气也要笑脸相迎。'], ['Sueña en grande.', '把梦做大。'], ['Paso a paso.', '一步一步来。'], ['Hoy es un buen día para aprender.', '今天是学习的好日子。'], ['Donde hay ganas, hay camino.', '有心就有路。'], ['El saber no ocupa lugar.', '知识不占地方，多学无妨。'], ['Nunca es tarde para aprender.', '学习永远不嫌晚。'], ['Mañana será otro día.', '明天又是新的一天。'], ['Vísteme despacio, que tengo prisa.', '欲速则不达。'], ['Hablando se entiende la gente.', '有话好好说。'], ['Con paciencia se gana el cielo.', '有耐心就能成功。'], ['No hay mal que por bien no venga.', '塞翁失马，焉知非福。'], ['Quien no arriesga, no gana.', '不入虎穴，焉得虎子。']];
@@ -400,23 +402,12 @@ function vWords() {
 /* ---------- settings ---------- */
 function vSettings(still) {
   setLv(S.lv);
-  const a = S.ap, photo = a.bg === 'photo' && PHOTO, y = scrollY;
+  const y = scrollY;
   const seg = (attr, cur, opts) => `<div class="seg3">${opts.map(([k, n]) => `<button ${attr}="${k}" aria-pressed="${cur === k}">${n}</button>`).join('')}</div>`;
   app.innerHTML = `<div class="view${still ? ' still' : ''}"><header class="ph"><div class="tt"><small>Ajustes</small><h1>设置</h1></div></header><div class="wrapc">
-  <p class="grp">壁纸</p>
+  <p class="grp">个性化</p>
   <div class="glass list st" style="--i:0">
-    <div class="bgs">${Object.entries(BG).map(([k, b]) => `<button data-bg="${k}" aria-pressed="${a.bg === k}" style="background:${b.v};--t:${b.s === 'dark' ? '#fff' : '#222'}"><span>${b.n}</span></button>`).join('')}
-      ${PHOTO ? `<button data-bg="photo" aria-pressed="${!!photo}" style="background:center/cover url(&quot;${PHOTO}&quot;);--t:#fff"><span>我的照片</span></button>` : ''}
-      <label class="up" style="display:grid;place-items:center;align-content:center;aspect-ratio:3/4;border-radius:16px;background:light-dark(rgb(0 0 0 / .04),rgb(255 255 255 / .06));color:var(--mute);cursor:pointer;font-size:12px;text-align:center;gap:4px;position:relative">${ic('plus')}<span>${PHOTO ? '换照片' : '用照片'}</span><input type="file" accept="image/*" data-bgup style="position:absolute;opacity:0;width:1px;height:1px"></label></div>
-    ${photo ? `<div class="row"><span class="ic" style="background:#ff9f0a">${ic('crop')}</span><span class="lb">重新裁剪照片</span><button class="lnk" id="recrop">裁剪</button></div>
-    <div class="row"><span class="ic" style="background:#5ac8fa">${ic('drop')}</span><span class="lb">模糊</span><input type="range" min="0" max="30" value="${a.blur}" data-ap="blur"><span class="val">${a.blur}</span></div>
-    <div class="row"><span class="ic" style="background:#8e8e93">${ic('image')}</span><span class="lb">遮罩<small>让文字更清楚</small></span><input type="range" min="0" max="70" value="${a.dim}" data-ap="dim"><span class="val">${a.dim}%</span></div>` : ''}
-  </div>
-  <p class="grp">界面</p>
-  <div class="glass list st" style="--i:1">
-    <div class="row"><span class="ic" style="background:#0a84ff">${ic('layers')}</span><span class="lb">卡片风格<small>${a.ui === 'clear' ? '全透明：完整看到壁纸' : '毛玻璃：文字更清楚'}</small></span>${seg('data-uis', a.ui, [['glass', '毛玻璃'], ['clear', '全透明']])}</div>
-    <div class="row"><span class="ic" style="background:#5856d6">${ic('moon')}</span><span class="lb">外观</span>${seg('data-th', a.theme, [['auto', '自动'], ['light', '浅色'], ['dark', '深色']])}</div>
-    <div class="row"><span class="ic" style="background:#34c759">${ic('desk')}</span><span class="lb">做题时也显示壁纸<small>只在试卷纸外面，纸面不变</small></span><input type="checkbox" class="sw" data-desk ${a.desk ? 'checked' : ''}></div>
+    <button class="row rowbtn" data-go="#wall"><span class="wthumb" style="background:${bgCss()}"></span><span class="lb">壁纸与外观<small>${S.ap.bg === 'photo' ? '我的照片' : (BG[S.ap.bg] || BG.cream).n} · ${S.ap.ui === 'clear' ? '全透明' : '毛玻璃'} · ${{ auto: '自动', light: '浅色', dark: '深色' }[S.ap.theme]}</small></span>${ic('chev')}</button>
   </div>
   <p class="grp">AI 批改与讲解</p>
   <div class="glass list st" style="--i:2">
@@ -430,67 +421,181 @@ function vSettings(still) {
     <div class="row"><span class="ic" style="background:#30b0c7">${ic('copy')}</span><span class="lb">复制备份<small>做题记录、学习进度、错题、生词</small></span><button class="lnk" id="copyback">复制</button></div>
     <div class="row"><span class="ic" style="background:#ff3b30">${ic('trash')}</span><span class="lb">清空做题记录</span><button class="lnk danger" id="clearrec">清空</button></div>
   </div>
-  <p class="about">西语试卷 v1.2 · 数据只保存在这台手机上</p></div></div>`;
+  <p class="about">西语试卷 v1.3 · 数据只保存在这台手机上</p></div></div>`;
   if (still) scrollTo(0, y);
 }
 
-/* crop */
-let CROP = null;
-async function openCrop(src) {
-  const img = new Image();
-  await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = src; });
-  const box = document.createElement('div'); box.id = 'crop';
-  box.innerHTML = `<div class="cr-h"><button data-cr="cancel">取消</button><b>裁剪壁纸</b><button class="ok" data-cr="ok">完成</button></div><div class="cr-st"><div class="cr-fr"></div></div><div class="cr-f"><span>缩放</span><input type="range" min="1" max="4" step="0.01" value="1" aria-label="缩放"></div>`;
-  document.body.appendChild(box);
-  const st = box.querySelector('.cr-st'), fr = box.querySelector('.cr-fr'), rng = box.querySelector('input');
-  st.appendChild(img);
-  const r = st.getBoundingClientRect(), ar = innerWidth / innerHeight;
-  let fh = r.height * .86, fw = fh * ar; if (fw > r.width * .86) { fw = r.width * .86; fh = fw / ar; }
-  fr.style.width = fw + 'px'; fr.style.height = fh + 'px';
-  const base = Math.max(fw / img.width, fh / img.height);
-  CROP = { img, fw, fh, base, z: 1, x: 0, y: 0 };
-  const clamp = () => { const s = CROP.base * CROP.z, mx = (img.width * s - fw) / 2, my = (img.height * s - fh) / 2; CROP.x = Math.max(-mx, Math.min(mx, CROP.x)); CROP.y = Math.max(-my, Math.min(my, CROP.y)); };
-  const draw = () => { clamp(); const s = CROP.base * CROP.z; img.style.width = img.width * s + 'px'; img.style.transform = `translate(calc(-50% + ${CROP.x}px), calc(-50% + ${CROP.y}px))`; };
-  draw();
-  const pts = new Map(); let d0 = 0, z0 = 1;
-  st.addEventListener('pointerdown', e => { st.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); if (pts.size === 2) { const [a, b] = [...pts.values()]; d0 = Math.hypot(a[0] - b[0], a[1] - b[1]); z0 = CROP.z; } });
-  st.addEventListener('pointermove', e => {
-    if (!pts.has(e.pointerId)) return;
-    const p = pts.get(e.pointerId);
-    if (pts.size === 1) { CROP.x += e.clientX - p[0]; CROP.y += e.clientY - p[1]; }
-    pts.set(e.pointerId, [e.clientX, e.clientY]);
-    if (pts.size === 2) { const [a, b] = [...pts.values()]; CROP.z = Math.max(1, Math.min(4, z0 * Math.hypot(a[0] - b[0], a[1] - b[1]) / d0)); rng.value = CROP.z; }
-    draw();
-  });
-  const up = e => pts.delete(e.pointerId);
-  st.addEventListener('pointerup', up); st.addEventListener('pointercancel', up);
-  rng.addEventListener('input', () => { CROP.z = +rng.value; draw(); });
+/* ---------- wallpapers ---------- */
+const idb = (() => {
+  let dbp;
+  const open = () => dbp ??= new Promise((ok, no) => { const r = indexedDB.open('sxwall', 1); r.onupgradeneeded = () => r.result.createObjectStore('w', { keyPath: 'id' }); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+  const tx = async (mode, f) => { const db = await open(); return new Promise((ok, no) => { const t = db.transaction('w', mode), req = f(t.objectStore('w')); t.oncomplete = () => ok(req?.result); t.onerror = () => no(t.error); }); };
+  return { all: () => tx('readonly', s => s.getAll()), put: v => tx('readwrite', s => s.put(v)), del: id => tx('readwrite', s => s.delete(id)) };
+})();
+let WALLS = null;
+async function walls() {
+  if (WALLS) return WALLS;
+  try { WALLS = (await idb.all()).sort((a, b) => b.t - a.t); } catch { WALLS = []; }
+  if (!WALLS.length && PHOTO && !S.ap.migrated) { const w = { id: 'w' + Date.now(), t: Date.now(), orig: PHOTO, out: PHOTO, thumb: await thumbOf(PHOTO), mode: 'crop', z: 1, x: 0, y: 0, blur: S.ap.blur || 0, dim: S.ap.dim ?? 20 }; WALLS = [w]; try { await idb.put(w); } catch {} S.ap.pid = w.id; S.ap.migrated = 1; save(); }
+  return WALLS;
 }
-function finishCrop(ok) {
-  const box = $('#crop'); if (!box) return;
-  if (ok && CROP) {
-    const { img, fw, fh, base, z, x, y } = CROP, s = base * z;
-    const sw = fw / s, sh = fh / s, sx = img.width / 2 - (fw / 2 + x) / s, sy = img.height / 2 - (fh / 2 + y) / s;
-    const c = document.createElement('canvas');
-    c.width = Math.round(Math.min(1179, sw)); c.height = Math.round(c.width * fh / fw);
-    c.getContext('2d').drawImage(img, sx, sy, sw, sh, 0, 0, c.width, c.height);
-    try { PHOTO = c.toDataURL('image/jpeg', .82); localStorage.setItem('sxbg', PHOTO); S.ap.bg = 'photo'; apLast = ''; save(); applyAp(); hapOk(); }
-    catch { toast('照片太大，存不下'); }
-    vSettings(true);
-  }
-  box.remove(); CROP = null;
+async function thumbOf(src, w = 240) {
+  const img = new Image(); await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = src; });
+  const c = document.createElement('canvas'), s = w / img.naturalWidth; c.width = w; c.height = Math.round(img.naturalHeight * s);
+  c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', .8);
 }
-let RAW = null;
-async function setPhoto(file) {
+const curWall = () => S.ap.bg === 'photo' ? (WALLS || []).find(w => w.id === S.ap.pid) : null;
+function bgCss() { const b = BG[S.ap.bg]; return S.ap.bg === 'photo' && PHOTO ? `center / cover no-repeat url("${PHOTO}")` : (b || BG.cream).v; }
+async function useWall(w) {
+  S.ap.bg = 'photo'; S.ap.pid = w.id; S.ap.blur = w.blur || 0; S.ap.dim = w.dim ?? 20;
+  PHOTO = w.out; try { localStorage.setItem('sxbg', PHOTO); } catch { toast('存储空间不足'); }
+  apLast = ''; save(); applyAp();
+}
+let wtab = null, wSaveT;
+const wallSaveSoon = w => { clearTimeout(wSaveT); wSaveT = setTimeout(() => idb.put(w).catch(() => {}), 400); };
+function prevPaint() {
+  const p = $('#wprev'); if (!p) return;
+  const photo = S.ap.bg === 'photo' && PHOTO;
+  p.querySelector('.wpb').style.background = bgCss();
+  p.querySelector('.wpb').style.filter = `blur(${photo ? S.ap.blur * .55 : 0}px)`;
+  p.querySelector('.wpv').style.setProperty('--dim', photo ? S.ap.dim / 100 : 0);
+}
+async function vWall(still) {
+  setLv(S.lv);
+  const ws = await walls(), a = S.ap, cw = curWall(), y = scrollY;
+  wtab ??= a.bg === 'photo' ? 'mine' : 'preset';
+  const seg = (attr, cur, opts) => `<div class="seg3">${opts.map(([k, n]) => `<button ${attr}="${k}" aria-pressed="${cur === k}">${n}</button>`).join('')}</div>`;
+  const name = a.bg === 'photo' ? '我的照片' : (BG[a.bg] || BG.cream).n;
+  app.innerHTML = `<div class="view${still ? ' still' : ''}">
+  <header class="top"><div class="row"><button class="back" data-go="#settings" aria-label="返回">${ic('back')}</button><h1>壁纸与外观</h1></div></header>
+  <div class="wrapc">
+    <div class="wstage st"><div class="wprev" id="wprev"><div class="wpb"></div><div class="wpv"></div>
+      <div class="wpu"><div class="wps"><span>9:41</span><span>●●●</span></div><div class="wpd"><b>15</b><span>martes<br>diciembre</span></div>
+      <div class="wph"></div><div class="wpg"><i class="glass"></i><i class="glass"></i><i class="glass"></i><i class="glass"></i></div><div class="wpt"></div></div></div>
+      <div class="wmeta"><b>${esc(name)}</b><span>${a.ui === 'clear' ? '全透明卡片' : '毛玻璃卡片'} · ${{ auto: '自动', light: '浅色', dark: '深色' }[a.theme]}</span></div></div>
+    <div class="seg2 glass st" style="--n:2;--x:${wtab === 'preset' ? 0 : 1};--i:1"><span class="ind"></span><button data-wtab="preset" aria-pressed="${wtab === 'preset'}">预设</button><button data-wtab="mine" aria-pressed="${wtab === 'mine'}">我的照片 ${ws.length ? `<em class="cnt">${ws.length}</em>` : ''}</button></div>
+    ${wtab === 'preset'
+      ? `<div class="wgrid st" style="--i:2">${Object.entries(BG).map(([k, b]) => `<button class="wt${a.bg === k ? ' on' : ''}" data-bg="${k}" style="background:${b.v}"><span class="wn" style="color:${b.s === 'dark' ? '#fff' : '#222'}">${b.n}</span>${a.bg === k ? `<span class="wck">${ic('check')}</span>` : ''}</button>`).join('')}</div>`
+      : `<div class="wgrid st" style="--i:2"><label class="wt wadd">${ic('plus')}<span>添加照片</span><small>可存多张</small><input type="file" accept="image/*" data-bgup></label>
+        ${ws.map(w => `<div class="wt${cw && cw.id === w.id ? ' on' : ''}" style="background:center/cover url(&quot;${w.thumb}&quot;)"><button class="wsel" data-wsel="${w.id}" aria-label="使用这张"></button>${cw && cw.id === w.id ? `<span class="wck">${ic('check')}</span>` : ''}<span class="wtag">${w.mode === 'fit' ? '自适应' : '裁剪'}</span><button class="wact" data-wedit="${w.id}" aria-label="编辑">${ic('crop')}</button><button class="wact wdel" data-wdel="${w.id}" aria-label="删除">${ic('trash')}</button></div>`).join('')}</div>
+        ${ws.length ? '' : `<p class="xn" style="margin-top:12px">照片只保存在这台手机上，可以存多张随时切换</p>`}`}
+    ${cw ? `<p class="grp">照片调整</p><div class="glass list st" style="--i:3">
+      <div class="row"><span class="ic" style="background:#5ac8fa">${ic('drop')}</span><span class="lb">模糊</span><input type="range" min="0" max="30" value="${a.blur}" data-ap="blur"><span class="val">${a.blur}</span></div>
+      <div class="row"><span class="ic" style="background:#8e8e93">${ic('image')}</span><span class="lb">遮罩<small>让文字更清楚</small></span><input type="range" min="0" max="70" value="${a.dim}" data-ap="dim"><span class="val">${a.dim}%</span></div>
+      <button class="row rowbtn" data-wedit="${cw.id}"><span class="ic" style="background:#ff9f0a">${ic('crop')}</span><span class="lb">重新裁剪 / 自适应<small>从原图重新调整</small></span>${ic('chev')}</button></div>` : ''}
+    <p class="grp">界面</p>
+    <div class="glass list st" style="--i:4">
+      <div class="row"><span class="ic" style="background:#0a84ff">${ic('layers')}</span><span class="lb">卡片风格<small>${a.ui === 'clear' ? '完整看到壁纸' : '文字更清楚'}</small></span>${seg('data-uis', a.ui, [['glass', '毛玻璃'], ['clear', '全透明']])}</div>
+      <div class="row"><span class="ic" style="background:#5856d6">${ic('moon')}</span><span class="lb">外观</span>${seg('data-th', a.theme, [['auto', '自动'], ['light', '浅色'], ['dark', '深色']])}</div>
+      <div class="row"><span class="ic" style="background:#34c759">${ic('desk')}</span><span class="lb">做题时也显示壁纸<small>只在试卷纸外面</small></span><input type="checkbox" class="sw" data-desk ${a.desk ? 'checked' : ''}></div>
+    </div>
+  </div></div>`;
+  prevPaint();
+  if (still) scrollTo(0, y);
+}
+async function addWall(file) {
   try {
     const url = URL.createObjectURL(file), img = new Image();
     await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = url; });
-    const sc = Math.min(1, 2400 / Math.max(img.width, img.height)), c = document.createElement('canvas');
-    c.width = Math.round(img.width * sc); c.height = Math.round(img.height * sc);
+    const sc = Math.min(1, 2000 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement('canvas');
+    c.width = Math.round(img.naturalWidth * sc); c.height = Math.round(img.naturalHeight * sc);
     c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
-    RAW = c.toDataURL('image/jpeg', .9);
-    openCrop(RAW);
-  } catch { toast('照片读取失败'); }
+    const orig = c.toDataURL('image/jpeg', .88);
+    const r = await openCrop(orig, {}); if (!r) return;
+    const w = { id: 'w' + Date.now(), t: Date.now(), orig, ...r, thumb: await thumbOf(r.out), blur: 0, dim: 20 };
+    await idb.put(w); WALLS = [w, ...(WALLS || [])]; await useWall(w); wtab = 'mine'; hapOk(); vWall(true);
+  } catch (e) { toast('照片保存失败，可能是存储空间不足'); }
+}
+async function editWall(id) {
+  const w = (await walls()).find(x => x.id === id); if (!w) return;
+  const r = await openCrop(w.orig, w); if (!r) return;
+  Object.assign(w, r, { thumb: await thumbOf(r.out) }); await idb.put(w).catch(() => {});
+  await useWall(w); hapOk(); vWall(true);
+}
+async function delWall(id, btn) {
+  if (!btn.dataset.arm) { btn.dataset.arm = 1; btn.classList.add('arm'); hap('MEDIUM'); toast('再点一次删除这张壁纸'); setTimeout(() => { btn.dataset.arm = ''; btn.classList.remove('arm'); }, 3000); return; }
+  await idb.del(id).catch(() => {}); WALLS = WALLS.filter(w => w.id !== id);
+  if (S.ap.pid === id) { S.ap.bg = 'cream'; S.ap.pid = null; PHOTO = null; try { localStorage.removeItem('sxbg'); } catch {} apLast = ''; save(); applyAp(); }
+  hap(); vWall(true);
+}
+
+/* crop: returns {mode, z, x, y, out} or null */
+let CROP = null;
+function openCrop(src, init) {
+  return new Promise(async resolve => {
+    const img = new Image();
+    await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = src; });
+    const W = img.naturalWidth, H = img.naturalHeight;
+    const box = document.createElement('div'); box.id = 'crop';
+    box.innerHTML = `<div class="cr-h"><button data-cr="cancel">取消</button><b>调整壁纸</b><button class="ok" data-cr="ok">完成</button></div>
+      <div class="cr-st"><div class="cr-fr"><canvas class="cr-fit"></canvas><div class="cr-mock"><i></i><i></i><i></i></div></div></div>
+      <div class="cr-f"><div class="seg3 cr-m"><button data-crm="crop" aria-pressed="true">裁剪</button><button data-crm="fit" aria-pressed="false">自适应</button></div>
+      <div class="cr-zr"><span class="cr-z">${ic('image')}</span><input type="range" min="1" max="4" step="0.01" value="1" aria-label="缩放"><span class="cr-z" style="font-size:20px">${ic('image')}</span></div>
+      <p class="cr-tip">单指拖动，双指或滑块缩放</p></div>`;
+    document.body.appendChild(box);
+    const st = box.querySelector('.cr-st'), fr = box.querySelector('.cr-fr'), rng = box.querySelector('input[type=range]');
+    img.className = 'cr-img'; st.insertBefore(img, fr);
+    await new Promise(r => requestAnimationFrame(r));
+    const r = st.getBoundingClientRect(), ar = innerWidth / innerHeight;
+    let fh = r.height * .88, fw = fh * ar; if (fw > r.width * .88) { fw = r.width * .88; fh = fw / ar; }
+    fr.style.width = fw + 'px'; fr.style.height = fh + 'px';
+    const base = Math.max(fw / W, fh / H);
+    CROP = { img, W, H, fw, fh, base, z: init.z || 1, x: (init.x || 0) * fw, y: (init.y || 0) * fh, mode: 'crop', box, resolve };
+    rng.value = CROP.z;
+    const clamp = () => { const s = CROP.base * CROP.z, mx = (W * s - fw) / 2, my = (H * s - fh) / 2; CROP.x = Math.max(-mx, Math.min(mx, CROP.x)); CROP.y = Math.max(-my, Math.min(my, CROP.y)); };
+    const draw = () => { clamp(); const s = CROP.base * CROP.z; img.style.width = W * s + 'px'; img.style.height = H * s + 'px'; img.style.transform = `translate(calc(-50% + ${CROP.x}px), calc(-50% + ${CROP.y}px))`; };
+    draw();
+    if (init.mode === 'fit') setCropMode('fit');
+    const pts = new Map(); let d0 = 0, z0 = 1;
+    st.addEventListener('pointerdown', e => { if (CROP.mode !== 'crop') return; e.preventDefault(); st.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); box.classList.add('drag'); if (pts.size === 2) { const [a, b] = [...pts.values()]; d0 = Math.hypot(a[0] - b[0], a[1] - b[1]) || 1; z0 = CROP.z; } });
+    st.addEventListener('pointermove', e => {
+      if (!pts.has(e.pointerId)) return;
+      const p = pts.get(e.pointerId);
+      if (pts.size === 1) { CROP.x += e.clientX - p[0]; CROP.y += e.clientY - p[1]; }
+      pts.set(e.pointerId, [e.clientX, e.clientY]);
+      if (pts.size === 2) { const [a, b] = [...pts.values()]; CROP.z = Math.max(1, Math.min(4, z0 * Math.hypot(a[0] - b[0], a[1] - b[1]) / d0)); rng.value = CROP.z; }
+      draw();
+    });
+    const up = e => { pts.delete(e.pointerId); if (!pts.size) box.classList.remove('drag'); };
+    st.addEventListener('pointerup', up); st.addEventListener('pointercancel', up);
+    rng.addEventListener('input', () => { CROP.z = +rng.value; draw(); });
+  });
+}
+function fitCanvas(c, w, h) {
+  const { img, W, H } = CROP; c.width = w; c.height = h;
+  const x = c.getContext('2d'), sm = document.createElement('canvas');
+  sm.width = Math.max(8, Math.round(w / 24)); sm.height = Math.max(8, Math.round(h / 24));
+  const sx = sm.getContext('2d'), cs = Math.max(sm.width / W, sm.height / H);
+  sx.drawImage(img, (sm.width - W * cs) / 2, (sm.height - H * cs) / 2, W * cs, H * cs);
+  x.imageSmoothingEnabled = true; x.imageSmoothingQuality = 'high';
+  x.drawImage(sm, 0, 0, w, h);
+  x.fillStyle = 'rgba(0,0,0,.18)'; x.fillRect(0, 0, w, h);
+  const s = Math.min(w / W, h / H);
+  x.shadowColor = 'rgba(0,0,0,.35)'; x.shadowBlur = w / 30;
+  x.drawImage(img, (w - W * s) / 2, (h - H * s) / 2, W * s, H * s);
+}
+function setCropMode(m) {
+  if (!CROP) return; CROP.mode = m;
+  const b = CROP.box; b.classList.toggle('fit', m === 'fit');
+  b.querySelectorAll('[data-crm]').forEach(x => x.setAttribute('aria-pressed', x.dataset.crm === m));
+  b.querySelector('.cr-tip').textContent = m === 'fit' ? '整张照片完整显示，空白处用模糊的照片填满' : '单指拖动，双指或滑块缩放';
+  if (m === 'fit') { const c = b.querySelector('.cr-fit'), d = devicePixelRatio || 2; fitCanvas(c, Math.round(CROP.fw * d), Math.round(CROP.fh * d)); }
+}
+function finishCrop(ok) {
+  const box = $('#crop'); if (!box || !CROP) return;
+  const C = CROP; let res = null;
+  if (ok) {
+    const { img, W, H, fw, fh, base, z, x, y } = C, c = document.createElement('canvas');
+    if (C.mode === 'fit') { const ow = Math.round(Math.min(1179, Math.max(W, H))); fitCanvas(c, ow, Math.round(ow * fh / fw)); }
+    else {
+      const s = base * z, sw = fw / s, sh = fh / s, sx = W / 2 - (fw / 2 + x) / s, sy = H / 2 - (fh / 2 + y) / s;
+      c.width = Math.round(Math.min(1179, sw)); c.height = Math.round(c.width * fh / fw);
+      const g = c.getContext('2d'); g.imageSmoothingQuality = 'high';
+      g.drawImage(img, sx, sy, sw, sh, 0, 0, c.width, c.height);
+    }
+    res = { mode: C.mode, z: C.z, x: C.x / fw, y: C.y / fh, out: c.toDataURL('image/jpeg', .85) };
+  }
+  box.classList.add('out'); setTimeout(() => box.remove(), 250); CROP = null; C.resolve(res);
 }
 
 /* ---------- paper ---------- */
@@ -848,7 +953,7 @@ document.addEventListener('click', async e => {
   const c = s => t.closest(s);
   let el;
   if ((el = c('[data-cr]'))) return finishCrop(el.dataset.cr === 'ok');
-  if (c('#recrop')) return openCrop(RAW || PHOTO);
+  if ((el = c('[data-crm]'))) { hap(); return setCropMode(el.dataset.crm); }
   if ((el = c('[data-lv]'))) return switchHomeLv(el.dataset.lv);
   if ((el = c('[data-llv]'))) return switchLearnLv(el.dataset.llv);
   if ((el = c('[data-unit]'))) { hap(); location.hash = '#unit/' + el.dataset.unit; return; }
@@ -858,7 +963,7 @@ document.addEventListener('click', async e => {
   if ((el = c('[data-ldone]'))) { const id = el.dataset.ldone; S.learn[id] = { ...(S.learn[id] || {}), done: !learned(id) }; save(); if (learned(id)) { hapOk(); confetti(); markDay(); } else hap(); const y = scrollY; await vUnit(id); app.firstElementChild.classList.add('still'); scrollTo(0, y); return; }
   if ((el = c('[data-lstar]'))) { hap(); await toggleLStar(el.dataset.lstar); el.setAttribute('aria-pressed', !!S.words[el.dataset.lstar]); return; }
   if ((el = c('[data-vall]'))) { hapOk(); const [lv, i] = el.dataset.vall.split('-'), t = (await getLearn(lv)).vocab[+i]; for (let j = 0; j < t.w.length; j++) await toggleLStar(`L|${lv}|${i}|${j}`, true); document.querySelectorAll('[data-lstar]').forEach(b => b.setAttribute('aria-pressed', 'true')); el.classList.add('done'); el.innerHTML = ic('star') + ' 已全部加入生词本'; return; }
-  if ((el = c('[data-uis]'))) { hap(); S.ap.ui = el.dataset.uis; save(); applyAp(); return vSettings(true); }
+  if ((el = c('[data-uis]'))) { hap(); S.ap.ui = el.dataset.uis; save(); applyAp(); return vWall(true); }
   if ((el = c('[data-open]'))) { hap('MEDIUM'); const id = el.dataset.open; if (el.classList.contains('book') && !RM) { el.classList.add('opening'); setTimeout(() => location.hash = '#paper/' + id, 260); } else location.hash = '#paper/' + id; return; }
   if ((el = c('[data-wk]'))) { hap(); wk = el.dataset.wk; await vWrong(); app.firstElementChild.classList.add('still'); return; }
   if ((el = c('[data-unw]'))) { hap(); const row = el.closest('.item'); delete S.wrong[el.dataset.unw]; save(); if (row && !RM) { row.classList.add('gone'); setTimeout(vWrong, 380); } else vWrong(); return; }
@@ -866,8 +971,12 @@ document.addEventListener('click', async e => {
   if ((el = c('[data-unstar]'))) { hap(); delete S.words[el.dataset.unstar]; save(); return vWords(); }
   if (c('[data-flip]')) { hap(); $('#fcard').classList.toggle('flip'); return; }
   if ((el = c('[data-fc]'))) { hap(); if (el.dataset.fc === '1') { const w = S.words[el.dataset.k]; if (w) { w.k = 1; save(); } } else fcI++; vWords(); const f = $('#fcard'); if (f) f.classList.add('next'); return; }
-  if ((el = c('[data-bg]'))) { hap(); S.ap.bg = el.dataset.bg; save(); applyAp(); return vSettings(true); }
-  if ((el = c('[data-th]'))) { hap(); S.ap.theme = el.dataset.th; save(); applyAp(); return vSettings(true); }
+  if ((el = c('[data-bg]'))) { hap(); S.ap.bg = el.dataset.bg; apLast = ''; save(); applyAp(); return vWall(true); }
+  if ((el = c('[data-wtab]'))) { hap(); wtab = el.dataset.wtab; return vWall(true); }
+  if ((el = c('[data-wsel]'))) { hap(); const w = (await walls()).find(x => x.id === el.dataset.wsel); if (w) { await useWall(w); vWall(true); } return; }
+  if ((el = c('[data-wedit]'))) { hap(); return editWall(el.dataset.wedit); }
+  if ((el = c('[data-wdel]'))) return delWall(el.dataset.wdel, el);
+  if ((el = c('[data-th]'))) { hap(); S.ap.theme = el.dataset.th; save(); applyAp(); return vWall(true); }
   if (c('#testai')) {
     S.set.key = $('#k').value.trim(); S.set.model = $('#md').value.trim() || 'deepseek-flash'; save();
     const m = $('#msg'); m.className = 'msg'; m.innerHTML = '<span class="spin"></span>　连接中…';
@@ -915,7 +1024,7 @@ document.addEventListener('click', async e => {
 document.addEventListener('input', e => {
   const t = e.target;
   if (t.id === 'k' || t.id === 'md') { S.set.key = $('#k').value.trim(); S.set.model = $('#md').value.trim() || 'deepseek-flash'; saveSoon(); return; }
-  if (t.dataset.ap) { S.ap[t.dataset.ap] = +t.value; t.nextElementSibling.textContent = t.value + (t.dataset.ap === 'dim' ? '%' : ''); applyAp(); saveSoon(); return; }
+  if (t.dataset.ap) { S.ap[t.dataset.ap] = +t.value; t.nextElementSibling.textContent = t.value + (t.dataset.ap === 'dim' ? '%' : ''); const w = curWall(); if (w) { w[t.dataset.ap] = +t.value; wallSaveSoon(w); } applyAp(); prevPaint(); saveSoon(); return; }
   if (!P) return;
   markDay();
   if (t.matches('input[data-k]')) {
@@ -925,10 +1034,11 @@ document.addEventListener('input', e => {
   }
   if (t.id === 'ess') { R.essay = t.value; saveSoon(); }
 });
-document.addEventListener('change', e => { const f = e.target.files?.[0]; if (f && e.target.matches('[data-bgup]')) return setPhoto(f); if (e.target.matches('[data-desk]')) { S.ap.desk = e.target.checked; hap(); applyAp(); save(); return; } const p = e.target.dataset?.p; if (f && p && P) saveImage(f, p); });
+document.addEventListener('change', e => { const f = e.target.files?.[0]; if (f && e.target.matches('[data-bgup]')) { e.target.value = ''; return addWall(f); } if (e.target.matches('[data-desk]')) { S.ap.desk = e.target.checked; hap(); applyAp(); save(); return; } const p = e.target.dataset?.p; if (f && p && P) saveImage(f, p); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && P) { ['fx', 'xp', 'kd'].forEach(id => $('#' + id)?.classList.remove('on')); $('#res')?.classList.remove('on'); document.body.style.overflow = ''; } });
 document.addEventListener('visibilitychange', () => { if (document.hidden) { if (P && !R.done) R.time = Math.floor((Date.now() - t0) / 1000); save(); } });
 
 applyAp();
 route();
+walls();
 })();
