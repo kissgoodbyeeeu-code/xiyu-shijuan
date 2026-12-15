@@ -1,0 +1,754 @@
+{
+ "id": "b1-11",
+ "level": "B1",
+ "no": 11,
+ "title": "《The WONDERfools》：如果你有超能力",
+ "theme": "韩剧",
+ "focus": "条件句：si + 虚拟式过去时 / 条件式",
+ "minutes": 90,
+ "units": [
+  "b1-02",
+  "b1-04",
+  "b1-01"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Si ___ superpoderes, ayudaría a la gente.",
+     "o": [
+      "tuviera",
+      "tengo",
+      "tendría",
+      "tenga"
+     ],
+     "a": 0,
+     "e": "与现实相反的假设：si + 虚拟式过去时。"
+    },
+    {
+     "s": "Si pudiera volar, ___ a Corea en una hora.",
+     "o": [
+      "iría",
+      "iré",
+      "voy",
+      "fuera"
+     ],
+     "a": 0,
+     "e": "主句用条件式。"
+    },
+    {
+     "s": "Si mañana ___ buen tiempo, iremos a la playa.",
+     "o": [
+      "hace",
+      "hiciera",
+      "haría",
+      "haga"
+     ],
+     "a": 0,
+     "e": "真实可能的条件：si + 陈述式现在时。"
+    },
+    {
+     "s": "¿Qué harías si ___ invisible?",
+     "o": [
+      "fueras",
+      "eres",
+      "serías",
+      "seas"
+     ],
+     "a": 0,
+     "e": "ser 的虚拟式过去时：fueras。"
+    },
+    {
+     "s": "Si ___ (yo) más tiempo, vería más series.",
+     "o": [
+      "tuviera",
+      "tendría",
+      "tenía",
+      "tenga"
+     ],
+     "a": 0,
+     "e": "假设：tuviera。"
+    },
+    {
+     "s": "Si me ___ (tú) antes, te habría esperado.",
+     "o": [
+      "hubieras avisado",
+      "avisaras",
+      "avisas",
+      "avisarías"
+     ],
+     "a": 0,
+     "e": "对过去的假设（了解）：si + 虚拟式过去完成时。"
+    },
+    {
+     "s": "Si ___ (nosotros) en 1999, no tendríamos móviles inteligentes.",
+     "o": [
+      "viviéramos",
+      "vivimos",
+      "viviríamos",
+      "vivamos"
+     ],
+     "a": 0,
+     "e": "与现实相反：viviéramos。"
+    },
+    {
+     "s": "Yo que tú, no ___ eso.",
+     "o": [
+      "diría",
+      "diré",
+      "digo",
+      "dijera"
+     ],
+     "a": 0,
+     "e": "yo que tú + 条件式。"
+    },
+    {
+     "s": "Si ___ a Cha Eun-woo, le pediría una foto.",
+     "o": [
+      "conociera",
+      "conozco",
+      "conocería",
+      "conozca"
+     ],
+     "a": 0,
+     "e": "假设：conociera。"
+    },
+    {
+     "s": "Si estudias, ___ el examen.",
+     "o": [
+      "aprobarás",
+      "aprobarías",
+      "aprobaras",
+      "apruebes"
+     ],
+     "a": 0,
+     "e": "真实条件：si + 现在时，主句将来时。"
+    },
+    {
+     "s": "Si mis amigos ___ superhéroes, seríamos un equipo muy raro.",
+     "o": [
+      "fueran",
+      "son",
+      "serían",
+      "sean"
+     ],
+     "a": 0,
+     "e": "与现实相反的假设。"
+    },
+    {
+     "s": "Si ___ (tú) leer la mente, ¿lo usarías?",
+     "o": [
+      "pudieras",
+      "puedes",
+      "podrías",
+      "puedas"
+     ],
+     "a": 0,
+     "e": "poder 的虚拟式过去时：pudieras。"
+    },
+    {
+     "s": "Si no ___ tanto ruido, podría dormir.",
+     "o": [
+      "hubiera",
+      "hay",
+      "habría",
+      "haya"
+     ],
+     "a": 0,
+     "e": "haber 的虚拟式过去时：hubiera。"
+    },
+    {
+     "s": "Si ___ (vosotros) a mi casa, os prepararía tteokbokki.",
+     "o": [
+      "vinierais",
+      "venís",
+      "vendríais",
+      "vengáis"
+     ],
+     "a": 0,
+     "e": "venir 的虚拟式过去时：vinierais。"
+    },
+    {
+     "s": "Si ganara la lotería, ___ un viaje para toda mi familia.",
+     "o": [
+      "organizaría",
+      "organizaré",
+      "organizo",
+      "organizara"
+     ],
+     "a": 0,
+     "e": "主句条件式。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "«The WONDERfools» es una serie coreana de Netflix de 2026, dirigida por Yoo In-sik, el director de «Extraordinary Attorney Woo». Los protagonistas son Park Eun-bin y Cha Eun-woo.",
+    "La historia ocurre a finales de 1999, cuando mucha gente tenía miedo del «efecto 2000». En la pequeña ciudad de Haeseong, unas personas torpes y normales {0} de repente superpoderes. El problema es que no saben usarlos bien.",
+    "Park Eun-bin interpreta a Eun Chae-ni, una chica que se ve envuelta en un incidente inesperado y descubre sus poderes. Cha Eun-woo es Lee Un-jeong, un funcionario que investiga una serie de desapariciones misteriosas.",
+    "Después de ver la serie, mi profesora de español nos preguntó: «¿Qué {1} si {2} un superpoder?». Mi compañero Dani dijo que si {3} volar, nunca {4} tarde a clase. Lucía contestó que si {5} hacerse invisible, {6} en el camerino de su grupo favorito. Y yo dije que si {7} elegir, {8} el poder de hablar todos los idiomas. Así, ¡no {9} que estudiar para este examen!"
+   ],
+   "items": [
+    {
+     "o": [
+      "consiguen",
+      "consigan",
+      "conseguirían",
+      "consiguieran"
+     ],
+     "a": 0,
+     "e": "叙述剧情：现在时。"
+    },
+    {
+     "o": [
+      "haríais",
+      "haréis",
+      "hacéis",
+      "hicierais"
+     ],
+     "a": 0,
+     "e": "假设提问：条件式。"
+    },
+    {
+     "o": [
+      "tuvierais",
+      "tenéis",
+      "tendríais",
+      "tengáis"
+     ],
+     "a": 0,
+     "e": "si + 虚拟式过去时。"
+    },
+    {
+     "o": [
+      "pudiera",
+      "puede",
+      "podría",
+      "pueda"
+     ],
+     "a": 0,
+     "e": "转述中的假设：si pudiera。"
+    },
+    {
+     "o": [
+      "llegaría",
+      "llegará",
+      "llega",
+      "llegara"
+     ],
+     "a": 0,
+     "e": "主句条件式。"
+    },
+    {
+     "o": [
+      "pudiera",
+      "podría",
+      "puede",
+      "pueda"
+     ],
+     "a": 0,
+     "e": "si + 虚拟式过去时。"
+    },
+    {
+     "o": [
+      "se colaría",
+      "se colará",
+      "se cuela",
+      "se colara"
+     ],
+     "a": 0,
+     "e": "主句条件式：colarse = 溜进去。"
+    },
+    {
+     "o": [
+      "pudiera",
+      "podría",
+      "puedo",
+      "pueda"
+     ],
+     "a": 0,
+     "e": "si + 虚拟式过去时。"
+    },
+    {
+     "o": [
+      "elegiría",
+      "elegiré",
+      "elijo",
+      "eligiera"
+     ],
+     "a": 0,
+     "e": "主句条件式。"
+    },
+    {
+     "o": [
+      "tendría",
+      "tendré",
+      "tengo",
+      "tuviera"
+     ],
+     "a": 0,
+     "e": "主句条件式：no tendría que estudiar。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "1999 年的小城",
+     "imgQuery": "small town 1999 retro street",
+     "body": [
+      "«The WONDERfools» llegó a Netflix en 2026 y, según los datos de la plataforma, fue uno de los k-dramas más vistos de la primera mitad del año.",
+      "La serie está ambientada en las semanas anteriores al año 2000. En Haeseong, una pequeña ciudad coreana, empiezan a desaparecer personas sin dejar rastro y aparece un grupo misterioso. Al mismo tiempo, tres vecinos muy torpes reciben superpoderes que no saben controlar.",
+      "La serie mezcla acción, comedia y nostalgia: hay teléfonos antiguos, cintas de vídeo y canciones de finales de los noventa."
+     ],
+     "items": [
+      {
+       "s": "¿Qué dice el texto sobre el éxito de la serie?",
+       "o": [
+        "Que nadie la vio.",
+        "Que fue uno de los k-dramas más vistos del primer semestre.",
+        "Que solo se vio en Corea.",
+        "Que fue cancelada."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "fue uno de los k-dramas más vistos de la primera mitad del año"
+      },
+      {
+       "s": "¿Cuándo ocurre la historia?",
+       "o": [
+        "En 2026.",
+        "En las semanas anteriores al año 2000.",
+        "En el siglo XIX.",
+        "En el futuro."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "en las semanas anteriores al año 2000"
+      },
+      {
+       "s": "¿Qué problema tienen los tres vecinos?",
+       "o": [
+        "No tienen dinero.",
+        "No saben controlar sus poderes.",
+        "Viven lejos.",
+        "Están enfermos."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "superpoderes que no saben controlar"
+      },
+      {
+       "s": "¿Qué elementos de nostalgia aparecen?",
+       "o": [
+        "Móviles modernos.",
+        "Teléfonos antiguos, cintas de vídeo y canciones de los noventa.",
+        "Coches eléctricos.",
+        "Redes sociales."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "hay teléfonos antiguos, cintas de vídeo y canciones"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "千年虫",
+     "imgQuery": "millennium bug computer 2000",
+     "body": [
+      "A finales de los años noventa, mucha gente temía el llamado «efecto 2000». Se creía que, al llegar el 1 de enero de 2000, muchos ordenadores interpretarían el año «00» como 1900 y que eso provocaría errores en bancos, aeropuertos y hospitales.",
+      "Los gobiernos y las empresas gastaron enormes cantidades de dinero para revisar sus sistemas. Cuando llegó el año nuevo, los problemas fueron mucho menores de lo que se esperaba.",
+      "Hoy algunos piensan que el miedo fue exagerado. Otros, en cambio, creen que si no se hubiera trabajado tanto, el caos habría sido real."
+     ],
+     "items": [
+      {
+       "s": "¿Qué se temía con el «efecto 2000»?",
+       "o": [
+        "Que hubiera un terremoto.",
+        "Que los ordenadores confundieran el año 2000 con 1900.",
+        "Que se acabara internet.",
+        "Que llegaran extraterrestres."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "muchos ordenadores interpretarían el año «00» como 1900"
+      },
+      {
+       "s": "¿Qué hicieron los gobiernos y las empresas?",
+       "o": [
+        "Nada.",
+        "Revisaron sus sistemas.",
+        "Cerraron los bancos.",
+        "Prohibieron los ordenadores."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "gastaron enormes cantidades de dinero para revisar sus sistemas"
+      },
+      {
+       "s": "¿Qué pasó al llegar el año 2000?",
+       "o": [
+        "Hubo un caos total.",
+        "Los problemas fueron menores de lo esperado.",
+        "Se apagaron todas las luces.",
+        "Los aviones no volaron."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "los problemas fueron mucho menores de lo que se esperaba"
+      },
+      {
+       "s": "¿Qué opinan hoy algunas personas?",
+       "o": [
+        "Que todo fue una broma.",
+        "Que sin tanto trabajo el caos habría sido real.",
+        "Que fue culpa de los bancos.",
+        "Que volverá a pasar mañana."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "si no se hubiera trabajado tanto, el caos habría sido real"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "超级英雄",
+     "imgQuery": "superhero cape child",
+     "body": [
+      "¿Por qué nos gustan tanto los superhéroes? Según algunos psicólogos, porque nos permiten imaginar qué haríamos si fuéramos más fuertes, más rápidos o más valientes de lo que somos.",
+      "Sin embargo, los héroes más queridos no suelen ser perfectos. Tienen miedos, cometen errores y dudan. Por eso series como «The WONDERfools» funcionan tan bien: sus protagonistas son personas corrientes, un poco torpes, que tienen que aprender a ser héroes.",
+      "«Si un héroe fuera perfecto, no podríamos identificarnos con él», explica un guionista. «Lo que nos emociona es ver a alguien normal que decide hacer algo extraordinario.»"
+     ],
+     "items": [
+      {
+       "s": "Según los psicólogos, ¿por qué nos gustan los superhéroes?",
+       "o": [
+        "Porque son ricos.",
+        "Porque nos permiten imaginar cómo seríamos con más poder.",
+        "Porque son graciosos.",
+        "Porque son reales."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "nos permiten imaginar qué haríamos si fuéramos más fuertes"
+      },
+      {
+       "s": "¿Cómo son los héroes más queridos?",
+       "o": [
+        "Perfectos.",
+        "Tienen miedos y cometen errores.",
+        "Nunca dudan.",
+        "Muy serios."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "Tienen miedos, cometen errores y dudan"
+      },
+      {
+       "s": "¿Por qué funciona bien «The WONDERfools», según el texto?",
+       "o": [
+        "Porque tiene mucha violencia.",
+        "Porque sus protagonistas son personas corrientes.",
+        "Porque es muy corta.",
+        "Porque los héroes son famosos."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "sus protagonistas son personas corrientes"
+      },
+      {
+       "s": "Según el guionista, ¿qué nos emociona?",
+       "o": [
+        "Ver efectos especiales.",
+        "Ver a alguien normal hacer algo extraordinario.",
+        "Ver héroes perfectos.",
+        "Ver finales tristes."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "ver a alguien normal que decide hacer algo extraordinario"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Si pudieras viajar en el tiempo, ¿a qué año irías? Hicimos esta pregunta a cinco estudiantes de nuestro instituto. {0}",
+    "Marta, de 15 años, iría a 1999. {1} Dice que le encantaría saber cómo era la vida sin redes sociales.",
+    "Pablo elegiría el año 3000. {2}",
+    "Ana viajaría a la época de sus abuelos. {3}",
+    "Y Leo, el más práctico, iría solo a la semana pasada. {4} ¡Ojalá fuera tan fácil!"
+   ],
+   "options": [
+    "Sus respuestas fueron muy diferentes.",
+    "Si viviera en esa época, iría a ver conciertos de los grupos de los noventa.",
+    "Si pudiera ver el futuro, sabría si los coches vuelan de verdad.",
+    "Le gustaría conocerlos cuando eran jóvenes.",
+    "Así podría repetir el examen de matemáticas.",
+    "Todos querían ir al mismo año.",
+    "Ninguno quiso contestar."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "总起：回答各不相同。"
+    },
+    {
+     "a": 1,
+     "e": "解释为什么去 1999 年。"
+    },
+    {
+     "a": 2,
+     "e": "解释为什么去 3000 年。"
+    },
+    {
+     "a": 3,
+     "e": "解释为什么去祖父母的年代。"
+    },
+    {
+     "a": 4,
+     "e": "与“最实际”、只回到上周呼应。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "tener",
+    "ser",
+    "poder",
+    "ir",
+    "saber",
+    "hacer",
+    "venir",
+    "estar",
+    "decir",
+    "querer"
+   ],
+   "items": [
+    {
+     "s": "Si ___ (yo) hablar coreano, vería las series sin subtítulos.",
+     "a": [
+      "supiera"
+     ]
+    },
+    {
+     "s": "Si ___ (tú) más cuidado, no se te romperían las cosas.",
+     "a": [
+      "tuvieras"
+     ]
+    },
+    {
+     "s": "Si mi hermano ___ más alto, jugaría al baloncesto.",
+     "a": [
+      "fuera"
+     ]
+    },
+    {
+     "s": "Si ___ (nosotros) a Seúl, visitaríamos el palacio Gyeongbokgung.",
+     "a": [
+      "fuéramos"
+     ]
+    },
+    {
+     "s": "Si no ___ tanto frío, saldríamos a pasear.",
+     "a": [
+      "hiciera"
+     ]
+    },
+    {
+     "s": "Si ___ (vosotros) aquí, os lo explicaría mejor.",
+     "a": [
+      "estuvierais"
+     ]
+    },
+    {
+     "s": "Si ___ (yo) volver atrás, haría las cosas de otra manera.",
+     "a": [
+      "pudiera"
+     ]
+    },
+    {
+     "s": "Si mis primos ___ a verme, lo pasaríamos genial.",
+     "a": [
+      "vinieran"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Mi abuelo siempre dice que si pudiera elegir un superpoder, elegiría la memoria perfecta. «Si me acordara de todo, no perdería las gafas tres veces al día», bromea.",
+    "Pero cuando le pregunto en serio, me cuenta otra cosa. Dice que, si pudiera volver atrás, pasaría más tiempo con su padre, que murió cuando él era joven. «Si tuviera una sola hora más con él, le diría que estoy orgulloso de todo lo que me enseñó.»",
+    "Desde que me contó eso, intento llamar a mis padres más a menudo. Al fin y al cabo, el tiempo que tenemos con las personas que queremos es el único superpoder real.",
+    "<span style=\"float:right\">（虚构故事）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Qué superpoder elegiría el abuelo, en broma?",
+     "a": "La memoria perfecta."
+    },
+    {
+     "s": "¿Por qué lo elegiría?",
+     "a": "Para no perder las gafas tres veces al día."
+    },
+    {
+     "s": "¿Qué haría si pudiera volver atrás?",
+     "a": "Pasaría más tiempo con su padre."
+    },
+    {
+     "s": "¿Qué hace el narrador desde entonces?",
+     "a": "Intenta llamar a sus padres más a menudo."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "如果你一天之内拥有一种超能力,你会选择什么?请写一篇短文,内容包括:<br>(1) 你会选择哪种超能力,为什么;<br>(2) 你会用它做什么(至少三件事);<br>(3) 这一天结束后,你会有什么感受。<br>请正确使用 si + 虚拟式过去时 + 条件式。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Si tuviera un superpoder…",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "与现实相反的条件句",
+   "q": "1、2、4、5、7、9、11–15、17–26、43–50",
+   "r": "si + 虚拟式过去时，主句条件式：Si tuviera superpoderes, ayudaría a la gente。",
+   "l": []
+  },
+  {
+   "t": "虚拟式过去时的构成",
+   "q": "全卷",
+   "r": "简单过去时第三人称复数去 -ron 加 -ra：tuvieron → tuviera，fueron → fuera，pudieron → pudiera，hicieron → hiciera，vinieron → viniera。",
+   "l": []
+  },
+  {
+   "t": "真实条件句",
+   "q": "3、10",
+   "r": "si + 陈述式现在时，主句将来时或现在时：Si estudias, aprobarás。",
+   "l": []
+  },
+  {
+   "t": "对过去的假设（了解）",
+   "q": "6、阅读 B",
+   "r": "si + 虚拟式过去完成时，主句条件完成时：Si me hubieras avisado, te habría esperado。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "ambientado, -a",
+   "adj.",
+   "以……为背景的",
+   "Está ambientada en 1999."
+  ],
+  [
+   "torpe",
+   "adj.",
+   "笨拙的",
+   "Personas torpes."
+  ],
+  [
+   "el superpoder",
+   "n.m.",
+   "超能力",
+   "Tienen superpoderes."
+  ],
+  [
+   "verse envuelto/a en",
+   "短语",
+   "被卷入",
+   "Se ve envuelta en un incidente."
+  ],
+  [
+   "el funcionario",
+   "n.m.",
+   "公务员",
+   "Un funcionario investiga."
+  ],
+  [
+   "la desaparición",
+   "n.f.",
+   "失踪",
+   "Desapariciones misteriosas."
+  ],
+  [
+   "colarse",
+   "v.",
+   "溜进",
+   "Se colaría en el camerino."
+  ],
+  [
+   "sin dejar rastro",
+   "短语",
+   "无影无踪",
+   "Desaparecen sin dejar rastro."
+  ],
+  [
+   "la nostalgia",
+   "n.f.",
+   "怀旧",
+   "Mezcla acción y nostalgia."
+  ],
+  [
+   "temer",
+   "v.",
+   "害怕",
+   "Mucha gente temía el efecto 2000."
+  ],
+  [
+   "exagerado, -a",
+   "adj.",
+   "夸张的",
+   "El miedo fue exagerado."
+  ],
+  [
+   "corriente",
+   "adj.",
+   "普通的",
+   "Personas corrientes."
+  ],
+  [
+   "identificarse con",
+   "v.",
+   "认同，代入",
+   "No podríamos identificarnos con él."
+  ],
+  [
+   "al fin y al cabo",
+   "短语",
+   "毕竟",
+   "Al fin y al cabo, el tiempo es lo más importante."
+  ]
+ ]
+}
