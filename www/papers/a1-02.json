@@ -1,0 +1,482 @@
+{
+ "id": "a1-02",
+ "level": "A1",
+ "no": 2,
+ "title": "《KPop 猎魔女团》特辑",
+ "theme": "韩剧",
+ "focus": "一般现在时：规则动词",
+ "minutes": 50,
+ "units": [
+  "a1-07",
+  "a1-02",
+  "a1-09"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Las chicas ___ muy bien.",
+     "o": [
+      "canta",
+      "cantan",
+      "cantamos",
+      "canto"
+     ],
+     "a": 1,
+     "e": "ellas → cantan。"
+    },
+    {
+     "s": "Yo ___ la película con mi hermano.",
+     "o": [
+      "miro",
+      "mira",
+      "miras",
+      "miran"
+     ],
+     "a": 0,
+     "e": "yo → -o。"
+    },
+    {
+     "s": "¿Tú ___ la canción «Golden»?",
+     "o": [
+      "escucho",
+      "escuchas",
+      "escucha",
+      "escuchan"
+     ],
+     "a": 1,
+     "e": "tú → -as。"
+    },
+    {
+     "s": "Nosotros ___ en Madrid.",
+     "o": [
+      "vivimos",
+      "viven",
+      "vivo",
+      "vivís"
+     ],
+     "a": 0,
+     "e": "nosotros → -imos。"
+    },
+    {
+     "s": "Rumi ___ con sus amigas.",
+     "o": [
+      "baila",
+      "bailas",
+      "bailo",
+      "bailan"
+     ],
+     "a": 0,
+     "e": "ella → -a。"
+    },
+    {
+     "s": "Mis padres ___ pizza los viernes.",
+     "o": [
+      "comen",
+      "come",
+      "comemos",
+      "como"
+     ],
+     "a": 0,
+     "e": "ellos → -en。"
+    },
+    {
+     "s": "¿Vosotras ___ español en clase?",
+     "o": [
+      "habláis",
+      "hablan",
+      "hablamos",
+      "hablas"
+     ],
+     "a": 0,
+     "e": "vosotras → -áis。"
+    },
+    {
+     "s": "La película ___ en Netflix.",
+     "o": [
+      "está",
+      "es",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "位置/在哪里能看：está en Netflix。"
+    },
+    {
+     "s": "Mi hermana ___ cartas a sus amigas.",
+     "o": [
+      "escribe",
+      "escribes",
+      "escriben",
+      "escribo"
+     ],
+     "a": 0,
+     "e": "ella → -e。"
+    },
+    {
+     "s": "—¿Te gusta la película? —Sí, me ___ mucho.",
+     "o": [
+      "gusta",
+      "gustan",
+      "gusto",
+      "gustas"
+     ],
+     "a": 0,
+     "e": "la película 单数 → gusta。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "«KPop Demon Hunters» es una película de animación de Netflix. {0} de 2025. En la película, tres chicas, Rumi, Mira y Zoey, {1} en un grupo de K-pop que se llama HUNTR/X.",
+    "Pero las chicas tienen un secreto: de día cantan y por la noche {2} contra demonios. Sus canciones son muy importantes, porque su música {3} a las personas.",
+    "Mi hermana y yo {4} la película muchas veces. Ella {5} todas las canciones y yo bailo en el salón. Nuestra canción favorita {6} «Golden». ¡Es muy {7}!"
+   ],
+   "items": [
+    {
+     "o": [
+      "Es",
+      "Está",
+      "Son",
+      "Hay"
+     ],
+     "a": 0,
+     "e": "身份/年份：Es de 2025。"
+    },
+    {
+     "o": [
+      "cantan",
+      "canta",
+      "cantamos",
+      "cantas"
+     ],
+     "a": 0,
+     "e": "tres chicas → cantan。"
+    },
+    {
+     "o": [
+      "luchan",
+      "lucha",
+      "luchamos",
+      "luchas"
+     ],
+     "a": 0,
+     "e": "las chicas → luchan。"
+    },
+    {
+     "o": [
+      "protege",
+      "proteges",
+      "protegen",
+      "protejo"
+     ],
+     "a": 0,
+     "e": "su música 单数 → protege。"
+    },
+    {
+     "o": [
+      "vemos",
+      "ven",
+      "veo",
+      "ves"
+     ],
+     "a": 0,
+     "e": "mi hermana y yo = nosotras → vemos。"
+    },
+    {
+     "o": [
+      "canta",
+      "cantan",
+      "canto",
+      "cantas"
+     ],
+     "a": 0,
+     "e": "ella → canta。"
+    },
+    {
+     "o": [
+      "es",
+      "son",
+      "está",
+      "eres"
+     ],
+     "a": 0,
+     "e": "ser 单数。"
+    },
+    {
+     "o": [
+      "bonita",
+      "bonito",
+      "bonitas",
+      "bonitos"
+     ],
+     "a": 0,
+     "e": "canción 阴性 → bonita。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "动画电影海报",
+     "imgQuery": "KPop Demon Hunters Netflix",
+     "body": [
+      "«KPop Demon Hunters» es una película de animación de 2025. Está en Netflix y es muy popular en todo el mundo.",
+      "Las protagonistas son tres chicas de un grupo de K-pop: Rumi, Mira y Zoey. En la película hay también un grupo de chicos, los Saja Boys. Pero ellos no son chicos normales: son demonios.",
+      "La canción «Golden» es un gran éxito. Llega al número uno en la lista Billboard Hot 100 de Estados Unidos."
+     ],
+     "items": [
+      {
+       "s": "¿Qué tipo de película es?",
+       "o": [
+        "De animación.",
+        "De terror.",
+        "Un documental.",
+        "Una película antigua."
+       ],
+       "a": 0,
+       "e": "una película de animación。",
+       "ev": "una película de animación"
+      },
+      {
+       "s": "¿Cuántas chicas hay en el grupo?",
+       "o": [
+        "Dos.",
+        "Tres.",
+        "Cuatro.",
+        "Cinco."
+       ],
+       "a": 1,
+       "e": "tres chicas。",
+       "ev": "tres chicas"
+      },
+      {
+       "s": "¿Qué son los Saja Boys en realidad?",
+       "o": [
+        "Bailarines.",
+        "Demonios.",
+        "Profesores.",
+        "Fans."
+       ],
+       "a": 1,
+       "e": "son demonios。",
+       "ev": "son demonios"
+      },
+      {
+       "s": "¿Qué consigue la canción «Golden»?",
+       "o": [
+        "Llega al número uno en Billboard.",
+        "Gana un Óscar.",
+        "Es la canción más larga.",
+        "Está en español."
+       ],
+       "a": 0,
+       "e": "Llega al número uno en la lista Billboard Hot 100。",
+       "ev": "Llega al número uno"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "电影院告示",
+     "imgQuery": "cinema schedule board",
+     "body": [
+      "Cine Sol: sesión especial de «KPop Demon Hunters» para cantar.",
+      "Día: sábado. Hora: 18:00. Precio: 6 euros. Para niños menores de 12 años: 4 euros.",
+      "En esta sesión las letras de las canciones aparecen en la pantalla. ¡Todo el público canta! Puedes llevar ropa de tu personaje favorito. No está permitido comer en la sala."
+     ],
+     "items": [
+      {
+       "s": "¿A qué hora es la sesión?",
+       "o": [
+        "A las 12:00.",
+        "A las 16:00.",
+        "A las 18:00.",
+        "A las 20:00."
+       ],
+       "a": 2,
+       "e": "Hora: 18:00。",
+       "ev": "Hora: 18:00"
+      },
+      {
+       "s": "¿Cuánto paga un niño de 10 años?",
+       "o": [
+        "2 euros.",
+        "4 euros.",
+        "6 euros.",
+        "8 euros."
+       ],
+       "a": 1,
+       "e": "menores de 12 años: 4 euros。",
+       "ev": "menores de 12 años: 4 euros"
+      },
+      {
+       "s": "¿Qué aparece en la pantalla?",
+       "o": [
+        "Las letras de las canciones.",
+        "Anuncios.",
+        "Fotos de fans.",
+        "El precio."
+       ],
+       "a": 0,
+       "e": "las letras de las canciones aparecen en la pantalla。",
+       "ev": "las letras de las canciones aparecen en la pantalla"
+      },
+      {
+       "s": "¿Qué NO puedes hacer?",
+       "o": [
+        "Cantar.",
+        "Llevar ropa de personaje.",
+        "Comer en la sala.",
+        "Ir con amigos."
+       ],
+       "a": 2,
+       "e": "No está permitido comer en la sala。",
+       "ev": "No está permitido comer en la sala"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Los sábados mi familia y yo {0} una película en casa. Mi padre {1} palomitas y mi madre prepara zumo.",
+    "Mi hermano pequeño {2} los dibujos animados. Yo {3} las películas musicales porque me gusta {4}. Después de la película, todos {5} en la cocina juntos."
+   ],
+   "words": [
+    "vemos",
+    "compra",
+    "prefiere",
+    "prefiero",
+    "cantar",
+    "cenamos"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍你最喜欢的一部电影或动画,内容包括:<br>(1) 名字、类型;<br>(2) 主角是谁、做什么;<br>(3) 你为什么喜欢它,和谁一起看。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Mi película favorita",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "一般现在时：规则动词",
+   "q": "1–7、9、11–16、25–30",
+   "r": "-ar: -o, -as, -a, -amos, -áis, -an；-er: -o, -es, -e, -emos, -éis, -en；-ir: -o, -es, -e, -imos, -ís, -en。",
+   "l": []
+  },
+  {
+   "t": "gustar",
+   "q": "10、29",
+   "r": "me gusta + 单数或原形：me gusta cantar。",
+   "l": []
+  },
+  {
+   "t": "es / está",
+   "q": "8、11、17",
+   "r": "电影的年份、身份用 ser；在哪个平台能看用 estar。",
+   "l": []
+  },
+  {
+   "t": "阅读：告示",
+   "q": "21–24",
+   "r": "看清时间、价格、禁止事项（no está permitido）。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la película",
+   "n.f.",
+   "电影",
+   "Es una película de animación."
+  ],
+  [
+   "la animación",
+   "n.f.",
+   "动画",
+   "Me gusta la animación."
+  ],
+  [
+   "el demonio",
+   "n.m.",
+   "恶魔",
+   "Luchan contra demonios."
+  ],
+  [
+   "luchar",
+   "v.",
+   "战斗",
+   "Por la noche luchan."
+  ],
+  [
+   "proteger",
+   "v.",
+   "保护",
+   "Su música protege a las personas."
+  ],
+  [
+   "el secreto",
+   "n.m.",
+   "秘密",
+   "Tienen un secreto."
+  ],
+  [
+   "el éxito",
+   "n.m.",
+   "成功，热门",
+   "Es un gran éxito."
+  ],
+  [
+   "la sesión",
+   "n.f.",
+   "场次",
+   "Hay una sesión especial."
+  ],
+  [
+   "la pantalla",
+   "n.f.",
+   "屏幕",
+   "Las letras aparecen en la pantalla."
+  ],
+  [
+   "las palomitas",
+   "n.f.pl.",
+   "爆米花",
+   "Mi padre compra palomitas."
+  ],
+  [
+   "el zumo",
+   "n.m.",
+   "果汁",
+   "Mi madre prepara zumo."
+  ],
+  [
+   "los dibujos animados",
+   "n.m.pl.",
+   "动画片",
+   "Mi hermano prefiere los dibujos animados."
+  ]
+ ]
+}

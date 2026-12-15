@@ -1,0 +1,483 @@
+{
+ "id": "a1-08",
+ "level": "A1",
+ "no": 8,
+ "title": "Lisa 与泰国特辑",
+ "theme": "女团",
+ "focus": "estar 与 hay",
+ "minutes": 50,
+ "units": [
+  "a1-05",
+  "a1-06",
+  "a1-03"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Tailandia ___ en Asia.",
+     "o": [
+      "está",
+      "es",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "位置用 estar。"
+    },
+    {
+     "s": "En Bangkok ___ muchos templos.",
+     "o": [
+      "hay",
+      "están",
+      "son",
+      "es"
+     ],
+     "a": 0,
+     "e": "“有很多寺庙”：hay。"
+    },
+    {
+     "s": "El hotel de la serie ___ en una isla.",
+     "o": [
+      "está",
+      "es",
+      "hay",
+      "están"
+     ],
+     "a": 0,
+     "e": "位置：está en una isla。"
+    },
+    {
+     "s": "¿Dónde ___ los baños, por favor?",
+     "o": [
+      "están",
+      "hay",
+      "son",
+      "está"
+     ],
+     "a": 0,
+     "e": "问已知东西的位置：están（复数）。"
+    },
+    {
+     "s": "¿___ un supermercado cerca?",
+     "o": [
+      "Hay",
+      "Está",
+      "Es",
+      "Están"
+     ],
+     "a": 0,
+     "e": "问“有没有”：¿Hay…?"
+    },
+    {
+     "s": "Lisa ___ de Tailandia.",
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "来源用 ser。"
+    },
+    {
+     "s": "Hoy ___ (yo) muy cansada.",
+     "o": [
+      "estoy",
+      "soy",
+      "hay",
+      "está"
+     ],
+     "a": 0,
+     "e": "心情/状态：estoy。"
+    },
+    {
+     "s": "La playa ___ muy bonita.",
+     "o": [
+      "es",
+      "hay",
+      "son",
+      "están"
+     ],
+     "a": 0,
+     "e": "描述特点：es bonita。"
+    },
+    {
+     "s": "En mi ciudad no ___ playa.",
+     "o": [
+      "hay",
+      "está",
+      "es",
+      "son"
+     ],
+     "a": 0,
+     "e": "hay 的否定：no hay。"
+    },
+    {
+     "s": "Mis amigos ___ en la piscina.",
+     "o": [
+      "están",
+      "son",
+      "hay",
+      "es"
+     ],
+     "a": 0,
+     "e": "位置：están。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "Lisa es una cantante de BLACKPINK. {0} de Tailandia. Su ciudad natal, Buriram, {1} en el noreste del país.",
+    "En 2025 Lisa también {2} actriz: aparece en la tercera temporada de la serie estadounidense «The White Lotus». La serie pasa en un hotel de lujo que {3} en Tailandia.",
+    "En el hotel {4} playas, piscinas y un spa. Los personajes {5} de vacaciones, pero tienen muchos problemas. Lisa interpreta a una chica que trabaja en el hotel.",
+    "Mi familia y yo {6} de viaje en Tailandia ahora mismo. Nuestro hotel está cerca del mar. En el desayuno {7} frutas tropicales riquísimas. ¡Es un viaje fantástico!"
+   ],
+   "items": [
+    {
+     "o": [
+      "Es",
+      "Está",
+      "Hay",
+      "Son"
+     ],
+     "a": 0,
+     "e": "来源：ser de。"
+    },
+    {
+     "o": [
+      "está",
+      "es",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "城市的位置：estar。"
+    },
+    {
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "身份/职业：es actriz。"
+    },
+    {
+     "o": [
+      "está",
+      "es",
+      "hay",
+      "están"
+     ],
+     "a": 0,
+     "e": "酒店的位置：está。"
+    },
+    {
+     "o": [
+      "hay",
+      "están",
+      "es",
+      "son"
+     ],
+     "a": 0,
+     "e": "“有”：hay playas…"
+    },
+    {
+     "o": [
+      "están",
+      "son",
+      "hay",
+      "es"
+     ],
+     "a": 0,
+     "e": "estar de vacaciones = 在度假。"
+    },
+    {
+     "o": [
+      "estamos",
+      "somos",
+      "hay",
+      "están"
+     ],
+     "a": 0,
+     "e": "estar de viaje = 在旅行；nosotros → estamos。"
+    },
+    {
+     "o": [
+      "hay",
+      "están",
+      "son",
+      "es"
+     ],
+     "a": 0,
+     "e": "早餐里“有”水果：hay。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "泰国海滩",
+     "imgQuery": "Thailand beach resort",
+     "body": [
+      "Lisa, de BLACKPINK, es tailandesa. Es una de las artistas más famosas de Asia. Habla tailandés, coreano, inglés y un poco de japonés.",
+      "En 2025 participa en la serie «The White Lotus», de HBO. Es la tercera temporada y pasa en Tailandia. Para Lisa, es su primer papel como actriz.",
+      "Tailandia es un país muy turístico. Hay playas preciosas, templos antiguos y comida muy rica."
+     ],
+     "items": [
+      {
+       "s": "¿De dónde es Lisa?",
+       "o": [
+        "De Corea.",
+        "De Tailandia.",
+        "De Japón.",
+        "De China."
+       ],
+       "a": 1,
+       "e": "Lisa … es tailandesa。",
+       "ev": "es tailandesa"
+      },
+      {
+       "s": "¿Cuántos idiomas habla, más o menos?",
+       "o": [
+        "Uno.",
+        "Dos.",
+        "Cuatro.",
+        "Seis."
+       ],
+       "a": 2,
+       "e": "泰语、韩语、英语和一点日语，共四种。",
+       "ev": "Habla tailandés, coreano, inglés y un poco de japonés"
+      },
+      {
+       "s": "¿Dónde pasa la tercera temporada de «The White Lotus»?",
+       "o": [
+        "En Corea.",
+        "En Tailandia.",
+        "En Japón.",
+        "En España."
+       ],
+       "a": 1,
+       "e": "pasa en Tailandia。",
+       "ev": "pasa en Tailandia"
+      },
+      {
+       "s": "¿Qué hay en Tailandia, según el texto?",
+       "o": [
+        "Nieve y montañas.",
+        "Playas, templos y comida rica.",
+        "Muchos castillos.",
+        "Desiertos."
+       ],
+       "a": 1,
+       "e": "Hay playas preciosas, templos antiguos y comida muy rica。",
+       "ev": "Hay playas preciosas, templos antiguos y comida muy rica"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "酒店介绍",
+     "imgQuery": "hotel room description",
+     "body": [
+      "Hotel Mar Azul. Nuestro hotel está en la playa, a diez minutos del centro.",
+      "Hay cuarenta habitaciones. Todas tienen baño, aire acondicionado y wifi. En el primer piso están el restaurante y la cafetería. La piscina está en el jardín.",
+      "El desayuno es de siete a diez y media. Los domingos hay música en directo en la terraza."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde está el hotel?",
+       "o": [
+        "En el centro.",
+        "En la playa.",
+        "En la montaña.",
+        "En el aeropuerto."
+       ],
+       "a": 1,
+       "e": "está en la playa。",
+       "ev": "Nuestro hotel está en la playa"
+      },
+      {
+       "s": "¿Cuántas habitaciones hay?",
+       "o": [
+        "Diez.",
+        "Veinte.",
+        "Cuarenta.",
+        "Cien."
+       ],
+       "a": 2,
+       "e": "Hay cuarenta habitaciones。",
+       "ev": "Hay cuarenta habitaciones"
+      },
+      {
+       "s": "¿Dónde está la piscina?",
+       "o": [
+        "En el primer piso.",
+        "En el jardín.",
+        "En la terraza.",
+        "En el centro."
+       ],
+       "a": 1,
+       "e": "La piscina está en el jardín。",
+       "ev": "La piscina está en el jardín"
+      },
+      {
+       "s": "¿Qué hay los domingos?",
+       "o": [
+        "Un mercado.",
+        "Música en directo.",
+        "Una fiesta en la piscina.",
+        "Clases de cocina."
+       ],
+       "a": 1,
+       "e": "Los domingos hay música en directo。",
+       "ev": "hay música en directo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Mi barrio es pequeño pero muy bonito. {0} un parque, dos supermercados y una biblioteca.",
+    "Mi casa {1} al lado del parque. El instituto está {2} de mi casa, a cinco minutos a pie. Cerca del instituto {3} una tienda de K-pop. Mis amigos y yo siempre {4} allí después de clase. ¡Es mi {5} favorito!"
+   ],
+   "words": [
+    "Hay",
+    "está",
+    "cerca",
+    "hay",
+    "estamos",
+    "lugar"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍你住的街区或城市,内容包括:<br>(1) 它在哪里;<br>(2) 那里有什么(至少四样);<br>(3) 你最喜欢的地方在哪里、为什么。<br>请正确使用 estar 和 hay。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Mi barrio",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "estar 表示位置",
+   "q": "1、3、4、10、12、14、16、25、26、28",
+   "r": "已知的东西在哪里：El hotel está en la playa。",
+   "l": []
+  },
+  {
+   "t": "hay",
+   "q": "2、5、9、15、18、27",
+   "r": "引出新东西：Hay muchos templos；否定 no hay；单复数都是 hay。",
+   "l": []
+  },
+  {
+   "t": "estar 固定搭配",
+   "q": "16、17",
+   "r": "estar de vacaciones（度假）、estar de viaje（在旅行）。",
+   "l": []
+  },
+  {
+   "t": "ser 表示来源、职业",
+   "q": "6、11、13",
+   "r": "Es de Tailandia；Es actriz。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la ciudad natal",
+   "n.f.",
+   "家乡",
+   "Su ciudad natal es Buriram."
+  ],
+  [
+   "el noreste",
+   "n.m.",
+   "东北部",
+   "Está en el noreste del país."
+  ],
+  [
+   "el lujo",
+   "n.m.",
+   "奢华",
+   "Es un hotel de lujo."
+  ],
+  [
+   "la temporada",
+   "n.f.",
+   "季",
+   "Es la tercera temporada."
+  ],
+  [
+   "el papel",
+   "n.m.",
+   "角色",
+   "Es su primer papel."
+  ],
+  [
+   "turístico, -a",
+   "adj.",
+   "旅游的",
+   "Es un país turístico."
+  ],
+  [
+   "el templo",
+   "n.m.",
+   "寺庙",
+   "Hay templos antiguos."
+  ],
+  [
+   "la piscina",
+   "n.f.",
+   "游泳池",
+   "La piscina está en el jardín."
+  ],
+  [
+   "el aire acondicionado",
+   "n.m.",
+   "空调",
+   "Hay aire acondicionado."
+  ],
+  [
+   "la terraza",
+   "n.f.",
+   "露台",
+   "Hay música en la terraza."
+  ],
+  [
+   "el barrio",
+   "n.m.",
+   "街区",
+   "Mi barrio es pequeño."
+  ],
+  [
+   "a pie",
+   "短语",
+   "步行",
+   "Está a cinco minutos a pie."
+  ]
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "id": "a1-07",
+ "level": "A1",
+ "no": 7,
+ "title": "《这份爱可以翻译吗？》特辑",
+ "theme": "韩剧",
+ "focus": "疑问词",
+ "minutes": 50,
+ "units": [
+  "a1-10",
+  "a1-04",
+  "a1-07"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "—¿___ se llama la serie? —«Can This Love Be Translated?».",
+     "o": [
+      "Cómo",
+      "Qué",
+      "Dónde",
+      "Cuándo"
+     ],
+     "a": 0,
+     "e": "问名字：¿Cómo se llama…?"
+    },
+    {
+     "s": "—¿___ es el protagonista? —Kim Seon-ho.",
+     "o": [
+      "Quién",
+      "Qué",
+      "Cuál",
+      "Cuánto"
+     ],
+     "a": 0,
+     "e": "问人：quién。"
+    },
+    {
+     "s": "—¿___ idiomas habla Ho-jin? —Muchos.",
+     "o": [
+      "Cuántos",
+      "Cuántas",
+      "Cuánto",
+      "Qué tal"
+     ],
+     "a": 0,
+     "e": "idiomas 阳性复数 → cuántos。"
+    },
+    {
+     "s": "—¿___ es la serie? —De 2026.",
+     "o": [
+      "De cuándo",
+      "Dónde",
+      "Cómo",
+      "Por qué"
+     ],
+     "a": 0,
+     "e": "问年份：¿De cuándo es?"
+    },
+    {
+     "s": "—¿___ ves la serie? —En Netflix.",
+     "o": [
+      "Dónde",
+      "Cuándo",
+      "Quién",
+      "Cuál"
+     ],
+     "a": 0,
+     "e": "问地点：dónde。"
+    },
+    {
+     "s": "—¿___ te gusta la serie? —Porque es divertida.",
+     "o": [
+      "Por qué",
+      "Porque",
+      "Qué",
+      "Cómo"
+     ],
+     "a": 0,
+     "e": "问原因：por qué（分开写、带重音）。"
+    },
+    {
+     "s": "—¿___ es tu personaje favorito? —Mu-hee.",
+     "o": [
+      "Cuál",
+      "Qué",
+      "Quiénes",
+      "Cuánto"
+     ],
+     "a": 0,
+     "e": "在几个中选：cuál。"
+    },
+    {
+     "s": "—¿___ ves la serie? —Con mi madre.",
+     "o": [
+      "Con quién",
+      "Quién",
+      "A quién",
+      "De quién"
+     ],
+     "a": 0,
+     "e": "介词放在疑问词前：con quién。"
+    },
+    {
+     "s": "—¿___ episodios ves al día? —Dos.",
+     "o": [
+      "Cuántos",
+      "Cuántas",
+      "Cuál",
+      "Qué tal"
+     ],
+     "a": 0,
+     "e": "episodios 阳性复数 → cuántos。"
+    },
+    {
+     "s": "—¿___ estás? —Muy bien, gracias.",
+     "o": [
+      "Cómo",
+      "Qué",
+      "Dónde",
+      "Quién"
+     ],
+     "a": 0,
+     "e": "问候：¿Cómo estás?"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "Entrevista a Laura, una fan española de los dramas coreanos.",
+    "—Hola, Laura. ¿{0} serie estás viendo ahora? —«Can This Love Be Translated?». Es una serie coreana de 2026.",
+    "—¿{1} son los protagonistas? —Kim Seon-ho y Go Youn-jung. —¿{2} es la historia? —Es romántica y divertida. Él es intérprete y habla muchos idiomas. Ella es una actriz muy famosa.",
+    "—¿{3} la ves? —En Netflix, por la noche. —¿{4} la ves? —Con mi hermana. —¿{5} te gusta tanto? —Porque viajan a muchos países y aprendo palabras de otros idiomas. —¿{6} episodios ves al día? —Uno o dos. —¿Y {7} es tu escena favorita? —¡Una en Japón, pero no puedo contar más!"
+   ],
+   "items": [
+    {
+     "o": [
+      "Qué",
+      "Cuál",
+      "Quién",
+      "Cómo"
+     ],
+     "a": 0,
+     "e": "qué + 名词：¿Qué serie?"
+    },
+    {
+     "o": [
+      "Quiénes",
+      "Quién",
+      "Qué",
+      "Cuáles"
+     ],
+     "a": 0,
+     "e": "问多个人：quiénes。"
+    },
+    {
+     "o": [
+      "Cómo",
+      "Qué",
+      "Cuál",
+      "Dónde"
+     ],
+     "a": 0,
+     "e": "问“怎么样”：cómo。"
+    },
+    {
+     "o": [
+      "Dónde",
+      "Cuándo",
+      "Quién",
+      "Cuánto"
+     ],
+     "a": 0,
+     "e": "回答 En Netflix → dónde。"
+    },
+    {
+     "o": [
+      "Con quién",
+      "Quién",
+      "Con qué",
+      "Cuál"
+     ],
+     "a": 0,
+     "e": "回答 Con mi hermana → con quién。"
+    },
+    {
+     "o": [
+      "Por qué",
+      "Porque",
+      "Qué",
+      "Cómo"
+     ],
+     "a": 0,
+     "e": "问原因 por qué。"
+    },
+    {
+     "o": [
+      "Cuántos",
+      "Cuántas",
+      "Cuánto",
+      "Qué tal"
+     ],
+     "a": 0,
+     "e": "episodios → cuántos。"
+    },
+    {
+     "o": [
+      "cuál",
+      "qué",
+      "quién",
+      "cómo"
+     ],
+     "a": 0,
+     "e": "ser 前在几个中选：cuál es。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "剧照：机场",
+     "imgQuery": "Kim Seon-ho Go Youn-jung drama",
+     "body": [
+      "«Can This Love Be Translated?» es una serie coreana de Netflix de 2026. Los protagonistas son Kim Seon-ho y Go Youn-jung.",
+      "Kim Seon-ho interpreta a Ho-jin, un intérprete que habla varios idiomas. Go Youn-jung es Mu-hee, una actriz muy famosa. Él trabaja como su intérprete y viajan juntos a otros países.",
+      "La serie es una de las series coreanas más vistas en Netflix en 2026."
+     ],
+     "items": [
+      {
+       "s": "¿Quién es Ho-jin?",
+       "o": [
+        "Un actor.",
+        "Un intérprete.",
+        "Un cantante.",
+        "Un médico."
+       ],
+       "a": 1,
+       "e": "Ho-jin, un intérprete。",
+       "ev": "un intérprete que habla varios idiomas"
+      },
+      {
+       "s": "¿Quién es Mu-hee?",
+       "o": [
+        "Una actriz famosa.",
+        "Una profesora.",
+        "Una periodista.",
+        "Una estudiante."
+       ],
+       "a": 0,
+       "e": "Mu-hee, una actriz muy famosa。",
+       "ev": "una actriz muy famosa"
+      },
+      {
+       "s": "¿Qué hacen juntos?",
+       "o": [
+        "Estudian.",
+        "Viajan a otros países.",
+        "Cocinan.",
+        "Bailan."
+       ],
+       "a": 1,
+       "e": "viajan juntos a otros países。",
+       "ev": "viajan juntos a otros países"
+      },
+      {
+       "s": "¿Qué dice el texto sobre su éxito?",
+       "o": [
+        "Nadie la ve.",
+        "Es una de las más vistas en Netflix en 2026.",
+        "Es solo para niños.",
+        "No está en Netflix."
+       ],
+       "a": 1,
+       "e": "una de las series coreanas más vistas。",
+       "ev": "una de las series coreanas más vistas"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "语言交换广告",
+     "imgQuery": "language exchange poster",
+     "body": [
+      "¿Hablas chino o coreano? ¿Quieres aprender español?",
+      "Somos Pablo y Marta, dos estudiantes de Madrid. Queremos aprender chino y coreano. Buscamos personas para hacer intercambio de idiomas: media hora en español y media hora en tu idioma.",
+      "¿Dónde? En la biblioteca del barrio. ¿Cuándo? Los miércoles a las seis. ¿Cuánto cuesta? ¡Es gratis! Escríbenos a intercambio.madrid@correo.es."
+     ],
+     "items": [
+      {
+       "s": "¿Qué quieren aprender Pablo y Marta?",
+       "o": [
+        "Inglés.",
+        "Chino y coreano.",
+        "Japonés.",
+        "Francés."
+       ],
+       "a": 1,
+       "e": "Queremos aprender chino y coreano。",
+       "ev": "Queremos aprender chino y coreano"
+      },
+      {
+       "s": "¿Dónde es el intercambio?",
+       "o": [
+        "En un bar.",
+        "En la biblioteca del barrio.",
+        "En la universidad.",
+        "En casa."
+       ],
+       "a": 1,
+       "e": "En la biblioteca del barrio。",
+       "ev": "En la biblioteca del barrio"
+      },
+      {
+       "s": "¿Cuándo es?",
+       "o": [
+        "Los lunes.",
+        "Los miércoles a las seis.",
+        "Los viernes.",
+        "Los sábados."
+       ],
+       "a": 1,
+       "e": "Los miércoles a las seis。",
+       "ev": "Los miércoles a las seis"
+      },
+      {
+       "s": "¿Cuánto cuesta?",
+       "o": [
+        "Cinco euros.",
+        "Diez euros.",
+        "Es gratis.",
+        "No se dice."
+       ],
+       "a": 2,
+       "e": "¡Es gratis!",
+       "ev": "¡Es gratis!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Hola, me llamo Kai. Soy de Corea y vivo en Valencia. {0} tres idiomas: coreano, inglés y un poco de español.",
+    "Quiero {1} más español, por eso hago intercambio con una chica española. Ella me pregunta: «¿{2} tiempo llevas en España?». Yo contesto: «Seis meses». Luego me pregunta: «¿{3} te gusta más de España?». Y yo digo: «¡La {4}! Sobre todo la paella». Al final, ella me enseña una {5} nueva cada día."
+   ],
+   "words": [
+    "Hablo",
+    "aprender",
+    "Cuánto",
+    "Qué",
+    "comida",
+    "palabra"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "你要采访一位西班牙同学。请用西班牙语写一段采访对话(至少 6 个问题和回答),内容可以包括:姓名、年龄、来自哪里、住在哪里、喜欢什么、最喜欢的歌手或剧。请使用不同的疑问词。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Entrevista",
+   "closing": "—¡Muchas gracias!"
+  }
+ ],
+ "points": [
+  {
+   "t": "疑问词",
+   "q": "1–10、11–18",
+   "r": "qué, quién/quiénes, cómo, dónde, cuándo, cuánto/a/os/as, cuál, por qué：都带重音；介词前置（con quién）。",
+   "l": [
+    "¿Cuál es…? / ¿Qué + 名词…?"
+   ]
+  },
+  {
+   "t": "por qué / porque",
+   "q": "6、16",
+   "r": "问“为什么”分开带重音；答“因为”连写不带重音。",
+   "l": []
+  },
+  {
+   "t": "ser 表示身份",
+   "q": "21、22",
+   "r": "Es un intérprete, es una actriz。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el / la intérprete",
+   "n.",
+   "口译员",
+   "Es intérprete."
+  ],
+  [
+   "el idioma",
+   "n.m.",
+   "语言",
+   "Habla muchos idiomas."
+  ],
+  [
+   "traducir",
+   "v.",
+   "翻译",
+   "Traduce del coreano al inglés."
+  ],
+  [
+   "el / la actor, actriz",
+   "n.",
+   "演员",
+   "Es una actriz famosa."
+  ],
+  [
+   "viajar",
+   "v.",
+   "旅行",
+   "Viajan a otros países."
+  ],
+  [
+   "el país",
+   "n.m.",
+   "国家",
+   "Visitan muchos países."
+  ],
+  [
+   "la entrevista",
+   "n.f.",
+   "采访",
+   "Es una entrevista."
+  ],
+  [
+   "el intercambio",
+   "n.m.",
+   "交换",
+   "Hacemos intercambio de idiomas."
+  ],
+  [
+   "la biblioteca",
+   "n.f.",
+   "图书馆",
+   "En la biblioteca del barrio."
+  ],
+  [
+   "gratis",
+   "adj.",
+   "免费的",
+   "¡Es gratis!"
+  ],
+  [
+   "buscar",
+   "v.",
+   "寻找",
+   "Buscamos personas."
+  ],
+  [
+   "contestar",
+   "v.",
+   "回答",
+   "Yo contesto: seis meses."
+  ]
+ ]
+}

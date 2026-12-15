@@ -155,6 +155,7 @@ function confetti() {
 }
 const stars = (() => { let s = 7, r = () => (s = (s * 9301 + 49297) % 233280) / 233280, o = []; for (let i = 0; i < 46; i++) { const z = (r() * 1.6 + .6).toFixed(1); o.push(`radial-gradient(${z}px ${z}px at ${(r() * 100).toFixed(1)}% ${(r() * 70).toFixed(1)}%,#fff 50%,transparent 51%)`); } return o.join(','); })();
 const BG = {
+  cloud: { n: '云白', s: 'light', v: 'radial-gradient(at 0% 0%,#dfe9ff 0,transparent 45%),radial-gradient(at 100% 10%,#ffe1ec 0,transparent 40%),radial-gradient(at 50% 100%,#e3f7f1 0,transparent 50%),#f6f7fb' },
   cream: { n: '奶油纸', s: 'light', v: 'radial-gradient(at 12% 8%,#ffe0bd 0,transparent 45%),radial-gradient(at 92% 18%,#ffd0de 0,transparent 42%),radial-gradient(at 40% 100%,#d6eaff 0,transparent 55%),#fbf6ee' },
   sakura: { n: '樱花', s: 'light', v: 'radial-gradient(at 18% 0%,#ffb9d4 0,transparent 50%),radial-gradient(at 100% 38%,#ffd6b3 0,transparent 45%),radial-gradient(at 0% 100%,#e6d1ff 0,transparent 55%),#fff0f6' },
   mint: { n: '薄荷苏打', s: 'light', v: 'radial-gradient(at 8% 8%,#b2f2d8 0,transparent 50%),radial-gradient(at 92% 28%,#c4e6ff 0,transparent 45%),radial-gradient(at 50% 100%,#fff1a8 0,transparent 55%),#eefaf5' },
@@ -164,13 +165,13 @@ const BG = {
   night: { n: '夜空', s: 'dark', v: stars + ',radial-gradient(at 85% 0%,#4b3a9a 0,transparent 55%),linear-gradient(180deg,#0a0d2a,#1a1745 62%,#3a2554)' },
   ink: { n: '墨黑', s: 'dark', v: 'radial-gradient(at 85% 0%,#2c2a40 0,transparent 50%),radial-gradient(at 0% 100%,#1f2a3a 0,transparent 50%),#111116' }
 };
-S.ap ??= { bg: 'cream', blur: 0, dim: 20, theme: 'auto', desk: true };
+S.ap ??= { bg: 'cloud', blur: 0, dim: 20, theme: 'auto', desk: true };
 S.ap.ui ??= 'glass';
 if (S.ap.photo) { try { localStorage.setItem('sxbg', S.ap.photo); delete S.ap.photo; save(); } catch {} }
 let PHOTO = null; try { PHOTO = localStorage.getItem('sxbg'); } catch {}
 let apLast = '';
 function applyAp() {
-  const a = S.ap, b = BG[a.bg] || BG.cream, photo = a.bg === 'photo' && PHOTO, el = $('#bgl');
+  const a = S.ap, b = BG[a.bg] || BG.cloud, photo = a.bg === 'photo' && PHOTO, el = $('#bgl');
   const bgv = photo ? 'photo' : a.bg;
   if (bgv !== apLast) { el.style.background = photo ? `center / cover no-repeat url("${PHOTO}")` : b.v; apLast = bgv; }
   el.style.setProperty('--blur', (photo ? a.blur : 0) + 'px');
@@ -421,7 +422,7 @@ function vSettings(still) {
     <div class="row"><span class="ic" style="background:#30b0c7">${ic('copy')}</span><span class="lb">复制备份<small>做题记录、学习进度、错题、生词</small></span><button class="lnk" id="copyback">复制</button></div>
     <div class="row"><span class="ic" style="background:#ff3b30">${ic('trash')}</span><span class="lb">清空做题记录</span><button class="lnk danger" id="clearrec">清空</button></div>
   </div>
-  <p class="about">西语试卷 v1.3 · 数据只保存在这台手机上</p></div></div>`;
+  <p class="about">西语试卷 v1.4 · 数据只保存在这台手机上</p></div></div>`;
   if (still) scrollTo(0, y);
 }
 

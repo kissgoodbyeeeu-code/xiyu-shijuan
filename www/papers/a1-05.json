@@ -1,0 +1,477 @@
+{
+ "id": "a1-05",
+ "level": "A1",
+ "no": 5,
+ "title": "《难哄》特辑",
+ "theme": "国剧",
+ "focus": "ser 与 estar 入门",
+ "minutes": 50,
+ "units": [
+  "a1-06",
+  "a1-05",
+  "a1-04"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Mi prima Ana ___ una chica alegre.",
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "性格用 ser。"
+    },
+    {
+     "s": "Hoy Ana ___ triste.",
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 1,
+     "e": "暂时的心情用 estar。"
+    },
+    {
+     "s": "La universidad ___ en una ciudad grande.",
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 1,
+     "e": "位置用 estar。"
+    },
+    {
+     "s": "En la serie ___ muchos personajes.",
+     "o": [
+      "están",
+      "son",
+      "hay",
+      "es"
+     ],
+     "a": 2,
+     "e": "引出“有很多人物”用 hay。"
+    },
+    {
+     "s": "Bai Jingting ___ actor.",
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "soy"
+     ],
+     "a": 0,
+     "e": "职业用 ser。"
+    },
+    {
+     "s": "Mis padres ___ en casa ahora.",
+     "o": [
+      "son",
+      "están",
+      "hay",
+      "es"
+     ],
+     "a": 1,
+     "e": "位置用 estar。"
+    },
+    {
+     "s": "¿Qué hora ___?",
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "问时间：¿Qué hora es?"
+    },
+    {
+     "s": "Estoy muy ___ porque tengo un examen.",
+     "o": [
+      "nerviosa",
+      "nervioso es",
+      "nerviosas",
+      "nervios"
+     ],
+     "a": 0,
+     "e": "女生说：estoy nerviosa。"
+    },
+    {
+     "s": "El café ___ muy caliente. ¡Cuidado!",
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 1,
+     "e": "此刻很烫：estar caliente。"
+    },
+    {
+     "s": "Ana y yo ___ amigas.",
+     "o": [
+      "somos",
+      "estamos",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "关系用 ser，nosotras → somos。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "«难哄» (The First Frost) {0} una serie china de 2025. Los protagonistas son Bai Jingting y Zhang Ruonan. La historia {1} romántica y también un poco triste.",
+    "La protagonista, Wen Yifan, {2} una chica tranquila y trabajadora. El protagonista, Sang Yan, es inteligente y un poco orgulloso. Ellos {3} compañeros de instituto, pero luego no se ven durante muchos años.",
+    "En la serie {4} muchas escenas en la ciudad. Mi escena favorita {5} en un restaurante pequeño. Cuando veo la serie, {6} muy contenta. Mi hermana dice que Bai Jingting es muy {7}."
+   ],
+   "items": [
+    {
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "身份：es una serie。"
+    },
+    {
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "性质：es romántica。"
+    },
+    {
+     "o": [
+      "es",
+      "está",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "性格：es tranquila。"
+    },
+    {
+     "o": [
+      "son",
+      "están",
+      "hay",
+      "es"
+     ],
+     "a": 0,
+     "e": "关系：son compañeros。"
+    },
+    {
+     "o": [
+      "hay",
+      "están",
+      "son",
+      "es"
+     ],
+     "a": 0,
+     "e": "引出“有很多场景”：hay。"
+    },
+    {
+     "o": [
+      "está",
+      "es",
+      "hay",
+      "son"
+     ],
+     "a": 0,
+     "e": "场景发生地点（位置）：está en un restaurante。"
+    },
+    {
+     "o": [
+      "estoy",
+      "soy",
+      "hay",
+      "es"
+     ],
+     "a": 0,
+     "e": "心情：estoy contenta。"
+    },
+    {
+     "o": [
+      "guapo",
+      "guapa",
+      "guapos",
+      "guapas"
+     ],
+     "a": 0,
+     "e": "形容男生：guapo。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "剧集海报",
+     "imgQuery": "The First Frost Bai Jingting Zhang Ruonan",
+     "body": [
+      "«The First Frost» (《难哄》) es una serie china romántica. Se estrena en 2025 y es muy popular en internet: sus vídeos cortos tienen miles de millones de visitas.",
+      "Los protagonistas son Bai Jingting y Zhang Ruonan. Ella interpreta a Wen Yifan y él, a Sang Yan. Son compañeros de clase en el instituto y se encuentran otra vez años después.",
+      "La serie está basada en una novela muy famosa."
+     ],
+     "items": [
+      {
+       "s": "¿De qué año es la serie?",
+       "o": [
+        "2023.",
+        "2024.",
+        "2025.",
+        "2026."
+       ],
+       "a": 2,
+       "e": "Se estrena en 2025。",
+       "ev": "Se estrena en 2025"
+      },
+      {
+       "s": "¿A quién interpreta Zhang Ruonan?",
+       "o": [
+        "A Sang Yan.",
+        "A Wen Yifan.",
+        "A una profesora.",
+        "A la madre."
+       ],
+       "a": 1,
+       "e": "Ella interpreta a Wen Yifan。",
+       "ev": "Ella interpreta a Wen Yifan"
+      },
+      {
+       "s": "¿Dónde se conocen los protagonistas?",
+       "o": [
+        "En el trabajo.",
+        "En el instituto.",
+        "En un restaurante.",
+        "En un viaje."
+       ],
+       "a": 1,
+       "e": "Son compañeros de clase en el instituto。",
+       "ev": "Son compañeros de clase en el instituto"
+      },
+      {
+       "s": "¿En qué está basada la serie?",
+       "o": [
+        "En una película.",
+        "En una novela.",
+        "En una canción.",
+        "En un videojuego."
+       ],
+       "a": 1,
+       "e": "está basada en una novela muy famosa。",
+       "ev": "está basada en una novela"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "房间照片",
+     "imgQuery": "bedroom desk poster",
+     "body": [
+      "Mi habitación es pequeña, pero es muy bonita. Está en el segundo piso de la casa. Hay una cama, una mesa y una silla.",
+      "En la pared hay un póster de mi serie favorita. La mesa está al lado de la ventana. Encima de la mesa están mi ordenador y mis libros.",
+      "Hoy estoy un poco cansada porque estudio mucho, pero en mi habitación siempre estoy tranquila.",
+      "<span style=\"float:right\">（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Cómo es la habitación?",
+       "o": [
+        "Grande y fea.",
+        "Pequeña pero bonita.",
+        "Muy oscura.",
+        "Muy grande."
+       ],
+       "a": 1,
+       "e": "es pequeña, pero es muy bonita。",
+       "ev": "es pequeña, pero es muy bonita"
+      },
+      {
+       "s": "¿Qué hay en la pared?",
+       "o": [
+        "Una ventana.",
+        "Un póster.",
+        "Una foto de familia.",
+        "Un reloj."
+       ],
+       "a": 1,
+       "e": "En la pared hay un póster。",
+       "ev": "En la pared hay un póster"
+      },
+      {
+       "s": "¿Dónde está la mesa?",
+       "o": [
+        "Al lado de la ventana.",
+        "Al lado de la puerta.",
+        "Debajo de la cama.",
+        "En la cocina."
+       ],
+       "a": 0,
+       "e": "La mesa está al lado de la ventana。",
+       "ev": "La mesa está al lado de la ventana"
+      },
+      {
+       "s": "¿Cómo está hoy la chica?",
+       "o": [
+        "Enfadada.",
+        "Un poco cansada.",
+        "Enferma.",
+        "Muy contenta."
+       ],
+       "a": 1,
+       "e": "Hoy estoy un poco cansada。",
+       "ev": "Hoy estoy un poco cansada"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Mi casa {0} en el centro de la ciudad. {1} un piso con tres habitaciones. En el salón {2} un sofá grande y una tele.",
+    "Mi madre es profesora y mi padre es médico. Hoy mi padre {3} en el hospital y mi madre está en casa. Ella está {4} porque tiene muchos exámenes para corregir. Yo estoy {5} porque mañana es sábado."
+   ],
+   "words": [
+    "está",
+    "Es",
+    "hay",
+    "está",
+    "cansada",
+    "contenta"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍你的家或房间,内容包括:<br>(1) 它在哪里、是什么样的;<br>(2) 里面有什么、东西放在哪里;<br>(3) 你在里面的心情。<br>请正确使用 ser、estar 和 hay。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Mi casa",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "ser vs estar",
+   "q": "1、2、3、5、6、7、9、10、11–18、25–30",
+   "r": "ser：身份、性格、职业、关系、时间；estar：位置、心情、暂时状态。",
+   "l": []
+  },
+  {
+   "t": "hay",
+   "q": "4、15、27",
+   "r": "“有”：hay + un/una/数字/mucho + 名词。",
+   "l": []
+  },
+  {
+   "t": "位置表达",
+   "q": "22、23",
+   "r": "al lado de, encima de, debajo de, en la pared。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "romántico, -a",
+   "adj.",
+   "浪漫的",
+   "Es una serie romántica."
+  ],
+  [
+   "triste",
+   "adj.",
+   "难过的",
+   "Hoy está triste."
+  ],
+  [
+   "tranquilo, -a",
+   "adj.",
+   "安静的，平静的",
+   "Es una chica tranquila."
+  ],
+  [
+   "trabajador, -a",
+   "adj.",
+   "勤奋的",
+   "Es muy trabajadora."
+  ],
+  [
+   "orgulloso, -a",
+   "adj.",
+   "骄傲的",
+   "Es un poco orgulloso."
+  ],
+  [
+   "el / la compañero, -a",
+   "n.",
+   "同学，同事",
+   "Son compañeros de clase."
+  ],
+  [
+   "la escena",
+   "n.f.",
+   "场景",
+   "Mi escena favorita."
+  ],
+  [
+   "la novela",
+   "n.f.",
+   "小说",
+   "Está basada en una novela."
+  ],
+  [
+   "la pared",
+   "n.f.",
+   "墙",
+   "Hay un póster en la pared."
+  ],
+  [
+   "al lado de",
+   "短语",
+   "在……旁边",
+   "Está al lado de la ventana."
+  ],
+  [
+   "encima de",
+   "短语",
+   "在……上面",
+   "Encima de la mesa."
+  ],
+  [
+   "el piso",
+   "n.m.",
+   "楼层；公寓",
+   "Está en el segundo piso."
+  ]
+ ]
+}
