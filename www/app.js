@@ -82,7 +82,7 @@ async function route() {
   const [v, arg] = (location.hash.slice(1) || 'home').split('/');
   leavePaper();
   document.body.classList.toggle('inpaper', v === 'paper');
-  const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt') ? 'learn' : v === 'wall' ? 'settings' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
+  const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt' || v === 'wu') ? 'learn' : v === 'wall' ? 'settings' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
   document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.t === tv));
   $('#tind').style.transform = `translateX(${tn * 100}%)`;
   scrollTo(0, 0);
@@ -91,6 +91,7 @@ async function route() {
     else if (v === 'learn') await vLearn();
     else if (v === 'unit') await vUnit(arg);
     else if (v === 'vt') await vVocabTheme(arg);
+    else if (v === 'wu') await vWordUnit(arg);
     else if (v === 'wrong') await vWrong();
     else if (v === 'words') vWords();
     else if (v === 'settings') vSettings();
@@ -174,7 +175,7 @@ function applyAp() {
   const a = S.ap, b = BG[a.bg] || BG.cloud, photo = a.bg === 'photo' && PHOTO, el = $('#bgl');
   const bgv = photo ? 'photo' : a.bg;
   if (bgv !== apLast) { el.style.background = photo ? `center / cover no-repeat url("${PHOTO}")` : b.v; apLast = bgv; }
-  el.style.setProperty('--blur', (photo ? a.blur : 0) + 'px');
+  const bl = photo ? +a.blur || 0 : 0; el.style.setProperty('--blur', bl + 'px'); el.classList.toggle('blr', bl > 0);
   $('#bgv').style.setProperty('--dim', photo ? a.dim / 100 : 0);
   const th = a.theme !== 'auto' ? a.theme : photo ? null : b.s;
   const root = document.documentElement;
@@ -288,16 +289,98 @@ async function learnDyn(lv) {
 }
 async function vLearn() {
   const lv = S.lv; setLv(lv);
+  S.ltab ??= 'k';
   app.innerHTML = `<div class="view"><header class="ph"><div class="tt"><small>Aprender</small><h1>学习</h1></div></header><div class="wrapc">
-  <div class="st">${lvSeg(lv, 'data-llv')}</div>
-  <div id="ldyn" class="st" style="--i:1">${await learnDyn(lv)}</div></div></div>`;
+  <div class="seg2 glass st" id="ltab" style="--n:2;--x:${S.ltab === 'w' ? 1 : 0}"><span class="ind"></span><button data-ltab="k" aria-pressed="${S.ltab !== 'w'}">知识点</button><button data-ltab="w" aria-pressed="${S.ltab === 'w'}">课文单词</button></div>
+  <div class="st" style="--i:1">${lvSeg(lv, 'data-llv')}</div>
+  <div id="ldyn" class="st" style="--i:2">${await learnTabHtml(lv)}</div></div></div>`;
   ringGo();
 }
 async function switchLearnLv(l) {
   const old = LV.indexOf(S.lv); if (l === S.lv) return;
   S.lv = l; save(); setLv(l); hap();
   slideLv(document.querySelector('.lvseg'), l, 'data-llv');
-  await swapIn($('#ldyn'), await learnDyn(l), LV.indexOf(l) - old); ringGo();
+  await swapIn($('#ldyn'), await learnTabHtml(l), LV.indexOf(l) - old); ringGo();
+}
+const learnTabHtml = lv => S.ltab === 'w' ? wordsDyn(lv) : learnDyn(lv);
+async function switchLTab(t) {
+  if (S.ltab === t) return; const dir = t === 'w' ? 1 : -1; S.ltab = t; save(); hap();
+  const sg = $('#ltab'); sg.style.setProperty('--x', t === 'w' ? 1 : 0); sg.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.ltab === t));
+  await swapIn($('#ldyn'), await learnTabHtml(S.lv), dir); ringGo();
+}
+
+/* ---------- textbook vocabulary (课文单词) ---------- */
+const WC = {};
+const getWords = async lv => { if (lv in WC) return WC[lv]; try { const r = await fetch(`words/${lv.toLowerCase()}.json`); WC[lv] = r.ok ? await r.json() : null; } catch { WC[lv] = null; } return WC[lv]; };
+const CNN = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二', '十三', '十四', '十五', '十六'];
+S.wu ??= {};
+const uKey = (lv, n, t, j) => `U|${lv}|${n}|${t}|${j}`;
+const unitWords = u => u.texts.flatMap((t, ti) => t.w.map((w, j) => ({ w, ti, j })));
+async function wordsDyn(lv) {
+  const d = await getWords(lv);
+  if (!d) return `<div class="glass empty2"><b>${lv} 课文单词正在编写中</b><span>先去学知识点，或者做做卷子吧</span></div>`;
+  const tot = d.units.reduce((a, u) => a + unitWords(u).length, 0), got = Object.keys(S.words).filter(k => k.startsWith(`U|${lv}|`)).length;
+  const done = d.units.filter(u => (S.wu[`${lv}-${u.n}`]?.best || 0) >= 80).length;
+  return `<div class="glass lprog"><div class="ring sm"><svg viewBox="0 0 84 84"><circle class="bgc" cx="42" cy="42" r="36"/><circle class="fgc" cx="42" cy="42" r="36" data-f="${done / d.units.length}"/></svg><b>${done}<small>/${d.units.length}</small></b></div>
+    <div class="lp-t"><b>${lv} 课文单词</b><span>${esc(d.intro || '')}</span><span>共 ${d.units.length} 个单元 · ${tot} 个词 · 已收藏 ${got}</span></div></div>
+  <div class="sec-h"><h2>单元</h2><span>读课文 → 记单词 → 自测 80 分过关</span></div>
+  <div class="wunits">${d.units.map((u, i) => { const st = S.wu[`${lv}-${u.n}`], n = unitWords(u).length, c = unitWords(u).filter(x => S.words[uKey(lv, u.n, x.ti, x.j)]).length, ok = (st?.best || 0) >= 80;
+    return `<button class="glass wunit press${ok ? ' ok' : ''}" data-wu="${lv}-${u.n}" style="--i:${i}"><span class="wnum"><small>Unidad</small><b>${u.n}</b></span><span class="wt2"><em>第${CNN[u.n]}单元</em><b>${esc(u.title)}</b><i>${esc(u.zh)}</i><span class="wm">${u.texts.length} 篇课文 · ${n} 词${c ? ` · 收藏 ${c}` : ''}${st?.best != null ? ` · 自测 ${st.best} 分` : ''}</span></span>${ok ? `<span class="wok">${ic('check')}</span>` : ic('chev')}</button>`; }).join('')}</div>`;
+}
+let WQ = null;
+async function vWordUnit(key) {
+  const [lv, n] = key.split('-'); setLv(lv);
+  const d = await getWords(lv); if (!d) { location.hash = '#learn'; return; }
+  const i = d.units.findIndex(u => u.n === +n), u = d.units[i], prev = d.units[i - 1], next = d.units[i + 1];
+  const all = unitWords(u).every(x => S.words[uKey(lv, u.n, x.ti, x.j)]), st = S.wu[`${lv}-${u.n}`];
+  WQ = null;
+  app.innerHTML = `<div class="view">
+  <header class="top"><div class="row"><button class="back" data-go="#learn" aria-label="返回">${ic('back')}</button><span class="chip">${lv}</span><h1>第${CNN[u.n]}单元</h1><button class="kbtn" data-trz aria-pressed="${!!S.trz}">${S.trz ? '隐藏中文' : '显示中文'}</button></div></header>
+  <div class="wrapc${S.trz ? ' trz' : ''}" id="wuw">
+    <div class="uhero st"><em>Unidad ${u.n} · ${unitWords(u).length} 个词</em><h2>${esc(u.title)}</h2><i>${esc(u.zh)}</i></div>
+    ${u.texts.map((t, ti) => `
+      <div class="sec-h"><h2>${esc(t.t.split('·')[0].trim())}</h2><span>${esc(t.zh)}</span></div>
+      <article class="glass ktext st" style="--i:${ti + 1}"><h3>${esc((t.t.split('·')[1] || t.t).trim())}</h3>
+        ${t.p.map(p => { const m = p[0].match(/^([A-ZÁÉÍÓÚÑ][\wáéíóúñ]*(?: [A-ZÁÉÍÓÚÑ][\wáéíóúñ]*)?): (.*)$/); return `<p class="ktp">${m ? `<b class="spk">${esc(m[1])}</b>${esc(m[2])}` : esc(p[0])}<span class="kz">${esc(p[1])}</span></p>`; }).join('')}
+      </article>
+      <div class="glass wlist st" style="--i:${ti + 2}"><div class="wlh">${esc(t.t.split('·')[0].trim())} 词汇 <small>${t.w.length}</small></div>
+        ${t.w.map((w, j) => { const k = uKey(lv, u.n, ti, j); return `<div class="wl"><b>${esc(w[0])}</b><em>${esc(w[1])}</em><span>${esc(w[2])}</span><button data-ustar="${k}" aria-pressed="${!!S.words[k]}" aria-label="收藏">${ic('star')}</button></div>`; }).join('')}
+      </div>`).join('')}
+    <button class="bigbtn${all ? ' done' : ''}" data-uall="${key}">${ic('star')} ${all ? '本单元单词已全部加入生词本' : '本单元单词全部加入生词本'}</button>
+    <div class="sec-h"><h2>单元自测</h2><span>${st?.best != null ? `最好成绩 ${st.best} 分` : '10 题，80 分过关'}</span></div>
+    <div id="wq"><button class="sbtn pri wqstart" data-wqs="${key}">${ic('play')} 开始自测</button></div>
+    <div class="unav">${prev ? `<button class="sbtn" data-wu="${lv}-${prev.n}">${ic('back')}第${CNN[prev.n]}单元</button>` : '<span></span>'}${next ? `<button class="sbtn" data-wu="${lv}-${next.n}">第${CNN[next.n]}单元${ic('chev')}</button>` : ''}</div>
+  </div></div>`;
+}
+function shuffle(a) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+async function startWQ(key) {
+  const [lv, n] = key.split('-'), d = await getWords(lv), u = d.units.find(x => x.n === +n);
+  const pool = unitWords(u).map(x => x.w), qs = shuffle(pool).slice(0, 10).map((w, i) => {
+    const toEs = i % 2 === 0, others = shuffle(pool.filter(x => x !== w)).slice(0, 3);
+    const opts = shuffle([w, ...others]);
+    return { q: toEs ? w[2] : w[0], hint: toEs ? '选出对应的西语' : '选出中文意思', opts: opts.map(o => toEs ? o[0] : o[2]), a: opts.indexOf(w), w };
+  });
+  WQ = { key, qs, i: 0, ok: 0 }; renderWQ();
+}
+function renderWQ(picked) {
+  const box = $('#wq'); if (!box || !WQ) return;
+  const { qs, i } = WQ;
+  if (i >= qs.length) {
+    const sc = Math.round(WQ.ok / qs.length * 100), [lv, n] = WQ.key.split('-'), k = `${lv}-${n}`, old = S.wu[k]?.best ?? -1;
+    S.wu[k] = { best: Math.max(old, sc), t: Date.now() }; save(); markDay();
+    if (sc >= 80) { hapOk(); confetti(); }
+    box.innerHTML = `<div class="glass wqres"><b>${sc}<small>分</small></b><span>${sc >= 80 ? '过关！本单元单词记得很牢' : '再读一遍课文和词表，然后再试一次'}</span><button class="sbtn pri" data-wqs="${WQ.key}">${ic('play')} 再测一次</button></div>`;
+    return;
+  }
+  const q = qs[i];
+  box.innerHTML = `<div class="glass wqc"><div class="wqh"><span>${i + 1} / ${qs.length}</span><span>${q.hint}</span></div><p class="wqq">${esc(q.q)}</p>
+    <div class="uqo">${q.opts.map((o, k) => `<button data-wqa="${k}" class="${picked != null ? (k === q.a ? 'rt' : k === picked ? 'wr' : '') : ''}" ${picked != null ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>
+    ${picked != null ? `<p class="uqe ${picked === q.a ? 'ok' : ''}">${esc(q.w[0])}（${esc(q.w[1])}）＝ ${esc(q.w[2])}</p><button class="sbtn pri" data-wqn>${i + 1 < qs.length ? '下一题' : '看成绩'}${ic('chev')}</button>` : ''}</div>`;
+}
+async function toggleUStar(k, force) {
+  const [, lv, n, ti, j] = k.split('|'), d = await getWords(lv), u = d.units.find(x => x.n === +n), t = u.texts[+ti], w = t.w[+j];
+  if (S.words[k] && force !== true) delete S.words[k]; else S.words[k] = { w: w[0], pos: w[1], zh: w[2], eg: `第${CNN[u.n]}单元 · ${u.title}`, pid: lv, t: Date.now() };
+  save();
 }
 function ringGo() { requestAnimationFrame(() => requestAnimationFrame(() => app.querySelectorAll('.fgc').forEach(c => c.style.strokeDashoffset = 226 * (1 - c.dataset.f)))); }
 
@@ -422,7 +505,7 @@ function vSettings(still) {
     <div class="row"><span class="ic" style="background:#30b0c7">${ic('copy')}</span><span class="lb">复制备份<small>做题记录、学习进度、错题、生词</small></span><button class="lnk" id="copyback">复制</button></div>
     <div class="row"><span class="ic" style="background:#ff3b30">${ic('trash')}</span><span class="lb">清空做题记录</span><button class="lnk danger" id="clearrec">清空</button></div>
   </div>
-  <p class="about">西语试卷 v1.4 · 数据只保存在这台手机上</p></div></div>`;
+  <p class="about">西语试卷 v1.5 · 数据只保存在这台手机上</p></div></div>`;
   if (still) scrollTo(0, y);
 }
 
@@ -440,6 +523,7 @@ async function walls() {
   if (!WALLS.length && PHOTO && !S.ap.migrated) { const w = { id: 'w' + Date.now(), t: Date.now(), orig: PHOTO, out: PHOTO, thumb: await thumbOf(PHOTO), mode: 'crop', z: 1, x: 0, y: 0, blur: S.ap.blur || 0, dim: S.ap.dim ?? 20 }; WALLS = [w]; try { await idb.put(w); } catch {} S.ap.pid = w.id; S.ap.migrated = 1; save(); }
   return WALLS;
 }
+if (!PHOTO && S.ap?.bg === 'photo' && S.ap.pid) setTimeout(() => walls().then(ws => { const w = ws.find(x => x.id === S.ap.pid); if (w) { PHOTO = w.out; apLast = ''; applyAp(); } }), 0);
 async function thumbOf(src, w = 240) {
   const img = new Image(); await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = src; });
   const c = document.createElement('canvas'), s = w / img.naturalWidth; c.width = w; c.height = Math.round(img.naturalHeight * s);
@@ -449,7 +533,7 @@ const curWall = () => S.ap.bg === 'photo' ? (WALLS || []).find(w => w.id === S.a
 function bgCss() { const b = BG[S.ap.bg]; return S.ap.bg === 'photo' && PHOTO ? `center / cover no-repeat url("${PHOTO}")` : (b || BG.cream).v; }
 async function useWall(w) {
   S.ap.bg = 'photo'; S.ap.pid = w.id; S.ap.blur = w.blur || 0; S.ap.dim = w.dim ?? 20;
-  PHOTO = w.out; try { localStorage.setItem('sxbg', PHOTO); } catch { toast('存储空间不足'); }
+  PHOTO = w.out; try { localStorage.setItem('sxbg', PHOTO); } catch { try { localStorage.removeItem('sxbg'); } catch {} }
   apLast = ''; save(); applyAp();
 }
 let wtab = null, wSaveT;
@@ -498,12 +582,12 @@ async function addWall(file) {
   try {
     const url = URL.createObjectURL(file), img = new Image();
     await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = url; });
-    const sc = Math.min(1, 2000 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement('canvas');
+    const sc = Math.min(1, 4096 / Math.max(img.naturalWidth, img.naturalHeight), Math.sqrt(16e6 / (img.naturalWidth * img.naturalHeight))), c = document.createElement('canvas');
     c.width = Math.round(img.naturalWidth * sc); c.height = Math.round(img.naturalHeight * sc);
     c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
-    const orig = c.toDataURL('image/jpeg', .88);
+    const orig = c.toDataURL('image/jpeg', .92);
     const r = await openCrop(orig, {}); if (!r) return;
-    const w = { id: 'w' + Date.now(), t: Date.now(), orig, ...r, thumb: await thumbOf(r.out), blur: 0, dim: 20 };
+    const w = { id: 'w' + Date.now(), t: Date.now(), orig, ...r, thumb: await thumbOf(r.out), blur: 0, dim: 8 };
     await idb.put(w); WALLS = [w, ...(WALLS || [])]; await useWall(w); wtab = 'mine'; hapOk(); vWall(true);
   } catch (e) { toast('照片保存失败，可能是存储空间不足'); }
 }
@@ -562,24 +646,65 @@ function openCrop(src, init) {
     rng.addEventListener('input', () => { CROP.z = +rng.value; draw(); });
   });
 }
+/* smooth blur without ctx.filter (WKWebView does not support it) */
+function boxBlur(cv, r, passes = 3) {
+  const g = cv.getContext('2d'), w = cv.width, h = cv.height, id = g.getImageData(0, 0, w, h), d = id.data, t = new Uint8ClampedArray(d.length);
+  const pass = (src, dst, horiz) => {
+    const n = horiz ? w : h, m = horiz ? h : w, div = 2 * r + 1;
+    for (let j = 0; j < m; j++) {
+      let s0 = 0, s1 = 0, s2 = 0;
+      const idx = i => { i = i < 0 ? 0 : i >= n ? n - 1 : i; return (horiz ? j * w + i : i * w + j) * 4; };
+      for (let i = -r; i <= r; i++) { const k = idx(i); s0 += src[k]; s1 += src[k + 1]; s2 += src[k + 2]; }
+      for (let i = 0; i < n; i++) {
+        const k = idx(i); dst[k] = s0 / div; dst[k + 1] = s1 / div; dst[k + 2] = s2 / div; dst[k + 3] = 255;
+        const a = idx(i - r), b = idx(i + r + 1); s0 += src[b] - src[a]; s1 += src[b + 1] - src[a + 1]; s2 += src[b + 2] - src[a + 2];
+      }
+    }
+  };
+  for (let p = 0; p < passes; p++) { pass(d, t, true); pass(t, d, false); }
+  g.putImageData(id, 0, 0);
+}
+function upscale(src, w, h) {
+  let cur = src;
+  while (cur.width * 2 < w || cur.height * 2 < h) {
+    const n = document.createElement('canvas'); n.width = Math.min(w, cur.width * 2); n.height = Math.min(h, cur.height * 2);
+    const g = n.getContext('2d'); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high'; g.drawImage(cur, 0, 0, n.width, n.height); cur = n;
+  }
+  return cur;
+}
 function fitCanvas(c, w, h) {
   const { img, W, H } = CROP; c.width = w; c.height = h;
-  const x = c.getContext('2d'), sm = document.createElement('canvas');
-  sm.width = Math.max(8, Math.round(w / 24)); sm.height = Math.max(8, Math.round(h / 24));
-  const sx = sm.getContext('2d'), cs = Math.max(sm.width / W, sm.height / H);
-  sx.drawImage(img, (sm.width - W * cs) / 2, (sm.height - H * cs) / 2, W * cs, H * cs);
-  x.imageSmoothingEnabled = true; x.imageSmoothingQuality = 'high';
-  x.drawImage(sm, 0, 0, w, h);
-  x.fillStyle = 'rgba(0,0,0,.18)'; x.fillRect(0, 0, w, h);
-  const s = Math.min(w / W, h / H);
-  x.shadowColor = 'rgba(0,0,0,.35)'; x.shadowBlur = w / 30;
-  x.drawImage(img, (w - W * s) / 2, (h - H * s) / 2, W * s, H * s);
+  const x = c.getContext('2d'); x.imageSmoothingEnabled = true; x.imageSmoothingQuality = 'high';
+  // 1) soft background: tiny cover-crop, heavy blur, smooth step upscale
+  // the gaps continue the photo's own edge colours (stretched edge strips), then everything is blurred smooth
+  const sm = document.createElement('canvas'); sm.width = 64; sm.height = Math.max(24, Math.round(64 * h / w));
+  const sg = sm.getContext('2d'), k = Math.min(sm.width / W, sm.height / H), iw = W * k, ih = H * k, ox = (sm.width - iw) / 2, oy = (sm.height - ih) / 2;
+  sg.imageSmoothingQuality = 'high';
+  if (oy > 0.5) { const st = H * .06; sg.drawImage(img, 0, 0, W, st, ox, 0, iw, oy + 1); sg.drawImage(img, 0, H - st, W, st, ox, oy + ih - 1, iw, sm.height - oy - ih + 1); }
+  if (ox > 0.5) { const st = W * .06; sg.drawImage(img, 0, 0, st, H, 0, oy, ox + 1, ih); sg.drawImage(img, W - st, 0, st, H, ox + iw - 1, oy, sm.width - ox - iw + 1, ih); }
+  sg.drawImage(img, ox, oy, iw, ih);
+  boxBlur(sm, 5, 3);
+  x.drawImage(upscale(sm, w, h), 0, 0, w, h);
+  // gentle tone so the photo stands out
+  const tone = x.createLinearGradient(0, 0, 0, h); tone.addColorStop(0, 'rgba(0,0,0,.06)'); tone.addColorStop(.5, 'rgba(0,0,0,0)'); tone.addColorStop(1, 'rgba(0,0,0,.10)');
+  x.fillStyle = tone; x.fillRect(0, 0, w, h);
+  // 2) whole photo with feathered edges that melt into the background
+  const s = Math.min(w / W, h / H), dw = Math.round(W * s), dh = Math.round(H * s);
+  const ph = document.createElement('canvas'); ph.width = dw; ph.height = dh;
+  const pg = ph.getContext('2d'); pg.imageSmoothingQuality = 'high'; pg.drawImage(img, 0, 0, dw, dh);
+  pg.globalCompositeOperation = 'destination-in';
+  const vert = dh < h - 2, f = (vert ? dh : dw) * .14;
+  const m = vert ? pg.createLinearGradient(0, 0, 0, dh) : pg.createLinearGradient(0, 0, dw, 0), L = vert ? dh : dw;
+  m.addColorStop(0, 'rgba(0,0,0,0)'); m.addColorStop(f / L, 'rgba(0,0,0,1)'); m.addColorStop(1 - f / L, 'rgba(0,0,0,1)'); m.addColorStop(1, 'rgba(0,0,0,0)');
+  pg.fillStyle = m; pg.fillRect(0, 0, dw, dh);
+  x.drawImage(ph, Math.round((w - dw) / 2), Math.round((h - dh) / 2));
 }
+const screenPx = () => { const d = Math.min(3, devicePixelRatio || 2); return [Math.round(innerWidth * d), Math.round(innerHeight * d)]; };
 function setCropMode(m) {
   if (!CROP) return; CROP.mode = m;
   const b = CROP.box; b.classList.toggle('fit', m === 'fit');
   b.querySelectorAll('[data-crm]').forEach(x => x.setAttribute('aria-pressed', x.dataset.crm === m));
-  b.querySelector('.cr-tip').textContent = m === 'fit' ? '整张照片完整显示，空白处用模糊的照片填满' : '单指拖动，双指或滑块缩放';
+  b.querySelector('.cr-tip').textContent = m === 'fit' ? '整张照片完整显示，边缘自然融入柔和背景' : '单指拖动，双指或滑块缩放';
   if (m === 'fit') { const c = b.querySelector('.cr-fit'), d = devicePixelRatio || 2; fitCanvas(c, Math.round(CROP.fw * d), Math.round(CROP.fh * d)); }
 }
 function finishCrop(ok) {
@@ -587,14 +712,18 @@ function finishCrop(ok) {
   const C = CROP; let res = null;
   if (ok) {
     const { img, W, H, fw, fh, base, z, x, y } = C, c = document.createElement('canvas');
-    if (C.mode === 'fit') { const ow = Math.round(Math.min(1179, Math.max(W, H))); fitCanvas(c, ow, Math.round(ow * fh / fw)); }
+    const [ow] = screenPx(), oh = Math.round(ow * fh / fw);
+    if (C.mode === 'fit') fitCanvas(c, ow, oh);
     else {
       const s = base * z, sw = fw / s, sh = fh / s, sx = W / 2 - (fw / 2 + x) / s, sy = H / 2 - (fh / 2 + y) / s;
-      c.width = Math.round(Math.min(1179, sw)); c.height = Math.round(c.width * fh / fw);
-      const g = c.getContext('2d'); g.imageSmoothingQuality = 'high';
-      g.drawImage(img, sx, sy, sw, sh, 0, 0, c.width, c.height);
+      c.width = ow; c.height = oh;
+      const g = c.getContext('2d'); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
+      // downscale in halves for a crisp result when the source is much larger
+      let src = img, rx = sx, ry = sy, rw = sw, rh = sh;
+      while (rw / 2 > ow) { const t = document.createElement('canvas'); t.width = Math.round(rw / 2); t.height = Math.round(rh / 2); const tg = t.getContext('2d'); tg.imageSmoothingQuality = 'high'; tg.drawImage(src, rx, ry, rw, rh, 0, 0, t.width, t.height); src = t; rx = 0; ry = 0; rw = t.width; rh = t.height; }
+      g.drawImage(src, rx, ry, rw, rh, 0, 0, ow, oh);
     }
-    res = { mode: C.mode, z: C.z, x: C.x / fw, y: C.y / fh, out: c.toDataURL('image/jpeg', .85) };
+    res = { mode: C.mode, z: C.z, x: C.x / fw, y: C.y / fh, out: c.toDataURL('image/jpeg', .93) };
   }
   box.classList.add('out'); setTimeout(() => box.remove(), 250); CROP = null; C.resolve(res);
 }
@@ -957,6 +1086,14 @@ document.addEventListener('click', async e => {
   if ((el = c('[data-crm]'))) { hap(); return setCropMode(el.dataset.crm); }
   if ((el = c('[data-lv]'))) return switchHomeLv(el.dataset.lv);
   if ((el = c('[data-llv]'))) return switchLearnLv(el.dataset.llv);
+  if ((el = c('[data-ltab]'))) return switchLTab(el.dataset.ltab);
+  if ((el = c('[data-wu]'))) { hap(); location.hash = '#wu/' + el.dataset.wu; return; }
+  if ((el = c('[data-ustar]'))) { hap(); await toggleUStar(el.dataset.ustar); el.setAttribute('aria-pressed', !!S.words[el.dataset.ustar]); return; }
+  if ((el = c('[data-uall]'))) { hapOk(); const [lv, n] = el.dataset.uall.split('-'), u = (await getWords(lv)).units.find(x => x.n === +n); for (const x of unitWords(u)) await toggleUStar(uKey(lv, u.n, x.ti, x.j), true); document.querySelectorAll('[data-ustar]').forEach(b => b.setAttribute('aria-pressed', 'true')); el.classList.add('done'); el.innerHTML = ic('star') + ' 本单元单词已全部加入生词本'; return; }
+  if ((el = c('[data-trz]'))) { hap(); S.trz = !S.trz; save(); $('#wuw')?.classList.toggle('trz', S.trz); el.setAttribute('aria-pressed', S.trz); el.textContent = S.trz ? '隐藏中文' : '显示中文'; return; }
+  if ((el = c('[data-wqs]'))) { hap(); return startWQ(el.dataset.wqs); }
+  if ((el = c('[data-wqa]'))) { if (!WQ) return; const k = +el.dataset.wqa, q = WQ.qs[WQ.i]; if (k === q.a) { WQ.ok++; hapOk(); } else hap('HEAVY'); return renderWQ(k); }
+  if (c('[data-wqn]')) { if (!WQ) return; hap(); WQ.i++; return renderWQ(); }
   if ((el = c('[data-unit]'))) { hap(); location.hash = '#unit/' + el.dataset.unit; return; }
   if ((el = c('[data-vt]'))) { hap(); location.hash = '#vt/' + el.dataset.vt; return; }
   if ((el = c('[data-go]')) && !P) { hap(); location.hash = el.dataset.go; return; }

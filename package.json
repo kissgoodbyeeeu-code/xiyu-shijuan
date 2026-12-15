@@ -1,6 +1,6 @@
 {
   "name": "xiyu-shijuan",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "private": true,
   "scripts": {
     "serve": "python3 -m http.server -d www 8080",

@@ -17,7 +17,7 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.9;stroke
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 /* background layer */
-#bgl{position:fixed;inset:-40px;z-index:-2;background:var(--bg);background-size:cover;background-position:center;filter:blur(var(--blur,0px));transition:opacity .4s;transform:translateZ(0);will-change:transform}
+#bgl{position:fixed;inset:0;z-index:-2;background:var(--bg);background-size:cover;background-position:center;transition:opacity .4s}#bgl.blr{inset:-40px;filter:blur(var(--blur,0px));transform:translateZ(0)}
 #bgv{position:fixed;inset:0;z-index:-1;background:light-dark(rgb(255 255 255 / var(--dim,0)),rgb(0 0 0 / var(--dim,0)));pointer-events:none}
 body.inpaper.nodesk #bgl,body.inpaper.nodesk #bgv{opacity:0}
 
@@ -746,3 +746,55 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 .sbtn,.bigbtn{font-family:var(--ui)}
 .chips span,.tags span,.um em{font-weight:600}
 .ring b{display:flex;align-items:center;justify-content:center;gap:1px}.ring b small{font-size:11px;font-weight:600}
+/* v1.5 transparent cards, redone: light tinted panes (no blur) + readable text + see-through tab bar */
+:root[data-ui=clear]{--glass:light-dark(rgb(255 255 255 / .42),rgb(14 14 18 / .42));--glass2:light-dark(rgb(255 255 255 / .42),rgb(14 14 18 / .42));--mute:light-dark(#2f3038,#e2e3ea);--ts:light-dark(rgb(255 255 255 / .75),rgb(0 0 0 / .6))}
+:root[data-ui=clear] .glass,:root[data-ui=clear] .lvb,:root[data-ui=clear] .filt button,:root[data-ui=clear] .streak,:root[data-ui=clear] .dot2{background:var(--glass)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:inset 0 0 0 .5px light-dark(rgb(255 255 255 / .7),rgb(255 255 255 / .18)),0 6px 18px rgb(0 0 0 / .08)!important}
+:root[data-ui=clear] #app{text-shadow:0 1px 3px var(--ts)}
+:root[data-ui=clear] .bt b,:root[data-ui=clear] .bt small,:root[data-ui=clear] .lp-t span,:root[data-ui=clear] .pc2 i{font-weight:600}
+:root[data-ui=clear] .b-learn i{background:light-dark(rgb(0 0 0 / .12),rgb(255 255 255 / .2))}
+:root[data-ui=clear] .tabbar{background:light-dark(rgb(255 255 255 / .6),rgb(14 14 18 / .55))!important;backdrop-filter:blur(22px) saturate(1.5)!important;-webkit-backdrop-filter:blur(22px) saturate(1.5)!important;box-shadow:0 -.5px 0 light-dark(rgb(0 0 0 / .08),rgb(255 255 255 / .12))!important}
+:root[data-ui=clear] .tabbar a{color:light-dark(#2f3038,#e7e8ee);text-shadow:0 1px 3px var(--ts)}
+:root[data-ui=clear] .tabbar a.on{color:var(--lv)}
+/* v1.5 textbook vocabulary */
+.wunits{display:grid;gap:10px}
+.wunit{display:flex;align-items:center;gap:14px;padding:14px 14px 14px 12px;border:0;border-radius:22px;text-align:left;color:var(--ink);font:inherit;animation:rise .5s var(--ease) both;animation-delay:calc(var(--i) * 40ms)}
+.wunit .wnum{flex:none;width:56px;height:64px;border-radius:16px;display:grid;place-content:center;text-align:center;color:#fff;background:linear-gradient(160deg,color-mix(in srgb,var(--lv) 88%,#fff),var(--lv));box-shadow:0 6px 16px color-mix(in srgb,var(--lv) 30%,transparent)}
+.wunit .wnum small{font-size:10px;font-weight:600;opacity:.85;letter-spacing:.04em}
+.wunit .wnum b{font-size:26px;font-weight:800;line-height:1}
+.wunit .wt2{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.wunit .wt2 em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--lv)}
+.wunit .wt2 b{font-size:17px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wunit .wt2 i{font-style:normal;font-size:13px;color:var(--mute)}
+.wunit .wm{font-size:11.5px;color:var(--mute);margin-top:3px}
+.wunit>.i{color:var(--mute);flex:none}
+.wunit .wok{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--green,#34c759);color:#fff}
+.wunit .wok .i{width:16px;height:16px}
+.wunit.ok .wnum{background:linear-gradient(160deg,#5fd38d,#2fae66)}
+.ktext{padding:18px 18px 8px;border-radius:22px;margin-bottom:12px}
+.ktext h3{margin:0 0 10px;font:800 18px/1.3 var(--ui,inherit)}
+.ktp{margin:0 0 12px;font:16.5px/1.65 var(--serif);color:var(--ink)}
+.ktp .spk{font:800 13px var(--ui,inherit);color:var(--lv);margin-right:6px;padding:1px 8px;border-radius:999px;background:color-mix(in srgb,var(--lv) 12%,transparent);vertical-align:1px}
+.ktp .kz{display:block;font:14px/1.6 var(--hei);color:var(--mute);max-height:0;overflow:hidden;opacity:0;transition:max-height .35s var(--ease),opacity .3s,margin .3s}
+.trz .ktp .kz{max-height:200px;opacity:1;margin-top:4px}
+.wlist{border-radius:22px;padding:4px 0;margin-bottom:8px;overflow:hidden}
+.wlh{padding:12px 16px 6px;font-size:13px;font-weight:800;color:var(--lv)}
+.wlh small{font-weight:600;color:var(--mute);margin-left:4px}
+.wl{display:grid;grid-template-columns:minmax(0,1.15fr) auto minmax(0,1fr) 36px;align-items:center;gap:8px;padding:9px 6px 9px 16px;border-top:.5px solid var(--line)}
+.wl b{font:700 16px var(--serif)}
+.wl em{font-style:normal;font-size:11px;font-weight:700;color:var(--lv);padding:1px 6px;border-radius:999px;background:color-mix(in srgb,var(--lv) 10%,transparent);white-space:nowrap}
+.wl span{font-size:14px;color:var(--ink)}
+.wl button{width:36px;height:36px;border:0;border-radius:50%;background:none;color:var(--mute);display:grid;place-items:center}
+.wl button[aria-pressed=true]{color:#f5b800}
+.wl button[aria-pressed=true] svg{fill:currentColor}
+.wqstart{width:100%;justify-content:center;min-height:48px;margin-bottom:12px}
+.wqc{padding:16px;border-radius:22px;margin-bottom:12px}
+.wqh{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--mute)}
+.wqq{font:800 24px/1.3 var(--serif);margin:12px 0 14px;text-align:center}
+.wqc .sbtn{width:100%;justify-content:center;margin-top:10px}
+.wqres{padding:20px;border-radius:22px;text-align:center;display:grid;gap:8px;justify-items:center;margin-bottom:12px}
+.wqres b{font-size:46px;font-weight:900;color:var(--lv)}
+.wqres b small{font-size:16px;margin-left:2px}
+.wqres span{color:var(--mute);font-size:14px}
+.empty2{padding:24px;border-radius:22px;text-align:center;display:grid;gap:6px;margin-top:10px}
+.empty2 span{color:var(--mute);font-size:13px}
+#ltab{margin-top:4px}
