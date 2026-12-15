@@ -1,0 +1,480 @@
+{
+ "id": "a1-16",
+ "level": "A1",
+ "no": 16,
+ "title": "王安宇与《想把你和时间藏起来》",
+ "theme": "国剧",
+ "focus": "一般现在时：规则动词",
+ "minutes": 50,
+ "units": [
+  "a1-07",
+  "a1-10",
+  "a1-05"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Ji Qinghe ___ relojes antiguos.",
+     "o": [
+      "repara",
+      "reparo",
+      "reparan",
+      "reparas"
+     ],
+     "a": 0,
+     "e": "él → -ar 动词 -a。"
+    },
+    {
+     "s": "Yo ___ en una biblioteca los sábados.",
+     "o": [
+      "trabajo",
+      "trabaja",
+      "trabajas",
+      "trabajamos"
+     ],
+     "a": 0,
+     "e": "yo → -o。"
+    },
+    {
+     "s": "¿Tú ___ novelas románticas?",
+     "o": [
+      "lees",
+      "lee",
+      "leo",
+      "leen"
+     ],
+     "a": 0,
+     "e": "tú → -er 动词 -es。"
+    },
+    {
+     "s": "Nosotros ___ en Madrid.",
+     "o": [
+      "vivimos",
+      "vivemos",
+      "viven",
+      "vivo"
+     ],
+     "a": 0,
+     "e": "nosotros -ir → -imos。"
+    },
+    {
+     "s": "Los actores ___ mucho antes del rodaje.",
+     "o": [
+      "ensayan",
+      "ensaya",
+      "ensayamos",
+      "ensayo"
+     ],
+     "a": 0,
+     "e": "ellos → -an。"
+    },
+    {
+     "s": "Shen Qianzhan ___ series de televisión.",
+     "o": [
+      "produce",
+      "produzca",
+      "producen",
+      "produzco"
+     ],
+     "a": 0,
+     "e": "producir 第三人称 produce。"
+    },
+    {
+     "s": "¿Vosotros ___ el chino?",
+     "o": [
+      "comprendéis",
+      "comprenden",
+      "comprendemos",
+      "comprendes"
+     ],
+     "a": 0,
+     "e": "vosotros -er → -éis。"
+    },
+    {
+     "s": "Mi hermana y yo ___ la serie juntas.",
+     "o": [
+      "vemos",
+      "ven",
+      "veis",
+      "veo"
+     ],
+     "a": 0,
+     "e": "nosotras → vemos。"
+    },
+    {
+     "s": "Él ___ correos a su jefe.",
+     "o": [
+      "escribe",
+      "escriba",
+      "escribo",
+      "escriben"
+     ],
+     "a": 0,
+     "e": "él -ir → -e。"
+    },
+    {
+     "s": "¿Dónde ___ (ustedes)?",
+     "o": [
+      "viven",
+      "vivís",
+      "vive",
+      "vivimos"
+     ],
+     "a": 0,
+     "e": "ustedes 用第三人称复数。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "«I Live in Your Time» (《想把你和时间藏起来》) es una serie romántica de iQiyi. Los protagonistas son Wang Anyu y Zhang Ruonan. La serie está basada en una novela de Bei Qing.",
+    "Wang Anyu es Ji Qinghe, un hombre tranquilo que {0} en el Museo del Palacio de Pekín. Él {1} relojes antiguos con mucho cuidado.",
+    "Zhang Ruonan es Shen Qianzhan, una productora de series. Ella {2} mucho y siempre {3} rápido. Cinco años después de conocerse, los dos se {4} otra vez por los derechos de una novela.",
+    "Yo {5} la novela original en chino. Mis amigas y yo {6} la serie con mucha ilusión. ¿Y tú? ¿{7} novelas chinas?"
+   ],
+   "items": [
+    {
+     "o": [
+      "trabaja",
+      "trabajan",
+      "trabajo",
+      "trabajas"
+     ],
+     "a": 0,
+     "e": "él → trabaja。"
+    },
+    {
+     "o": [
+      "repara",
+      "reparan",
+      "reparo",
+      "reparamos"
+     ],
+     "a": 0,
+     "e": "él → repara。"
+    },
+    {
+     "o": [
+      "trabaja",
+      "trabajan",
+      "trabajo",
+      "trabajas"
+     ],
+     "a": 0,
+     "e": "ella → trabaja。"
+    },
+    {
+     "o": [
+      "camina",
+      "caminan",
+      "camino",
+      "caminas"
+     ],
+     "a": 0,
+     "e": "ella → camina。"
+    },
+    {
+     "o": [
+      "encuentran",
+      "encuentra",
+      "encontran",
+      "encuentramos"
+     ],
+     "a": 0,
+     "e": "los dos → se encuentran（o→ue）。"
+    },
+    {
+     "o": [
+      "leo",
+      "lee",
+      "lees",
+      "leemos"
+     ],
+     "a": 0,
+     "e": "yo → leo。"
+    },
+    {
+     "o": [
+      "esperamos",
+      "esperan",
+      "espero",
+      "esperáis"
+     ],
+     "a": 0,
+     "e": "nosotras → esperamos。"
+    },
+    {
+     "o": [
+      "Lees",
+      "Lee",
+      "Leo",
+      "Leen"
+     ],
+     "a": 0,
+     "e": "tú → lees。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "古董钟表",
+     "imgQuery": "antique clock repair workshop",
+     "body": [
+      "«I Live in Your Time» (《想把你和时间藏起来》) es una serie de iQiyi con Wang Anyu y Zhang Ruonan. Está basada en una novela de la escritora Bei Qing.",
+      "Él es un experto que repara relojes antiguos en el Museo del Palacio. Ella es una productora de cine y televisión. Ella vive muy deprisa; él vive despacio y con calma.",
+      "La historia habla del tiempo: los dos viven a dos velocidades diferentes, pero poco a poco se entienden."
+     ],
+     "items": [
+      {
+       "s": "¿En qué se basa la serie?",
+       "o": [
+        "En una película.",
+        "En una novela de Bei Qing.",
+        "En un cómic coreano.",
+        "En una historia real."
+       ],
+       "a": 1,
+       "e": "basada en una novela de … Bei Qing。",
+       "ev": "Está basada en una novela de la escritora Bei Qing"
+      },
+      {
+       "s": "¿Qué hace el protagonista?",
+       "o": [
+        "Es actor.",
+        "Repara relojes antiguos.",
+        "Es productor.",
+        "Es profesor."
+       ],
+       "a": 1,
+       "e": "repara relojes antiguos。",
+       "ev": "repara relojes antiguos en el Museo del Palacio"
+      },
+      {
+       "s": "¿Cómo vive la protagonista?",
+       "o": [
+        "Muy deprisa.",
+        "Muy despacio.",
+        "Sin trabajo.",
+        "En el museo."
+       ],
+       "a": 0,
+       "e": "Ella vive muy deprisa。",
+       "ev": "Ella vive muy deprisa"
+      },
+      {
+       "s": "¿De qué habla la historia?",
+       "o": [
+        "Del tiempo.",
+        "De la comida.",
+        "De deportes.",
+        "De viajes espaciales."
+       ],
+       "a": 0,
+       "e": "La historia habla del tiempo。",
+       "ev": "La historia habla del tiempo"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "钟表店广告",
+     "imgQuery": "watch repair shop sign",
+     "body": [
+      "Relojería Martín — Desde 1975.",
+      "Reparamos relojes de pared, de bolsillo y de pulsera. Limpiamos y cambiamos pilas en diez minutos.",
+      "Abrimos de lunes a viernes de 10:00 a 14:00 y de 17:00 a 20:00. Los sábados abrimos solo por la mañana. Los domingos cerramos.",
+      "Calle Mayor, 25. Teléfono: 912 345 678."
+     ],
+     "items": [
+      {
+       "s": "¿Desde cuándo existe la relojería?",
+       "o": [
+        "Desde 1957.",
+        "Desde 1975.",
+        "Desde 2005.",
+        "Desde 2025."
+       ],
+       "a": 1,
+       "e": "Desde 1975。",
+       "ev": "Desde 1975"
+      },
+      {
+       "s": "¿Cuánto tiempo necesitan para cambiar una pila?",
+       "o": [
+        "Diez minutos.",
+        "Una hora.",
+        "Un día.",
+        "Una semana."
+       ],
+       "a": 0,
+       "e": "cambiamos pilas en diez minutos。",
+       "ev": "cambiamos pilas en diez minutos"
+      },
+      {
+       "s": "¿Cuándo abren los sábados?",
+       "o": [
+        "Todo el día.",
+        "Solo por la mañana.",
+        "Solo por la tarde.",
+        "No abren."
+       ],
+       "a": 1,
+       "e": "Los sábados abrimos solo por la mañana。",
+       "ev": "Los sábados abrimos solo por la mañana"
+      },
+      {
+       "s": "¿Qué día cierra la tienda?",
+       "o": [
+        "El lunes.",
+        "El sábado.",
+        "El domingo.",
+        "El viernes."
+       ],
+       "a": 2,
+       "e": "Los domingos cerramos。",
+       "ev": "Los domingos cerramos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Mi abuelo {0} en un pueblo pequeño. Por la mañana {1} el periódico y bebe café. Luego {2} por el parque con su perro.",
+    "Por la tarde él y mi abuela {3} la comida juntos. Mi abuelo también {4} relojes viejos: ¡es su gran pasión! Los domingos mi familia y yo {5} a verlos."
+   ],
+   "words": [
+    "vive",
+    "lee",
+    "pasea",
+    "preparan",
+    "repara",
+    "viajamos"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍一位家人或你喜欢的剧中人物的工作和日常,内容包括:<br>(1) 他/她做什么工作、在哪里工作;<br>(2) 他/她每天做什么(至少四件事);<br>(3) 你对他/她的看法。<br>请使用 -ar、-er、-ir 规则动词。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Su trabajo y su día",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "一般现在时：规则动词",
+   "q": "1–10、11–18、27–32",
+   "r": "-ar: -o, -as, -a, -amos, -áis, -an；-er: -o, -es, -e, -emos, -éis, -en；-ir: -o, -es, -e, -imos, -ís, -en。",
+   "l": [
+    "ustedes 用第三人称复数：viven"
+   ]
+  },
+  {
+   "t": "个别不规则",
+   "q": "6、15",
+   "r": "producir → produce；encontrar → encuentran（o→ue）。",
+   "l": []
+  },
+  {
+   "t": "钟点与营业时间",
+   "q": "23–26",
+   "r": "de 10:00 a 14:00；los domingos cerramos。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el reloj",
+   "n.m.",
+   "钟，表",
+   "Repara relojes antiguos."
+  ],
+  [
+   "reparar",
+   "v.",
+   "修理",
+   "Él repara relojes."
+  ],
+  [
+   "con cuidado",
+   "短语",
+   "小心地",
+   "Trabaja con cuidado."
+  ],
+  [
+   "el / la productor, -a",
+   "n.",
+   "制片人",
+   "Es productora de series."
+  ],
+  [
+   "los derechos",
+   "n.m.pl.",
+   "版权",
+   "Los derechos de una novela."
+  ],
+  [
+   "la ilusión",
+   "n.f.",
+   "期待，憧憬",
+   "Esperamos con ilusión."
+  ],
+  [
+   "deprisa",
+   "adv.",
+   "匆忙地",
+   "Vive muy deprisa."
+  ],
+  [
+   "despacio",
+   "adv.",
+   "慢慢地",
+   "Vive despacio."
+  ],
+  [
+   "la velocidad",
+   "n.f.",
+   "速度",
+   "Dos velocidades diferentes."
+  ],
+  [
+   "la pila",
+   "n.f.",
+   "电池",
+   "Cambiamos pilas."
+  ],
+  [
+   "abrir",
+   "v.",
+   "开门",
+   "Abrimos a las diez."
+  ],
+  [
+   "pasear",
+   "v.",
+   "散步",
+   "Pasea por el parque."
+  ]
+ ]
+}

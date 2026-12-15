@@ -50,13 +50,13 @@ A1('a1-06', 6, 'Jennie 与《Ruby》特辑', '女团', '一般现在时：不规
   'Por la tarde {2} a casa de mi amiga. Ella {3} un perro muy simpático. Nosotras {4} música y bailamos. A las ocho yo {5} a casa para cenar.',
  ], ['despierto', 'hago', 'voy', 'tiene', 'escuchamos', 'vuelvo']),
  E('请给西班牙朋友写一条消息,约他/她周末一起做一件事,内容包括:<br>(1) 你想做什么、在哪里;<br>(2) 几点见面;<br>(3) 之后可以一起做什么。<br>请至少使用三个不规则动词(querer, poder, ir, tener…)。', '¡Hola!', '¡Hasta el sábado!'),
- [PT('不规则现在时', '1–10、11、13、16–18、25–30', 'tener→tiene, querer→quiero, poder→puedes, hacer→hago, salir→salgo, ir→voy/vamos。', ['词根变化 nosotros / vosotros 不变：podemos, queréis']),
+ [PT('不规则现在时', '1–10、11、13、16–18、27–32', 'tener→tiene, querer→quiero, poder→puedes, hacer→hago, salir→salgo, ir→voy/vamos。', ['词根变化 nosotros / vosotros 不变：podemos, queréis']),
   PT('hay', '12', '“有”：En el álbum hay canciones…'),
-  PT('约定时间地点', '22–24', '¿Quedamos a las cinco en la plaza?')],
+  PT('约定时间地点', '24–26', '¿Quedamos a las cinco en la plaza?')],
  [['la carrera', 'n.f.', '事业；职业生涯', 'Tiene una carrera en solitario.'], ['completo, -a', 'adj.', '完整的', 'Es su primer álbum completo.'], ['personal', 'adj.', '个人的', 'Es un álbum muy personal.'], ['la empresa', 'n.f.', '公司', 'Tiene su propia empresa.'], ['la reina', 'n.f.', '女王', 'La llaman la reina del K-pop.'], ['llegar', 'v.', '到达', 'Hoy llega el álbum.'], ['cerrar', 'v.', '关门', 'La tienda cierra a las ocho.'], ['quedar', 'v.', '约见', '¿Quedamos a las cinco?'], ['la plaza', 'n.f.', '广场', 'Quedamos en la plaza.'], ['el helado', 'n.m.', '冰淇淋', 'Podemos tomar un helado.'], ['volver', 'v.', '回来', 'Vuelvo a casa a las ocho.'], ['pedir', 'v.', '点（餐）；要求', 'Siempre pido arroz.']])
 
 # ---------- A1-07 韩剧：Can This Love Be Translated? ----------
-A1('a1-07', 7, '《这份爱可以翻译吗？》特辑', '韩剧', '疑问词', ['a1-10', 'a1-04', 'a1-07'], [
+A1('a1-07', 7, '《爱情怎么翻译？》特辑', '韩剧', '疑问词', ['a1-10', 'a1-04', 'a1-07'], [
   mc('—¿___ se llama la serie? —«Can This Love Be Translated?».', ['Cómo', 'Qué', 'Dónde', 'Cuándo'], 'A', '问名字：¿Cómo se llama…?'),
   mc('—¿___ es el protagonista? —Kim Seon-ho.', ['Quién', 'Qué', 'Cuál', 'Cuánto'], 'A', '问人：quién。'),
   mc('—¿___ idiomas habla Ho-jin? —Muchos.', ['Cuántos', 'Cuántas', 'Cuánto', 'Qué tal'], 'A', 'idiomas 阳性复数 → cuántos。'),
@@ -107,7 +107,7 @@ A1('a1-07', 7, '《这份爱可以翻译吗？》特辑', '韩剧', '疑问词',
  E('你要采访一位西班牙同学。请用西班牙语写一段采访对话(至少 6 个问题和回答),内容可以包括:姓名、年龄、来自哪里、住在哪里、喜欢什么、最喜欢的歌手或剧。请使用不同的疑问词。', 'Entrevista', '—¡Muchas gracias!'),
  [PT('疑问词', '1–10、11–18', 'qué, quién/quiénes, cómo, dónde, cuándo, cuánto/a/os/as, cuál, por qué：都带重音；介词前置（con quién）。', ['¿Cuál es…? / ¿Qué + 名词…?']),
   PT('por qué / porque', '6、16', '问“为什么”分开带重音；答“因为”连写不带重音。'),
-  PT('ser 表示身份', '21、22', 'Es un intérprete, es una actriz。')],
+  PT('ser 表示身份', '23、24', 'Es un intérprete, es una actriz。')],
  [['el / la intérprete', 'n.', '口译员', 'Es intérprete.'], ['el idioma', 'n.m.', '语言', 'Habla muchos idiomas.'], ['traducir', 'v.', '翻译', 'Traduce del coreano al inglés.'], ['el / la actor, actriz', 'n.', '演员', 'Es una actriz famosa.'], ['viajar', 'v.', '旅行', 'Viajan a otros países.'], ['el país', 'n.m.', '国家', 'Visitan muchos países.'], ['la entrevista', 'n.f.', '采访', 'Es una entrevista.'], ['el intercambio', 'n.m.', '交换', 'Hacemos intercambio de idiomas.'], ['la biblioteca', 'n.f.', '图书馆', 'En la biblioteca del barrio.'], ['gratis', 'adj.', '免费的', '¡Es gratis!'], ['buscar', 'v.', '寻找', 'Buscamos personas.'], ['contestar', 'v.', '回答', 'Yo contesto: seis meses.']])
 
 # ---------- A1-08 女团成员：Lisa ----------
@@ -160,8 +160,8 @@ A1('a1-08', 8, 'Lisa 与泰国特辑', '女团', 'estar 与 hay', ['a1-05', 'a1-
   'Mi casa {1} al lado del parque. El instituto está {2} de mi casa, a cinco minutos a pie. Cerca del instituto {3} una tienda de K-pop. Mis amigos y yo siempre {4} allí después de clase. ¡Es mi {5} favorito!',
  ], ['Hay', 'está', 'cerca', 'hay', 'estamos', 'lugar']),
  E('请写一篇短文,介绍你住的街区或城市,内容包括:<br>(1) 它在哪里;<br>(2) 那里有什么(至少四样);<br>(3) 你最喜欢的地方在哪里、为什么。<br>请正确使用 estar 和 hay。', 'Mi barrio', '(tu nombre)'),
- [PT('estar 表示位置', '1、3、4、10、12、14、16、25、26、28', '已知的东西在哪里：El hotel está en la playa。'),
-  PT('hay', '2、5、9、15、18、27', '引出新东西：Hay muchos templos；否定 no hay；单复数都是 hay。'),
+ [PT('estar 表示位置', '1、3、4、10、12、14、16、27、28、30', '已知的东西在哪里：El hotel está en la playa。'),
+  PT('hay', '2、5、9、15、18、29', '引出新东西：Hay muchos templos；否定 no hay；单复数都是 hay。'),
   PT('estar 固定搭配', '16、17', 'estar de vacaciones（度假）、estar de viaje（在旅行）。'),
   PT('ser 表示来源、职业', '6、11、13', 'Es de Tailandia；Es actriz。')],
  [['la ciudad natal', 'n.f.', '家乡', 'Su ciudad natal es Buriram.'], ['el noreste', 'n.m.', '东北部', 'Está en el noreste del país.'], ['el lujo', 'n.m.', '奢华', 'Es un hotel de lujo.'], ['la temporada', 'n.f.', '季', 'Es la tercera temporada.'], ['el papel', 'n.m.', '角色', 'Es su primer papel.'], ['turístico, -a', 'adj.', '旅游的', 'Es un país turístico.'], ['el templo', 'n.m.', '寺庙', 'Hay templos antiguos.'], ['la piscina', 'n.f.', '游泳池', 'La piscina está en el jardín.'], ['el aire acondicionado', 'n.m.', '空调', 'Hay aire acondicionado.'], ['la terraza', 'n.f.', '露台', 'Hay música en la terraza.'], ['el barrio', 'n.m.', '街区', 'Mi barrio es pequeño.'], ['a pie', '短语', '步行', 'Está a cinco minutos a pie.']])

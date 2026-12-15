@@ -1,0 +1,480 @@
+{
+ "id": "a1-17",
+ "level": "A1",
+ "no": 17,
+ "title": "aespa 粉丝的一天",
+ "theme": "女团",
+ "focus": "反身动词与日常作息",
+ "minutes": 50,
+ "units": [
+  "a1-12",
+  "a1-07",
+  "a1-11"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Yo ___ a las siete.",
+     "o": [
+      "me levanto",
+      "levanto",
+      "se levanta",
+      "me levanta"
+     ],
+     "a": 0,
+     "e": "levantarse：me levanto。"
+    },
+    {
+     "s": "¿A qué hora ___ tú?",
+     "o": [
+      "te acuestas",
+      "te acostas",
+      "se acuesta",
+      "me acuesto"
+     ],
+     "a": 0,
+     "e": "acostarse o→ue：te acuestas。"
+    },
+    {
+     "s": "Mi hermana ___ en el baño veinte minutos.",
+     "o": [
+      "se ducha",
+      "ducha",
+      "me ducho",
+      "se duchan"
+     ],
+     "a": 0,
+     "e": "ducharse：se ducha。"
+    },
+    {
+     "s": "Nosotros ___ temprano los lunes.",
+     "o": [
+      "nos despertamos",
+      "nos despertemos",
+      "se despiertan",
+      "nos despiertamos"
+     ],
+     "a": 0,
+     "e": "nosotros 不变：nos despertamos。"
+    },
+    {
+     "s": "Karina ___ antes de salir al escenario.",
+     "o": [
+      "se maquilla",
+      "maquilla",
+      "me maquillo",
+      "se maquillan"
+     ],
+     "a": 0,
+     "e": "maquillarse：se maquilla。"
+    },
+    {
+     "s": "¿Cómo ___ (vosotros)? —Somos Lucía y Pau.",
+     "o": [
+      "os llamáis",
+      "se llaman",
+      "nos llamamos",
+      "te llamas"
+     ],
+     "a": 0,
+     "e": "vosotros：os llamáis。"
+    },
+    {
+     "s": "Después de cenar, yo ___ los dientes.",
+     "o": [
+      "me lavo",
+      "lavo me",
+      "se lava",
+      "me lava"
+     ],
+     "a": 0,
+     "e": "lavarse los dientes：me lavo。"
+    },
+    {
+     "s": "Los fines de semana mis padres ___ tarde.",
+     "o": [
+      "se levantan",
+      "se levanta",
+      "levantan",
+      "nos levantamos"
+     ],
+     "a": 0,
+     "e": "ellos：se levantan。"
+    },
+    {
+     "s": "Me ___ un vestido negro para el concierto.",
+     "o": [
+      "pongo",
+      "pone",
+      "pongas",
+      "pono"
+     ],
+     "a": 0,
+     "e": "ponerse：me pongo（不规则）。"
+    },
+    {
+     "s": "Voy a ___ temprano porque mañana hay examen.",
+     "o": [
+      "acostarme",
+      "me acostar",
+      "acostar",
+      "acuestarme"
+     ],
+     "a": 0,
+     "e": "原形后接代词：acostarme。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "Me llamo Daniela y soy una gran fan de aespa. Los días de colegio {0} a las siete menos cuarto. Primero me ducho y {1} la ropa. Después desayuno con mi madre.",
+    "Hoy es un día especial: ¡aespa tiene concierto en Madrid! Por la tarde me {2} el pelo y me maquillo un poco. Me pongo la camiseta del grupo y {3} de casa a las cinco.",
+    "Mi amiga Sofía y yo nos {4} en la puerta del estadio. ¡Hay muchísimas personas! Cantamos y gritamos los nombres de Karina, Giselle, Winter y Ningning.",
+    "Volvemos a casa a medianoche. Estoy muy cansada, pero muy feliz. Me {5} los dientes, me pongo el pijama y me {6} a la una. ¡Mañana va a ser difícil {7}!"
+   ],
+   "items": [
+    {
+     "o": [
+      "me despierto",
+      "me despierta",
+      "despierto",
+      "me desperto"
+     ],
+     "a": 0,
+     "e": "despertarse e→ie：me despierto。"
+    },
+    {
+     "o": [
+      "me pongo",
+      "me pone",
+      "pongo me",
+      "me pono"
+     ],
+     "a": 0,
+     "e": "ponerse：me pongo。"
+    },
+    {
+     "o": [
+      "peino",
+      "peina",
+      "peinas",
+      "peinan"
+     ],
+     "a": 0,
+     "e": "me peino。"
+    },
+    {
+     "o": [
+      "salgo",
+      "sale",
+      "salo",
+      "salimos"
+     ],
+     "a": 0,
+     "e": "salir：yo salgo。"
+    },
+    {
+     "o": [
+      "encontramos",
+      "encuentramos",
+      "encuentran",
+      "encontráis"
+     ],
+     "a": 0,
+     "e": "encontrarse：nos encontramos（nosotros 不变）。"
+    },
+    {
+     "o": [
+      "lavo",
+      "lava",
+      "lavas",
+      "lavamos"
+     ],
+     "a": 0,
+     "e": "me lavo los dientes。"
+    },
+    {
+     "o": [
+      "acuesto",
+      "acosto",
+      "acuesta",
+      "acostamos"
+     ],
+     "a": 0,
+     "e": "acostarse o→ue：me acuesto。"
+    },
+    {
+     "o": [
+      "levantarme",
+      "me levantar",
+      "levantar",
+      "me levanto"
+     ],
+     "a": 0,
+     "e": "原形 + 代词：levantarme。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "演唱会入场",
+     "imgQuery": "concert crowd lightsticks",
+     "body": [
+      "aespa es un grupo de chicas de SM Entertainment. Debuta en noviembre de 2020 con la canción «Black Mamba».",
+      "Las miembros son Karina, Giselle, Winter y Ningning. Giselle es mitad coreana y mitad japonesa, y Ningning es de China.",
+      "El grupo es famoso por su concepto de mundo virtual: cada miembro tiene un avatar llamado «ae»."
+     ],
+     "items": [
+      {
+       "s": "¿Cuándo debuta aespa?",
+       "o": [
+        "En 2018.",
+        "En noviembre de 2020.",
+        "En 2022.",
+        "En 2024."
+       ],
+       "a": 1,
+       "e": "Debuta en noviembre de 2020。",
+       "ev": "Debuta en noviembre de 2020"
+      },
+      {
+       "s": "¿Cuál es su primera canción?",
+       "o": [
+        "«Next Level».",
+        "«Black Mamba».",
+        "«Supernova».",
+        "«Whiplash»."
+       ],
+       "a": 1,
+       "e": "con la canción «Black Mamba»。",
+       "ev": "con la canción «Black Mamba»"
+      },
+      {
+       "s": "¿De dónde es Ningning?",
+       "o": [
+        "De Japón.",
+        "De China.",
+        "De Corea.",
+        "De Tailandia."
+       ],
+       "a": 1,
+       "e": "Ningning es de China。",
+       "ev": "Ningning es de China"
+      },
+      {
+       "s": "¿Cómo se llaman los avatares?",
+       "o": [
+        "«ae».",
+        "«MY».",
+        "«naevis».",
+        "«KWANGYA»."
+       ],
+       "a": 0,
+       "e": "un avatar llamado «ae»。",
+       "ev": "un avatar llamado «ae»"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "作息时间表",
+     "imgQuery": "daily routine schedule",
+     "body": [
+      "El horario de Hugo, estudiante de 14 años:",
+      "7:00 Se despierta y se levanta. 7:15 Se ducha y se viste. 7:30 Desayuna. 8:00 Va al instituto en bicicleta.",
+      "14:30 Come en casa. 16:00 Hace los deberes. 18:00 Entrena al baloncesto. 21:00 Cena con su familia. 22:30 Se acuesta.",
+      "<span style=\"float:right\">（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué hace Hugo a las 7:15?",
+       "o": [
+        "Desayuna.",
+        "Se ducha y se viste.",
+        "Se levanta.",
+        "Va al instituto."
+       ],
+       "a": 1,
+       "e": "7:15 Se ducha y se viste。",
+       "ev": "7:15 Se ducha y se viste"
+      },
+      {
+       "s": "¿Cómo va al instituto?",
+       "o": [
+        "A pie.",
+        "En autobús.",
+        "En bicicleta.",
+        "En coche."
+       ],
+       "a": 2,
+       "e": "en bicicleta。",
+       "ev": "Va al instituto en bicicleta"
+      },
+      {
+       "s": "¿Qué deporte practica?",
+       "o": [
+        "Fútbol.",
+        "Tenis.",
+        "Baloncesto.",
+        "Natación."
+       ],
+       "a": 2,
+       "e": "Entrena al baloncesto。",
+       "ev": "Entrena al baloncesto"
+      },
+      {
+       "s": "¿A qué hora se acuesta?",
+       "o": [
+        "A las 21:00.",
+        "A las 22:00.",
+        "A las 22:30.",
+        "A las 23:30."
+       ],
+       "a": 2,
+       "e": "22:30 Se acuesta。",
+       "ev": "22:30 Se acuesta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Los domingos son mis días favoritos. No {0} temprano: me levanto a las diez. Primero me ducho y me {1} ropa cómoda.",
+    "Por la tarde mis amigas y yo nos {2} en el parque. Charlamos, escuchamos música y {3} vídeos de baile. Por la noche me {4} el pelo y preparo la mochila. Me acuesto pronto porque el lunes me tengo que {5} a las siete."
+   ],
+   "words": [
+    "me despierto",
+    "pongo",
+    "vemos",
+    "grabamos",
+    "lavo",
+    "levantar"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,描述你的一天(普通的一天或特别的一天,比如去看演唱会),内容包括:<br>(1) 早上几点起床、做什么;<br>(2) 白天的活动;<br>(3) 晚上几点睡觉。<br>请使用至少五个反身动词(levantarse, ducharse, ponerse, acostarse…)。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Mi día",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "反身动词",
+   "q": "1–10、11–18、27–32",
+   "r": "me, te, se, nos, os, se + 动词：me levanto, te acuestas, se ducha, nos despertamos。",
+   "l": [
+    "原形时代词放后面：acostarme, levantarme"
+   ]
+  },
+  {
+   "t": "反身动词中的词根变化",
+   "q": "2、4、11、17",
+   "r": "despertarse e→ie，acostarse o→ue，nosotros/vosotros 不变。",
+   "l": []
+  },
+  {
+   "t": "ponerse / salir 第一人称",
+   "q": "9、12、14",
+   "r": "me pongo, salgo。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "levantarse",
+   "v.",
+   "起床",
+   "Me levanto a las siete."
+  ],
+  [
+   "despertarse",
+   "v.",
+   "醒来",
+   "Me despierto temprano."
+  ],
+  [
+   "ducharse",
+   "v.",
+   "淋浴",
+   "Me ducho por la mañana."
+  ],
+  [
+   "vestirse",
+   "v.",
+   "穿衣服",
+   "Se viste rápido."
+  ],
+  [
+   "ponerse",
+   "v.",
+   "穿上",
+   "Me pongo la camiseta."
+  ],
+  [
+   "peinarse",
+   "v.",
+   "梳头",
+   "Me peino el pelo."
+  ],
+  [
+   "maquillarse",
+   "v.",
+   "化妆",
+   "Me maquillo un poco."
+  ],
+  [
+   "lavarse los dientes",
+   "短语",
+   "刷牙",
+   "Me lavo los dientes."
+  ],
+  [
+   "acostarse",
+   "v.",
+   "上床睡觉",
+   "Me acuesto a la una."
+  ],
+  [
+   "la medianoche",
+   "n.f.",
+   "午夜",
+   "Volvemos a medianoche."
+  ],
+  [
+   "el estadio",
+   "n.m.",
+   "体育场",
+   "En la puerta del estadio."
+  ],
+  [
+   "el horario",
+   "n.m.",
+   "时间表",
+   "El horario de Hugo."
+  ]
+ ]
+}
