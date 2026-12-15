@@ -1,0 +1,745 @@
+{
+ "id": "b2-11",
+ "level": "B2",
+ "no": 11,
+ "title": "《苦尽柑来遇见你》：一生的故事",
+ "theme": "韩剧",
+ "focus": "虚拟式过去时：愿望、遗憾与 como si",
+ "minutes": 90,
+ "units": [
+  "b2-01",
+  "b2-02",
+  "b2-08"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Ae-sun deseaba que su madre ___ más tiempo con ella.",
+     "o": [
+      "pasara",
+      "pasa",
+      "pasará",
+      "pasaba"
+     ],
+     "a": 0,
+     "e": "desear（过去）+ que + 虚拟式过去时。"
+    },
+    {
+     "s": "Gwan-sik la quería como si no ___ nada más en el mundo.",
+     "o": [
+      "existiera",
+      "existe",
+      "existirá",
+      "existía"
+     ],
+     "a": 0,
+     "e": "como si + 虚拟式过去时。"
+    },
+    {
+     "s": "Ojalá mis abuelos ___ vivos para ver esta serie conmigo.",
+     "o": [
+      "estuvieran",
+      "están",
+      "estarán",
+      "estaban"
+     ],
+     "a": 0,
+     "e": "与现实相反的愿望：ojalá + 虚拟式过去时。"
+    },
+    {
+     "s": "Ojalá ___ visto la serie con mi madre antes de mudarme.",
+     "o": [
+      "hubiera",
+      "habría",
+      "había",
+      "haya"
+     ],
+     "a": 0,
+     "e": "对过去的遗憾：ojalá + 虚拟式过去完成时。"
+    },
+    {
+     "s": "Me habría gustado que la serie ___ más episodios.",
+     "o": [
+      "tuviera",
+      "tiene",
+      "tendrá",
+      "tenga"
+     ],
+     "a": 0,
+     "e": "me habría gustado que + 虚拟式过去时。"
+    },
+    {
+     "s": "Habla de su infancia como si ___ ayer.",
+     "o": [
+      "fuera",
+      "es",
+      "era",
+      "será"
+     ],
+     "a": 0,
+     "e": "como si + 虚拟式过去时。"
+    },
+    {
+     "s": "Era necesario que Ae-sun ___ una decisión difícil.",
+     "o": [
+      "tomara",
+      "toma",
+      "tomará",
+      "tome"
+     ],
+     "a": 0,
+     "e": "无人称评价（过去）+ 虚拟式过去时。"
+    },
+    {
+     "s": "Sus padres no querían que ___ a la ciudad.",
+     "o": [
+      "se fuera",
+      "se va",
+      "se irá",
+      "se vaya"
+     ],
+     "a": 0,
+     "e": "querer（过去）+ que + 虚拟式过去时。"
+    },
+    {
+     "s": "Lloré como si ___ perdido a alguien de mi familia.",
+     "o": [
+      "hubiera",
+      "habría",
+      "había",
+      "haya"
+     ],
+     "a": 0,
+     "e": "como si + 虚拟式过去完成时（更早的动作）。"
+    },
+    {
+     "s": "Quisiera ___ una pregunta, si me permite.",
+     "o": [
+      "hacerle",
+      "que le haga",
+      "hiciera",
+      "hago"
+     ],
+     "a": 0,
+     "e": "quisiera + 原形：礼貌请求。"
+    },
+    {
+     "s": "No había nadie que ___ ayudarla en aquel momento.",
+     "o": [
+      "pudiera",
+      "puede",
+      "podrá",
+      "podía"
+     ],
+     "a": 0,
+     "e": "否定先行词（过去）+ 虚拟式过去时。"
+    },
+    {
+     "s": "Le aconsejaron que ___ estudiando, a pesar de todo.",
+     "o": [
+      "siguiera",
+      "sigue",
+      "seguirá",
+      "sigua"
+     ],
+     "a": 0,
+     "e": "aconsejar（过去）+ 虚拟式过去时。"
+    },
+    {
+     "s": "Si mi abuela ___ joven hoy, seguro que estudiaría en la universidad.",
+     "o": [
+      "fuera",
+      "es",
+      "era",
+      "sea"
+     ],
+     "a": 0,
+     "e": "si + 虚拟式过去时。"
+    },
+    {
+     "s": "Me sorprendió que una serie tan larga me ___ tanto.",
+     "o": [
+      "emocionara",
+      "emociona",
+      "emocionará",
+      "emocione"
+     ],
+     "a": 0,
+     "e": "情感（过去）+ 虚拟式过去时。"
+    },
+    {
+     "s": "Ojalá ___ (yo) escribir historias así algún día.",
+     "o": [
+      "pudiera",
+      "pueda",
+      "podré",
+      "puedo"
+     ],
+     "a": 0,
+     "e": "ojalá + 虚拟式过去时：较难实现的愿望（也可用 pueda）。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "«When Life Gives You Tangerines» llegó a Netflix el 7 de marzo de 2025 con un formato poco habitual: cuatro episodios cada viernes durante un mes. La serie, ambientada en la isla de Jeju a partir de los años sesenta, cuenta la vida de Ae-sun, una chica brillante que sueña con ser poeta, y de Gwan-sik, un chico que la quiere desde la infancia.",
+    "IU interpreta a Ae-sun de joven y también a su hija, mientras que Park Bo-gum da vida a Gwan-sik. En la madurez, los personajes son interpretados por Moon So-ri y Park Hae-joon. Al ver la serie, uno siente como si {0} acompañado a la pareja durante toda una vida.",
+    "La historia está llena de sacrificios. Ae-sun desearía que el mundo le {1} más oportunidades para estudiar; sus padres querían que {2} una vida tranquila; y Gwan-sik haría lo que fuera para que ella {3} feliz. Muchas espectadoras escribieron en las redes que ojalá sus madres {4} tenido la oportunidad de cumplir sus sueños.",
+    "En los premios Baeksang de 2025, la serie ganó cuatro galardones, entre ellos el de Mejor Drama. Mi madre, que la vio conmigo, me dijo al terminar que le habría gustado que su madre la {5}. Después se quedó en silencio, como si {6} en algo muy lejano.",
+    "Esa noche llamé a mi abuela. Le dije que ojalá {7} más cerca y que me gustaría que me {8} historias de cuando era joven. Me respondió que lo haría encantada, siempre que yo {9} paciencia, porque «una vida no se cuenta en un solo episodio»."
+   ],
+   "items": [
+    {
+     "o": [
+      "hubiera",
+      "habría",
+      "había",
+      "haya"
+     ],
+     "a": 0,
+     "e": "como si + 虚拟式过去完成时。"
+    },
+    {
+     "o": [
+      "diera",
+      "da",
+      "dará",
+      "dé"
+     ],
+     "a": 0,
+     "e": "desearía que + 虚拟式过去时。"
+    },
+    {
+     "o": [
+      "llevara",
+      "lleva",
+      "llevará",
+      "lleve"
+     ],
+     "a": 0,
+     "e": "querían que + 虚拟式过去时。"
+    },
+    {
+     "o": [
+      "fuera",
+      "es",
+      "será",
+      "sea"
+     ],
+     "a": 0,
+     "e": "para que（主句条件式）+ 虚拟式过去时。"
+    },
+    {
+     "o": [
+      "hubieran",
+      "habrían",
+      "habían",
+      "hayan"
+     ],
+     "a": 0,
+     "e": "对过去的遗憾：ojalá + 虚拟式过去完成时。"
+    },
+    {
+     "o": [
+      "hubiera visto",
+      "ve",
+      "vio",
+      "vea"
+     ],
+     "a": 0,
+     "e": "le habría gustado que + 虚拟式过去完成时（希望外婆也看过）。"
+    },
+    {
+     "o": [
+      "pensara",
+      "piensa",
+      "pensará",
+      "piense"
+     ],
+     "a": 0,
+     "e": "como si + 虚拟式过去时。"
+    },
+    {
+     "o": [
+      "viviéramos",
+      "vivimos",
+      "viviremos",
+      "vivamos"
+     ],
+     "a": 0,
+     "e": "转述中的愿望：ojalá + 虚拟式过去时。"
+    },
+    {
+     "o": [
+      "contara",
+      "cuenta",
+      "contará",
+      "cuente"
+     ],
+     "a": 0,
+     "e": "me gustaría que + 虚拟式过去时。"
+    },
+    {
+     "o": [
+      "tuviera",
+      "tengo",
+      "tendré",
+      "tenga"
+     ],
+     "a": 0,
+     "e": "转述（过去）：siempre que + 虚拟式过去时。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "济州岛橘子园",
+     "imgQuery": "jeju island tangerine orchard",
+     "body": [
+      "Creada por el director Kim Won-suk y la guionista Lim Sang-choon, «When Life Gives You Tangerines» se estrenó en Netflix en marzo de 2025. La serie recorre varias décadas de la vida de una pareja en la isla de Jeju, desde su juventud en los años sesenta hasta la vejez.",
+      "Su protagonista, Ae-sun, es una joven con talento para la poesía cuya vida se ve marcada por la pobreza y por las expectativas sociales de su época. A su lado, Gwan-sik representa un amor tranquilo y constante.",
+      "En los premios Baeksang de 2025, la serie obtuvo cuatro galardones: Mejor Drama, Mejor Guion y los premios a mejor actor y mejor actriz de reparto."
+     ],
+     "items": [
+      {
+       "s": "¿Quiénes crearon la serie?",
+       "o": [
+        "IU y Park Bo-gum.",
+        "Kim Won-suk y Lim Sang-choon.",
+        "Moon So-ri y Park Hae-joon.",
+        "Netflix y la isla de Jeju."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "Creada por el director Kim Won-suk y la guionista Lim Sang-choon"
+      },
+      {
+       "s": "¿Qué periodo abarca la historia?",
+       "o": [
+        "Un solo verano.",
+        "Varias décadas, desde la juventud hasta la vejez.",
+        "Una semana.",
+        "Solo la infancia."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "recorre varias décadas de la vida de una pareja"
+      },
+      {
+       "s": "¿Qué marca la vida de Ae-sun?",
+       "o": [
+        "La fama.",
+        "La pobreza y las expectativas sociales.",
+        "Los viajes.",
+        "El deporte."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "se ve marcada por la pobreza y por las expectativas sociales"
+      },
+      {
+       "s": "¿Cuántos galardones obtuvo en los Baeksang de 2025?",
+       "o": [
+        "Uno.",
+        "Dos.",
+        "Cuatro.",
+        "Seis."
+       ],
+       "a": 2,
+       "e": "第三段。",
+       "ev": "la serie obtuvo cuatro galardones"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "母女合影",
+     "imgQuery": "mother daughter old photograph",
+     "body": [
+      "Una de las razones del éxito de la serie es su retrato de varias generaciones de mujeres. A través de Ae-sun, de su madre y de su hija, el espectador ve cómo cambian las oportunidades de las mujeres a lo largo del tiempo.",
+      "Muchas espectadoras jóvenes contaron en las redes que, después de verla, llamaron a sus madres o abuelas para preguntarles por su juventud. Algunas descubrieron sueños que sus familiares nunca habían podido cumplir.",
+      "Para los críticos, ese es el mayor logro de la serie: no solo emociona, sino que invita a mirar a la propia familia con otros ojos."
+     ],
+     "items": [
+      {
+       "s": "¿Qué retrata la serie, según el texto?",
+       "o": [
+        "Varias generaciones de mujeres.",
+        "Una guerra.",
+        "Un concurso.",
+        "Una empresa."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "su retrato de varias generaciones de mujeres"
+      },
+      {
+       "s": "¿Qué hicieron muchas espectadoras jóvenes después de verla?",
+       "o": [
+        "Viajaron a Jeju.",
+        "Llamaron a sus madres o abuelas.",
+        "Escribieron poemas.",
+        "Dejaron de ver series."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "llamaron a sus madres o abuelas"
+      },
+      {
+       "s": "¿Qué descubrieron algunas?",
+       "o": [
+        "Secretos de familia peligrosos.",
+        "Sueños que sus familiares no pudieron cumplir.",
+        "Que sus abuelas eran famosas.",
+        "Nada."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "Algunas descubrieron sueños que sus familiares nunca habían podido cumplir"
+      },
+      {
+       "s": "Para los críticos, ¿cuál es el mayor logro de la serie?",
+       "o": [
+        "Sus efectos especiales.",
+        "Invitar a mirar a la propia familia con otros ojos.",
+        "Su duración.",
+        "Su música."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "invita a mirar a la propia familia con otros ojos"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "诗歌笔记本",
+     "imgQuery": "poetry notebook handwriting",
+     "body": [
+      "En la serie, Ae-sun escribe poemas desde niña, aunque durante gran parte de su vida no tiene tiempo ni recursos para dedicarse a ello. Muchos espectadores se sintieron identificados con esa sensación de haber dejado un sueño a medias.",
+      "Los psicólogos explican que retomar una afición abandonada, aunque sea años después, puede ser muy beneficioso: aumenta la autoestima y da sentido a la experiencia acumulada. «Nunca es tarde para empezar algo que nos habría gustado hacer de jóvenes», señala una especialista.",
+      "De hecho, cada vez más personas mayores se apuntan a talleres de escritura, pintura o música, como si quisieran recuperar el tiempo que la vida les quitó."
+     ],
+     "items": [
+      {
+       "s": "¿Qué hace Ae-sun desde niña?",
+       "o": [
+        "Canta.",
+        "Escribe poemas.",
+        "Pinta.",
+        "Baila."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "Ae-sun escribe poemas desde niña"
+      },
+      {
+       "s": "¿Con qué se identificaron muchos espectadores?",
+       "o": [
+        "Con haber dejado un sueño a medias.",
+        "Con vivir en una isla.",
+        "Con ser famosos.",
+        "Con viajar mucho."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "esa sensación de haber dejado un sueño a medias"
+      },
+      {
+       "s": "Según los psicólogos, ¿qué beneficio tiene retomar una afición?",
+       "o": [
+        "Ganar dinero.",
+        "Aumentar la autoestima y dar sentido a la experiencia.",
+        "Hacerse famoso.",
+        "Dormir menos."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "aumenta la autoestima y da sentido a la experiencia acumulada"
+      },
+      {
+       "s": "¿Qué hacen cada vez más personas mayores?",
+       "o": [
+        "Dejan de leer.",
+        "Se apuntan a talleres de escritura, pintura o música.",
+        "Se mudan a islas.",
+        "Ven más televisión."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "se apuntan a talleres de escritura, pintura o música"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Querida abuela: Esta semana he terminado una serie coreana que me ha hecho pensar mucho en ti. {0}",
+    "Cuenta la vida de una mujer que quería ser poeta, pero tuvo que trabajar desde muy joven. {1}",
+    "Mamá me dijo que tú también soñabas con ser maestra cuando eras joven. {2}",
+    "Me habría gustado que la vida te hubiera tratado con más justicia. {3}",
+    "Ojalá pudiéramos vernos pronto y que me contaras tu historia con calma. {4} Te quiero mucho, Paula."
+   ],
+   "options": [
+    "Mientras la veía, sentía como si estuviera conociendo tu juventud.",
+    "Ojalá hubiera tenido las oportunidades que yo tengo ahora.",
+    "No sabía nada de eso, y me dio pena que nunca me lo hubieras contado.",
+    "Aun así, siempre has conseguido que nuestra familia se sintiera querida.",
+    "Te prometo que esta vez escucharé sin mirar el móvil.",
+    "La serie no me gustó nada.",
+    "No tengo tiempo para escribirte más cartas."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "与“让我想到你”呼应。"
+    },
+    {
+     "a": 1,
+     "e": "为剧中女主感到遗憾。"
+    },
+    {
+     "a": 2,
+     "e": "与“你也梦想当老师”呼应。"
+    },
+    {
+     "a": 3,
+     "e": "让步：尽管如此你让家人感到被爱。"
+    },
+    {
+     "a": 4,
+     "e": "与“希望你慢慢讲给我听”呼应。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "fuera",
+    "tuviera",
+    "estuviera",
+    "hubiera",
+    "pudiera",
+    "supiera",
+    "viviera",
+    "dijera",
+    "viniera",
+    "hiciera"
+   ],
+   "items": [
+    {
+     "s": "Ojalá mi abuelo ___ aquí para verme graduarme.",
+     "a": [
+      "estuviera"
+     ]
+    },
+    {
+     "s": "Me miró como si no ___ quién era yo.",
+     "a": [
+      "supiera"
+     ]
+    },
+    {
+     "s": "Me habría gustado que mi hermano ___ a la fiesta.",
+     "a": [
+      "viniera"
+     ]
+    },
+    {
+     "s": "Ojalá ___ estudiado más para el examen.",
+     "a": [
+      "hubiera"
+     ]
+    },
+    {
+     "s": "Si ___ más dinero, viajaría a Jeju.",
+     "a": [
+      "tuviera"
+     ]
+    },
+    {
+     "s": "Mi madre quería que le ___ la verdad.",
+     "a": [
+      "dijera"
+     ]
+    },
+    {
+     "s": "Ojalá ___ volver a ser niña por un día.",
+     "a": [
+      "pudiera"
+     ]
+    },
+    {
+     "s": "Habla como si ___ la persona más importante del mundo.",
+     "a": [
+      "fuera"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "La abuela de Nuria nació en un pequeño pueblo de Galicia y empezó a trabajar en el campo a los doce años. Le habría encantado estudiar, pero en su familia no había dinero y se esperaba que las chicas ayudaran en casa.",
+    "A los setenta años, después de jubilarse, se apuntó a un curso de alfabetización para adultos. Hoy, con setenta y ocho, lee una novela al mes y escribe un diario. «Ojalá hubiera empezado antes, pero me alegra no haberlo dejado para nunca», dice.",
+    "Nuria cuenta que, al ver una serie coreana sobre una mujer que quería ser poeta, pensó inmediatamente en ella. «Sentí como si estuvieran contando la historia de mi abuela», explica.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿A qué edad empezó a trabajar la abuela de Nuria?",
+     "a": "A los doce años."
+    },
+    {
+     "s": "¿Por qué no pudo estudiar?",
+     "a": "Porque en su familia no había dinero y se esperaba que las chicas ayudaran en casa."
+    },
+    {
+     "s": "¿Qué hizo después de jubilarse?",
+     "a": "Se apuntó a un curso de alfabetización para adultos."
+    },
+    {
+     "s": "¿Qué sintió Nuria al ver la serie coreana?",
+     "a": "Como si estuvieran contando la historia de su abuela."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "请写一封信给你的一位长辈(祖父母、父母或其他亲人),内容包括:<br>(1) 一部让你想起他/她的作品或一件事;<br>(2) 你对他/她过去经历的感受(遗憾、敬佩等);<br>(3) 你的愿望或想对他/她说的话。<br>请至少使用四次虚拟式过去时或过去完成时(ojalá…, me habría gustado que…, como si…)。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Querido/a …:",
+   "closing": "Con mucho cariño,<br>(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "愿望与遗憾",
+   "q": "3、4、5、15、17、19、20、22、23、43、46、49",
+   "r": "ojalá + 虚拟式过去时（与现实相反的愿望）/ 过去完成时（对过去的遗憾）；me habría gustado que + 虚拟式过去时/过去完成时。",
+   "l": []
+  },
+  {
+   "t": "como si",
+   "q": "2、6、9、16、21、44、50",
+   "r": "como si + 虚拟式过去时（同时）/ 过去完成时（更早）。",
+   "l": []
+  },
+  {
+   "t": "主句为过去时或条件式时的虚拟式",
+   "q": "1、7、8、11、12、14、18、24、25、48",
+   "r": "desear / querer / aconsejar / ser necesario（过去）+ que + 虚拟式过去时。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "ambientado, -a en",
+   "adj.",
+   "以……为背景"
+  ],
+  [
+   "la madurez",
+   "n.f.",
+   "成熟期，中年"
+  ],
+  [
+   "el sacrificio",
+   "n.m.",
+   "牺牲"
+  ],
+  [
+   "cumplir un sueño",
+   "短语",
+   "实现梦想"
+  ],
+  [
+   "el galardón",
+   "n.m.",
+   "奖项"
+  ],
+  [
+   "recorrer",
+   "v.",
+   "贯穿"
+  ],
+  [
+   "la vejez",
+   "n.f.",
+   "老年"
+  ],
+  [
+   "las expectativas",
+   "n.f.pl.",
+   "期望"
+  ],
+  [
+   "el retrato",
+   "n.m.",
+   "描绘，肖像"
+  ],
+  [
+   "a medias",
+   "短语",
+   "一半，没完成"
+  ],
+  [
+   "retomar",
+   "v.",
+   "重新开始"
+  ],
+  [
+   "acumulado, -a",
+   "adj.",
+   "积累的"
+  ],
+  [
+   "el taller",
+   "n.m.",
+   "工作坊"
+  ],
+  [
+   "la alfabetización",
+   "n.f.",
+   "扫盲"
+  ],
+  [
+   "jubilarse",
+   "v.",
+   "退休"
+  ],
+  [
+   "tratar",
+   "v.",
+   "对待"
+  ]
+ ]
+}

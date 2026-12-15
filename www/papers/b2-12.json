@@ -1,0 +1,753 @@
+{
+ "id": "b2-12",
+ "level": "B2",
+ "no": 12,
+ "title": "NMIXX：从“奇怪”到“独特”",
+ "theme": "女团",
+ "focus": "让步与对比：aunque, sin embargo, mientras que, en cambio, a pesar de",
+ "minutes": 90,
+ "units": [
+  "b2-04",
+  "b2-10",
+  "b2-05"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Aunque al principio su estilo ___ raro, ahora es su seña de identidad.",
+     "o": [
+      "parecía",
+      "pareciera",
+      "parezca",
+      "parecerá"
+     ],
+     "a": 0,
+     "e": "已知的过去事实：陈述式。"
+    },
+    {
+     "s": "Muchos grupos siguen fórmulas conocidas, ___ NMIXX prefiere experimentar.",
+     "o": [
+      "mientras que",
+      "aunque",
+      "para que",
+      "porque"
+     ],
+     "a": 0,
+     "e": "对比：mientras que。"
+    },
+    {
+     "s": "Sus primeras canciones no tuvieron mucho éxito; ___, el grupo siguió apostando por su estilo.",
+     "o": [
+      "sin embargo",
+      "por lo tanto",
+      "es decir",
+      "además"
+     ],
+     "a": 0,
+     "e": "转折：sin embargo。"
+    },
+    {
+     "s": "___ las críticas iniciales, no cambiaron su sonido.",
+     "o": [
+      "A pesar de",
+      "Aunque",
+      "Sin embargo",
+      "Mientras"
+     ],
+     "a": 0,
+     "e": "a pesar de + 名词。"
+    },
+    {
+     "s": "Por muy extraña que ___ la canción, la escucho todos los días.",
+     "o": [
+      "parezca",
+      "parece",
+      "parecerá",
+      "pareció"
+     ],
+     "a": 0,
+     "e": "por muy + adj. + que + 虚拟式。"
+    },
+    {
+     "s": "A unos les encantó; a otros, ___, les pareció demasiado caótica.",
+     "o": [
+      "en cambio",
+      "por eso",
+      "es decir",
+      "así que"
+     ],
+     "a": 0,
+     "e": "对比：en cambio。"
+    },
+    {
+     "s": "Aunque no ___ coreano, disfruto mucho de sus canciones.",
+     "o": [
+      "hablo",
+      "hable",
+      "hablaré",
+      "hablara"
+     ],
+     "a": 0,
+     "e": "陈述自身事实：陈述式。"
+    },
+    {
+     "s": "Aunque mañana ___ a llover, iré al concierto.",
+     "o": [
+      "vaya",
+      "va",
+      "irá",
+      "fue"
+     ],
+     "a": 0,
+     "e": "未知的将来情况：虚拟式。"
+    },
+    {
+     "s": "___ era su primera gira, el público respondió con entusiasmo.",
+     "o": [
+      "Aunque",
+      "Sin embargo",
+      "En cambio",
+      "Por lo tanto"
+     ],
+     "a": 0,
+     "e": "让步从句：Aunque…"
+    },
+    {
+     "s": "El concierto de Madrid fue pequeño, ___ muy emocionante.",
+     "o": [
+      "pero",
+      "sino",
+      "sino que",
+      "si no"
+     ],
+     "a": 0,
+     "e": "转折：pero。"
+    },
+    {
+     "s": "No es un grupo convencional, ___ uno muy experimental.",
+     "o": [
+      "sino",
+      "pero",
+      "sino que",
+      "aunque"
+     ],
+     "a": 0,
+     "e": "no… sino + 名词短语。"
+    },
+    {
+     "s": "Si bien ___ mucho trabajo, la gira fue un éxito.",
+     "o": [
+      "costó",
+      "costara",
+      "cueste",
+      "costará"
+     ],
+     "a": 0,
+     "e": "si bien + 陈述式。"
+    },
+    {
+     "s": "Pese a que ___ cansadas, sonrieron hasta el final.",
+     "o": [
+      "estaban",
+      "estuvieran",
+      "estén",
+      "estarán"
+     ],
+     "a": 0,
+     "e": "pese a que + 陈述式（已知事实）。"
+    },
+    {
+     "s": "Por más que lo ___, no consigo bailar esa parte.",
+     "o": [
+      "intento",
+      "intente",
+      "intentaré",
+      "intenté"
+     ],
+     "a": 0,
+     "e": "por más que + 陈述式：强调事实（我确实一直在试）。"
+    },
+    {
+     "s": "Me gusta su música, ___ prefiero sus canciones lentas.",
+     "o": [
+      "aunque",
+      "sino",
+      "para que",
+      "porque"
+     ],
+     "a": 0,
+     "e": "轻微转折：aunque。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "NMIXX debutó en 2022 con JYP Entertainment. Su música, que la agencia llama «MIXX pop», combina varios géneros dentro de una misma canción. {0} al principio muchos oyentes la consideraron demasiado caótica, el grupo decidió no renunciar a su identidad.",
+    "Esa constancia dio frutos. En octubre de 2025 publicaron su primer álbum completo, «Blue Valentine», y la revista británica NME eligió «Spinnin' on It» como la mejor canción de K-pop del año. {1} algunos seguían prefiriendo canciones más sencillas, la crítica empezó a hablar de NMIXX como uno de los grupos más originales de su generación.",
+    "Su primera gira mundial empezó en Incheon a finales de 2025, y la etapa europea arrancó en Madrid en marzo de 2026. Muchos fans españoles, {2}, habían esperado años para verlas. {3} el recinto no era de los más grandes, el ambiente fue espectacular.",
+    "La gira terminó en noviembre de 2026 con tres conciertos en Incheon, el mismo lugar donde había empezado. {4} veintiún conciertos y diecisiete ciudades, las chicas acabaron agotadas, {5} felices.",
+    "Mi amiga Irene, {6} al principio decía que «no entendía» al grupo, ahora es su mayor fan. «{7} me cueste admitirlo, tenías razón», me dijo después del concierto. {8} yo prefiero las canciones más intensas, ella se ha enamorado de las baladas. {9}, las dos coincidimos en algo: es un grupo que no se parece a ningún otro."
+   ],
+   "items": [
+    {
+     "o": [
+      "Aunque",
+      "Porque",
+      "Para que",
+      "Como"
+     ],
+     "a": 0,
+     "e": "让步：Aunque + 陈述式。"
+    },
+    {
+     "o": [
+      "Si bien",
+      "Porque",
+      "Por eso",
+      "Así que"
+     ],
+     "a": 0,
+     "e": "让步：Si bien + 陈述式。"
+    },
+    {
+     "o": [
+      "en cambio",
+      "por eso",
+      "sino",
+      "aunque"
+     ],
+     "a": 0,
+     "e": "插入语表对比：en cambio（而，相反）。"
+    },
+    {
+     "o": [
+      "Aunque",
+      "Porque",
+      "Como",
+      "Para que"
+     ],
+     "a": 0,
+     "e": "让步：Aunque。"
+    },
+    {
+     "o": [
+      "Tras",
+      "Aunque",
+      "Sino",
+      "Mientras que"
+     ],
+     "a": 0,
+     "e": "tras + 名词：在……之后。"
+    },
+    {
+     "o": [
+      "pero",
+      "sino",
+      "sino que",
+      "si no"
+     ],
+     "a": 0,
+     "e": "转折：agotadas, pero felices。"
+    },
+    {
+     "o": [
+      "que",
+      "quien que",
+      "cuyo",
+      "donde"
+     ],
+     "a": 0,
+     "e": "关系代词 que（非限定从句）。"
+    },
+    {
+     "o": [
+      "Aunque",
+      "Porque",
+      "Como",
+      "Ya que"
+     ],
+     "a": 0,
+     "e": "aunque + 虚拟式：说话人不情愿承认。"
+    },
+    {
+     "o": [
+      "Mientras que",
+      "Porque",
+      "Para que",
+      "Sino"
+     ],
+     "a": 0,
+     "e": "对比：Mientras que。"
+    },
+    {
+     "o": [
+      "Aun así",
+      "Por eso",
+      "Es decir",
+      "Por ejemplo"
+     ],
+     "a": 0,
+     "e": "尽管如此：Aun así。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "马德里演唱会场馆",
+     "imgQuery": "madrid concert arena night",
+     "body": [
+      "La primera gira mundial de NMIXX, «EPISODE 1: ZERO FRONTIER», comenzó con dos conciertos con las entradas agotadas en el Inspire Arena de Incheon, los días 29 y 30 de noviembre de 2025.",
+      "La etapa europea se inauguró en Madrid el 17 de marzo de 2026, en el Palacio Vistalegre, y continuó por ciudades como Ámsterdam, París y Fráncfort. Después, el grupo viajó a Norteamérica y, en verano, a Asia.",
+      "En total, la gira sumó veintiún conciertos en diecisiete ciudades y concluyó, un año después de empezar, con tres conciertos de despedida en el mismo recinto de Incheon."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde empezó la gira?",
+       "o": [
+        "En Madrid.",
+        "En el Inspire Arena de Incheon.",
+        "En París.",
+        "En Tokio."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "en el Inspire Arena de Incheon"
+      },
+      {
+       "s": "¿Dónde se inauguró la etapa europea?",
+       "o": [
+        "En Ámsterdam.",
+        "En Madrid.",
+        "En Fráncfort.",
+        "En Londres."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "La etapa europea se inauguró en Madrid el 17 de marzo de 2026"
+      },
+      {
+       "s": "¿Cuántos conciertos tuvo la gira en total?",
+       "o": [
+        "17.",
+        "21.",
+        "29.",
+        "30."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "la gira sumó veintiún conciertos en diecisiete ciudades"
+      },
+      {
+       "s": "¿Qué tiene de especial el final de la gira?",
+       "o": [
+        "Fue gratuito.",
+        "Fue en el mismo recinto donde empezó.",
+        "Fue en España.",
+        "Fue online."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "en el mismo recinto de Incheon"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "混搭音乐",
+     "imgQuery": "music genres mix colorful waves",
+     "body": [
+      "Durante décadas, la mayoría de las canciones pop han seguido una estructura bastante fija: estrofa, estribillo, estrofa, estribillo y un puente final. Algunos artistas, en cambio, prefieren romper esas reglas.",
+      "Es el caso de las canciones que cambian de género varias veces: empiezan como un tema de hip hop, pasan a un estribillo pop y terminan con un fragmento casi rockero. Si bien este estilo puede desconcertar al principio, sus defensores sostienen que mantiene la atención del oyente y hace que cada escucha descubra algo nuevo.",
+      "Sus críticos, por el contrario, consideran que estas canciones resultan difíciles de recordar. Aun así, nadie niega que han aportado frescura a la música pop."
+     ],
+     "items": [
+      {
+       "s": "¿Qué estructura han seguido muchas canciones pop?",
+       "o": [
+        "Una estructura fija de estrofa, estribillo y puente.",
+        "Ninguna estructura.",
+        "Solo estribillos.",
+        "Solo instrumentos."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "estrofa, estribillo, estrofa, estribillo y un puente final"
+      },
+      {
+       "s": "¿Qué defienden los partidarios de las canciones que cambian de género?",
+       "o": [
+        "Que son más cortas.",
+        "Que mantienen la atención del oyente.",
+        "Que son más baratas.",
+        "Que son fáciles de bailar."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "mantiene la atención del oyente"
+      },
+      {
+       "s": "¿Qué opinan sus críticos?",
+       "o": [
+        "Que son demasiado lentas.",
+        "Que resultan difíciles de recordar.",
+        "Que no tienen letra.",
+        "Que son aburridas."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "estas canciones resultan difíciles de recordar"
+      },
+      {
+       "s": "¿Qué expresa «Aun así» en la última frase?",
+       "o": [
+        "Causa.",
+        "Concesión / contraste.",
+        "Finalidad.",
+        "Tiempo."
+       ],
+       "a": 1,
+       "e": "aun así = 尽管如此。",
+       "ev": "Aun así, nadie niega que han aportado frescura"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "坚持与成功",
+     "imgQuery": "climbing mountain persistence",
+     "body": [
+      "En el mundo de la música, como en muchos otros ámbitos, el éxito rara vez llega de inmediato. Numerosos artistas pasaron años sin destacar antes de encontrar a su público, mientras que otros alcanzaron la fama muy pronto y desaparecieron con la misma rapidez.",
+      "Los expertos en gestión de carreras señalan que la clave no es tanto el talento inicial como la capacidad de mantener una identidad coherente a pesar de las críticas. «El público acaba valorando a quien tiene algo propio que decir, aunque al principio no lo entienda», afirma una consultora.",
+      "Por supuesto, mantener el rumbo no significa ignorar las opiniones ajenas, sino saber distinguir entre una crítica constructiva y una simple moda pasajera."
+     ],
+     "items": [
+      {
+       "s": "¿Qué dice el texto sobre el éxito?",
+       "o": [
+        "Que siempre llega rápido.",
+        "Que rara vez llega de inmediato.",
+        "Que no existe.",
+        "Que depende solo del dinero."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "el éxito rara vez llega de inmediato"
+      },
+      {
+       "s": "Según los expertos, ¿cuál es la clave?",
+       "o": [
+        "El talento inicial.",
+        "Mantener una identidad coherente a pesar de las críticas.",
+        "Cambiar de estilo cada año.",
+        "Tener muchos seguidores."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "la capacidad de mantener una identidad coherente a pesar de las críticas"
+      },
+      {
+       "s": "¿Qué acaba valorando el público, según la consultora?",
+       "o": [
+        "A quien tiene algo propio que decir.",
+        "A quien copia a otros.",
+        "A quien es más joven.",
+        "A quien gasta más."
+       ],
+       "a": 0,
+       "e": "第二段引语。",
+       "ev": "El público acaba valorando a quien tiene algo propio que decir"
+      },
+      {
+       "s": "¿Qué NO significa «mantener el rumbo»?",
+       "o": [
+        "Tener una identidad clara.",
+        "Ignorar las opiniones ajenas.",
+        "Distinguir críticas útiles.",
+        "Ser constante."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "mantener el rumbo no significa ignorar las opiniones ajenas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Cuando mi amiga Irene escuchó por primera vez una canción de NMIXX, frunció el ceño. {0}",
+    "Yo, en cambio, me enganché desde el primer minuto. {1}",
+    "Durante meses intenté convencerla, pero no hubo manera. {2}",
+    "Todo cambió el día que la llevé al concierto de Madrid. {3}",
+    "Ahora es ella la que me manda vídeos de sus actuaciones cada día. {4}"
+   ],
+   "options": [
+    "«Parece que estén sonando tres canciones a la vez», me dijo.",
+    "Aunque no entendía bien la letra, me fascinaba que cada parte fuera tan distinta.",
+    "Por mucho que le explicara la estructura de las canciones, ella seguía diciendo que no le gustaban.",
+    "A pesar de que al principio estaba de brazos cruzados, al final del concierto bailaba más que yo.",
+    "Mientras que antes me criticaba, ahora dice que soy yo la que no sabe apreciar las baladas.",
+    "Irene nunca ha ido a un concierto en su vida, ni piensa ir.",
+    "Las dos odiamos la música coreana."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "第一次听时的反应（皱眉）。"
+    },
+    {
+     "a": 1,
+     "e": "对比：我却一听就入迷。"
+    },
+    {
+     "a": 2,
+     "e": "与“怎么也说服不了她”呼应。"
+    },
+    {
+     "a": 3,
+     "e": "与“带她去演唱会”呼应。"
+    },
+    {
+     "a": 4,
+     "e": "与“现在她每天给我发视频”呼应。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "aunque",
+    "sin embargo",
+    "mientras que",
+    "en cambio",
+    "a pesar de",
+    "si bien",
+    "por mucho que",
+    "aun así",
+    "pero",
+    "sino"
+   ],
+   "items": [
+    {
+     "s": "___ el frío, salimos a pasear.",
+     "a": [
+      "A pesar de"
+     ]
+    },
+    {
+     "s": "Mi hermano es muy ordenado, ___ yo soy un desastre.",
+     "a": [
+      "mientras que"
+     ]
+    },
+    {
+     "s": "Estudié mucho; ___, suspendí.",
+     "a": [
+      "sin embargo",
+      "aun así"
+     ]
+    },
+    {
+     "s": "___ me lo pidas, no voy a contártelo.",
+     "a": [
+      "Por mucho que"
+     ]
+    },
+    {
+     "s": "No es tímida, ___ muy reservada.",
+     "a": [
+      "sino"
+     ]
+    },
+    {
+     "s": "___ el libro es largo, se lee rápido.",
+     "a": [
+      "Si bien",
+      "Aunque"
+     ]
+    },
+    {
+     "s": "A mí me encantó la película; a mi padre, ___, le aburrió.",
+     "a": [
+      "en cambio"
+     ]
+    },
+    {
+     "s": "Es caro, ___ merece la pena.",
+     "a": [
+      "pero"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Elena tiene veinte años y estudia Música en Valencia. Desde los quince compone canciones que mezclan flamenco, pop y electrónica. Al principio, muchos de sus profesores le aconsejaban que eligiera un solo estilo, ya que pensaban que su música resultaba confusa.",
+    "Sin embargo, Elena no se rindió. Aunque recibió muchas críticas, siguió experimentando y subiendo sus temas a internet. Poco a poco, encontró a un público que valoraba precisamente esa mezcla.",
+    "El año pasado ganó un concurso de jóvenes compositores. «Si bien las críticas me dolieron, también me ayudaron a saber qué quería defender», explica.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Qué estilos mezcla Elena en sus canciones?",
+     "a": "Flamenco, pop y electrónica."
+    },
+    {
+     "s": "¿Qué le aconsejaban sus profesores?",
+     "a": "Que eligiera un solo estilo."
+    },
+    {
+     "s": "¿Qué hizo Elena a pesar de las críticas?",
+     "a": "Siguió experimentando y subiendo sus temas a internet."
+    },
+    {
+     "s": "¿Qué consiguió el año pasado?",
+     "a": "Ganó un concurso de jóvenes compositores."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "“坚持自我风格”和“迎合大众口味”,你认为哪一个更重要?请写一篇议论文,内容包括:<br>(1) 你的观点;<br>(2) 至少两个论据(可以是艺人、作品或身边的例子);<br>(3) 结论。<br>请至少使用五个不同的让步或对比结构(aunque, sin embargo, mientras que, en cambio, a pesar de, si bien, aun así…)。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "¿Ser fiel a uno mismo o gustar a todos?",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "让步：aunque / si bien / pese a que / por más que",
+   "q": "1、5、7、8、9、12、13、14、15、16、17、19、23",
+   "r": "陈述式：已知事实；虚拟式：假设、未知或不情愿承认。",
+   "l": []
+  },
+  {
+   "t": "对比：mientras que / en cambio",
+   "q": "2、6、18、24、44、47",
+   "r": "mientras que 连接两个分句；en cambio 常作插入语。",
+   "l": []
+  },
+  {
+   "t": "转折：sin embargo / aun así / pero / sino",
+   "q": "3、10、11、20、21、25、45、48、49、50",
+   "r": "sin embargo, aun así（句间）；pero（句内转折）；no… sino（替换）。",
+   "l": []
+  },
+  {
+   "t": "a pesar de / tras",
+   "q": "4、20、43",
+   "r": "a pesar de / tras + 名词或原形。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la seña de identidad",
+   "n.f.",
+   "标志性特征"
+  ],
+  [
+   "caótico, -a",
+   "adj.",
+   "混乱的"
+  ],
+  [
+   "renunciar a",
+   "v.",
+   "放弃"
+  ],
+  [
+   "dar frutos",
+   "短语",
+   "取得成果"
+  ],
+  [
+   "arrancar",
+   "v.",
+   "开始"
+  ],
+  [
+   "agotado, -a",
+   "adj.",
+   "筋疲力尽的；售罄的"
+  ],
+  [
+   "inaugurarse",
+   "v.",
+   "开幕"
+  ],
+  [
+   "la estrofa",
+   "n.f.",
+   "主歌段落"
+  ],
+  [
+   "el puente",
+   "n.m.",
+   "（歌曲的）桥段；桥"
+  ],
+  [
+   "desconcertar",
+   "v.",
+   "使困惑"
+  ],
+  [
+   "la frescura",
+   "n.f.",
+   "新鲜感"
+  ],
+  [
+   "el rumbo",
+   "n.m.",
+   "方向"
+  ],
+  [
+   "ajeno, -a",
+   "adj.",
+   "别人的"
+  ],
+  [
+   "constructivo, -a",
+   "adj.",
+   "建设性的"
+  ],
+  [
+   "fruncir el ceño",
+   "短语",
+   "皱眉"
+  ],
+  [
+   "de brazos cruzados",
+   "短语",
+   "袖手旁观，抱着胳膊"
+  ]
+ ]
+}
