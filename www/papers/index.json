@@ -488,18 +488,6 @@
   {
    "id": "b1-03",
    "no": 3,
-   "title": "《Teach You a Lesson》：校园里的规则",
-   "theme": "韩剧",
-   "focus": "命令式：肯定、否定与代词位置",
-   "units": [
-    "b1-07",
-    "b1-05",
-    "b1-09"
-   ]
-  },
-  {
-   "id": "b1-04",
-   "no": 4,
    "title": "IVE：《REVIVE+》与第二次世界巡演",
    "theme": "女团",
    "focus": "虚拟式：愿望与情感",
@@ -507,6 +495,18 @@
     "b1-04",
     "b1-03",
     "b1-01"
+   ]
+  },
+  {
+   "id": "b1-04",
+   "no": 4,
+   "title": "《Teach You a Lesson》：校园里的规则",
+   "theme": "韩剧",
+   "focus": "命令式：肯定、否定与代词位置",
+   "units": [
+    "b1-07",
+    "b1-05",
+    "b1-09"
    ]
   },
   {
@@ -524,18 +524,6 @@
   {
    "id": "b1-06",
    "no": 6,
-   "title": "《Boyfriend on Demand》：订阅一个男朋友？",
-   "theme": "韩剧",
-   "focus": "虚拟式：建议、怀疑、否定与 para que",
-   "units": [
-    "b1-05",
-    "b1-03",
-    "b1-04"
-   ]
-  },
-  {
-   "id": "b1-07",
-   "no": 7,
    "title": "aespa：《LEMONADE》与 SYNK 巡演",
    "theme": "女团",
    "focus": "无人称 se 与被动 se",
@@ -543,6 +531,18 @@
     "b1-09",
     "b1-01",
     "b1-07"
+   ]
+  },
+  {
+   "id": "b1-07",
+   "no": 7,
+   "title": "《Boyfriend on Demand》：订阅一个男朋友？",
+   "theme": "韩剧",
+   "focus": "虚拟式：建议、怀疑、否定与 para que",
+   "units": [
+    "b1-05",
+    "b1-03",
+    "b1-04"
    ]
   },
   {
@@ -560,18 +560,6 @@
   {
    "id": "b1-09",
    "no": 9,
-   "title": "包上恩：从《装腔启示录》到《炽夏》",
-   "theme": "明星",
-   "focus": "过去完成时",
-   "units": [
-    "b1-06",
-    "b1-10",
-    "b1-08"
-   ]
-  },
-  {
-   "id": "b1-10",
-   "no": 10,
    "title": "NMIXX：在马德里开场的世界巡演",
    "theme": "女团",
    "focus": "时间从句中的虚拟式（cuando, en cuanto, hasta que, antes de que）",
@@ -582,23 +570,11 @@
    ]
   },
   {
-   "id": "b1-11",
-   "no": 11,
-   "title": "《The WONDERfools》：如果你有超能力",
-   "theme": "韩剧",
-   "focus": "条件句：si + 虚拟式过去时 / 条件式",
-   "units": [
-    "b1-02",
-    "b1-04",
-    "b1-01"
-   ]
-  },
-  {
-   "id": "b1-12",
-   "no": 12,
-   "title": "王安宇：“运动员专业户”的成长",
+   "id": "b1-10",
+   "no": 10,
+   "title": "包上恩：从《装腔启示录》到《炽夏》",
    "theme": "明星",
-   "focus": "过去时态综合：简单过去时、未完成过去时、过去完成时",
+   "focus": "过去完成时",
    "units": [
     "b1-06",
     "b1-10",
@@ -606,8 +582,8 @@
    ]
   },
   {
-   "id": "b1-13",
-   "no": 13,
+   "id": "b1-11",
+   "no": 11,
    "title": "ITZY：“舞台女王”的 TUNNEL VISION",
    "theme": "女团",
    "focus": "关系从句进阶：lo que, el/la que, donde, cuyo",
@@ -618,8 +594,56 @@
    ]
   },
   {
+   "id": "b1-12",
+   "no": 12,
+   "title": "《The WONDERfools》：如果你有超能力",
+   "theme": "韩剧",
+   "focus": "条件句：si + 虚拟式过去时 / 条件式",
+   "units": [
+    "b1-02",
+    "b1-04",
+    "b1-01"
+   ]
+  },
+  {
+   "id": "b1-13",
+   "no": 13,
+   "title": "ILLIT：《BREAK EVEN》冲进 Billboard 200 前十",
+   "theme": "女团",
+   "focus": "让步与目的：aunque, a pesar de que, para que, sin que",
+   "units": [
+    "b1-04",
+    "b1-05",
+    "b1-03"
+   ]
+  },
+  {
    "id": "b1-14",
    "no": 14,
+   "title": "王安宇：“运动员专业户”的成长",
+   "theme": "明星",
+   "focus": "过去时态综合：简单过去时、未完成过去时、过去完成时",
+   "units": [
+    "b1-06",
+    "b1-10",
+    "b1-08"
+   ]
+  },
+  {
+   "id": "b1-15",
+   "no": 15,
+   "title": "BABYMONSTER：CHOOM 世界巡演",
+   "theme": "女团",
+   "focus": "将来时与表示可能性的结构（quizá, a lo mejor, es probable que）",
+   "units": [
+    "b1-01",
+    "b1-03",
+    "b1-05"
+   ]
+  },
+  {
+   "id": "b1-16",
+   "no": 16,
    "title": "张凌赫：从《少女大人》到《逐玉》",
    "theme": "明星",
    "focus": "评价句中的虚拟式：me parece…que, es increíble que, me sorprende que",
@@ -630,15 +654,27 @@
    ]
   },
   {
-   "id": "b1-15",
-   "no": 15,
-   "title": "ILLIT：《BREAK EVEN》冲进 Billboard 200 前十",
+   "id": "b1-17",
+   "no": 17,
+   "title": "《成何体统》：穿进小说的打工人",
+   "theme": "国剧",
+   "focus": "命令式综合与代词位置",
+   "units": [
+    "b1-07",
+    "b1-09",
+    "b1-05"
+   ]
+  },
+  {
+   "id": "b1-18",
+   "no": 18,
+   "title": "MEOVV：从“猫”到“猎手”（B1 综合复习）",
    "theme": "女团",
-   "focus": "让步与目的：aunque, a pesar de que, para que, sin que",
+   "focus": "B1 综合复习：虚拟式、条件式、过去时态与转述",
    "units": [
     "b1-04",
-    "b1-05",
-    "b1-03"
+    "b1-10",
+    "b1-06"
    ]
   }
  ],

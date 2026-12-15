@@ -594,9 +594,9 @@
     {
      "s": "Recuerdo el día ___ te conocí.",
      "a": [
-      "que",
       "cuando",
-      "en que"
+      "en que",
+      "que"
      ]
     }
    ]

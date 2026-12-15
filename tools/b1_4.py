@@ -1,7 +1,7 @@
 from b1h import *
 
 # ================= B1-07 女团：aespa =================
-B1('b1-07', 7, 'aespa：《LEMONADE》与 SYNK 巡演', '女团', '无人称 se 与被动 se', ['b1-09', 'b1-01', 'b1-07'], [
+B1('b1-06', 6, 'aespa：《LEMONADE》与 SYNK 巡演', '女团', '无人称 se 与被动 se', ['b1-09', 'b1-01', 'b1-07'], [
   mc('En Corea ___ mucho K-pop en la radio.', ['se escucha', 'se escuchan', 'escucha se', 'se escuchamos'], 'A', '被动 se + 单数主语（K-pop）：se escucha。'),
   mc('Las entradas ___ en mayo por internet.', ['se vendieron', 'se vendió', 'vendieron se', 'se vendían a'], 'A', '被动 se + 复数主语 las entradas：se vendieron。'),
   mc('¿Cómo ___ «aespa»? ¿Con «e» o con «æ»?', ['se escribe', 'se escriben', 'escribe se', 'se escribo'], 'A', '无人称/被动：se escribe。'),
@@ -194,7 +194,7 @@ B1('b1-08', 8, 'CORTIS：从新人到大赏', '男团', '转述引语（基础�
  [['el creador', 'n.m.', '创作者', 'Un equipo de jóvenes creadores.'], ['componer', 'v.', '作曲', 'Componen la música.'], ['orgulloso, -a', 'adj.', '自豪的', 'Estaban muy orgullosos.'], ['romper las reglas', '短语', '打破规则', 'Quieren romper las reglas.'], ['el gran premio', 'n.m.', '大赏', 'Su primer gran premio.'], ['el novato', 'n.m.', '新人', 'Los llamaban súper novatos.'], ['avanzar', 'v.', '前进', 'Seguirían avanzando.'], ['la ceremonia', 'n.f.', '典礼', 'Vio la ceremonia en directo.'], ['la presidenta', 'n.f.', '会长；主席', 'La presidenta del club.'], ['al oído', '短语', '附耳', 'Le dice una frase al oído.'], ['darse cuenta', '短语', '意识到', 'Sin darnos cuenta.'], ['la fuente', 'n.f.', '来源；喷泉', 'Comprobar la fuente original.'], ['la rueda de prensa', 'n.f.', '新闻发布会', 'Traducir una rueda de prensa.'], ['el estribillo', 'n.m.', '副歌', 'Se aprendió el estribillo.']])
 
 # ================= B1-09 明星：包上恩 =================
-B1('b1-09', 9, '包上恩：从《装腔启示录》到《炽夏》', '明星', '过去完成时', ['b1-06', 'b1-10', 'b1-08'], [
+B1('b1-10', 10, '包上恩：从《装腔启示录》到《炽夏》', '明星', '过去完成时', ['b1-06', 'b1-10', 'b1-08'], [
   mc('Cuando llegué al cine, la película ya ___.', ['había empezado', 'empezó', 'ha empezado', 'empezaba'], 'A', '过去某时之前已完成：过去完成时。'),
   mc('Antes de 2023, Bao Shangen ya ___ en varias series.', ['había trabajado', 'trabajó ya', 'ha trabajado', 'trabaje'], 'A', 'antes de + 过去时间点 → 过去完成时。'),
   mc('Nunca ___ una serie tan emocionante hasta que vi «炽夏».', ['había visto', 'vi', 'he visto', 'veía'], 'A', 'nunca + 过去完成时：“在那之前从未……”。'),

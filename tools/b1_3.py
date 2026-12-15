@@ -1,7 +1,7 @@
 from b1h import *
 
 # ================= B1-04 女团：IVE =================
-B1('b1-04', 4, 'IVE：《REVIVE+》与第二次世界巡演', '女团', '虚拟式：愿望与情感', ['b1-04', 'b1-03', 'b1-01'], [
+B1('b1-03', 3, 'IVE：《REVIVE+》与第二次世界巡演', '女团', '虚拟式：愿望与情感', ['b1-04', 'b1-03', 'b1-01'], [
   mc('Ojalá IVE ___ a España en su próxima gira.', ['venga', 'viene', 'vendrá', 'vino'], 'A', 'Ojalá + 虚拟式现在时：venga。'),
   mc('Espero que te ___ el nuevo álbum.', ['guste', 'gusta', 'gustará', 'gustó'], 'A', 'esperar que + 虚拟式。'),
   mc('Me alegra que las chicas ___ tan unidas.', ['estén', 'están', 'estarán', 'estuvieron'], 'A', '情感动词 + que + 虚拟式。'),
@@ -175,7 +175,7 @@ B1('b1-05', 5, '宋威龙：从凌霄到《骄阳似我》', '明星', '关系�
   ('___ quiera participar debe apuntarse antes del lunes.', ['Quien']),
   ('La película de ___ te hablé ya está en el cine.', ['la que']),
   ('Los amigos con ___ viajé eran muy divertidos.', ['los que', 'quienes']),
-  ('Recuerdo el día ___ te conocí.', ['que', 'cuando', 'en que']),
+  ('Recuerdo el día ___ te conocí.', ['cuando', 'en que', 'que']),
  ]),
  ([
   'Hola, soy Iker. Mi tía, que vive en Pekín, es maquilladora y trabaja en rodajes de series. Lo que más me sorprende de su trabajo es el horario: a veces empieza a las cuatro de la mañana.',
@@ -195,7 +195,7 @@ B1('b1-05', 5, '宋威龙：从凌霄到《骄阳似我》', '明星', '关系�
  [['protagonizar', 'v.', '主演', 'Protagoniza la serie.'], ['la sangre', 'n.f.', '血缘', 'No son familia de sangre.'], ['cotidiano, -a', 'adj.', '日常的', 'La vida cotidiana.'], ['la reproducción', 'n.f.', '播放量；复制品', 'Más reproducciones del año.'], ['la naturalidad', 'n.f.', '自然', 'Valoran su naturalidad.'], ['crecer', 'v.', '成长', 'Un actor con el que creces.'], ['la química', 'n.f.', '（演员间）化学反应', 'Tienen mucha química.'], ['rodar', 'v.', '拍摄', 'Aquí se ruedan series.'], ['el extra', 'n.m.', '群演', 'Trabajan como extras.'], ['el apellido', 'n.m.', '姓', 'Compartir apellido.'], ['el consuelo', 'n.m.', '安慰', 'Un consuelo emocional.'], ['la trama', 'n.f.', '情节', 'Ya conoces la trama.'], ['la maquilladora', 'n.f.', '化妆师', 'Mi tía es maquilladora.'], ['desmayarse', 'v.', '晕倒', '¡Casi me desmayo!']])
 
 # ================= B1-06 韩剧：Boyfriend on Demand =================
-B1('b1-06', 6, '《Boyfriend on Demand》：订阅一个男朋友？', '韩剧', '虚拟式：建议、怀疑、否定与 para que', ['b1-05', 'b1-03', 'b1-04'], [
+B1('b1-07', 7, '《Boyfriend on Demand》：订阅一个男朋友？', '韩剧', '虚拟式：建议、怀疑、否定与 para que', ['b1-05', 'b1-03', 'b1-04'], [
   mc('No creo que el amor ___ comprarse con una aplicación.', ['pueda', 'puede', 'podrá', 'podía'], 'A', 'no creer que + 虚拟式。'),
   mc('Creo que la serie ___ muy divertida.', ['es', 'sea', 'fuera', 'esté'], 'A', 'creer que（肯定）+ 陈述式。'),
   mc('Te recomiendo que ___ los diez episodios de una vez.', ['veas', 'ves', 'verás', 'ver'], 'A', 'recomendar que + 虚拟式。'),

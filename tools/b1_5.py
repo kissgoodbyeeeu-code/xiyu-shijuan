@@ -1,7 +1,7 @@
 from b1h import *
 
 # ================= B1-10 女团：NMIXX =================
-B1('b1-10', 10, 'NMIXX：在马德里开场的世界巡演', '女团', '时间从句中的虚拟式（cuando, en cuanto, hasta que, antes de que）', ['b1-03', 'b1-04', 'b1-01'], [
+B1('b1-09', 9, 'NMIXX：在马德里开场的世界巡演', '女团', '时间从句中的虚拟式（cuando, en cuanto, hasta que, antes de que）', ['b1-03', 'b1-04', 'b1-01'], [
   mc('Cuando NMIXX ___ a Madrid, iremos a verlas.', ['venga', 'viene', 'vendrá', 'vino'], 'A', 'cuando 指将来：cuando + 虚拟式现在时。'),
   mc('Cuando NMIXX ___ a Madrid en 2026, fuimos a verlas.', ['vino', 'venga', 'vendrá', 'viniera'], 'A', 'cuando 指过去已发生的事：陈述式。'),
   mc('Siempre que ___ «Blue Valentine», me pongo a bailar.', ['escucho', 'escuche', 'escucharé', 'escuchara'], 'A', '习惯性动作：陈述式现在时。'),
@@ -99,7 +99,7 @@ B1('b1-10', 10, 'NMIXX：在马德里开场的世界巡演', '女团', '时间�
  [['la gira', 'n.f.', '巡演', 'Su primera gira mundial.'], ['agotado, -a', 'adj.', '售罄的', 'Entradas agotadas.'], ['la despedida', 'n.f.', '告别', 'Conciertos de despedida.'], ['el recinto', 'n.m.', '场地', 'Cómo llegar al recinto.'], ['la apertura', 'n.f.', '开启', 'La hora de apertura de puertas.'], ['intercambiar', 'v.', '交换', 'Intercambiar regalos.'], ['el desconocido', 'n.m.', '陌生人', 'No aceptes comida de desconocidos.'], ['la crítica', 'n.f.', '评论；批评', 'Recibió buenas críticas.'], ['el género', 'n.m.', '（音乐）类型', 'Cambian de género.'], ['valorar', 'v.', '重视，欣赏', 'Empezaron a valorar su originalidad.'], ['la pérdida de tiempo', 'n.f.', '浪费时间', 'No es una pérdida de tiempo.'], ['montar', 'v.', '搭建', 'Montan el escenario.'], ['la prueba de sonido', 'n.f.', '试音', 'Hacen una prueba de sonido.'], ['confesar', 'v.', '坦白', 'Me confesó que…']])
 
 # ================= B1-11 韩剧：The WONDERfools =================
-B1('b1-11', 11, '《The WONDERfools》：如果你有超能力', '韩剧', '条件句：si + 虚拟式过去时 / 条件式', ['b1-02', 'b1-04', 'b1-01'], [
+B1('b1-12', 12, '《The WONDERfools》：如果你有超能力', '韩剧', '条件句：si + 虚拟式过去时 / 条件式', ['b1-02', 'b1-04', 'b1-01'], [
   mc('Si ___ superpoderes, ayudaría a la gente.', ['tuviera', 'tengo', 'tendría', 'tenga'], 'A', '与现实相反的假设：si + 虚拟式过去时。'),
   mc('Si pudiera volar, ___ a Corea en una hora.', ['iría', 'iré', 'voy', 'fuera'], 'A', '主句用条件式。'),
   mc('Si mañana ___ buen tiempo, iremos a la playa.', ['hace', 'hiciera', 'haría', 'haga'], 'A', '真实可能的条件：si + 陈述式现在时。'),
@@ -195,7 +195,7 @@ B1('b1-11', 11, '《The WONDERfools》：如果你有超能力', '韩剧', '条�
  [['ambientado, -a', 'adj.', '以……为背景的', 'Está ambientada en 1999.'], ['torpe', 'adj.', '笨拙的', 'Personas torpes.'], ['el superpoder', 'n.m.', '超能力', 'Tienen superpoderes.'], ['verse envuelto/a en', '短语', '被卷入', 'Se ve envuelta en un incidente.'], ['el funcionario', 'n.m.', '公务员', 'Un funcionario investiga.'], ['la desaparición', 'n.f.', '失踪', 'Desapariciones misteriosas.'], ['colarse', 'v.', '溜进', 'Se colaría en el camerino.'], ['sin dejar rastro', '短语', '无影无踪', 'Desaparecen sin dejar rastro.'], ['la nostalgia', 'n.f.', '怀旧', 'Mezcla acción y nostalgia.'], ['temer', 'v.', '害怕', 'Mucha gente temía el efecto 2000.'], ['exagerado, -a', 'adj.', '夸张的', 'El miedo fue exagerado.'], ['corriente', 'adj.', '普通的', 'Personas corrientes.'], ['identificarse con', 'v.', '认同，代入', 'No podríamos identificarnos con él.'], ['al fin y al cabo', '短语', '毕竟', 'Al fin y al cabo, el tiempo es lo más importante.']])
 
 # ================= B1-12 明星：王安宇 =================
-B1('b1-12', 12, '王安宇：“运动员专业户”的成长', '明星', '过去时态综合：简单过去时、未完成过去时、过去完成时', ['b1-06', 'b1-10', 'b1-08'], [
+B1('b1-14', 14, '王安宇：“运动员专业户”的成长', '明星', '过去时态综合：简单过去时、未完成过去时、过去完成时', ['b1-06', 'b1-10', 'b1-08'], [
   mc('Wang Anyu ___ en 1998 en la provincia de Zhejiang.', ['nació', 'nacía', 'había nacido', 'nace'], 'A', '过去一次性事件：简单过去时。'),
   mc('De niña, mi madre ___ muchas horas leyendo.', ['pasaba', 'pasó', 'había pasado', 'pase'], 'A', '过去的习惯：未完成过去时。'),
   mc('Cuando entró en la universidad, ya ___ mucho para el examen.', ['había estudiado', 'estudió', 'estudiaba', 'estudie'], 'A', '先于“进入大学”的动作：过去完成时。'),

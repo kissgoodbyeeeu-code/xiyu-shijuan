@@ -2,14 +2,14 @@
  "id": "b1-12",
  "level": "B1",
  "no": 12,
- "title": "王安宇：“运动员专业户”的成长",
- "theme": "明星",
- "focus": "过去时态综合：简单过去时、未完成过去时、过去完成时",
+ "title": "《The WONDERfools》：如果你有超能力",
+ "theme": "韩剧",
+ "focus": "条件句：si + 虚拟式过去时 / 条件式",
  "minutes": 90,
  "units": [
-  "b1-06",
-  "b1-10",
-  "b1-08"
+  "b1-02",
+  "b1-04",
+  "b1-01"
  ],
  "sections": [
   {
@@ -19,169 +19,169 @@
    "pts": 1,
    "items": [
     {
-     "s": "Wang Anyu ___ en 1998 en la provincia de Zhejiang.",
+     "s": "Si ___ superpoderes, ayudaría a la gente.",
      "o": [
-      "nació",
-      "nacía",
-      "había nacido",
-      "nace"
+      "tuviera",
+      "tengo",
+      "tendría",
+      "tenga"
      ],
      "a": 0,
-     "e": "过去一次性事件：简单过去时。"
+     "e": "与现实相反的假设：si + 虚拟式过去时。"
     },
     {
-     "s": "De niña, mi madre ___ muchas horas leyendo.",
+     "s": "Si pudiera volar, ___ a Corea en una hora.",
      "o": [
-      "pasaba",
-      "pasó",
-      "había pasado",
-      "pase"
+      "iría",
+      "iré",
+      "voy",
+      "fuera"
      ],
      "a": 0,
-     "e": "过去的习惯：未完成过去时。"
+     "e": "主句用条件式。"
     },
     {
-     "s": "Cuando entró en la universidad, ya ___ mucho para el examen.",
+     "s": "Si mañana ___ buen tiempo, iremos a la playa.",
      "o": [
-      "había estudiado",
-      "estudió",
-      "estudiaba",
-      "estudie"
-     ],
-     "a": 0,
-     "e": "先于“进入大学”的动作：过去完成时。"
-    },
-    {
-     "s": "En 2018 ___ en un programa de talentos musicales.",
-     "o": [
-      "participó",
-      "participaba",
-      "había participado",
-      "participe"
-     ],
-     "a": 0,
-     "e": "过去具体事件：简单过去时。"
-    },
-    {
-     "s": "Mientras rodaba «炽道», ___ todos los días en el estadio.",
-     "o": [
-      "entrenaba",
-      "entrenó",
-      "había entrenado",
-      "entrene"
-     ],
-     "a": 0,
-     "e": "mientras + 过去持续动作：未完成过去时。"
-    },
-    {
-     "s": "Aquel día ___ mucho calor y el rodaje fue muy duro.",
-     "o": [
-      "hacía",
-      "hizo ya",
-      "había hecho",
+      "hace",
+      "hiciera",
+      "haría",
       "haga"
      ],
      "a": 0,
-     "e": "过去的背景描写：未完成过去时。"
+     "e": "真实可能的条件：si + 陈述式现在时。"
     },
     {
-     "s": "Cuando lo vi en la tele, no sabía que antes ___ cantante.",
+     "s": "¿Qué harías si ___ invisible?",
      "o": [
-      "había sido",
-      "fue",
-      "era",
-      "sea"
+      "fueras",
+      "eres",
+      "serías",
+      "seas"
      ],
      "a": 0,
-     "e": "比“看到”更早：过去完成时。"
+     "e": "ser 的虚拟式过去时：fueras。"
     },
     {
-     "s": "El año pasado ___ en tres películas.",
+     "s": "Si ___ (yo) más tiempo, vería más series.",
      "o": [
-      "actuó",
-      "actuaba",
-      "había actuado",
-      "actúe"
+      "tuviera",
+      "tendría",
+      "tenía",
+      "tenga"
      ],
      "a": 0,
-     "e": "el año pasado + 简单过去时（整体看作完成的动作）。"
+     "e": "假设：tuviera。"
     },
     {
-     "s": "Estaba viendo «小巷人家» cuando mi madre ___.",
+     "s": "Si me ___ (tú) antes, te habría esperado.",
      "o": [
-      "llegó",
-      "llegaba",
-      "había llegado",
-      "llegue"
+      "hubieras avisado",
+      "avisaras",
+      "avisas",
+      "avisarías"
      ],
      "a": 0,
-     "e": "进行中的动作被另一个动作打断：未完成 + 简单过去时。"
+     "e": "对过去的假设（了解）：si + 虚拟式过去完成时。"
     },
     {
-     "s": "Mis padres me dijeron que de jóvenes ___ al cine cada semana.",
+     "s": "Si ___ (nosotros) en 1999, no tendríamos móviles inteligentes.",
      "o": [
-      "iban",
-      "fueron",
-      "habían ido ya",
-      "vayan"
+      "viviéramos",
+      "vivimos",
+      "viviríamos",
+      "vivamos"
      ],
      "a": 0,
-     "e": "过去的习惯：未完成过去时。"
+     "e": "与现实相反：viviéramos。"
     },
     {
-     "s": "Antes de ser actor, ___ locución y presentación en la universidad.",
+     "s": "Yo que tú, no ___ eso.",
      "o": [
-      "había estudiado",
-      "estudiaba",
-      "estudie",
-      "estudiará"
+      "diría",
+      "diré",
+      "digo",
+      "dijera"
      ],
      "a": 0,
-     "e": "antes de + 另一个过去时间：过去完成时。"
+     "e": "yo que tú + 条件式。"
     },
     {
-     "s": "Ayer ___ (yo) dos episodios seguidos.",
+     "s": "Si ___ a Cha Eun-woo, le pediría una foto.",
      "o": [
-      "vi",
-      "veía",
-      "había visto",
-      "vea"
+      "conociera",
+      "conozco",
+      "conocería",
+      "conozca"
      ],
      "a": 0,
-     "e": "ayer + 简单过去时。"
+     "e": "假设：conociera。"
     },
     {
-     "s": "Cuando era pequeño, mi hermano ___ ser deportista.",
+     "s": "Si estudias, ___ el examen.",
      "o": [
-      "quería",
-      "quiso",
-      "había querido",
-      "quiera"
+      "aprobarás",
+      "aprobarías",
+      "aprobaras",
+      "apruebes"
      ],
      "a": 0,
-     "e": "过去的愿望/状态：未完成过去时。"
+     "e": "真实条件：si + 现在时，主句将来时。"
     },
     {
-     "s": "No pude ver el final porque ___ el móvil sin batería.",
+     "s": "Si mis amigos ___ superhéroes, seríamos un equipo muy raro.",
      "o": [
-      "me había quedado con",
-      "me quedo con",
-      "me quedaré con",
-      "me quede con"
+      "fueran",
+      "son",
+      "serían",
+      "sean"
      ],
      "a": 0,
-     "e": "原因先于“看不了”：过去完成时。"
+     "e": "与现实相反的假设。"
     },
     {
-     "s": "Durante tres años ___ en la serie «欢乐颂».",
+     "s": "Si ___ (tú) leer la mente, ¿lo usarías?",
      "o": [
-      "trabajó",
-      "trabajaba",
-      "había trabajado",
-      "trabaje"
+      "pudieras",
+      "puedes",
+      "podrías",
+      "puedas"
      ],
      "a": 0,
-     "e": "durante + 明确时段：简单过去时。"
+     "e": "poder 的虚拟式过去时：pudieras。"
+    },
+    {
+     "s": "Si no ___ tanto ruido, podría dormir.",
+     "o": [
+      "hubiera",
+      "hay",
+      "habría",
+      "haya"
+     ],
+     "a": 0,
+     "e": "haber 的虚拟式过去时：hubiera。"
+    },
+    {
+     "s": "Si ___ (vosotros) a mi casa, os prepararía tteokbokki.",
+     "o": [
+      "vinierais",
+      "venís",
+      "vendríais",
+      "vengáis"
+     ],
+     "a": 0,
+     "e": "venir 的虚拟式过去时：vinierais。"
+    },
+    {
+     "s": "Si ganara la lotería, ___ un viaje para toda mi familia.",
+     "o": [
+      "organizaría",
+      "organizaré",
+      "organizo",
+      "organizara"
+     ],
+     "a": 0,
+     "e": "主句条件式。"
     }
    ]
   },
@@ -191,112 +191,111 @@
    "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
    "pts": 1,
    "text": [
-    "Wang Anyu {0} el 3 de febrero de 1998 en Yuyao, una ciudad de la provincia de Zhejiang. De joven {1} un estudiante muy aplicado: en el examen de acceso a la universidad {2} 614 puntos. En 2016 entró en la Universidad de Comunicación de China, donde estudió locución y presentación.",
-    "En 2018 participó en un programa de talentos musicales, pero su carrera de actor no {3} hasta 2019, cuando protagonizó una serie histórica. Al año siguiente se hizo más popular con «二十不惑», en la que {4} a un joven practicante de esgrima.",
-    "En 2022 llegó «炽道», donde interpretaba a un saltador de altura. Para preparar el papel, el actor {5} durante meses para estar en forma. Como antes ya {6} a deportistas en otras series, los fans empezaron a llamarlo en broma «el actor atleta».",
-    "Después vinieron papeles muy diferentes: participó en varias temporadas de «欢乐颂» y en 2024 protagonizó «小巷人家», una serie familiar ambientada en las décadas de los setenta y ochenta.",
-    "Mi madre vio «小巷人家» conmigo. Al terminar, me contó que, cuando ella {7} joven, su familia también {8} en un barrio parecido y que los vecinos se {9} mucho. ¡Fue la primera vez que vi a mi madre llorar con una serie!"
+    "«The WONDERfools» es una serie coreana de Netflix de 2026, dirigida por Yoo In-sik, el director de «Extraordinary Attorney Woo». Los protagonistas son Park Eun-bin y Cha Eun-woo.",
+    "La historia ocurre a finales de 1999, cuando mucha gente tenía miedo del «efecto 2000». En la pequeña ciudad de Haeseong, unas personas torpes y normales {0} de repente superpoderes. El problema es que no saben usarlos bien.",
+    "Park Eun-bin interpreta a Eun Chae-ni, una chica que se ve envuelta en un incidente inesperado y descubre sus poderes. Cha Eun-woo es Lee Un-jeong, un funcionario que investiga una serie de desapariciones misteriosas.",
+    "Después de ver la serie, mi profesora de español nos preguntó: «¿Qué {1} si {2} un superpoder?». Mi compañero Dani dijo que si {3} volar, nunca {4} tarde a clase. Lucía contestó que si {5} hacerse invisible, {6} en el camerino de su grupo favorito. Y yo dije que si {7} elegir, {8} el poder de hablar todos los idiomas. Así, ¡no {9} que estudiar para este examen!"
    ],
    "items": [
     {
      "o": [
-      "nació",
-      "nacía",
-      "había nacido",
-      "naciera"
+      "consiguen",
+      "consigan",
+      "conseguirían",
+      "consiguieran"
      ],
      "a": 0,
-     "e": "出生：简单过去时。"
+     "e": "叙述剧情：现在时。"
     },
     {
      "o": [
-      "era",
-      "fue",
-      "había sido",
-      "sea"
+      "haríais",
+      "haréis",
+      "hacéis",
+      "hicierais"
      ],
      "a": 0,
-     "e": "过去的特征：未完成过去时。"
+     "e": "假设提问：条件式。"
     },
     {
      "o": [
-      "obtuvo",
-      "obtenía",
-      "había obtenido",
-      "obtenga"
+      "tuvierais",
+      "tenéis",
+      "tendríais",
+      "tengáis"
      ],
      "a": 0,
-     "e": "一次性的具体结果：简单过去时。"
+     "e": "si + 虚拟式过去时。"
     },
     {
      "o": [
-      "empezó",
-      "empezaba",
-      "había empezado",
-      "empiece"
+      "pudiera",
+      "puede",
+      "podría",
+      "pueda"
      ],
      "a": 0,
-     "e": "具体开始时间：简单过去时。"
+     "e": "转述中的假设：si pudiera。"
     },
     {
      "o": [
-      "interpretaba",
-      "interpretó",
-      "había interpretado",
-      "interprete"
+      "llegaría",
+      "llegará",
+      "llega",
+      "llegara"
      ],
      "a": 0,
-     "e": "描述剧中角色：未完成过去时（也可用简单过去时，这里强调描述）。"
+     "e": "主句条件式。"
     },
     {
      "o": [
-      "entrenó",
-      "entrenaba",
-      "había entrenado",
-      "entrene"
+      "pudiera",
+      "podría",
+      "puede",
+      "pueda"
      ],
      "a": 0,
-     "e": "durante meses 视为完成的整体：简单过去时。"
+     "e": "si + 虚拟式过去时。"
     },
     {
      "o": [
-      "había interpretado",
-      "interpretó",
-      "interpretaba",
-      "interprete"
+      "se colaría",
+      "se colará",
+      "se cuela",
+      "se colara"
      ],
      "a": 0,
-     "e": "antes ya + 过去完成时。"
+     "e": "主句条件式：colarse = 溜进去。"
     },
     {
      "o": [
-      "era",
-      "fue",
-      "había sido",
-      "sea"
+      "pudiera",
+      "podría",
+      "puedo",
+      "pueda"
      ],
      "a": 0,
-     "e": "cuando era joven：过去的状态。"
+     "e": "si + 虚拟式过去时。"
     },
     {
      "o": [
-      "vivía",
-      "vivió",
-      "había vivido",
-      "viva"
+      "elegiría",
+      "elegiré",
+      "elijo",
+      "eligiera"
      ],
      "a": 0,
-     "e": "过去的状态：未完成过去时。"
+     "e": "主句条件式。"
     },
     {
      "o": [
-      "ayudaban",
-      "ayudaron",
-      "habían ayudado",
-      "ayuden"
+      "tendría",
+      "tendré",
+      "tengo",
+      "tuviera"
      ],
      "a": 0,
-     "e": "过去的习惯：未完成过去时。"
+     "e": "主句条件式：no tendría que estudiar。"
     }
    ]
   },
@@ -308,181 +307,181 @@
    "passages": [
     {
      "label": "A",
-     "pic": "跳高运动",
-     "imgQuery": "high jump athlete stadium",
+     "pic": "1999 年的小城",
+     "imgQuery": "small town 1999 retro street",
      "body": [
-      "Wang Anyu es conocido por sus papeles de deportista. En «二十不惑» (2020) era un joven que practicaba esgrima y en «炽道» (2022) interpretó a un saltador de altura junto a la actriz Jin Chen.",
-      "Para este último papel, el actor hizo un entrenamiento físico muy intenso. Muchos espectadores comentaron que las escenas deportivas parecían reales y que su personaje maduraba de forma natural a lo largo de la serie.",
-      "Gracias a estos papeles, algunos fans empezaron a llamarlo, con cariño, «el actor atleta»."
+      "«The WONDERfools» llegó a Netflix en 2026 y, según los datos de la plataforma, fue uno de los k-dramas más vistos de la primera mitad del año.",
+      "La serie está ambientada en las semanas anteriores al año 2000. En Haeseong, una pequeña ciudad coreana, empiezan a desaparecer personas sin dejar rastro y aparece un grupo misterioso. Al mismo tiempo, tres vecinos muy torpes reciben superpoderes que no saben controlar.",
+      "La serie mezcla acción, comedia y nostalgia: hay teléfonos antiguos, cintas de vídeo y canciones de finales de los noventa."
      ],
      "items": [
       {
-       "s": "¿Qué deporte practicaba su personaje en «二十不惑»?",
+       "s": "¿Qué dice el texto sobre el éxito de la serie?",
        "o": [
-        "Natación.",
-        "Esgrima.",
-        "Fútbol.",
-        "Baloncesto."
+        "Que nadie la vio.",
+        "Que fue uno de los k-dramas más vistos del primer semestre.",
+        "Que solo se vio en Corea.",
+        "Que fue cancelada."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "era un joven que practicaba esgrima"
+       "ev": "fue uno de los k-dramas más vistos de la primera mitad del año"
       },
       {
-       "s": "¿A quién interpretó en «炽道»?",
+       "s": "¿Cuándo ocurre la historia?",
        "o": [
-        "A un entrenador.",
-        "A un saltador de altura.",
-        "A un médico.",
-        "A un cantante."
+        "En 2026.",
+        "En las semanas anteriores al año 2000.",
+        "En el siglo XIX.",
+        "En el futuro."
        ],
        "a": 1,
-       "e": "第一段。",
-       "ev": "interpretó a un saltador de altura"
-      },
-      {
-       "s": "¿Qué comentaron muchos espectadores?",
-       "o": [
-        "Que las escenas deportivas parecían reales.",
-        "Que la serie era aburrida.",
-        "Que no sabía actuar.",
-        "Que era muy corta."
-       ],
-       "a": 0,
        "e": "第二段。",
-       "ev": "las escenas deportivas parecían reales"
+       "ev": "en las semanas anteriores al año 2000"
       },
       {
-       "s": "¿Cómo lo llaman algunos fans?",
+       "s": "¿Qué problema tienen los tres vecinos?",
        "o": [
-        "«El príncipe».",
-        "«El actor atleta».",
-        "«El hermano mayor».",
-        "«El estudiante»."
+        "No tienen dinero.",
+        "No saben controlar sus poderes.",
+        "Viven lejos.",
+        "Están enfermos."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "superpoderes que no saben controlar"
+      },
+      {
+       "s": "¿Qué elementos de nostalgia aparecen?",
+       "o": [
+        "Móviles modernos.",
+        "Teléfonos antiguos, cintas de vídeo y canciones de los noventa.",
+        "Coches eléctricos.",
+        "Redes sociales."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "«el actor atleta»"
+       "ev": "hay teléfonos antiguos, cintas de vídeo y canciones"
       }
      ]
     },
     {
      "label": "B",
-     "pic": "老街坊",
-     "imgQuery": "old neighborhood alley china 1980s",
+     "pic": "千年虫",
+     "imgQuery": "millennium bug computer 2000",
      "body": [
-      "«小巷人家» (2024) es una serie familiar que se desarrolla en una ciudad china entre finales de los años setenta y los años ochenta. Cuenta la vida de dos familias vecinas que comparten un pequeño callejón.",
-      "En aquella época, los vecinos se conocían todos. Las puertas solían estar abiertas, los niños jugaban juntos en la calle y, cuando alguien tenía un problema, los demás ayudaban. Wang Anyu interpreta a uno de los jóvenes del barrio, que crece a lo largo de la serie.",
-      "Muchos espectadores mayores dijeron que la serie les había recordado su propia juventud."
+      "A finales de los años noventa, mucha gente temía el llamado «efecto 2000». Se creía que, al llegar el 1 de enero de 2000, muchos ordenadores interpretarían el año «00» como 1900 y que eso provocaría errores en bancos, aeropuertos y hospitales.",
+      "Los gobiernos y las empresas gastaron enormes cantidades de dinero para revisar sus sistemas. Cuando llegó el año nuevo, los problemas fueron mucho menores de lo que se esperaba.",
+      "Hoy algunos piensan que el miedo fue exagerado. Otros, en cambio, creen que si no se hubiera trabajado tanto, el caos habría sido real."
      ],
      "items": [
       {
-       "s": "¿En qué época se desarrolla la serie?",
+       "s": "¿Qué se temía con el «efecto 2000»?",
        "o": [
-        "En los años cincuenta.",
-        "Entre finales de los setenta y los ochenta.",
-        "En 2024.",
-        "En el futuro."
+        "Que hubiera un terremoto.",
+        "Que los ordenadores confundieran el año 2000 con 1900.",
+        "Que se acabara internet.",
+        "Que llegaran extraterrestres."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "entre finales de los años setenta y los años ochenta"
+       "ev": "muchos ordenadores interpretarían el año «00» como 1900"
       },
       {
-       "s": "¿De qué trata?",
+       "s": "¿Qué hicieron los gobiernos y las empresas?",
        "o": [
-        "De dos familias vecinas.",
-        "De una guerra.",
-        "De un concurso.",
-        "De un viaje."
-       ],
-       "a": 0,
-       "e": "第一段。",
-       "ev": "la vida de dos familias vecinas"
-      },
-      {
-       "s": "¿Cómo era la vida en el barrio en aquella época?",
-       "o": [
-        "Los vecinos no se hablaban.",
-        "Los vecinos se conocían y se ayudaban.",
-        "Nadie salía a la calle.",
-        "Todos eran ricos."
+        "Nada.",
+        "Revisaron sus sistemas.",
+        "Cerraron los bancos.",
+        "Prohibieron los ordenadores."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "los vecinos se conocían todos"
+       "ev": "gastaron enormes cantidades de dinero para revisar sus sistemas"
       },
       {
-       "s": "¿Qué dijeron muchos espectadores mayores?",
+       "s": "¿Qué pasó al llegar el año 2000?",
        "o": [
-        "Que la serie era falsa.",
-        "Que les había recordado su juventud.",
-        "Que no la entendían.",
-        "Que era demasiado larga."
+        "Hubo un caos total.",
+        "Los problemas fueron menores de lo esperado.",
+        "Se apagaron todas las luces.",
+        "Los aviones no volaron."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "los problemas fueron mucho menores de lo que se esperaba"
+      },
+      {
+       "s": "¿Qué opinan hoy algunas personas?",
+       "o": [
+        "Que todo fue una broma.",
+        "Que sin tanto trabajo el caos habría sido real.",
+        "Que fue culpa de los bancos.",
+        "Que volverá a pasar mañana."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "la serie les había recordado su propia juventud"
+       "ev": "si no se hubiera trabajado tanto, el caos habría sido real"
       }
      ]
     },
     {
      "label": "C",
-     "pic": "演员训练",
-     "imgQuery": "actor training gym coach",
+     "pic": "超级英雄",
+     "imgQuery": "superhero cape child",
      "body": [
-      "Cuando un actor tiene que interpretar a un deportista, a veces necesita meses de preparación. Algunos actores aprenden a nadar, a boxear o a jugar al baloncesto desde cero.",
-      "Según un entrenador que ha trabajado en varios rodajes, lo más difícil no es aprender los movimientos, sino conseguir que el cuerpo parezca el de un atleta de verdad. «Cuando empezamos, muchos actores no habían hecho deporte en años. Al final del rodaje, algunos ya entrenaban por placer», cuenta.",
-      "Para el entrenador, esa es la mejor recompensa: que el deporte se quede en la vida del actor cuando termina la serie."
+      "¿Por qué nos gustan tanto los superhéroes? Según algunos psicólogos, porque nos permiten imaginar qué haríamos si fuéramos más fuertes, más rápidos o más valientes de lo que somos.",
+      "Sin embargo, los héroes más queridos no suelen ser perfectos. Tienen miedos, cometen errores y dudan. Por eso series como «The WONDERfools» funcionan tan bien: sus protagonistas son personas corrientes, un poco torpes, que tienen que aprender a ser héroes.",
+      "«Si un héroe fuera perfecto, no podríamos identificarnos con él», explica un guionista. «Lo que nos emociona es ver a alguien normal que decide hacer algo extraordinario.»"
      ],
      "items": [
       {
-       "s": "¿Qué necesitan a veces los actores que interpretan a deportistas?",
+       "s": "Según los psicólogos, ¿por qué nos gustan los superhéroes?",
        "o": [
-        "Meses de preparación.",
-        "Un día de práctica.",
-        "Ropa especial.",
-        "Nada."
+        "Porque son ricos.",
+        "Porque nos permiten imaginar cómo seríamos con más poder.",
+        "Porque son graciosos.",
+        "Porque son reales."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第一段。",
-       "ev": "a veces necesita meses de preparación"
+       "ev": "nos permiten imaginar qué haríamos si fuéramos más fuertes"
       },
       {
-       "s": "Según el entrenador, ¿qué es lo más difícil?",
+       "s": "¿Cómo son los héroes más queridos?",
        "o": [
-        "Aprender los movimientos.",
-        "Que el cuerpo parezca el de un atleta.",
-        "Memorizar el guion.",
-        "Llegar puntual."
+        "Perfectos.",
+        "Tienen miedos y cometen errores.",
+        "Nunca dudan.",
+        "Muy serios."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "conseguir que el cuerpo parezca el de un atleta de verdad"
+       "ev": "Tienen miedos, cometen errores y dudan"
       },
       {
-       "s": "¿Cómo estaban muchos actores al empezar?",
+       "s": "¿Por qué funciona bien «The WONDERfools», según el texto?",
        "o": [
-        "Muy en forma.",
-        "No habían hecho deporte en años.",
-        "Eran atletas profesionales.",
-        "Estaban lesionados."
+        "Porque tiene mucha violencia.",
+        "Porque sus protagonistas son personas corrientes.",
+        "Porque es muy corta.",
+        "Porque los héroes son famosos."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "muchos actores no habían hecho deporte en años"
+       "ev": "sus protagonistas son personas corrientes"
       },
       {
-       "s": "¿Cuál es la mejor recompensa para el entrenador?",
+       "s": "Según el guionista, ¿qué nos emociona?",
        "o": [
-        "Ganar dinero.",
-        "Que el deporte se quede en la vida del actor.",
-        "Salir en la serie.",
-        "Conocer a famosos."
+        "Ver efectos especiales.",
+        "Ver a alguien normal hacer algo extraordinario.",
+        "Ver héroes perfectos.",
+        "Ver finales tristes."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "que el deporte se quede en la vida del actor"
+       "ev": "ver a alguien normal que decide hacer algo extraordinario"
       }
      ]
     }
@@ -494,41 +493,41 @@
    "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
    "pts": 2,
    "text": [
-    "Cuando tenía doce años, odiaba la clase de educación física. {0} Siempre era la última en las carreras y nadie me elegía para su equipo.",
-    "Todo cambió un verano. Mi prima, que había empezado a jugar al voleibol, me invitó a un entrenamiento. {1}",
-    "Al principio fue un desastre. {2} Pero la entrenadora no se rio de mí; al contrario, me dijo que tenía buenos reflejos.",
-    "Seguí yendo todos los sábados. {3}",
-    "Hoy tengo diecisiete años y juego en el equipo de mi ciudad. {4} Si alguien me hubiera dicho entonces que acabaría así, no me lo habría creído."
+    "Si pudieras viajar en el tiempo, ¿a qué año irías? Hicimos esta pregunta a cinco estudiantes de nuestro instituto. {0}",
+    "Marta, de 15 años, iría a 1999. {1} Dice que le encantaría saber cómo era la vida sin redes sociales.",
+    "Pablo elegiría el año 3000. {2}",
+    "Ana viajaría a la época de sus abuelos. {3}",
+    "Y Leo, el más práctico, iría solo a la semana pasada. {4} ¡Ojalá fuera tan fácil!"
    ],
    "options": [
-    "Me sentía torpe y lenta.",
-    "Acepté porque no tenía nada mejor que hacer.",
-    "No tocaba la pelota y me caía cada dos minutos.",
-    "Poco a poco, el deporte que odiaba se convirtió en mi pasión.",
-    "El mes pasado ganamos el campeonato regional.",
-    "Mi prima nunca había jugado al voleibol.",
-    "La entrenadora me echó del equipo."
+    "Sus respuestas fueron muy diferentes.",
+    "Si viviera en esa época, iría a ver conciertos de los grupos de los noventa.",
+    "Si pudiera ver el futuro, sabría si los coches vuelan de verdad.",
+    "Le gustaría conocerlos cuando eran jóvenes.",
+    "Así podría repetir el examen de matemáticas.",
+    "Todos querían ir al mismo año.",
+    "Ninguno quiso contestar."
    ],
    "items": [
     {
      "a": 0,
-     "e": "解释为什么讨厌体育课。"
+     "e": "总起：回答各不相同。"
     },
     {
      "a": 1,
-     "e": "接受邀请的理由。"
+     "e": "解释为什么去 1999 年。"
     },
     {
      "a": 2,
-     "e": "描述“开始时一团糟”。"
+     "e": "解释为什么去 3000 年。"
     },
     {
      "a": 3,
-     "e": "坚持的结果。"
+     "e": "解释为什么去祖父母的年代。"
     },
     {
      "a": 4,
-     "e": "现在的成就。"
+     "e": "与“最实际”、只回到上周呼应。"
     }
    ]
   },
@@ -538,64 +537,64 @@
    "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
    "pts": 1,
    "bank": [
-    "nacer",
-    "ser",
-    "vivir",
-    "empezar",
-    "ganar",
-    "estar",
     "tener",
-    "decidir",
-    "ver",
-    "conocer"
+    "ser",
+    "poder",
+    "ir",
+    "saber",
+    "hacer",
+    "venir",
+    "estar",
+    "decir",
+    "querer"
    ],
    "items": [
     {
-     "s": "Mi abuela ___ en un pueblo pequeño en 1950.",
+     "s": "Si ___ (yo) hablar coreano, vería las series sin subtítulos.",
      "a": [
-      "nació"
+      "supiera"
      ]
     },
     {
-     "s": "Cuando ___ niña, vivía cerca del mar.",
+     "s": "Si ___ (tú) más cuidado, no se te romperían las cosas.",
      "a": [
-      "era"
+      "tuvieras"
      ]
     },
     {
-     "s": "Antes de mudarnos a Madrid, ya ___ (nosotros) en tres ciudades.",
+     "s": "Si mi hermano ___ más alto, jugaría al baloncesto.",
      "a": [
-      "habíamos vivido"
+      "fuera"
      ]
     },
     {
-     "s": "El concierto ___ a las nueve y terminó a medianoche.",
+     "s": "Si ___ (nosotros) a Seúl, visitaríamos el palacio Gyeongbokgung.",
      "a": [
-      "empezó"
+      "fuéramos"
      ]
     },
     {
-     "s": "Mientras ___ (yo) en la ducha, sonó el teléfono.",
+     "s": "Si no ___ tanto frío, saldríamos a pasear.",
      "a": [
-      "estaba"
+      "hiciera"
      ]
     },
     {
-     "s": "El año pasado nuestro equipo ___ el campeonato.",
+     "s": "Si ___ (vosotros) aquí, os lo explicaría mejor.",
      "a": [
-      "ganó"
+      "estuvierais"
      ]
     },
     {
-     "s": "No sabía que ya ___ (tú) esa película.",
+     "s": "Si ___ (yo) volver atrás, haría las cosas de otra manera.",
      "a": [
-      "habías visto"
+      "pudiera"
      ]
     },
     {
-     "s": "Cuando ___ (yo) quince años, decidí aprender español.",
+     "s": "Si mis primos ___ a verme, lo pasaríamos genial.",
      "a": [
-      "tenía"
+      "vinieran"
      ]
     }
    ]
@@ -606,27 +605,27 @@
    "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
    "pts": 2,
    "body": [
-    "Mi tío Jorge fue saltador de altura en los años noventa. De joven entrenaba seis días a la semana y soñaba con ir a los Juegos Olímpicos.",
-    "Un día, durante una competición importante, se lesionó la rodilla. Los médicos le dijeron que no podría volver a competir. Al principio se sintió perdido, porque nunca había pensado en hacer otra cosa.",
-    "Con el tiempo, decidió estudiar para ser entrenador. Hoy entrena a jóvenes atletas y dice que, aunque nunca llegó a los Juegos, ha ayudado a tres de sus alumnos a conseguirlo.",
-    "<span style=\"float:right\">（虚构人物）</span>"
+    "Mi abuelo siempre dice que si pudiera elegir un superpoder, elegiría la memoria perfecta. «Si me acordara de todo, no perdería las gafas tres veces al día», bromea.",
+    "Pero cuando le pregunto en serio, me cuenta otra cosa. Dice que, si pudiera volver atrás, pasaría más tiempo con su padre, que murió cuando él era joven. «Si tuviera una sola hora más con él, le diría que estoy orgulloso de todo lo que me enseñó.»",
+    "Desde que me contó eso, intento llamar a mis padres más a menudo. Al fin y al cabo, el tiempo que tenemos con las personas que queremos es el único superpoder real.",
+    "<span style=\"float:right\">（虚构故事）</span>"
    ],
    "items": [
     {
-     "s": "¿Qué deporte practicaba el tío Jorge?",
-     "a": "El salto de altura."
+     "s": "¿Qué superpoder elegiría el abuelo, en broma?",
+     "a": "La memoria perfecta."
     },
     {
-     "s": "¿Con qué soñaba de joven?",
-     "a": "Con ir a los Juegos Olímpicos."
+     "s": "¿Por qué lo elegiría?",
+     "a": "Para no perder las gafas tres veces al día."
     },
     {
-     "s": "¿Por qué se sintió perdido después de la lesión?",
-     "a": "Porque nunca había pensado en hacer otra cosa."
+     "s": "¿Qué haría si pudiera volver atrás?",
+     "a": "Pasaría más tiempo con su padre."
     },
     {
-     "s": "¿A qué se dedica hoy?",
-     "a": "Es entrenador de jóvenes atletas."
+     "s": "¿Qué hace el narrador desde entonces?",
+     "a": "Intenta llamar a sus padres más a menudo."
     }
    ]
   },
@@ -635,115 +634,121 @@
    "title": "书面表达",
    "pts": 25,
    "words": 90,
-   "prompt": "请讲述你学会一项新技能(比如一项运动、一种乐器、一门语言)的经历,内容包括:<br>(1) 开始之前你是什么样的;<br>(2) 学习过程中发生了什么(困难和转折);<br>(3) 现在的你和你的感受。<br>请综合使用简单过去时、未完成过去时和过去完成时。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
-   "opening": "Cómo aprendí a…",
+   "prompt": "如果你一天之内拥有一种超能力,你会选择什么?请写一篇短文,内容包括:<br>(1) 你会选择哪种超能力,为什么;<br>(2) 你会用它做什么(至少三件事);<br>(3) 这一天结束后,你会有什么感受。<br>请正确使用 si + 虚拟式过去时 + 条件式。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Si tuviera un superpoder…",
    "closing": "(tu nombre)"
   }
  ],
  "points": [
   {
-   "t": "简单过去时 vs 未完成过去时",
-   "q": "1、2、4–6、8–10、12、13、15–21、43–50",
-   "r": "简单过去时：完成的具体动作、明确时段（nació, durante tres años trabajó）；未完成过去时：背景、描写、习惯（era, hacía calor, iban al cine）。",
+   "t": "与现实相反的条件句",
+   "q": "1、2、4、5、7、9、11–15、17–26、43–50",
+   "r": "si + 虚拟式过去时，主句条件式：Si tuviera superpoderes, ayudaría a la gente。",
    "l": []
   },
   {
-   "t": "过去完成时",
-   "q": "3、7、11、14、22、45、49",
-   "r": "“过去的过去”：Cuando entró en la universidad, ya había estudiado mucho。",
+   "t": "虚拟式过去时的构成",
+   "q": "全卷",
+   "r": "简单过去时第三人称复数去 -ron 加 -ra：tuvieron → tuviera，fueron → fuera，pudieron → pudiera，hicieron → hiciera，vinieron → viniera。",
    "l": []
   },
   {
-   "t": "被打断的动作",
-   "q": "9、47",
-   "r": "Estaba viendo la serie cuando llegó mi madre。",
+   "t": "真实条件句",
+   "q": "3、10",
+   "r": "si + 陈述式现在时，主句将来时或现在时：Si estudias, aprobarás。",
+   "l": []
+  },
+  {
+   "t": "对过去的假设（了解）",
+   "q": "6、阅读 B",
+   "r": "si + 虚拟式过去完成时，主句条件完成时：Si me hubieras avisado, te habría esperado。",
    "l": []
   }
  ],
  "vocab": [
   [
-   "aplicado, -a",
+   "ambientado, -a",
    "adj.",
-   "勤奋的",
-   "Era un estudiante aplicado."
+   "以……为背景的",
+   "Está ambientada en 1999."
   ],
   [
-   "la locución",
-   "n.f.",
-   "播音",
-   "Estudió locución."
+   "torpe",
+   "adj.",
+   "笨拙的",
+   "Personas torpes."
   ],
   [
-   "la esgrima",
-   "n.f.",
-   "击剑",
-   "Practicaba esgrima."
-  ],
-  [
-   "el saltador de altura",
+   "el superpoder",
    "n.m.",
-   "跳高运动员",
-   "Interpretó a un saltador de altura."
+   "超能力",
+   "Tienen superpoderes."
   ],
   [
-   "el atleta",
-   "n.m.",
-   "运动员",
-   "El actor atleta."
-  ],
-  [
-   "madurar",
-   "v.",
-   "成熟",
-   "Su personaje madura."
-  ],
-  [
-   "el callejón",
-   "n.m.",
-   "小巷",
-   "Comparten un callejón."
-  ],
-  [
-   "desarrollarse",
-   "v.",
-   "发生，展开",
-   "La serie se desarrolla en los ochenta."
-  ],
-  [
-   "desde cero",
+   "verse envuelto/a en",
    "短语",
-   "从零开始",
-   "Aprenden desde cero."
+   "被卷入",
+   "Se ve envuelta en un incidente."
   ],
   [
-   "por placer",
-   "短语",
-   "出于兴趣",
-   "Entrenaban por placer."
-  ],
-  [
-   "los reflejos",
-   "n.m.pl.",
-   "反应能力",
-   "Tenía buenos reflejos."
-  ],
-  [
-   "el campeonato",
+   "el funcionario",
    "n.m.",
-   "锦标赛",
-   "Ganamos el campeonato."
+   "公务员",
+   "Un funcionario investiga."
   ],
   [
-   "lesionarse",
-   "v.",
-   "受伤",
-   "Se lesionó la rodilla."
-  ],
-  [
-   "la rodilla",
+   "la desaparición",
    "n.f.",
-   "膝盖",
-   "Se lesionó la rodilla."
+   "失踪",
+   "Desapariciones misteriosas."
+  ],
+  [
+   "colarse",
+   "v.",
+   "溜进",
+   "Se colaría en el camerino."
+  ],
+  [
+   "sin dejar rastro",
+   "短语",
+   "无影无踪",
+   "Desaparecen sin dejar rastro."
+  ],
+  [
+   "la nostalgia",
+   "n.f.",
+   "怀旧",
+   "Mezcla acción y nostalgia."
+  ],
+  [
+   "temer",
+   "v.",
+   "害怕",
+   "Mucha gente temía el efecto 2000."
+  ],
+  [
+   "exagerado, -a",
+   "adj.",
+   "夸张的",
+   "El miedo fue exagerado."
+  ],
+  [
+   "corriente",
+   "adj.",
+   "普通的",
+   "Personas corrientes."
+  ],
+  [
+   "identificarse con",
+   "v.",
+   "认同，代入",
+   "No podríamos identificarnos con él."
+  ],
+  [
+   "al fin y al cabo",
+   "短语",
+   "毕竟",
+   "Al fin y al cabo, el tiempo es lo más importante."
   ]
  ]
 }

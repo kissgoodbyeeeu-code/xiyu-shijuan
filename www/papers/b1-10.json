@@ -2,14 +2,14 @@
  "id": "b1-10",
  "level": "B1",
  "no": 10,
- "title": "NMIXX：在马德里开场的世界巡演",
- "theme": "女团",
- "focus": "时间从句中的虚拟式（cuando, en cuanto, hasta que, antes de que）",
+ "title": "包上恩：从《装腔启示录》到《炽夏》",
+ "theme": "明星",
+ "focus": "过去完成时",
  "minutes": 90,
  "units": [
-  "b1-03",
-  "b1-04",
-  "b1-01"
+  "b1-06",
+  "b1-10",
+  "b1-08"
  ],
  "sections": [
   {
@@ -19,169 +19,169 @@
    "pts": 1,
    "items": [
     {
-     "s": "Cuando NMIXX ___ a Madrid, iremos a verlas.",
+     "s": "Cuando llegué al cine, la película ya ___.",
      "o": [
-      "venga",
-      "viene",
-      "vendrá",
-      "vino"
+      "había empezado",
+      "empezó",
+      "ha empezado",
+      "empezaba"
      ],
      "a": 0,
-     "e": "cuando 指将来：cuando + 虚拟式现在时。"
+     "e": "过去某时之前已完成：过去完成时。"
     },
     {
-     "s": "Cuando NMIXX ___ a Madrid en 2026, fuimos a verlas.",
+     "s": "Antes de 2023, Bao Shangen ya ___ en varias series.",
      "o": [
-      "vino",
-      "venga",
-      "vendrá",
-      "viniera"
+      "había trabajado",
+      "trabajó ya",
+      "ha trabajado",
+      "trabaje"
      ],
      "a": 0,
-     "e": "cuando 指过去已发生的事：陈述式。"
+     "e": "antes de + 过去时间点 → 过去完成时。"
     },
     {
-     "s": "Siempre que ___ «Blue Valentine», me pongo a bailar.",
+     "s": "Nunca ___ una serie tan emocionante hasta que vi «炽夏».",
      "o": [
-      "escucho",
-      "escuche",
-      "escucharé",
-      "escuchara"
+      "había visto",
+      "vi",
+      "he visto",
+      "veía"
      ],
      "a": 0,
-     "e": "习惯性动作：陈述式现在时。"
+     "e": "nunca + 过去完成时：“在那之前从未……”。"
     },
     {
-     "s": "En cuanto ___ las entradas, te aviso.",
+     "s": "Me dijo que ya ___ la novela original.",
      "o": [
-      "salgan",
-      "salen",
-      "saldrán",
-      "salieron"
+      "había leído",
+      "leyó",
+      "ha leído",
+      "leía"
      ],
      "a": 0,
-     "e": "en cuanto 指将来 + 虚拟式。"
+     "e": "转述中的“之前已读”。"
     },
     {
-     "s": "No me iré hasta que me ___ un autógrafo.",
+     "s": "Cuando la conocí, ella ya ___ en la universidad.",
      "o": [
-      "firmen",
-      "firman",
-      "firmarán",
-      "firmaron"
+      "había terminado sus estudios",
+      "terminó sus estudios",
+      "ha terminado sus estudios",
+      "terminaba sus estudios"
      ],
      "a": 0,
-     "e": "hasta que 指将来 + 虚拟式。"
+     "e": "过去之前的过去。"
     },
     {
-     "s": "Tenemos que llegar antes de que ___ las puertas.",
+     "s": "No pude entrar porque ___ las llaves en casa.",
      "o": [
-      "abran",
-      "abren",
-      "abrirán",
-      "abrieron"
+      "me había dejado",
+      "me dejo",
+      "me he dejado",
+      "me dejaré"
      ],
      "a": 0,
-     "e": "antes de que 永远 + 虚拟式。"
+     "e": "原因发生在“不能进”之前。"
     },
     {
-     "s": "Lávate las manos antes de ___.",
+     "s": "Los fans estaban felices porque la serie ___ un gran éxito.",
      "o": [
-      "comer",
-      "comas",
-      "comes",
-      "comerás"
+      "había tenido",
+      "ha tenido",
+      "tendrá",
+      "tenga"
      ],
      "a": 0,
-     "e": "主语相同：antes de + 原形。"
+     "e": "过去完成时表示先于过去状态的事。"
     },
     {
-     "s": "Después de que ___ el concierto, cenaremos juntas.",
+     "s": "¿___ (tú) estado alguna vez en Hengdian antes de aquel viaje?",
      "o": [
-      "termine",
-      "termina",
-      "terminará",
-      "terminó"
+      "Habías",
+      "Has",
+      "Habrías",
+      "Hayas"
      ],
      "a": 0,
-     "e": "después de que 指将来 + 虚拟式。"
+     "e": "询问“在那次旅行之前”：habías estado。"
     },
     {
-     "s": "Mientras ___ (tú) aquí, puedes usar mi cuarto.",
+     "s": "Cuando empezó el segundo episodio, mi hermana ya se ___.",
      "o": [
-      "estés",
-      "estás",
-      "estarás",
-      "estuviste"
+      "había dormido",
+      "durmió",
+      "ha dormido",
+      "dormía"
      ],
      "a": 0,
-     "e": "mientras 指将来的一段时间 + 虚拟式。"
+     "e": "dormirse 的过去完成时：se había dormido。"
     },
     {
-     "s": "Cuando ___ mayor, quiero ser bailarina.",
+     "s": "El director dijo que nunca ___ con una actriz tan joven.",
      "o": [
-      "sea",
-      "soy",
-      "seré",
-      "fuera"
+      "había trabajado",
+      "trabajó",
+      "trabajará",
+      "trabaje"
      ],
      "a": 0,
-     "e": "cuando 指将来 + 虚拟式：cuando sea mayor。"
+     "e": "转述 + 过去完成时。"
     },
     {
-     "s": "Te llamaré tan pronto como ___ a casa.",
+     "s": "Hasta ese día, nosotros no ___ de ella.",
      "o": [
-      "llegue",
-      "llego",
-      "llegaré",
-      "llegué"
+      "habíamos oído hablar",
+      "oímos hablar",
+      "hemos oído",
+      "oiremos"
      ],
      "a": 0,
-     "e": "tan pronto como 指将来 + 虚拟式。"
+     "e": "hasta ese día + 过去完成时。"
     },
     {
-     "s": "Cuando era pequeña, siempre ___ con mis primas.",
+     "s": "Ella se puso a llorar porque alguien le ___ una carta preciosa.",
      "o": [
-      "bailaba",
-      "baile",
-      "bailaré",
-      "bailara"
+      "había escrito",
+      "escribía",
+      "escribirá",
+      "escriba"
      ],
      "a": 0,
-     "e": "过去习惯：未完成过去时。"
+     "e": "escribir 的过去分词不规则：escrito。"
     },
     {
-     "s": "Esperaremos aquí hasta que ___ (vosotros).",
+     "s": "Cuando volvimos, alguien ya ___ la ventana.",
      "o": [
-      "volváis",
-      "volvéis",
-      "volveréis",
-      "volvisteis"
+      "había abierto",
+      "había abrido",
+      "abrió",
+      "ha abierto"
      ],
      "a": 0,
-     "e": "hasta que 指将来 + 虚拟式：volváis。"
+     "e": "abrir → abierto（不规则）。"
     },
     {
-     "s": "¿Qué harás cuando ___ el instituto?",
+     "s": "Ya ___ (yo) la cena cuando llamaste.",
      "o": [
-      "termines",
-      "terminas",
-      "terminarás",
-      "terminaste"
+      "había hecho",
+      "había hacido",
+      "hice",
+      "hago"
      ],
      "a": 0,
-     "e": "cuando 指将来 + 虚拟式。"
+     "e": "hacer → hecho（不规则）。"
     },
     {
-     "s": "Siempre ensayan hasta que ___ perfectas.",
+     "s": "Le pregunté si ___ el final de la serie.",
      "o": [
-      "salen",
-      "salgan",
-      "saldrán",
-      "salieron"
+      "había visto",
+      "había veído",
+      "vio ya",
+      "vea"
      ],
      "a": 0,
-     "e": "惯常事实（每次都这样）：陈述式。"
+     "e": "ver → visto（不规则）。"
     }
    ]
   },
@@ -191,112 +191,112 @@
    "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
    "pts": 1,
    "text": [
-    "NMIXX es un grupo de chicas de JYP Entertainment. En octubre de 2025 publicaron su primer álbum completo, «Blue Valentine», y poco después anunciaron su primera gira mundial, «EPISODE 1: ZERO FRONTIER».",
-    "La gira comenzó en Incheon a finales de 2025. Después, en marzo de 2026, el grupo viajó a Europa, y el primer concierto europeo fue… ¡en Madrid! Mi amiga Carla y yo compramos las entradas en cuanto {0} a la venta.",
-    "El día del concierto llegamos al Palacio Vistalegre cuatro horas antes de que {1} las puertas. Mientras {2}, cantábamos y hacíamos fotos con otros fans. Cuando por fin {3}, el ambiente era increíble.",
-    "Al final del concierto, Carla me dijo: «Cuando {4} a España otra vez, quiero estar en primera fila». Yo le contesté que, en cuanto {5} la fecha, {6} a ahorrar.",
-    "La gira terminó en noviembre de 2026, también en Incheon, con tres conciertos con todas las entradas vendidas. En total, NMIXX visitó diecisiete ciudades. Ahora, cada vez que {7} «Blue Valentine», recuerdo aquella noche. Y no pienso parar hasta que {8} verlas otra vez. ¡Ojalá {9} pronto!"
+    "Bao Shangen es una actriz china que nació en mayo de 2002 y debutó como actriz en 2021. En 2023 se hizo más conocida con «装腔启示录», donde interpretaba a la mejor amiga de la protagonista. Hasta entonces, muy poca gente {0} de ella.",
+    "Ese mismo año apareció en el Festival de Cine de Busan con un vestido blanco. Sus fotos se compartieron millones de veces, y muchos se preguntaron quién era aquella chica que {1} a todo el mundo.",
+    "Más tarde protagonizó «韶华若锦» junto a Song Weilong, una historia de amor en la que los protagonistas se casan por un contrato. Cuando la serie llegó a Netflix, Bao ya {2} su propio estilo: natural, alegre y muy expresivo.",
+    "En junio de 2026 se estrenó «炽夏», en Mango TV y Netflix, con Zhou Keyu. En la serie, Bao interpreta a Zhou Wan, una estudiante brillante que, años después de separarse de su primer amor, lo vuelve a encontrar en el trabajo. Muchos espectadores comentaron que nunca la {3} tan madura.",
+    "Mi prima me contó que, antes de ver «炽夏», ya {4} la novela original, «坠落», y que {5} llorado mucho con ella. Me dijo que por eso {6} miedo de que la serie la decepcionara. Pero cuando terminó el primer episodio, ya se {7} de la actriz. «Nunca {8} a alguien tan perfecto para un papel», me dijo. Yo todavía no la he visto, pero después de lo que me {9}, ¡tengo muchas ganas!"
    ],
    "items": [
     {
      "o": [
-      "salieron",
-      "salgan",
-      "saldrán",
-      "salen"
+      "había oído hablar",
+      "oyó hablar",
+      "ha oído hablar",
+      "oiga hablar"
      ],
      "a": 0,
-     "e": "过去已发生：en cuanto + 陈述式。"
+     "e": "hasta entonces + 过去完成时。"
     },
     {
      "o": [
-      "abrieran",
-      "abrieron",
-      "abren",
-      "abrirán"
+      "había sorprendido",
+      "sorprende",
+      "ha sorprendido",
+      "sorprenda"
      ],
      "a": 0,
-     "e": "antes de que + 虚拟式（过去语境用虚拟式过去时）。"
+     "e": "在“人们好奇”之前已经惊艳了大家。"
     },
     {
      "o": [
-      "esperábamos",
-      "esperemos",
-      "esperaremos",
-      "esperáramos"
+      "había encontrado",
+      "encontró",
+      "ha encontrado",
+      "encuentra"
      ],
      "a": 0,
-     "e": "过去同时进行的动作：未完成过去时。"
+     "e": "cuando… ya + 过去完成时。"
     },
     {
      "o": [
-      "entramos",
-      "entremos",
-      "entraremos",
-      "entráramos"
+      "habían visto",
+      "vieron",
+      "han visto",
+      "vean"
      ],
      "a": 0,
-     "e": "过去具体动作：陈述式简单过去时。"
+     "e": "nunca + 过去完成时（转述）。"
     },
     {
      "o": [
-      "vuelvan",
-      "vuelven",
-      "volverán",
-      "volvieron"
+      "había leído",
+      "leyó",
+      "ha leído",
+      "lea"
      ],
      "a": 0,
-     "e": "cuando 指将来 + 虚拟式。"
+     "e": "antes de + 过去完成时。"
     },
     {
      "o": [
-      "anunciaran",
-      "anuncian",
-      "anunciarán",
-      "anunciaron"
+      "había",
+      "ha",
+      "hubo",
+      "haya"
      ],
      "a": 0,
-     "e": "过去转述中的将来：en cuanto + 虚拟式过去时。"
+     "e": "与上一空并列：había llorado。"
     },
     {
      "o": [
-      "empezaría",
-      "empezaré",
-      "empiece",
-      "empezaba"
+      "tenía",
+      "tuvo",
+      "tiene",
+      "tendrá"
      ],
      "a": 0,
-     "e": "转述中的将来：条件式。"
+     "e": "过去的状态：未完成过去时。"
     },
     {
      "o": [
-      "escucho",
-      "escuche",
-      "escucharé",
-      "escuchara"
+      "había enamorado",
+      "enamoró",
+      "ha enamorado",
+      "enamora"
      ],
      "a": 0,
-     "e": "cada vez que 表示习惯：陈述式。"
+     "e": "cuando terminó…, ya se había enamorado。"
     },
     {
      "o": [
-      "pueda",
-      "puedo",
-      "podré",
-      "pude"
+      "había visto",
+      "vi",
+      "he visto",
+      "veré"
      ],
      "a": 0,
-     "e": "hasta que 指将来 + 虚拟式。"
+     "e": "原话 Nunca había visto…：在那之前从未见过。"
     },
     {
      "o": [
-      "sea",
-      "es",
-      "será",
-      "fue"
+      "contó",
+      "contaba",
+      "ha contado",
+      "contará"
      ],
      "a": 0,
-     "e": "Ojalá + 虚拟式。"
+     "e": "叙述过去具体动作：简单过去时。"
     }
    ]
   },
@@ -308,182 +308,181 @@
    "passages": [
     {
      "label": "A",
-     "pic": "巡演地图",
-     "imgQuery": "world tour map pins",
+     "pic": "夏日校园",
+     "imgQuery": "summer school campus youth",
      "body": [
-      "La primera gira mundial de NMIXX, «EPISODE 1: ZERO FRONTIER», empezó con dos conciertos con las entradas agotadas en el Inspire Arena de Incheon, los días 29 y 30 de noviembre de 2025.",
-      "En marzo de 2026 el grupo hizo su primera gira por Europa, que comenzó en Madrid el 17 de marzo y continuó en ciudades como Ámsterdam, París y Fráncfort. Después vinieron Norteamérica y, en verano, Asia.",
-      "En total, la gira tuvo 21 conciertos en 17 ciudades. Terminó un año después de empezar, en el mismo lugar: el Inspire Arena, con tres conciertos de despedida."
+      "«炽夏» se estrenó el 16 de junio de 2026 en Mango TV y Netflix. Tiene 29 episodios y está basada en la novela «坠落». La protagonizan Bao Shangen y Zhou Keyu, dos actores que nacieron el mismo año, en 2002.",
+      "La historia comienza en el instituto: Zhou Wan, una chica de familia humilde que vive con su abuela, se acerca a Lu Xixiao, un chico rebelde de familia rica. Al principio lo hace por una razón práctica, pero poco a poco se enamoran. Un malentendido los separa y, años después, se reencuentran en el trabajo.",
+      "El director, Hsu Chao-jen, ya había ganado premios importantes en Taiwán antes de dirigir esta serie."
      ],
      "items": [
       {
-       "s": "¿Dónde empezó la gira?",
+       "s": "¿Dónde se estrenó «炽夏»?",
        "o": [
-        "En Madrid.",
-        "En Incheon.",
-        "En París.",
-        "En Tokio."
+        "En Youku.",
+        "En Mango TV y Netflix.",
+        "En Tencent Video.",
+        "En iQiyi."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "en el Inspire Arena de Incheon"
+       "ev": "se estrenó el 16 de junio de 2026 en Mango TV y Netflix"
       },
       {
-       "s": "¿Qué ciudad europea fue la primera?",
+       "s": "¿Qué tienen en común los dos protagonistas?",
        "o": [
-        "París.",
-        "Ámsterdam.",
-        "Madrid.",
-        "Londres."
-       ],
-       "a": 2,
-       "e": "第二段。",
-       "ev": "comenzó en Madrid el 17 de marzo"
-      },
-      {
-       "s": "¿Cuántas ciudades visitó la gira?",
-       "o": [
-        "12.",
-        "17.",
-        "21.",
-        "25."
+        "Son hermanos.",
+        "Nacieron el mismo año.",
+        "Son de Taiwán.",
+        "Estudiaron juntos."
        ],
        "a": 1,
-       "e": "第三段：21 场，17 个城市。",
-       "ev": "21 conciertos en 17 ciudades"
+       "e": "第一段。",
+       "ev": "dos actores que nacieron el mismo año"
       },
       {
-       "s": "¿Qué tiene de especial el final de la gira?",
+       "s": "¿Qué los separa en la historia?",
        "o": [
-        "Fue en Madrid.",
-        "Fue en el mismo lugar donde empezó.",
-        "Fue gratis.",
-        "Fue en un estadio de fútbol."
+        "Un viaje.",
+        "Un malentendido.",
+        "Una guerra.",
+        "Una enfermedad."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "Un malentendido los separa"
+      },
+      {
+       "s": "¿Qué sabemos del director?",
+       "o": [
+        "Era su primera serie.",
+        "Ya había ganado premios importantes.",
+        "Es actor.",
+        "Es de Corea."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "en el mismo lugar: el Inspire Arena"
+       "ev": "ya había ganado premios importantes en Taiwán"
       }
      ]
     },
     {
      "label": "B",
-     "pic": "粉丝排队",
-     "imgQuery": "fans queue outside arena",
+     "pic": "电影节红毯",
+     "imgQuery": "film festival red carpet night",
      "body": [
-      "Guía para tu primer concierto de K-pop: Antes de que llegue el día, comprueba bien la hora de apertura de puertas y cómo llegar al recinto. Cuando estés en la cola, sé amable con los demás: todos estáis allí por la misma razón.",
-      "Mientras esperas, puedes intercambiar «freebies» (pequeños regalos hechos por fans), pero no aceptes comida de desconocidos. Cuando entres, busca tu sitio sin correr.",
-      "Y lo más importante: cuando empiece el concierto, guarda un rato el móvil y disfruta con tus propios ojos. ¡Esos recuerdos son los que duran!",
-      "<span style=\"float:right\">（虚构指南）</span>"
+      "El Festival Internacional de Cine de Busan, en Corea del Sur, es uno de los más importantes de Asia. Se celebra cada otoño desde 1996 y en él se presentan películas de todo el mundo.",
+      "Muchos actores jóvenes han vivido allí momentos decisivos. En 2023, por ejemplo, Bao Shangen participó como invitada para entregar un premio. Aunque ya había trabajado en varias series, para mucha gente fue la primera vez que la veían. Esa noche, sus fotos se compartieron por todas partes.",
+      "Para los actores, estos festivales son una oportunidad para darse a conocer fuera de su país."
      ],
      "items": [
       {
-       "s": "¿Qué debes comprobar antes del día del concierto?",
+       "s": "¿Desde cuándo se celebra el festival de Busan?",
        "o": [
-        "El precio del hotel.",
-        "La hora de apertura y cómo llegar.",
-        "La ropa de las artistas.",
-        "El tiempo en Corea."
+        "Desde 1986.",
+        "Desde 1996.",
+        "Desde 2006.",
+        "Desde 2023."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "comprueba bien la hora de apertura de puertas y cómo llegar"
+       "ev": "Se celebra cada otoño desde 1996"
       },
       {
-       "s": "¿Qué son los «freebies»?",
+       "s": "¿Qué hizo Bao Shangen en el festival de 2023?",
        "o": [
-        "Entradas gratis.",
-        "Pequeños regalos hechos por fans.",
-        "Bebidas.",
-        "Fotos firmadas."
-       ],
-       "a": 1,
-       "e": "第二段括号中的解释。",
-       "ev": "pequeños regalos hechos por fans"
-      },
-      {
-       "s": "¿Qué no debes hacer?",
-       "o": [
-        "Ser amable.",
-        "Aceptar comida de desconocidos.",
-        "Guardar el móvil.",
-        "Buscar tu sitio."
+        "Presentó su película.",
+        "Entregó un premio como invitada.",
+        "Ganó un premio.",
+        "Cantó."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "no aceptes comida de desconocidos"
+       "ev": "participó como invitada para entregar un premio"
       },
       {
-       "s": "¿Qué recomienda hacer cuando empiece el concierto?",
+       "s": "¿Era Bao una actriz sin experiencia en ese momento?",
        "o": [
-        "Grabar todo.",
-        "Guardar el móvil un rato y disfrutar.",
-        "Salir a comprar.",
-        "Llamar a tus padres."
+        "Sí, era su primer trabajo.",
+        "No, ya había trabajado en varias series.",
+        "No se dice.",
+        "Sí, era estudiante."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "ya había trabajado en varias series"
+      },
+      {
+       "s": "Según el texto, ¿para qué sirven estos festivales?",
+       "o": [
+        "Para vender entradas.",
+        "Para darse a conocer fuera de su país.",
+        "Para descansar.",
+        "Para estudiar coreano."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "guarda un rato el móvil y disfruta con tus propios ojos"
+       "ev": "una oportunidad para darse a conocer fuera de su país"
       }
      ]
     },
     {
      "label": "C",
-     "pic": "音乐排行",
-     "imgQuery": "music charts headphones",
+     "pic": "重逢",
+     "imgQuery": "reunion old friends station",
      "body": [
-      "Para muchos críticos, 2025 fue el mejor año de NMIXX. Su canción «Spinnin' on It» quedó en primer lugar en la lista de las mejores canciones de K-pop del año de la revista británica NME, y su primer álbum completo recibió muy buenas críticas.",
-      "El grupo es conocido por un estilo que su agencia llama «MIXX pop»: canciones que cambian de género varias veces en pocos minutos. Al principio, algunos oyentes pensaban que era demasiado extraño. Sin embargo, con el tiempo, muchos empezaron a valorar esa originalidad.",
-      "En octubre de 2026 publicaron su sexto mini álbum, «Strange Muse», y en diciembre de ese año debutaron oficialmente en Japón."
+      "Muchas series y novelas cuentan historias de reencuentros: dos personas que se habían conocido de jóvenes se vuelven a ver años después. ¿Por qué nos gustan tanto estas historias?",
+      "Según una profesora de literatura, la clave está en el tiempo. «Cuando dos personajes se reencuentran, el lector compara quiénes eran y quiénes son ahora. Ve lo que había pasado entre ellos y lo que han aprendido», explica.",
+      "Además, estas historias nos hacen pensar en nuestras propias vidas: en las amistades que habíamos dejado atrás o en las palabras que nunca dijimos. Quizá por eso emocionan tanto."
      ],
      "items": [
       {
-       "s": "¿Qué consiguió «Spinnin' on It»?",
+       "s": "¿De qué tratan las historias de reencuentros?",
        "o": [
-        "Un premio Grammy.",
-        "El primer lugar en la lista de NME.",
-        "Ser la canción más larga.",
-        "Nada."
+        "De personas que se conocen por primera vez.",
+        "De personas que se vuelven a ver después de años.",
+        "De viajes en el tiempo.",
+        "De familias grandes."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "quedó en primer lugar en la lista … de la revista británica NME"
+       "ev": "dos personas que se habían conocido de jóvenes se vuelven a ver años después"
       },
       {
-       "s": "¿Qué es el «MIXX pop»?",
+       "s": "Según la profesora, ¿cuál es la clave?",
        "o": [
-        "Canciones solo en inglés.",
-        "Canciones que cambian de género varias veces.",
-        "Música clásica.",
-        "Canciones lentas."
+        "El dinero.",
+        "El tiempo.",
+        "La música.",
+        "El lugar."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "canciones que cambian de género varias veces en pocos minutos"
+       "ev": "la clave está en el tiempo"
       },
       {
-       "s": "¿Qué pensaban algunos oyentes al principio?",
+       "s": "¿Qué compara el lector?",
        "o": [
-        "Que era demasiado extraño.",
-        "Que era aburrido.",
-        "Que era perfecto.",
-        "Que era antiguo."
+        "Dos países.",
+        "Quiénes eran y quiénes son los personajes.",
+        "Dos novelas.",
+        "Los precios."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第二段。",
-       "ev": "algunos oyentes pensaban que era demasiado extraño"
+       "ev": "compara quiénes eran y quiénes son ahora"
       },
       {
-       "s": "¿Qué pasó en diciembre de 2026?",
+       "s": "¿Por qué nos emocionan estas historias, según el último párrafo?",
        "o": [
-        "Se separaron.",
-        "Debutaron oficialmente en Japón.",
-        "Ganaron un Oscar.",
-        "Dejaron JYP."
+        "Porque son cortas.",
+        "Porque nos hacen pensar en nuestras vidas.",
+        "Porque tienen finales tristes.",
+        "Porque son reales."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "en diciembre de ese año debutaron oficialmente en Japón"
+       "ev": "estas historias nos hacen pensar en nuestras propias vidas"
       }
      ]
     }
@@ -495,41 +494,41 @@
    "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
    "pts": 2,
    "text": [
-    "Querida yo del futuro: Te escribo esta carta hoy, con dieciséis años, para que la leas cuando cumplas veinticinco. {0}",
-    "Espero que, cuando leas esto, sigas bailando. {1} No dejes que nadie te diga que es una pérdida de tiempo.",
-    "Cuando termines la universidad, no tengas miedo de viajar sola. {2}",
-    "Y antes de que se te olvide: llama a la abuela más a menudo. {3}",
-    "Por último, cuando te sientas triste, pon «Blue Valentine» y recuerda esta tarde. {4} Un abrazo enorme, yo."
+    "El sábado pasado fue un día desastroso. Mis amigas y yo habíamos planeado ir al estreno de una película china en el cine del centro. {0}",
+    "Primero, me desperté tarde porque no había puesto la alarma. {1} Corrí a la parada, pero el autobús ya había pasado.",
+    "Cuando por fin llegué al cine, mis amigas ya habían entrado. {2} Tuve que esperar en la puerta hasta que una de ellas salió a buscarme.",
+    "Además, al sentarme me di cuenta de que me había olvidado las gafas en casa. {3}",
+    "Lo mejor del día fue al salir: la actriz principal había venido por sorpresa a saludar al público. {4} ¡Al final, el día no fue tan malo!"
    ],
    "options": [
-    "Mi profesora dice que es un buen ejercicio para conocerse mejor.",
-    "Ahora mismo es lo que más feliz me hace en el mundo.",
-    "Siempre has soñado con ver a NMIXX en Seúl.",
-    "Ella siempre ha creído en nosotras.",
-    "Hoy fue un día perfecto y tú también lo recordarás.",
-    "Las cartas de papel ya no existen.",
-    "Odio bailar desde pequeña."
+    "Llevábamos semanas esperando ese día.",
+    "La noche anterior me había acostado a las dos viendo vídeos.",
+    "Yo no tenía mi entrada, porque la había comprado mi amiga Lucía.",
+    "Vi toda la película un poco borrosa.",
+    "Nadie nos había dicho que iba a estar allí.",
+    "El cine había cerrado hacía años.",
+    "Nunca me han gustado las películas."
    ],
    "items": [
     {
      "a": 0,
-     "e": "解释为什么写这封信。"
+     "e": "“我们早就计划好了”→ 期待已久。"
     },
     {
      "a": 1,
-     "e": "与“希望你还在跳舞”呼应。"
+     "e": "解释为什么没设闹钟/起晚。"
     },
     {
      "a": 2,
-     "e": "与“独自旅行”呼应。"
+     "e": "解释为什么只能在门口等。"
     },
     {
      "a": 3,
-     "e": "解释为什么多给奶奶打电话。"
+     "e": "忘带眼镜的结果。"
     },
     {
      "a": 4,
-     "e": "与“记住今天下午”呼应。"
+     "e": "与“女主角突然到场”呼应。"
     }
    ]
   },
@@ -539,66 +538,64 @@
    "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
    "pts": 1,
    "bank": [
-    "llegar",
-    "terminar",
-    "ser",
-    "tener",
-    "salir",
+    "ver",
+    "escribir",
+    "hacer",
     "volver",
+    "decir",
+    "poner",
     "abrir",
-    "empezar",
-    "poder",
-    "saber"
+    "romper",
+    "estar",
+    "salir"
    ],
    "items": [
     {
-     "s": "Te lo contaré cuando ___ más tiempo.",
+     "s": "Cuando llegué, mi madre ya había ___ la cena.",
      "a": [
-      "tenga"
+      "hecho"
      ]
     },
     {
-     "s": "No salgas hasta que ___ de llover.",
+     "s": "Nunca había ___ una serie tan bonita.",
      "a": [
-      "termine",
-      "deje"
+      "visto"
      ]
     },
     {
-     "s": "Avísame en cuanto ___ (tú) a casa.",
+     "s": "Me dijo que había ___ una canción para mí.",
      "a": [
-      "llegues",
-      "vuelvas"
+      "escrito"
      ]
     },
     {
-     "s": "Cuando ___ mayor, viviré en Seúl.",
+     "s": "Ellos ya habían ___ de vacaciones cuando los llamé.",
      "a": [
-      "sea"
+      "vuelto"
      ]
     },
     {
-     "s": "Tenemos que darnos prisa antes de que ___ la película.",
+     "s": "¿Quién había ___ el vaso?",
      "a": [
-      "empiece"
+      "roto"
      ]
     },
     {
-     "s": "Cuando ___ algo nuevo, te llamo.",
+     "s": "Alguien había ___ la televisión muy alta.",
      "a": [
-      "sepa"
+      "puesto"
      ]
     },
     {
-     "s": "Iremos a la playa en cuanto ___ el sol.",
+     "s": "Me di cuenta de que no había ___ la verdad.",
      "a": [
-      "salga"
+      "dicho"
      ]
     },
     {
-     "s": "No te preocupes: te ayudaré mientras ___ (yo).",
+     "s": "Antes de ese viaje, nunca había ___ en el extranjero.",
      "a": [
-      "pueda"
+      "estado"
      ]
     }
    ]
@@ -609,27 +606,27 @@
    "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
    "pts": 2,
    "body": [
-    "Mi hermana mayor trabaja como técnica de sonido y el año pasado participó en la gira europea de un grupo de K-pop. Me contó que, antes de que empiece cada concierto, el equipo técnico llega al recinto unas diez horas antes.",
-    "Primero montan el escenario y prueban los micrófonos. Cuando llegan las artistas, hacen una prueba de sonido de una hora. Mientras el público entra, ella revisa por última vez todos los cables.",
-    "Dice que lo más emocionante es el momento en que se apagan las luces y empieza la primera canción: «Hasta que no oigo los gritos del público, no me relajo», me confesó.",
+    "Marina tiene diecisiete años y quiere ser actriz. El verano pasado se presentó a un casting para una serie juvenil. Antes de ir, había ensayado su texto durante semanas delante del espejo y había visto decenas de entrevistas de actrices jóvenes, entre ellas algunas de Bao Shangen.",
+    "El día del casting estaba tan nerviosa que se le olvidó una frase. Pensó que lo había estropeado todo. Sin embargo, la directora le dijo que le había gustado mucho su naturalidad y le pidió que volviera la semana siguiente.",
+    "Al final no consiguió el papel principal, pero sí uno secundario. «Nunca había estado en un rodaje de verdad. Aprendí más en un mes que en un año de clases», dice.",
     "<span style=\"float:right\">（虚构人物）</span>"
    ],
    "items": [
     {
-     "s": "¿En qué trabaja la hermana de la narradora?",
-     "a": "Es técnica de sonido."
+     "s": "¿Qué hizo Marina el verano pasado?",
+     "a": "Se presentó a un casting para una serie juvenil."
     },
     {
-     "s": "¿Cuándo llega el equipo técnico al recinto?",
-     "a": "Unas diez horas antes del concierto."
+     "s": "¿Cómo se había preparado?",
+     "a": "Había ensayado su texto delante del espejo y había visto entrevistas de actrices."
     },
     {
-     "s": "¿Qué hacen cuando llegan las artistas?",
-     "a": "Una prueba de sonido de una hora."
+     "s": "¿Qué le pasó el día del casting?",
+     "a": "Se le olvidó una frase porque estaba muy nerviosa."
     },
     {
-     "s": "¿Cuándo se relaja la hermana?",
-     "a": "Cuando oye los gritos del público (al empezar el concierto)."
+     "s": "¿Qué papel consiguió al final?",
+     "a": "Un papel secundario."
     }
    ]
   },
@@ -638,121 +635,121 @@
    "title": "书面表达",
    "pts": 25,
    "words": 90,
-   "prompt": "请给五年后的自己写一封信,内容包括:<br>(1) 你现在的生活和爱好;<br>(2) 你希望五年后的自己做到的事(至少三件);<br>(3) 给未来的自己的建议。<br>请至少使用四个时间从句(cuando, en cuanto, hasta que, antes de que…),注意何时用虚拟式。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
-   "opening": "Querido/a yo del futuro:",
-   "closing": "Un abrazo,<br>yo"
+   "prompt": "请讲述一次让你印象深刻的经历(比如第一次看演唱会、第一次见到偶像、一次难忘的旅行)。内容包括:<br>(1) 发生在什么时候、在哪里;<br>(2) 在那之前你已经做了哪些准备或发生了什么;<br>(3) 当时发生了什么,你的感受。<br>请至少使用四个过去完成时(había + 过去分词),并结合简单过去时和未完成过去时。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Un día que nunca olvidaré",
+   "closing": "(tu nombre)"
   }
  ],
  "points": [
   {
-   "t": "cuando + 虚拟式 / 陈述式",
-   "q": "1、2、3、10、14、20–21、43、46",
-   "r": "指将来 → 虚拟式（cuando venga）；指过去或习惯 → 陈述式（cuando vino, cuando escucho）。",
+   "t": "过去完成时的构成",
+   "q": "全卷",
+   "r": "había, habías, había, habíamos, habíais, habían + 过去分词；不规则分词：hecho, visto, escrito, dicho, puesto, vuelto, abierto, roto。",
    "l": []
   },
   {
-   "t": "其他时间连词",
-   "q": "4、5、8、9、11、13、15、44–45、47、50",
-   "r": "en cuanto, tan pronto como, hasta que, después de que, mientras：规则同 cuando。",
+   "t": "“过去的过去”",
+   "q": "1、2、5、6、7、9、16–18、37–42",
+   "r": "两个过去动作中更早的一个用过去完成时：Cuando llegué, la película ya había empezado。",
    "l": []
   },
   {
-   "t": "antes de que + 虚拟式",
-   "q": "6、7、17、48",
-   "r": "antes de que 永远接虚拟式；主语相同时用 antes de + 原形。",
+   "t": "nunca / ya / todavía no + 过去完成时",
+   "q": "3、11、19、24、48",
+   "r": "Nunca había visto… = 在那之前从未见过。",
    "l": []
   },
   {
-   "t": "过去语境中的时间从句",
-   "q": "16–19、21",
-   "r": "叙述过去：陈述式；过去中的将来：虚拟式过去时（antes de que abrieran）。",
+   "t": "转述中的过去完成时",
+   "q": "4、10、15、19–25",
+   "r": "Me dijo que ya había leído la novela。",
    "l": []
   }
  ],
  "vocab": [
   [
-   "la gira",
-   "n.f.",
-   "巡演",
-   "Su primera gira mundial."
+   "debutar",
+   "v.",
+   "出道",
+   "Debutó en 2021."
   ],
   [
-   "agotado, -a",
+   "hacerse conocido/a",
+   "短语",
+   "出名",
+   "Se hizo más conocida."
+  ],
+  [
+   "el contrato",
+   "n.m.",
+   "合同",
+   "Se casan por un contrato."
+  ],
+  [
+   "expresivo, -a",
    "adj.",
-   "售罄的",
-   "Entradas agotadas."
+   "富有表现力的",
+   "Un estilo muy expresivo."
   ],
   [
-   "la despedida",
-   "n.f.",
-   "告别",
-   "Conciertos de despedida."
+   "maduro, -a",
+   "adj.",
+   "成熟的",
+   "Nunca la habían visto tan madura."
   ],
   [
-   "el recinto",
+   "decepcionar",
+   "v.",
+   "使失望",
+   "Tenía miedo de que la decepcionara."
+  ],
+  [
+   "enamorarse de",
+   "v.",
+   "爱上",
+   "Se había enamorado de la actriz."
+  ],
+  [
+   "rebelde",
+   "adj.",
+   "叛逆的",
+   "Un chico rebelde."
+  ],
+  [
+   "el malentendido",
    "n.m.",
-   "场地",
-   "Cómo llegar al recinto."
+   "误会",
+   "Un malentendido los separa."
   ],
   [
-   "la apertura",
-   "n.f.",
-   "开启",
-   "La hora de apertura de puertas."
-  ],
-  [
-   "intercambiar",
+   "reencontrarse",
    "v.",
-   "交换",
-   "Intercambiar regalos."
+   "重逢",
+   "Se reencuentran en el trabajo."
   ],
   [
-   "el desconocido",
-   "n.m.",
-   "陌生人",
-   "No aceptes comida de desconocidos."
+   "darse a conocer",
+   "短语",
+   "让人认识自己",
+   "Darse a conocer fuera."
   ],
   [
-   "la crítica",
-   "n.f.",
-   "评论；批评",
-   "Recibió buenas críticas."
-  ],
-  [
-   "el género",
-   "n.m.",
-   "（音乐）类型",
-   "Cambian de género."
-  ],
-  [
-   "valorar",
+   "desanimarse",
    "v.",
-   "重视，欣赏",
-   "Empezaron a valorar su originalidad."
+   "灰心",
+   "No se desanimó."
   ],
   [
-   "la pérdida de tiempo",
+   "la constancia",
    "n.f.",
-   "浪费时间",
-   "No es una pérdida de tiempo."
+   "坚持",
+   "Un ejemplo de constancia."
   ],
   [
-   "montar",
-   "v.",
-   "搭建",
-   "Montan el escenario."
-  ],
-  [
-   "la prueba de sonido",
-   "n.f.",
-   "试音",
-   "Hacen una prueba de sonido."
-  ],
-  [
-   "confesar",
-   "v.",
-   "坦白",
-   "Me confesó que…"
+   "borroso, -a",
+   "adj.",
+   "模糊的",
+   "Vi la película borrosa."
   ]
  ]
 }

@@ -2,14 +2,14 @@
  "id": "b1-13",
  "level": "B1",
  "no": 13,
- "title": "ITZY：“舞台女王”的 TUNNEL VISION",
+ "title": "ILLIT：《BREAK EVEN》冲进 Billboard 200 前十",
  "theme": "女团",
- "focus": "关系从句进阶：lo que, el/la que, donde, cuyo",
+ "focus": "让步与目的：aunque, a pesar de que, para que, sin que",
  "minutes": 90,
  "units": [
-  "b1-08",
-  "b1-07",
-  "b1-01"
+  "b1-04",
+  "b1-05",
+  "b1-03"
  ],
  "sections": [
   {
@@ -19,169 +19,169 @@
    "pts": 1,
    "items": [
     {
-     "s": "ITZY es un grupo ___ actuaciones son famosas en todo el mundo.",
+     "s": "Aunque ILLIT ___ un grupo joven, ya tiene muchos éxitos.",
      "o": [
-      "cuyas",
-      "cuyos",
-      "que sus",
-      "quien"
+      "es",
+      "sea",
+      "fuera",
+      "será"
      ],
      "a": 0,
-     "e": "cuyo 与后面的名词（actuaciones）性数一致：cuyas。"
+     "e": "aunque + 陈述式：说话人承认这是事实（“虽然是”）。"
     },
     {
-     "s": "El estadio ___ empezó la gira está en Seúl.",
+     "s": "Aunque ___ mañana, iré al concierto.",
      "o": [
-      "donde",
-      "que",
-      "quien",
-      "cuyo"
+      "llueva",
+      "llueve",
+      "lloverá",
+      "llovió"
      ],
      "a": 0,
-     "e": "地点：donde = en el que。"
+     "e": "aunque + 虚拟式：不确定的假设（“即使下雨”）。"
     },
     {
-     "s": "___ más me gusta de ITZY es su energía.",
+     "s": "A pesar de que ___ cansadas, las chicas sonrieron hasta el final.",
      "o": [
-      "Lo que",
-      "El que",
-      "Que",
-      "Cual"
+      "estaban",
+      "estuvieran",
+      "estén",
+      "estarán"
      ],
      "a": 0,
-     "e": "中性 lo que 作主语。"
+     "e": "已知事实：陈述式。"
     },
     {
-     "s": "Yeji es la miembro ___ más admiro.",
+     "s": "Te dejo mis apuntes para que ___ el examen.",
      "o": [
-      "a la que",
-      "que la",
-      "cuya",
-      "donde"
+      "apruebes",
+      "apruebas",
+      "aprobarás",
+      "aprobaste"
      ],
      "a": 0,
-     "e": "admirar a alguien：a la que / a quien。"
+     "e": "para que + 虚拟式。"
     },
     {
-     "s": "Los países ___ visitaron son muchísimos.",
+     "s": "Salió de casa sin que nadie la ___.",
      "o": [
-      "que",
-      "quienes",
-      "cuyos",
-      "donde"
+      "viera",
+      "ve",
+      "vio",
+      "verá"
      ],
      "a": 0,
-     "e": "指物 que（visitar 的宾语）。"
+     "e": "sin que + 虚拟式（过去语境用虚拟式过去时）。"
     },
     {
-     "s": "Esa es la canción con ___ ganaron su primer premio.",
+     "s": "Estudio coreano para ___ las letras.",
      "o": [
-      "la que",
-      "que",
-      "lo que",
-      "cuya"
+      "entender",
+      "entienda",
+      "entiendo",
+      "entenderé"
      ],
      "a": 0,
-     "e": "介词 + la que。"
+     "e": "主语相同：para + 原形。"
     },
     {
-     "s": "Tengo una amiga ___ hermano trabaja en JYP.",
+     "s": "Aunque me ___ un millón de euros, no dejaría de estudiar.",
      "o": [
-      "cuyo",
-      "cuya",
-      "que su",
-      "quien"
+      "dieran",
+      "dan",
+      "darán",
+      "den"
      ],
      "a": 0,
-     "e": "cuyo + hermano（阳性单数）。"
+     "e": "与现实相反的让步：aunque + 虚拟式过去时。"
     },
     {
-     "s": "No entiendo ___ quieres decir.",
+     "s": "Lo hago a pesar de que no me ___ mucho.",
      "o": [
-      "lo que",
-      "que",
-      "el que",
-      "cual"
+      "gusta",
+      "guste",
+      "gustara",
+      "gustará"
      ],
      "a": 0,
-     "e": "“你想说的”：lo que。"
+     "e": "事实：陈述式。"
     },
     {
-     "s": "El día ___ las conocí fue el más feliz de mi vida.",
+     "s": "Pon el volumen alto para que todos ___ la canción.",
      "o": [
-      "en que",
-      "donde",
-      "cuyo",
-      "quien"
+      "oigan",
+      "oyen",
+      "oirán",
+      "oyeron"
      ],
      "a": 0,
-     "e": "时间：en que / que。"
+     "e": "oír 的虚拟式：oigan。"
     },
     {
-     "s": "Las fans, ___ llevaban horas esperando, gritaron al verlas.",
+     "s": "Entramos sin ___ ruido.",
      "o": [
-      "que",
-      "cuyas",
-      "lo que",
-      "donde"
+      "hacer",
+      "hagamos",
+      "hacemos",
+      "haremos"
      ],
      "a": 0,
-     "e": "非限定从句指人：que / quienes。"
+     "e": "主语相同：sin + 原形。"
     },
     {
-     "s": "Ellas cantaron en Londres, ___ fue un sueño para muchos fans europeos.",
+     "s": "Aunque no lo ___, el álbum tiene más de veinte versiones.",
      "o": [
-      "lo que",
-      "que",
-      "la que",
-      "cual"
+      "creas",
+      "crees",
+      "creerás",
+      "creíste"
      ],
      "a": 0,
-     "e": "指代前面整件事：lo que。"
+     "e": "固定说法：aunque no lo creas（信不信由你）。"
     },
     {
-     "s": "El escenario sobre ___ bailaron era enorme.",
+     "s": "Te explico la coreografía despacio para que no te ___.",
      "o": [
-      "el que",
-      "que",
-      "lo que",
-      "quien"
+      "pierdas",
+      "pierdes",
+      "perderás",
+      "perdiste"
      ],
      "a": 0,
-     "e": "介词 sobre + el que。"
+     "e": "para que + 虚拟式。"
     },
     {
-     "s": "Chaeryeong, ___ debut en solitario fue en noviembre, es muy talentosa.",
+     "s": "Aunque sus primeras canciones ___ muy dulces, el nuevo álbum es más maduro.",
      "o": [
-      "cuyo",
-      "cuya",
-      "que su",
-      "la que"
+      "eran",
+      "fueran",
+      "sean",
+      "serán"
      ],
      "a": 0,
-     "e": "cuyo + debut（阳性）。"
+     "e": "已知事实（过去）：陈述式。"
     },
     {
-     "s": "Todo ___ necesitas para el concierto está en esta lista.",
+     "s": "No puedo ver una serie sin que mi hermano me ___ el final.",
      "o": [
-      "lo que",
-      "que",
-      "el que",
-      "cuanto que"
+      "cuente",
+      "cuenta",
+      "contará",
+      "contó"
      ],
      "a": 0,
-     "e": "todo lo que。"
+     "e": "sin que + 虚拟式。"
     },
     {
-     "s": "___ quiera comprar entradas debe registrarse antes.",
+     "s": "Compré dos entradas para que mi madre ___ conmigo.",
      "o": [
-      "Quien",
-      "Que",
-      "Lo que",
-      "Cuyo"
+      "viniera",
+      "viene",
+      "vendrá",
+      "venga ya"
      ],
      "a": 0,
-     "e": "泛指的人：Quien。"
+     "e": "主句过去时 → para que + 虚拟式过去时。"
     }
    ]
   },
@@ -191,112 +191,112 @@
    "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
    "pts": 1,
    "text": [
-    "ITZY es un grupo de chicas de JYP Entertainment {0} miembros son Yeji, Lia, Ryujin, Chaeryeong y Yuna. Por la fuerza de sus coreografías, en Corea las llaman «las reinas de la actuación».",
-    "En noviembre de 2025 publicaron el mini álbum «TUNNEL VISION», con el {1} también dieron nombre a su tercera gira mundial. La gira comenzó en febrero de 2026 en el Jamsil Indoor Stadium de Seúl, {2} el grupo dio tres conciertos seguidos.",
-    "Después viajaron a Australia y Nueva Zelanda, y más tarde a varias ciudades asiáticas. En septiembre actuaron en Londres, {3} emocionó a muchos fans europeos, y el último concierto fue en Singapur, a principios de octubre.",
-    "Además, en junio fueron cabezas de cartel del festival Mawazine, en Rabat (Marruecos), {4} demostró que su público es realmente internacional.",
-    "Mi prima, {5} habitación está llena de pósteres de ITZY, fue a uno de los conciertos de Asia. Me dijo que {6} más le impresionó fue la energía de las chicas: «Bailaban como si fuera el primer día». Lo único {7} no le gustó fue la cola, {8} duró casi cinco horas. Ahora está ahorrando para el próximo concierto, {9} fecha todavía no se sabe."
+    "ILLIT es un grupo de chicas de Belift Lab, una agencia de HYBE. Debutó en 2024 con la canción «Magnetic», que tuvo un éxito enorme. Aunque al principio muchos {0} que solo era un éxito pasajero, el grupo ha seguido creciendo.",
+    "En 2026, la canción «It's Me» superó los cien millones de reproducciones en Japón, y en noviembre el grupo ganó un premio en los Japan Record Awards por tercer año seguido, algo que ningún grupo de K-pop había conseguido antes.",
+    "En octubre publicaron su quinto mini álbum, «BREAK EVEN». A pesar de que la competencia {1} muy dura, el álbum entró en el sexto puesto del Billboard 200 de Estados Unidos. Así, ILLIT se convirtió en el séptimo grupo femenino de K-pop que llega al top 10 de esa lista.",
+    "Según la agencia, el álbum habla de dejar de dar el corazón y el tiempo a una relación que no te devuelve nada, aunque te {2} mucho. Es un mensaje más maduro, para que los fans {3} que el grupo ha crecido.",
+    "Mi hermana pequeña compró el álbum sin que mis padres lo {4}: ¡había más de veinte versiones distintas! Aunque mi madre se {5} un poco, al final se rio. Ahora mi hermana pone la canción a todo volumen para que toda la casa la {6}. Aunque no me {7} admitirlo, ya me sé el estribillo. Y aunque {8} que no me gusta, ¡la canto en la ducha! Mi hermana dice que, aunque no {9}, ya soy fan."
    ],
    "items": [
     {
      "o": [
-      "cuyos",
-      "cuyas",
-      "que sus",
-      "los que"
+      "pensaban",
+      "pensaran",
+      "piensen",
+      "pensarán"
      ],
      "a": 0,
-     "e": "cuyo + miembros（阳性复数）。"
+     "e": "过去的事实：陈述式。"
     },
     {
      "o": [
-      "que",
-      "cual",
-      "quien",
-      "lo que"
+      "era",
+      "fuera",
+      "sea",
+      "será"
      ],
      "a": 0,
-     "e": "con el que：el 已给出。"
+     "e": "已知事实：陈述式。"
     },
     {
      "o": [
-      "donde",
-      "que",
-      "cuyo",
-      "quien"
+      "esfuerces",
+      "esfuerzas",
+      "esforzarás",
+      "esforzaste"
      ],
      "a": 0,
-     "e": "地点：donde。"
+     "e": "泛指的假设：aunque + 虚拟式。"
     },
     {
      "o": [
-      "lo que",
-      "que",
-      "la que",
-      "cuyo"
+      "vean",
+      "ven",
+      "verán",
+      "vieron"
      ],
      "a": 0,
-     "e": "指代“在伦敦演出”这件事：lo que。"
+     "e": "para que + 虚拟式。"
     },
     {
      "o": [
-      "lo que",
-      "que",
-      "el que",
-      "cuyo"
+      "supieran",
+      "sabían",
+      "saben",
+      "sepan"
      ],
      "a": 0,
-     "e": "指代前面整件事：lo que。"
+     "e": "sin que + 虚拟式（过去语境）。"
     },
     {
      "o": [
-      "cuya",
-      "cuyo",
-      "que su",
-      "la que"
+      "enfadó",
+      "enfadara",
+      "enfade",
+      "enfadará"
      ],
      "a": 0,
-     "e": "cuya + habitación（阴性）。"
+     "e": "已发生的事实：陈述式。"
     },
     {
      "o": [
-      "lo que",
-      "que",
-      "el que",
-      "quien"
+      "oiga",
+      "oye",
+      "oirá",
+      "oyó"
      ],
      "a": 0,
-     "e": "lo que más le impresionó。"
+     "e": "para que + 虚拟式。"
     },
     {
      "o": [
-      "que",
-      "lo que",
-      "cual",
-      "cuyo"
+      "guste",
+      "gusta",
+      "gustará",
+      "gustó"
      ],
      "a": 0,
-     "e": "Lo único que…"
+     "e": "这里表达“即使我不愿意承认”的主观让步，用虚拟式。"
     },
     {
      "o": [
-      "que",
-      "lo que",
-      "donde",
-      "cuya"
+      "digo",
+      "diga",
+      "diré",
+      "dije"
      ],
      "a": 0,
-     "e": "非限定从句修饰 la cola：que。"
+     "e": "事实（我确实这么说）：陈述式。"
     },
     {
      "o": [
-      "cuya",
-      "cuyo",
-      "que su",
-      "la que"
+      "quiera",
+      "quiero",
+      "querré",
+      "quise"
      ],
      "a": 0,
-     "e": "cuya + fecha（阴性）。"
+     "e": "aunque no quiera（不管我愿不愿意）：虚拟式。"
     }
    ]
   },
@@ -308,181 +308,181 @@
    "passages": [
     {
      "label": "A",
-     "pic": "舞蹈练习室",
-     "imgQuery": "dance practice room mirror",
+     "pic": "排行榜",
+     "imgQuery": "billboard chart top 10",
      "body": [
-      "ITZY debutó en 2019 con la canción «DALLA DALLA» y ese mismo año ganó varios premios a mejor artista nuevo. Desde entonces ha publicado tres álbumes de estudio y más de diez mini álbumes.",
-      "Lo que más destaca la crítica es su forma de actuar en directo: coreografías difíciles, mucha energía y una voz estable incluso mientras bailan. Por eso, muchos medios coreanos las llaman «reinas de la actuación».",
-      "Su tercera gira mundial, «TUNNEL VISION», que empezó en Seúl en febrero de 2026, terminó en Singapur en octubre. Poco después, Chaeryeong anunció su debut como solista."
+      "El 8 de noviembre de 2026, Billboard anunció que «BREAK EVEN», el quinto mini álbum de ILLIT, había entrado en el sexto puesto del Billboard 200. Hasta entonces, el mejor puesto del grupo había sido el 26.",
+      "Además, el álbum llegó al número uno de la lista de ventas de álbumes, por primera vez desde su debut. Según Billboard, una de las claves fue que el grupo publicó más de 24 versiones del CD, cada una con fotos y regalos diferentes.",
+      "Con este resultado, ILLIT se unió a BLACKPINK, TWICE, aespa, ITZY, NewJeans y LE SSERAFIM como grupos femeninos de K-pop que han llegado al top 10 de esa lista."
      ],
      "items": [
       {
-       "s": "¿Con qué canción debutó ITZY?",
+       "s": "¿En qué puesto entró «BREAK EVEN» en el Billboard 200?",
        "o": [
-        "«DALLA DALLA».",
-        "«TUNNEL VISION».",
-        "«Motto».",
-        "«LOVE DIVE»."
+        "En el primero.",
+        "En el sexto.",
+        "En el vigésimo sexto.",
+        "En el décimo."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第一段。",
-       "ev": "debutó en 2019 con la canción «DALLA DALLA»"
+       "ev": "había entrado en el sexto puesto del Billboard 200"
       },
       {
-       "s": "¿Qué destaca la crítica?",
+       "s": "¿Cuál había sido su mejor puesto antes?",
        "o": [
-        "Sus vídeos.",
-        "Su forma de actuar en directo.",
-        "Sus letras.",
-        "Su ropa."
+        "El 6.",
+        "El 10.",
+        "El 26.",
+        "El 100."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "el mejor puesto del grupo había sido el 26"
+      },
+      {
+       "s": "Según Billboard, ¿cuál fue una de las claves?",
+       "o": [
+        "Un concierto gratis.",
+        "Publicar más de 24 versiones del CD.",
+        "Una colaboración con BTS.",
+        "Bajar el precio."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "Lo que más destaca la crítica es su forma de actuar en directo"
+       "ev": "el grupo publicó más de 24 versiones del CD"
       },
       {
-       "s": "¿Dónde terminó la gira «TUNNEL VISION»?",
+       "s": "¿Cuántos grupos femeninos de K-pop habían llegado antes al top 10?",
        "o": [
-        "En Seúl.",
-        "En Londres.",
-        "En Singapur.",
-        "En Rabat."
+        "Tres.",
+        "Cinco.",
+        "Seis.",
+        "Diez."
        ],
        "a": 2,
-       "e": "第三段。",
-       "ev": "terminó en Singapur en octubre"
-      },
-      {
-       "s": "¿Qué anunció Chaeryeong?",
-       "o": [
-        "Que dejaba el grupo.",
-        "Su debut como solista.",
-        "Una película.",
-        "Un libro."
-       ],
-       "a": 1,
-       "e": "第三段。",
-       "ev": "Chaeryeong anunció su debut como solista"
+       "e": "第三段列出了 6 个。",
+       "ev": "se unió a BLACKPINK, TWICE, aespa, ITZY, NewJeans y LE SSERAFIM"
       }
      ]
     },
     {
      "label": "B",
-     "pic": "摩洛哥音乐节",
-     "imgQuery": "morocco festival stage night",
+     "pic": "收藏小卡",
+     "imgQuery": "kpop photocards collection binder",
      "body": [
-      "Mawazine es un gran festival de música que se celebra cada año en Rabat, la capital de Marruecos. Por su escenario han pasado artistas de todo el mundo, desde estrellas del pop hasta cantantes árabes tradicionales.",
-      "En junio de 2026, ITZY fue uno de los grupos principales del festival. Para muchos espectadores, que nunca habían visto un concierto de K-pop, fue una auténtica sorpresa.",
-      "Para muchos medios, su presencia en el festival demostró que el K-pop ya tiene un público importante en el norte de África, algo que pocos esperaban hace unos años."
+      "Coleccionar «photocards» (pequeñas fotos de los artistas que vienen dentro de los álbumes) es una de las aficiones más populares entre los fans del K-pop. Como las tarjetas salen al azar, muchos fans compran varios álbumes para conseguir a su miembro favorito.",
+      "Sin embargo, esta costumbre también tiene críticas. Algunos expertos en consumo advierten de que, aunque parezca un juego inocente, puede llevar a gastar mucho dinero. Además, muchos álbumes acaban sin escucharse.",
+      "Para que la afición siga siendo divertida, recomiendan poner un presupuesto mensual e intercambiar tarjetas con otros fans en lugar de comprar más."
      ],
      "items": [
       {
-       "s": "¿Dónde se celebra Mawazine?",
+       "s": "¿Qué son las «photocards»?",
        "o": [
-        "En Casablanca.",
-        "En Rabat.",
-        "En Madrid.",
-        "En El Cairo."
+        "Entradas para conciertos.",
+        "Pequeñas fotos que vienen en los álbumes.",
+        "Pósteres gigantes.",
+        "Camisetas."
+       ],
+       "a": 1,
+       "e": "第一段括号中的解释。",
+       "ev": "pequeñas fotos de los artistas que vienen dentro de los álbumes"
+      },
+      {
+       "s": "¿Por qué muchos fans compran varios álbumes?",
+       "o": [
+        "Porque son baratos.",
+        "Para conseguir a su miembro favorito.",
+        "Para regalarlos.",
+        "Porque lo pide la escuela."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "se celebra cada año en Rabat"
+       "ev": "para conseguir a su miembro favorito"
       },
       {
-       "s": "¿Qué tipo de artistas actúan allí?",
+       "s": "¿Qué advierten los expertos?",
        "o": [
-        "Solo cantantes árabes.",
-        "Artistas de todo el mundo.",
-        "Solo grupos de K-pop.",
-        "Solo DJ."
-       ],
-       "a": 1,
-       "e": "第一段。",
-       "ev": "han pasado artistas de todo el mundo"
-      },
-      {
-       "s": "¿Qué fue el concierto para muchos espectadores?",
-       "o": [
-        "Una decepción.",
-        "Una auténtica sorpresa.",
-        "Algo normal.",
-        "Un concierto aburrido."
+        "Que es ilegal.",
+        "Que puede llevar a gastar mucho dinero.",
+        "Que es aburrido.",
+        "Que las tarjetas son falsas."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "fue una auténtica sorpresa"
+       "ev": "puede llevar a gastar mucho dinero"
       },
       {
-       "s": "Según muchos medios, ¿qué demostró su presencia en el festival?",
+       "s": "¿Qué recomiendan?",
        "o": [
-        "Que el K-pop tiene un público importante en el norte de África.",
-        "Que el festival era pequeño.",
-        "Que ITZY vive en Marruecos.",
-        "Que el K-pop no interesa a nadie."
+        "Dejar el K-pop.",
+        "Poner un presupuesto e intercambiar tarjetas.",
+        "Comprar más álbumes.",
+        "Vender las tarjetas."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第三段。",
-       "ev": "el K-pop ya tiene un público importante en el norte de África"
+       "ev": "poner un presupuesto mensual e intercambiar tarjetas"
       }
      ]
     },
     {
      "label": "C",
-     "pic": "自信",
-     "imgQuery": "confident girl mirror smile",
+     "pic": "日本演唱会",
+     "imgQuery": "japan concert hall crowd",
      "body": [
-      "Desde su debut, ITZY ha cantado muchas canciones cuyo mensaje es el mismo: quererse a uno mismo tal como es. Para muchas adolescentes, este mensaje ha sido muy importante.",
-      "Según una psicóloga, lo que necesitan los jóvenes no es escuchar que son perfectos, sino aprender a aceptar sus defectos. «Las canciones que hablan de autoestima ayudan, pero lo que de verdad cambia las cosas es el apoyo de las personas con las que convives», explica.",
-      "Por eso recomienda a los padres que escuchen la música que gusta a sus hijos: puede ser una buena forma de empezar una conversación."
+      "ILLIT es especialmente popular en Japón, en parte porque dos de sus miembros, Moka e Iroha, son japonesas. Además, el grupo ha publicado canciones originales en japonés y ha colaborado con películas japonesas.",
+      "En 2026 hizo su primera gira por Japón: once conciertos en cinco ciudades, con unos 60.000 espectadores en total y todas las entradas vendidas. Su canción «It's Me» fue la única de un artista internacional que superó ese año los cien millones de reproducciones en el país.",
+      "Aunque el mercado japonés es muy competitivo, el grupo ha conseguido algo poco común: que el público lo vea casi como un grupo local."
      ],
      "items": [
       {
-       "s": "¿Cuál es el mensaje de muchas canciones de ITZY?",
+       "s": "¿Por qué es ILLIT especialmente popular en Japón, en parte?",
        "o": [
-        "Ser famoso.",
-        "Quererse a uno mismo tal como es.",
-        "Ganar dinero.",
-        "Estudiar mucho."
+        "Porque vive allí.",
+        "Porque dos miembros son japonesas.",
+        "Porque canta solo en japonés.",
+        "Porque es de una agencia japonesa."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "quererse a uno mismo tal como es"
+       "ev": "dos de sus miembros, Moka e Iroha, son japonesas"
       },
       {
-       "s": "Según la psicóloga, ¿qué necesitan los jóvenes?",
+       "s": "¿Cuántos conciertos dio en su primera gira por Japón?",
        "o": [
-        "Escuchar que son perfectos.",
-        "Aprender a aceptar sus defectos.",
-        "Más canciones.",
-        "Menos amigos."
+        "Cinco.",
+        "Once.",
+        "Veinte.",
+        "Sesenta."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "aprender a aceptar sus defectos"
+       "ev": "once conciertos en cinco ciudades"
       },
       {
-       "s": "¿Qué es lo que de verdad cambia las cosas?",
+       "s": "¿Qué consiguió «It's Me» en Japón?",
        "o": [
-        "Las canciones.",
-        "El apoyo de las personas cercanas.",
-        "Los conciertos.",
-        "Las redes sociales."
+        "Ser la única canción internacional con más de cien millones de reproducciones ese año.",
+        "Ganar un Grammy.",
+        "Ser la canción más corta.",
+        "Nada especial."
        ],
-       "a": 1,
-       "e": "第二段引语。",
-       "ev": "el apoyo de las personas con las que convives"
+       "a": 0,
+       "e": "第二段。",
+       "ev": "fue la única de un artista internacional que superó ese año los cien millones"
       },
       {
-       "s": "¿Qué recomienda a los padres?",
+       "s": "¿Qué ha conseguido el grupo, según el último párrafo?",
        "o": [
-        "Prohibir la música.",
-        "Escuchar la música que gusta a sus hijos.",
-        "Comprar entradas.",
-        "Aprender a bailar."
+        "Vivir en Japón.",
+        "Que el público lo vea casi como un grupo local.",
+        "Dejar Corea.",
+        "Cambiar de nombre."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "recomienda a los padres que escuchen la música que gusta a sus hijos"
+       "ev": "que el público lo vea casi como un grupo local"
       }
      ]
     }
@@ -494,41 +494,41 @@
    "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
    "pts": 2,
    "text": [
-    "Si quieres aprender coreografías de K-pop, no hace falta que vayas a una academia cara. {0}",
-    "Primero, elige una canción cuyo ritmo no sea demasiado rápido. {1}",
-    "Después, busca un vídeo de práctica en el que se vea a las artistas de espaldas o en espejo. {2}",
-    "Divide la coreografía en partes pequeñas y repite cada una hasta que te salga sin pensar. {3}",
-    "Por último, grábate. {4} ¡Y sobre todo, diviértete!"
+    "¿Eres fan del K-pop pero tu dinero no da para todo? No te preocupes. {0}",
+    "En primer lugar, aunque te guste un grupo, no hace falta que compres todas las versiones de un álbum. {1}",
+    "En segundo lugar, escucha la música en plataformas gratuitas o con anuncios. {2}",
+    "También puedes participar en intercambios de photocards. {3}",
+    "Por último, ahorra un poco cada mes para que, cuando anuncien un concierto, puedas comprar la entrada sin problemas. {4}"
    ],
    "options": [
-    "Lo que necesitas es paciencia, un espejo y un poco de espacio.",
-    "Las canciones lentas son las que mejor funcionan para empezar.",
-    "Así podrás copiar los movimientos sin confundir la derecha y la izquierda.",
-    "Lo que parece imposible el primer día será fácil en una semana.",
-    "Verte en vídeo es la mejor forma de descubrir lo que tienes que mejorar.",
-    "Las academias de baile cierran en verano.",
-    "ITZY nunca ha publicado vídeos de práctica."
+    "Se puede ser un gran fan sin gastar demasiado.",
+    "Elige la que más te guste y disfrútala de verdad.",
+    "Aunque no tengas el CD, sigues apoyando a tus artistas cada vez que los escuchas.",
+    "Así conseguirás tus tarjetas favoritas sin comprar más álbumes.",
+    "Ver a tu grupo en directo vale más que cualquier álbum.",
+    "Los conciertos de K-pop son siempre gratis.",
+    "Las plataformas de música están prohibidas en España."
    ],
    "items": [
     {
      "a": 0,
-     "e": "总起：不需要贵的舞蹈学校，需要的是……"
+     "e": "总起：不花太多钱也能当好粉丝。"
     },
     {
      "a": 1,
-     "e": "解释为什么选慢节奏的歌。"
+     "e": "与“不必买所有版本”呼应。"
     },
     {
      "a": 2,
-     "e": "镜像视频的好处。"
+     "e": "解释免费平台也能支持偶像。"
     },
     {
      "a": 3,
-     "e": "与“分段重复”呼应。"
+     "e": "交换小卡的好处。"
     },
     {
      "a": 4,
-     "e": "录像的作用。"
+     "e": "与“存钱看演唱会”呼应。"
     }
    ]
   },
@@ -538,65 +538,66 @@
    "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
    "pts": 1,
    "bank": [
-    "que",
-    "quien",
-    "donde",
-    "lo que",
-    "cuyo",
-    "cuya",
-    "el que",
-    "la que",
-    "los que",
-    "cuyos"
+    "aunque",
+    "para que",
+    "sin que",
+    "a pesar de que",
+    "para",
+    "sin",
+    "porque",
+    "mientras",
+    "por eso",
+    "cuando"
    ],
    "items": [
     {
-     "s": "La chica ___ madre es profesora se sienta a mi lado.",
+     "s": "Fui al instituto ___ estaba enferma.",
      "a": [
-      "cuya"
+      "a pesar de que",
+      "aunque"
      ]
     },
     {
-     "s": "Es el parque ___ ensayamos los sábados.",
+     "s": "Te lo repito ___ no se te olvide.",
      "a": [
-      "donde"
+      "para que"
      ]
     },
     {
-     "s": "No sé ___ pasó ayer en clase.",
+     "s": "Entró en casa ___ nadie la oyera.",
      "a": [
-      "lo que"
+      "sin que"
      ]
     },
     {
-     "s": "El cantante ___ canciones escucho siempre es de Corea.",
+     "s": "Ahorro dinero ___ comprar un ordenador nuevo.",
      "a": [
-      "cuyas"
+      "para"
      ]
     },
     {
-     "s": "El chico con ___ hablaste es mi primo.",
+     "s": "Se fue ___ despedirse.",
      "a": [
-      "el que",
-      "quien"
+      "sin"
      ]
     },
     {
-     "s": "Los libros ___ me prestaste son muy interesantes.",
+     "s": "Iré a la fiesta ___ no conozca a nadie.",
      "a": [
-      "que"
+      "aunque"
      ]
     },
     {
-     "s": "Es una escritora ___ libro me cambió la vida.",
+     "s": "No fui a clase ___ tenía fiebre.",
      "a": [
-      "cuyo"
+      "porque"
      ]
     },
     {
-     "s": "Esa es la razón por ___ no vine.",
+     "s": "Siempre escucho música ___ estudio.",
      "a": [
-      "la que"
+      "mientras",
+      "cuando"
      ]
     }
    ]
@@ -607,27 +608,27 @@
    "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
    "pts": 2,
    "body": [
-    "Laura tiene dieciséis años y es la capitana de un grupo de baile K-pop de su instituto. El grupo, cuyo nombre es «MIDNIGHT», tiene seis miembros y ensaya tres tardes a la semana en el gimnasio del centro.",
-    "Este año participaron en un concurso nacional donde tenían que bailar una canción de ITZY. Lo que más les costó fue sincronizar los movimientos: cada una tenía un ritmo diferente. Pero la profesora de educación física, a la que pidieron ayuda, les enseñó a contar los tiempos en voz alta.",
-    "Al final quedaron segundas. «Lo importante no fue el premio, sino lo que aprendimos juntas», dice Laura.",
+    "Sofía tiene dieciséis años y colecciona photocards desde hace tres. Aunque al principio solo quería tener a su miembro favorita, poco a poco empezó a comprar más y más álbumes. Un día se dio cuenta de que había gastado todo el dinero de su cumpleaños en un solo mes.",
+    "Entonces decidió cambiar. Creó un grupo de intercambio con otras fans de su ciudad para que todas pudieran conseguir sus tarjetas sin gastar tanto. Ahora se reúnen una vez al mes en una cafetería.",
+    "«Aunque compro menos, disfruto más», dice Sofía. Además, gracias al grupo ha hecho tres amigas nuevas.",
     "<span style=\"float:right\">（虚构人物）</span>"
    ],
    "items": [
     {
-     "s": "¿Cuántos miembros tiene el grupo de Laura?",
-     "a": "Seis."
+     "s": "¿Desde cuándo colecciona Sofía photocards?",
+     "a": "Desde hace tres años."
     },
     {
-     "s": "¿Dónde ensaya el grupo?",
-     "a": "En el gimnasio del instituto."
+     "s": "¿De qué se dio cuenta un día?",
+     "a": "De que había gastado todo el dinero de su cumpleaños en un solo mes."
     },
     {
-     "s": "¿Qué fue lo más difícil para ellas?",
-     "a": "Sincronizar los movimientos."
+     "s": "¿Para qué creó el grupo de intercambio?",
+     "a": "Para que todas pudieran conseguir sus tarjetas sin gastar tanto."
     },
     {
-     "s": "¿Qué fue lo importante para Laura?",
-     "a": "Lo que aprendieron juntas, no el premio."
+     "s": "¿Qué ha conseguido además gracias al grupo?",
+     "a": "Ha hecho tres amigas nuevas."
     }
    ]
   },
@@ -636,121 +637,121 @@
    "title": "书面表达",
    "pts": 25,
    "words": 90,
-   "prompt": "请写一篇短文,介绍一个对你很重要的地方(比如练舞的地方、家附近的咖啡馆、学校的某个角落),内容包括:<br>(1) 这个地方在哪里,是什么样子;<br>(2) 你在那里做什么、和谁一起;<br>(3) 它为什么对你重要。<br>请至少使用五个关系代词,其中包括 lo que、donde 和 cuyo/cuya。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
-   "opening": "Un lugar especial para mí",
+   "prompt": "有人认为“追星就要花很多钱”。你同意吗?请写一篇短文,内容包括:<br>(1) 你的观点;<br>(2) 至少两个理由或例子;<br>(3) 给其他粉丝的建议。<br>请至少使用一次 aunque + 陈述式、一次 aunque + 虚拟式,以及 para que 和 sin que。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "¿Ser fan cuesta mucho dinero?",
    "closing": "(tu nombre)"
   }
  ],
  "points": [
   {
-   "t": "cuyo / cuya / cuyos / cuyas",
-   "q": "1、7、13、16、21、25、43、46、49",
-   "r": "表示所属“……的”，与后面被拥有的名词性数一致：un grupo cuyas actuaciones…",
+   "t": "aunque + 陈述式 / 虚拟式",
+   "q": "1、2、3、7、8、11、13、16、17、20–25、43、48",
+   "r": "陈述式：说话人认为是事实（“虽然”）；虚拟式：假设或不重要的信息（“即使”）。",
    "l": []
   },
   {
-   "t": "lo que",
-   "q": "3、8、11、14、19、20、22、23、45",
-   "r": "中性关系代词，指代事物或整句：Lo que más me gusta es…；…, lo que emocionó a muchos fans。",
+   "t": "para que / sin que + 虚拟式",
+   "q": "4、5、9、12、14、15、19、44、45、49",
+   "r": "主语不同时用 que + 虚拟式；主语相同用 para / sin + 原形。",
    "l": []
   },
   {
-   "t": "介词 + 冠词 + que / donde",
-   "q": "2、4、6、9、12、18、44、47、50",
-   "r": "con el que, sobre el que, a la que, por la que；地点 donde。",
+   "t": "a pesar de que",
+   "q": "3、17",
+   "r": "一般接陈述式，表示已知事实：A pesar de que estaban cansadas…",
    "l": []
   },
   {
-   "t": "quien 泛指",
-   "q": "15",
-   "r": "Quien quiera… = 任何想……的人。",
+   "t": "para / sin + 原形",
+   "q": "6、10、46、47",
+   "r": "Estudio coreano para entender las letras；Se fue sin despedirse。",
    "l": []
   }
  ],
  "vocab": [
   [
-   "la actuación",
-   "n.f.",
-   "表演，舞台",
-   "Sus actuaciones son famosas."
+   "pasajero, -a",
+   "adj.",
+   "短暂的",
+   "Un éxito pasajero."
   ],
   [
    "seguido, -a",
    "adj.",
    "连续的",
-   "Tres conciertos seguidos."
+   "Por tercer año seguido."
   ],
   [
-   "el cabeza de cartel",
-   "n.m.",
-   "压轴艺人",
-   "Fueron cabezas de cartel."
-  ],
-  [
-   "la cola",
+   "la competencia",
    "n.f.",
-   "排队的队伍",
-   "La cola duró cinco horas."
+   "竞争",
+   "La competencia era dura."
   ],
   [
-   "estable",
-   "adj.",
-   "稳定的",
-   "Una voz estable."
-  ],
-  [
-   "el / la solista",
-   "n.",
-   "独唱歌手，solo 歌手",
-   "Su debut como solista."
-  ],
-  [
-   "auténtico, -a",
-   "adj.",
-   "真正的",
-   "Fue una auténtica sorpresa."
-  ],
-  [
-   "la autoestima",
-   "n.f.",
-   "自尊，自信",
-   "Canciones sobre autoestima."
-  ],
-  [
-   "el defecto",
-   "n.m.",
-   "缺点",
-   "Aceptar sus defectos."
-  ],
-  [
-   "convivir",
+   "devolver",
    "v.",
-   "共同生活",
-   "Las personas con las que convives."
+   "回报；归还",
+   "No te devuelve nada."
   ],
   [
-   "de espaldas",
+   "esforzarse",
+   "v.",
+   "努力",
+   "Aunque te esfuerces mucho."
+  ],
+  [
+   "el estribillo",
+   "n.m.",
+   "副歌",
+   "Ya me sé el estribillo."
+  ],
+  [
+   "admitir",
+   "v.",
+   "承认",
+   "No me gusta admitirlo."
+  ],
+  [
+   "al azar",
    "短语",
-   "背对着",
-   "Se ve a las artistas de espaldas."
+   "随机地",
+   "Las tarjetas salen al azar."
   ],
   [
-   "sincronizar",
+   "inocente",
+   "adj.",
+   "无害的；天真的",
+   "Un juego inocente."
+  ],
+  [
+   "el presupuesto",
+   "n.m.",
+   "预算",
+   "Un presupuesto mensual."
+  ],
+  [
+   "el consumo",
+   "n.m.",
+   "消费",
+   "Expertos en consumo."
+  ],
+  [
+   "competitivo, -a",
+   "adj.",
+   "竞争激烈的",
+   "El mercado es competitivo."
+  ],
+  [
+   "coleccionar",
    "v.",
-   "同步",
-   "Sincronizar los movimientos."
+   "收藏",
+   "Colecciona photocards."
   ],
   [
-   "la capitana",
-   "n.f.",
-   "队长",
-   "Es la capitana del grupo."
-  ],
-  [
-   "costar",
-   "v.",
-   "难以……；花费",
-   "Lo que más les costó…"
+   "darse cuenta de",
+   "短语",
+   "意识到",
+   "Se dio cuenta de que…"
   ]
  ]
 }

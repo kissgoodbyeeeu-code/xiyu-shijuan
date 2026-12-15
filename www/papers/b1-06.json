@@ -2,14 +2,14 @@
  "id": "b1-06",
  "level": "B1",
  "no": 6,
- "title": "《Boyfriend on Demand》：订阅一个男朋友？",
- "theme": "韩剧",
- "focus": "虚拟式：建议、怀疑、否定与 para que",
+ "title": "aespa：《LEMONADE》与 SYNK 巡演",
+ "theme": "女团",
+ "focus": "无人称 se 与被动 se",
  "minutes": 90,
  "units": [
-  "b1-05",
-  "b1-03",
-  "b1-04"
+  "b1-09",
+  "b1-01",
+  "b1-07"
  ],
  "sections": [
   {
@@ -19,169 +19,169 @@
    "pts": 1,
    "items": [
     {
-     "s": "No creo que el amor ___ comprarse con una aplicación.",
+     "s": "En Corea ___ mucho K-pop en la radio.",
      "o": [
-      "pueda",
-      "puede",
-      "podrá",
-      "podía"
+      "se escucha",
+      "se escuchan",
+      "escucha se",
+      "se escuchamos"
      ],
      "a": 0,
-     "e": "no creer que + 虚拟式。"
+     "e": "被动 se + 单数主语（K-pop）：se escucha。"
     },
     {
-     "s": "Creo que la serie ___ muy divertida.",
+     "s": "Las entradas ___ en mayo por internet.",
      "o": [
-      "es",
-      "sea",
-      "fuera",
-      "esté"
+      "se vendieron",
+      "se vendió",
+      "vendieron se",
+      "se vendían a"
      ],
      "a": 0,
-     "e": "creer que（肯定）+ 陈述式。"
+     "e": "被动 se + 复数主语 las entradas：se vendieron。"
     },
     {
-     "s": "Te recomiendo que ___ los diez episodios de una vez.",
+     "s": "¿Cómo ___ «aespa»? ¿Con «e» o con «æ»?",
      "o": [
-      "veas",
-      "ves",
-      "verás",
-      "ver"
+      "se escribe",
+      "se escriben",
+      "escribe se",
+      "se escribo"
      ],
      "a": 0,
-     "e": "recomendar que + 虚拟式。"
+     "e": "无人称/被动：se escribe。"
     },
     {
-     "s": "Es posible que ___ una segunda temporada.",
+     "s": "En los conciertos no ___ entrar con comida.",
      "o": [
-      "haya",
-      "hay",
-      "habrá",
-      "había"
+      "se puede",
+      "se pueden",
+      "puede se",
+      "se podemos"
      ],
      "a": 0,
-     "e": "Es posible que + 虚拟式：haya。"
+     "e": "无人称 se + 第三人称单数：se puede + 原形。"
     },
     {
-     "s": "Dudo que Mi-rae ___ feliz con un novio virtual.",
+     "s": "Desde el escenario ___ a miles de fans con lightsticks.",
      "o": [
-      "sea",
-      "es",
-      "será",
-      "fue"
+      "se veía",
+      "se veían",
+      "veían se",
+      "se vemos"
      ],
      "a": 0,
-     "e": "dudar que + 虚拟式。"
+     "e": "人作宾语（a miles de fans）时用无人称单数：se veía a…"
     },
     {
-     "s": "Es verdad que Jisoo ___ muy bien en la serie.",
+     "s": "___ que el nuevo álbum tendrá diez canciones.",
      "o": [
-      "actúa",
-      "actúe",
-      "actuara",
-      "actuando"
+      "Se dice",
+      "Se dicen",
+      "Dice se",
+      "Se decimos"
      ],
      "a": 0,
-     "e": "Es verdad que（肯定事实）+ 陈述式。"
+     "e": "“据说”：Se dice que…"
     },
     {
-     "s": "Te lo explico para que lo ___.",
+     "s": "En esta tienda ___ álbumes de K-pop.",
      "o": [
-      "entiendas",
-      "entiendes",
-      "entender",
-      "entenderás"
+      "se venden",
+      "se vende",
+      "venden se",
+      "se vendemos"
      ],
      "a": 0,
-     "e": "para que + 虚拟式。"
+     "e": "复数主语：se venden álbumes。"
     },
     {
-     "s": "Estudio coreano para ___ las series sin subtítulos.",
+     "s": "Aquí ___ muy bien: el sonido es perfecto.",
      "o": [
-      "entender",
-      "entienda",
-      "entiendo",
-      "entenderé"
+      "se oye",
+      "se oyen",
+      "oye se",
+      "se oímos"
      ],
      "a": 0,
-     "e": "主语相同：para + 原形。"
+     "e": "无人称：se oye bien。"
     },
     {
-     "s": "Es necesario que ___ (nosotros) a dormir antes de las doce.",
+     "s": "El tour ___ en Seúl y terminará en París.",
      "o": [
-      "vayamos",
-      "vamos",
-      "iremos",
-      "fuimos"
+      "empezará",
+      "se empezarán",
+      "se empiezan",
+      "empezarán"
      ],
      "a": 0,
-     "e": "Es necesario que + 虚拟式。"
+     "e": "这里 el tour 是主语，主动语态：empezará。"
     },
     {
-     "s": "Tal vez ___ razón, pero no estoy segura.",
+     "s": "En España ___ a cenar muy tarde.",
      "o": [
-      "tengas",
-      "tendrás",
-      "tendrías",
-      "tuviste"
+      "se suele",
+      "se suelen",
+      "suelen se",
+      "se solemos"
      ],
      "a": 0,
-     "e": "tal vez 表示较大怀疑时多用虚拟式。"
+     "e": "无人称 se + soler：se suele cenar。"
     },
     {
-     "s": "Mi madre me pide que no ___ tanto tiempo con el móvil.",
+     "s": "Las letras de las canciones ___ en coreano e inglés.",
      "o": [
-      "pase",
-      "paso",
-      "pasaré",
-      "pasar"
+      "se escribieron",
+      "se escribió",
+      "escribieron se",
+      "se escribía"
      ],
      "a": 0,
-     "e": "pedir que + 虚拟式。"
+     "e": "复数主语 las letras：se escribieron。"
     },
     {
-     "s": "No es cierto que la serie ___ solo para chicas.",
+     "s": "Cuando ___ bien, se aprende rápido.",
      "o": [
-      "sea",
-      "es",
-      "será",
-      "era"
+      "se estudia",
+      "se estudian",
+      "estudia se",
+      "se estudiamos"
      ],
      "a": 0,
-     "e": "No es cierto que + 虚拟式。"
+     "e": "无人称：cuando se estudia bien。"
     },
     {
-     "s": "Está claro que la tecnología ___ nuestras relaciones.",
+     "s": "—¿Se puede hacer fotos? —No, aquí no ___.",
      "o": [
-      "cambia",
-      "cambie",
-      "cambiara",
-      "cambiase"
+      "se permite",
+      "se permiten",
+      "permite se",
+      "se permitimos"
      ],
      "a": 0,
-     "e": "Está claro que（肯定）+ 陈述式。"
+     "e": "无人称：no se permite。"
     },
     {
-     "s": "Aconsejo a mis amigos que ___ la serie con humor.",
+     "s": "En el festival ___ más de cien mil personas.",
      "o": [
-      "vean",
-      "ven",
-      "verán",
-      "vieron"
+      "se reunieron",
+      "se reunió",
+      "reunieron se",
+      "se reunía"
      ],
      "a": 0,
-     "e": "aconsejar que + 虚拟式。"
+     "e": "reunirse 是自复动词，主语 personas 复数。"
     },
     {
-     "s": "Es importante que la gente ___ tiempo para estar con amigos reales.",
+     "s": "Este producto ___ en Corea.",
      "o": [
-      "tenga",
-      "tiene",
-      "tendrá",
-      "tuvo"
+      "se fabrica",
+      "se fabrican",
+      "fabrica se",
+      "se fabricamos"
      ],
      "a": 0,
-     "e": "Es importante que + 虚拟式。"
+     "e": "被动 se + 单数主语。"
     }
    ]
   },
@@ -191,112 +191,111 @@
    "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
    "pts": 1,
    "text": [
-    "«Boyfriend on Demand» es una comedia romántica coreana que se estrenó en Netflix el 6 de marzo de 2026, con sus diez episodios disponibles el mismo día. La protagonista es Jisoo, de BLACKPINK, junto al actor Seo In-guk.",
-    "Jisoo interpreta a Seo Mi-rae, una productora de webtoons que está agotada por el trabajo y no cree que el amor {0} la pena. Un día descubre un servicio de realidad virtual que permite «suscribirse» a novios perfectos. Al principio, le parece una solución ideal: no hay discusiones ni decepciones.",
-    "Sin embargo, poco a poco, Mi-rae empieza a dudar de que una relación virtual {1} sustituir a una persona real. Además, su compañero de trabajo, Park Kyeong-nam, interpretado por Seo In-guk, se convierte en alguien cada vez más importante para ella.",
-    "Mi amiga Laura me recomendó que {2} la serie. Me dijo: «Es probable que al principio te {3} un poco rara, pero te aseguro que te {4} a reír». Yo no creía que {5} a gustarme, pero me equivoqué.",
-    "Ahora le digo a todo el mundo que la {6}. Eso sí, también les aconsejo que no {7} demasiado tiempo con el móvil. ¡Es mejor que {8} con sus amigos de verdad y que no {9} su vida en la pantalla!"
+    "aespa es un grupo de cuatro chicas de SM Entertainment: Karina, Giselle, Winter y Ningning. El 29 de mayo de 2026 {0} su segundo álbum completo, «LEMONADE», con diez canciones. Era su primer álbum completo en dos años, después de «Armageddon».",
+    "Poco antes, {1} los detalles de su nueva gira mundial, «SYNK : COMPLæXITY». Al principio solo {2} una parte del nombre: «SYNK : ____æ____». En las redes {3} muchas teorías sobre las letras que faltaban.",
+    "La gira empezó el 7 de agosto en Seúl y {4} que termine el 2 de febrero de 2027 en París, después de pasar por Asia, América y Europa. Antes de la gira, el grupo actuó por primera vez en un festival: Lollapalooza, en Chicago.",
+    "En mi ciudad, la noticia {5} con mucha emoción. En el instituto no {6} de otra cosa durante una semana. Mi amiga Irene dice que en su casa ya {7} «LEMONADE» a todas horas, y que hasta su abuela {8} la coreografía. Yo solo espero que algún día {9} entradas para un concierto suyo en España."
    ],
    "items": [
     {
      "o": [
-      "valga",
-      "vale",
-      "valdrá",
-      "valía"
+      "publicaron",
+      "se publicaron",
+      "publicó se",
+      "publicaban"
      ],
      "a": 0,
-     "e": "no creer que + 虚拟式：valer la pena → valga。"
+     "e": "主语 aespa（她们）主动发布：publicaron。"
     },
     {
      "o": [
-      "pueda",
-      "puede",
-      "podrá",
-      "podía"
+      "se anunciaron",
+      "se anunció",
+      "anunciaron se",
+      "se anunciaba"
      ],
      "a": 0,
-     "e": "dudar de que + 虚拟式。"
+     "e": "被动 se + 复数主语 los detalles。"
     },
     {
      "o": [
-      "viera",
-      "veo",
-      "veré",
-      "vería"
+      "se reveló",
+      "se revelaron",
+      "reveló se",
+      "se revelamos"
      ],
      "a": 0,
-     "e": "主句过去时 recomendó → que + 虚拟式过去时（B1 了解）。"
+     "e": "被动 se + 单数主语 una parte。"
     },
     {
      "o": [
-      "parezca",
-      "parece",
-      "parecerá",
-      "pareció"
+      "se compartieron",
+      "se compartió",
+      "compartió se",
+      "se compartimos"
      ],
      "a": 0,
-     "e": "Es probable que + 虚拟式。"
+     "e": "被动 se + 复数主语 muchas teorías。"
     },
     {
      "o": [
-      "vas a echar",
-      "eches",
-      "echaste",
-      "echarías"
+      "se espera",
+      "se esperan",
+      "espera se",
+      "se esperamos"
      ],
      "a": 0,
-     "e": "te aseguro que（肯定）+ 陈述式：vas a echar(te) a reír。"
+     "e": "无人称 se espera que…（预计）。"
     },
     {
      "o": [
-      "fuera",
-      "iba",
-      "va",
-      "irá"
+      "se recibió",
+      "se recibieron",
+      "recibió se",
+      "se recibían"
      ],
      "a": 0,
-     "e": "no creía que + 虚拟式过去时：fuera a gustarme。"
+     "e": "被动 se + 单数主语 la noticia。"
     },
     {
      "o": [
-      "vea",
-      "ve",
-      "verá",
-      "vio"
+      "se habló",
+      "se hablaron",
+      "habló se",
+      "se hablamos"
      ],
      "a": 0,
-     "e": "decir（命令/建议含义）+ que + 虚拟式。"
+     "e": "无人称：no se habló de otra cosa。"
     },
     {
      "o": [
-      "pasen",
-      "pasan",
-      "pasarán",
-      "pasaron"
+      "se escucha",
+      "se escuchan",
+      "escucha se",
+      "se escuchamos"
      ],
      "a": 0,
-     "e": "aconsejar que + 虚拟式。"
+     "e": "被动 se + 单数主语 «LEMONADE»。"
     },
     {
      "o": [
-      "quede",
-      "queda",
-      "quedará",
-      "quedó"
+      "se sabe",
+      "se saben",
+      "sabe se",
+      "se sabemos"
      ],
      "a": 0,
-     "e": "Es mejor que + 虚拟式（la gente → quede）。"
+     "e": "saberse algo = 背熟：su abuela se sabe la coreografía。"
     },
     {
      "o": [
-      "viva",
-      "vive",
-      "vivirá",
-      "vivió"
+      "se pongan a la venta",
+      "se pone a la venta",
+      "pongan se",
+      "se ponemos"
      ],
      "a": 0,
-     "e": "并列：que no viva。"
+     "e": "esperar que + 虚拟式；主语 entradas 复数。"
     }
    ]
   },
@@ -308,182 +307,181 @@
    "passages": [
     {
      "label": "A",
-     "pic": "虚拟现实眼镜",
-     "imgQuery": "virtual reality headset woman",
+     "pic": "柠檬与舞台",
+     "imgQuery": "lemon yellow stage concert",
      "body": [
-      "«Boyfriend on Demand» llegó a Netflix el 6 de marzo de 2026 con sus diez episodios. La dirigió Kim Jung-sik y la protagonizan Jisoo y Seo In-guk. Además de ellos, varios actores conocidos interpretan a los distintos «novios del mes» de la protagonista.",
-      "La serie mezcla romance, fantasía y una crítica divertida a las relaciones digitales. Mi-rae, agotada por el trabajo, encuentra en la realidad virtual una forma de escapar, pero descubre que lo que de verdad necesita está mucho más cerca.",
-      "Según varios medios especializados, fue uno de los k-dramas más comentados de la primera mitad de 2026."
+      "«LEMONADE», el segundo álbum completo de aespa, salió el 29 de mayo de 2026. Contiene diez canciones y, según la prensa, tiene un sonido más seguro y maduro que sus trabajos anteriores.",
+      "El grupo llegó a este álbum después de una etapa de grandes éxitos: el mini álbum «Whiplash», el single «Dirty Work» y el mini álbum «Rich Man». En 2025, además, fue elegido «Grupo del Año» en los premios Billboard Women in Music.",
+      "Desde su debut en 2020 con «Black Mamba», aespa se ha distinguido por un concepto original que mezcla el mundo real con un universo virtual."
      ],
      "items": [
       {
-       "s": "¿Cuántos episodios tiene la serie?",
+       "s": "¿Cuántas canciones tiene «LEMONADE»?",
        "o": [
+        "Seis.",
         "Ocho.",
         "Diez.",
-        "Doce.",
-        "Dieciséis."
+        "Doce."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "Contiene diez canciones"
+      },
+      {
+       "s": "Según la prensa, ¿cómo es el sonido del álbum?",
+       "o": [
+        "Más infantil.",
+        "Más seguro y maduro.",
+        "Igual que antes.",
+        "Muy triste."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "con sus diez episodios"
+       "ev": "tiene un sonido más seguro y maduro"
       },
       {
-       "s": "¿Quiénes interpretan a los «novios del mes»?",
+       "s": "¿Qué premio ganó el grupo en 2025?",
        "o": [
-        "Varios actores conocidos.",
-        "Jisoo.",
-        "Robots reales.",
-        "Fans de BLACKPINK."
-       ],
-       "a": 0,
-       "e": "第一段。",
-       "ev": "varios actores conocidos interpretan a los distintos «novios del mes»"
-      },
-      {
-       "s": "¿Por qué usa Mi-rae la realidad virtual?",
-       "o": [
-        "Para trabajar más.",
-        "Para escapar del cansancio.",
-        "Para estudiar.",
-        "Para hacer deporte."
+        "Mejor Canción en los Grammy.",
+        "Grupo del Año en Billboard Women in Music.",
+        "Mejor Actriz.",
+        "Mejor Vídeo del Año."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "encuentra en la realidad virtual una forma de escapar"
+       "ev": "fue elegido «Grupo del Año»"
       },
       {
-       "s": "¿Qué descubre Mi-rae?",
+       "s": "¿Por qué se ha distinguido aespa desde su debut?",
        "o": [
-        "Que lo que necesita está más cerca.",
-        "Que quiere vivir en el mundo virtual.",
-        "Que odia su trabajo.",
-        "Que no necesita amigos."
+        "Por cantar solo en inglés.",
+        "Por un concepto que mezcla lo real y lo virtual.",
+        "Por no bailar.",
+        "Por tener diez miembros."
        ],
-       "a": 0,
-       "e": "第二段。",
-       "ev": "lo que de verdad necesita está mucho más cerca"
+       "a": 1,
+       "e": "第三段。",
+       "ev": "un concepto original que mezcla el mundo real con un universo virtual"
       }
      ]
     },
     {
      "label": "B",
-     "pic": "手机屏幕时间",
-     "imgQuery": "phone screen time teenager",
+     "pic": "音乐节",
+     "imgQuery": "music festival crowd summer",
      "body": [
-      "Según una encuesta realizada a 1.000 adolescentes españoles, el 60 % pasa más de cuatro horas al día con el móvil fuera del horario escolar. Además, uno de cada tres reconoce que a veces prefiere hablar por mensajes que en persona.",
-      "Los psicólogos no creen que el móvil sea malo en sí mismo, pero recomiendan que los jóvenes establezcan límites. «Es importante que haya momentos sin pantallas, por ejemplo durante las comidas o una hora antes de dormir», explica una experta.",
-      "También sugieren que las familias den ejemplo: es difícil que un adolescente deje el móvil si sus padres no lo hacen.",
-      "<span style=\"float:right\">（虚构调查数据）</span>"
+      "Lollapalooza es uno de los festivales de música más famosos de Estados Unidos. Se celebra cada verano en el Grant Park de Chicago y en él se presentan artistas de pop, rock, rap y música electrónica.",
+      "En los últimos años se han visto cada vez más grupos de K-pop en su cartel. En 2026, aespa actuó en el festival el 2 de agosto: fue la primera vez que el grupo participó en un festival de este tipo.",
+      "Para muchos espectadores que no conocían a aespa, fue una sorpresa. En las redes se publicaron miles de comentarios positivos sobre su espectáculo, sus visuales y su energía en el escenario."
      ],
      "items": [
       {
-       "s": "¿Cuántos adolescentes pasan más de cuatro horas con el móvil?",
+       "s": "¿Dónde se celebra Lollapalooza?",
        "o": [
-        "El 30 %.",
-        "El 40 %.",
-        "El 60 %.",
-        "El 90 %."
+        "En Nueva York.",
+        "En el Grant Park de Chicago.",
+        "En Los Ángeles.",
+        "En Seúl."
        ],
-       "a": 2,
+       "a": 1,
        "e": "第一段。",
-       "ev": "el 60 % pasa más de cuatro horas al día"
+       "ev": "Se celebra cada verano en el Grant Park de Chicago"
       },
       {
-       "s": "¿Qué opinan los psicólogos del móvil?",
+       "s": "¿Qué ha cambiado en los últimos años?",
        "o": [
-        "Que es muy peligroso.",
-        "Que no es malo en sí mismo.",
-        "Que hay que prohibirlo.",
-        "Que es la mejor herramienta."
+        "Hay más grupos de K-pop.",
+        "Ya no hay rock.",
+        "Es gratis.",
+        "Se celebra en invierno."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "no creen que el móvil sea malo en sí mismo"
+       "ev": "se han visto cada vez más grupos de K-pop en su cartel"
       },
       {
-       "s": "¿Cuándo recomiendan no usar pantallas?",
+       "s": "¿Qué tuvo de especial la actuación de aespa?",
        "o": [
-        "En clase de informática.",
-        "Durante las comidas y antes de dormir.",
-        "Por la mañana.",
-        "Los fines de semana."
+        "Fue su primer festival de este tipo.",
+        "Fue su último concierto.",
+        "Cantaron con BTS.",
+        "Fue en Corea."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "durante las comidas o una hora antes de dormir"
+       "ev": "fue la primera vez que el grupo participó en un festival"
       },
       {
-       "s": "¿Qué deben hacer las familias?",
+       "s": "¿Cómo reaccionó el público en las redes?",
        "o": [
-        "Comprar más móviles.",
-        "Dar ejemplo.",
-        "Quitar el wifi.",
-        "No hacer nada."
+        "Muy mal.",
+        "Con miles de comentarios positivos.",
+        "Nadie habló del concierto.",
+        "Pidieron que se cancelara."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "sugieren que las familias den ejemplo"
+       "ev": "se publicaron miles de comentarios positivos"
       }
      ]
     },
     {
      "label": "C",
-     "pic": "情侣咖啡",
-     "imgQuery": "couple cafe conversation",
+     "pic": "虚拟形象",
+     "imgQuery": "avatar digital twin hologram",
      "body": [
-      "¿Puede una inteligencia artificial ser una buena pareja? Algunas aplicaciones ofrecen ya «compañeros virtuales» que conversan, recuerdan lo que les cuentas y nunca se enfadan.",
-      "Para algunas personas solitarias, estas aplicaciones son un apoyo. Sin embargo, muchos expertos dudan de que puedan sustituir una relación real. «Una relación sana necesita conflictos, acuerdos y crecimiento mutuo. Es imposible que una máquina te dé todo eso», opina un sociólogo.",
-      "Quizá por eso las historias como la de Mi-rae tienen tanto éxito: nos hacen reír, pero también nos obligan a preguntarnos qué esperamos del amor."
+      "En el universo de aespa, cada miembro tiene un avatar llamado «ae». Al principio, muchas personas no entendían bien el concepto: ¿cómo se puede tener un «yo» digital?",
+      "Hoy esta idea ya no parece tan extraña. Se calcula que millones de personas usan avatares en videojuegos, redes sociales o reuniones virtuales. En muchas aplicaciones se puede elegir la ropa, la cara y hasta la voz del avatar.",
+      "Algunos expertos advierten de que no se debe confundir la identidad digital con la real. «Se puede jugar con un avatar, pero no se debe olvidar quién eres fuera de la pantalla», explica un psicólogo."
      ],
      "items": [
       {
-       "s": "¿Qué hacen los «compañeros virtuales»?",
+       "s": "¿Qué es «ae» en el universo de aespa?",
        "o": [
-        "Cocinan.",
-        "Conversan y recuerdan lo que les cuentas.",
-        "Trabajan por ti.",
-        "Hacen los deberes."
+        "Una canción.",
+        "Un avatar de cada miembro.",
+        "Un premio.",
+        "Una ciudad."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "conversan, recuerdan lo que les cuentas y nunca se enfadan"
+       "ev": "cada miembro tiene un avatar llamado «ae»"
       },
       {
-       "s": "¿Para quién pueden ser un apoyo?",
+       "s": "¿Qué pensaban muchas personas al principio?",
        "o": [
-        "Para personas solitarias.",
-        "Para niños pequeños.",
-        "Para profesores.",
-        "Para deportistas."
-       ],
-       "a": 0,
-       "e": "第二段。",
-       "ev": "Para algunas personas solitarias"
-      },
-      {
-       "s": "Según el sociólogo, ¿qué necesita una relación sana?",
-       "o": [
-        "Regalos caros.",
-        "Conflictos, acuerdos y crecimiento mutuo.",
-        "Mucha tecnología.",
-        "Silencio."
+        "Que el concepto era fácil.",
+        "Que no entendían bien el concepto.",
+        "Que era aburrido.",
+        "Que era real."
        ],
        "a": 1,
-       "e": "第二段引语。",
-       "ev": "necesita conflictos, acuerdos y crecimiento mutuo"
+       "e": "第一段。",
+       "ev": "muchas personas no entendían bien el concepto"
       },
       {
-       "s": "¿Por qué tienen éxito historias como la de Mi-rae?",
+       "s": "¿Qué se puede elegir en muchas aplicaciones?",
        "o": [
-        "Porque son tristes.",
-        "Porque nos hacen reír y pensar sobre el amor.",
-        "Porque son cortas.",
-        "Porque son reales."
+        "El precio.",
+        "La ropa, la cara y la voz del avatar.",
+        "El país.",
+        "La edad real."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "se puede elegir la ropa, la cara y hasta la voz del avatar"
+      },
+      {
+       "s": "¿Qué advierten algunos expertos?",
+       "o": [
+        "Que los avatares son peligrosos.",
+        "Que no se debe confundir la identidad digital con la real.",
+        "Que hay que dejar los videojuegos.",
+        "Que los avatares son caros."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "nos hacen reír, pero también nos obligan a preguntarnos"
+       "ev": "no se debe confundir la identidad digital con la real"
       }
      ]
     }
@@ -495,41 +493,41 @@
    "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
    "pts": 2,
    "text": [
-    "¿Sientes que pasas demasiado tiempo con el móvil? No te preocupes: no es necesario que lo dejes del todo. {0}",
-    "Primero, te recomiendo que desactives las notificaciones de las redes sociales. {1}",
-    "Segundo, es buena idea que dejes el móvil fuera de tu habitación por la noche. {2}",
-    "Tercero, propón a tus amigos que quedéis sin móviles una vez a la semana. {3}",
-    "Por último, no esperes que todo cambie en un día. {4} Lo importante es que tú controles el móvil, y no al revés."
+    "¿Cómo se prepara una gira mundial de K-pop? Mucha gente piensa que solo se trata de cantar y bailar. {0}",
+    "Primero, se elige el repertorio. {1} Normalmente se mezclan éxitos antiguos con canciones del nuevo álbum.",
+    "Después se diseña el escenario. {2} Por eso cada detalle se revisa muchas veces antes del primer concierto.",
+    "Mientras tanto, se ensaya durante meses. {3}",
+    "Por último, se organiza el viaje de todo el equipo: técnicos, bailarines, maquilladores y cocineros. {4} ¡Es casi como mover una pequeña ciudad!"
    ],
    "options": [
-    "Basta con que cambies algunos hábitos.",
-    "Así no mirarás la pantalla cada dos minutos.",
-    "Dormirás mejor y te despertarás con más energía.",
-    "Es posible que al principio os parezca raro, pero acabaréis disfrutándolo.",
-    "Los hábitos necesitan tiempo para cambiar.",
-    "Los móviles nuevos son más caros que nunca.",
-    "Mi aplicación favorita es de música."
+    "Sin embargo, detrás de cada concierto se esconde un trabajo enorme.",
+    "Se decide qué canciones se van a interpretar y en qué orden.",
+    "Las luces, las pantallas y los efectos se coordinan con la música al segundo.",
+    "Se practican las coreografías hasta que salen perfectas.",
+    "En algunas giras viajan más de cien personas.",
+    "Las entradas se venden siempre en un minuto.",
+    "Se dice que el K-pop nació en Japón."
    ],
    "items": [
     {
      "a": 0,
-     "e": "“不必完全戒掉”→ 只需改变一些习惯。"
+     "e": "与“很多人以为只是唱跳”形成转折。"
     },
     {
      "a": 1,
-     "e": "关闭通知的结果。"
+     "e": "解释“选曲目”。"
     },
     {
      "a": 2,
-     "e": "手机放卧室外的好处。"
+     "e": "解释舞台设计的复杂性，引出 Por eso。"
     },
     {
      "a": 3,
-     "e": "与“约朋友不带手机”呼应。"
+     "e": "与“排练几个月”呼应。"
     },
     {
      "a": 4,
-     "e": "解释“别指望一天改变”。"
+     "e": "与“像移动一座小城市”呼应。"
     }
    ]
   },
@@ -539,64 +537,67 @@
    "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
    "pts": 1,
    "bank": [
-    "ser",
-    "tener",
+    "hablar",
+    "vender",
     "poder",
-    "haber",
-    "venir",
-    "saber",
-    "hacer",
-    "estar",
-    "ir",
-    "decir"
+    "necesitar",
+    "decir",
+    "buscar",
+    "alquilar",
+    "prohibir",
+    "abrir",
+    "celebrar"
    ],
    "items": [
     {
-     "s": "No creo que mañana ___ examen.",
+     "s": "En esta tienda ___ camisetas de todos los grupos.",
      "a": [
-      "haya"
+      "se venden"
      ]
     },
     {
-     "s": "Es posible que mis primos ___ a cenar el domingo.",
+     "s": "___ camarero con experiencia. Llamar al 600 123 456.",
      "a": [
-      "vengan"
+      "Se busca",
+      "Se necesita"
      ]
     },
     {
-     "s": "Te lo cuento para que lo ___ (tú).",
+     "s": "En Latinoamérica ___ español y portugués, principalmente.",
      "a": [
-      "sepas"
+      "se hablan"
      ]
     },
     {
-     "s": "Dudo que Ana ___ en casa a estas horas.",
+     "s": "___ piso cerca de la universidad. Precio razonable.",
      "a": [
-      "esté"
+      "Se alquila"
      ]
     },
     {
-     "s": "Mis padres quieren que ___ los deberes antes de cenar.",
+     "s": "En el museo ___ hacer fotos con flash.",
      "a": [
-      "haga"
+      "se prohíbe"
      ]
     },
     {
-     "s": "Es necesario que ___ (nosotros) paciencia.",
+     "s": "¿Cómo ___ «gracias» en coreano?",
      "a": [
-      "tengamos"
+      "se dice"
      ]
     },
     {
-     "s": "No es verdad que el examen ___ difícil.",
+     "s": "Las puertas del estadio ___ a las seis de la tarde.",
      "a": [
-      "sea"
+      "se abren",
+      "se abrirán",
+      "se abrieron"
      ]
     },
     {
-     "s": "El médico me recomienda que ___ a pie al instituto.",
+     "s": "En España, el Año Nuevo ___ con doce uvas.",
      "a": [
-      "vaya"
+      "se celebra"
      ]
     }
    ]
@@ -607,27 +608,27 @@
    "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
    "pts": 2,
    "body": [
-    "El mes pasado mi hermana mayor descargó una aplicación de «amigo virtual». Al principio me pareció divertido: le preguntaba qué ropa ponerse o qué película ver, y la aplicación siempre le respondía con amabilidad.",
-    "Pero un día noté que pasaba más tiempo hablando con la aplicación que con nosotros. Mis padres le pidieron que la usara menos, pero ella no les hizo caso.",
-    "Al final, fue la propia aplicación la que la ayudó: le recomendó que llamara a una amiga a la que no veía desde hacía meses. Quedaron ese mismo día y mi hermana volvió a casa sonriendo. Ahora usa la aplicación solo de vez en cuando.",
-    "<span style=\"float:right\">（虚构故事）</span>"
+    "Este verano trabajé como voluntaria en un festival de música en Barcelona. Mi trabajo era informar al público: dónde se compraba la comida, dónde se recargaban los móviles y por dónde se salía en caso de emergencia.",
+    "Lo más difícil fue el primer día. Se esperaban 30.000 personas, pero llegaron casi 40.000 y las colas eran enormes. Aprendí que en un festival se necesita mucha paciencia y una buena sonrisa.",
+    "Como recompensa, los voluntarios podíamos ver gratis los conciertos de la noche. ¡Así se descubren grupos nuevos!",
+    "<span style=\"float:right\">（虚构人物）</span>"
    ],
    "items": [
     {
-     "s": "¿Para qué usaba la hermana la aplicación al principio?",
-     "a": "Para preguntar qué ropa ponerse o qué película ver."
+     "s": "¿Cuál era el trabajo de la narradora?",
+     "a": "Informar al público."
     },
     {
-     "s": "¿Qué problema notó el narrador?",
-     "a": "Que su hermana pasaba más tiempo con la aplicación que con la familia."
+     "s": "¿Cuántas personas se esperaban el primer día?",
+     "a": "Unas 30.000 personas."
     },
     {
-     "s": "¿Qué le recomendó la aplicación?",
-     "a": "Que llamara a una amiga a la que no veía desde hacía meses."
+     "s": "¿Qué aprendió en el festival?",
+     "a": "Que se necesita mucha paciencia y una buena sonrisa."
     },
     {
-     "s": "¿Cómo usa la aplicación ahora?",
-     "a": "Solo de vez en cuando."
+     "s": "¿Qué podían hacer gratis los voluntarios?",
+     "a": "Ver los conciertos de la noche."
     }
    ]
   },
@@ -636,121 +637,115 @@
    "title": "书面表达",
    "pts": 25,
    "words": 90,
-   "prompt": "有人说:“将来人们会更喜欢和虚拟伙伴聊天,而不是和真人交往。”你同意吗?请写一篇短文,内容包括:<br>(1) 你的观点;<br>(2) 至少两个理由或例子;<br>(3) 给同龄人的建议。<br>请使用 no creo que、es posible que、es importante que、te recomiendo que 等结构。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
-   "opening": "¿Amigos reales o virtuales?",
-   "closing": "(tu nombre)"
+   "prompt": "你的学校要举办一场 K-pop 主题的文化节,你负责写一份西班牙语介绍。请写一篇短文,内容包括:<br>(1) 活动的时间、地点;<br>(2) 活动中可以做什么(至少四项);<br>(3) 需要注意的规定。<br>请至少使用五处无人称 se 或被动 se 结构(se puede, se venden, no se permite…)。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Festival de cultura coreana",
+   "closing": "¡Os esperamos!"
   }
  ],
  "points": [
   {
-   "t": "怀疑与否定 + 虚拟式",
-   "q": "1、5、12、16、17、43、46、49",
-   "r": "no creer que, dudar que, no es cierto/verdad que + 虚拟式；creer que, es verdad que, está claro que（肯定）+ 陈述式。",
+   "t": "被动 se",
+   "q": "1、2、7、11、15、17–21、24、43–45",
+   "r": "se + 第三人称动词，动词与“主语”（被做的事物）数一致：se vende una casa / se venden casas。",
    "l": []
   },
   {
-   "t": "建议、请求 + 虚拟式",
-   "q": "3、11、14、18、22–25、48、50",
-   "r": "recomendar / aconsejar / pedir / decir（命令）+ que + 虚拟式。",
+   "t": "无人称 se",
+   "q": "3、4、5、6、8、10、12、13、22、23、47–49",
+   "r": "se + 第三人称单数，没有主语：se puede, se dice que, se espera que, no se permite；人作宾语时用 se + 单数 + a（se veía a miles de fans）。",
    "l": []
   },
   {
-   "t": "无人称评价句",
-   "q": "4、9、15、19、24",
-   "r": "Es posible / necesario / importante / mejor que + 虚拟式。",
-   "l": []
-  },
-  {
-   "t": "para que vs para",
-   "q": "7、8、45",
-   "r": "主语不同 para que + 虚拟式；主语相同 para + 原形。",
+   "t": "se 的其他用法",
+   "q": "9、14、25",
+   "r": "注意区分：自复动词 reunirse；saberse algo（背熟）；主动语态 el tour empezará。",
    "l": []
   }
  ],
  "vocab": [
   [
-   "la suscripción",
-   "n.f.",
-   "订阅",
-   "Una suscripción mensual."
+   "el repertorio",
+   "n.m.",
+   "曲目单",
+   "Se elige el repertorio."
   ],
   [
-   "agotado, -a",
-   "adj.",
-   "筋疲力尽的",
-   "Está agotada por el trabajo."
-  ],
-  [
-   "valer la pena",
-   "短语",
-   "值得",
-   "No cree que valga la pena."
-  ],
-  [
-   "la decepción",
-   "n.f.",
-   "失望",
-   "No hay decepciones."
-  ],
-  [
-   "sustituir",
+   "revelar",
    "v.",
-   "替代",
-   "No puede sustituir a una persona."
+   "透露",
+   "Se reveló una parte del nombre."
   ],
   [
-   "equivocarse",
-   "v.",
-   "弄错",
-   "Me equivoqué."
-  ],
-  [
-   "la encuesta",
+   "la teoría",
    "n.f.",
-   "调查",
-   "Según una encuesta."
+   "猜测，理论",
+   "Se compartieron muchas teorías."
   ],
   [
-   "establecer límites",
-   "短语",
-   "设定界限",
-   "Establecer límites."
+   "el cartel",
+   "n.m.",
+   "海报；演出阵容",
+   "En el cartel del festival."
   ],
   [
-   "dar ejemplo",
-   "短语",
-   "以身作则",
-   "Las familias deben dar ejemplo."
-  ],
-  [
-   "solitario, -a",
+   "maduro, -a",
    "adj.",
-   "孤独的",
-   "Personas solitarias."
+   "成熟的",
+   "Un sonido más maduro."
   ],
   [
-   "sano, -a",
-   "adj.",
-   "健康的",
-   "Una relación sana."
-  ],
-  [
-   "mutuo, -a",
-   "adj.",
-   "相互的",
-   "Crecimiento mutuo."
-  ],
-  [
-   "desactivar",
+   "distinguirse",
    "v.",
-   "关闭",
-   "Desactiva las notificaciones."
+   "以……著称",
+   "Se ha distinguido por su concepto."
   ],
   [
-   "hacer caso",
-   "短语",
-   "听从",
-   "No les hizo caso."
+   "el espectáculo",
+   "n.m.",
+   "表演",
+   "Un espectáculo increíble."
+  ],
+  [
+   "advertir",
+   "v.",
+   "警告，提醒",
+   "Los expertos advierten."
+  ],
+  [
+   "la identidad",
+   "n.f.",
+   "身份",
+   "La identidad digital."
+  ],
+  [
+   "ensayar",
+   "v.",
+   "排练",
+   "Se ensaya durante meses."
+  ],
+  [
+   "coordinar",
+   "v.",
+   "协调",
+   "Se coordinan con la música."
+  ],
+  [
+   "el voluntario",
+   "n.m.",
+   "志愿者",
+   "Trabajé como voluntaria."
+  ],
+  [
+   "recargar",
+   "v.",
+   "充电",
+   "Dónde se recargan los móviles."
+  ],
+  [
+   "la recompensa",
+   "n.f.",
+   "回报",
+   "Como recompensa…"
   ]
  ]
 }

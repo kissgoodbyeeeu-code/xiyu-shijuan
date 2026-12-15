@@ -1,0 +1,750 @@
+{
+ "id": "b1-17",
+ "level": "B1",
+ "no": 17,
+ "title": "《成何体统》：穿进小说的打工人",
+ "theme": "国剧",
+ "focus": "命令式综合与代词位置",
+ "minutes": 90,
+ "units": [
+  "b1-07",
+  "b1-09",
+  "b1-05"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Majestad, no ___ (usted) de mí. Le diré la verdad.",
+     "o": [
+      "desconfíe",
+      "desconfía",
+      "desconfíes",
+      "desconfiad"
+     ],
+     "a": 0,
+     "e": "usted 否定命令：no desconfíe。"
+    },
+    {
+     "s": "Wan Yin, ___ (tú) la lista de ministros en esta tabla.",
+     "o": [
+      "organiza",
+      "organizas",
+      "organices",
+      "organice"
+     ],
+     "a": 0,
+     "e": "tú 肯定命令：organiza。"
+    },
+    {
+     "s": "No ___ (tú) a nadie que también vienes del mundo moderno.",
+     "o": [
+      "le digas",
+      "le dices",
+      "dile",
+      "le di"
+     ],
+     "a": 0,
+     "e": "否定命令 + 代词前置：no le digas。"
+    },
+    {
+     "s": "El plan es secreto: ___ (tú) en voz baja.",
+     "o": [
+      "háblame",
+      "me habla",
+      "hábleme",
+      "me hables"
+     ],
+     "a": 0,
+     "e": "tú 肯定命令 + 代词后置：háblame。"
+    },
+    {
+     "s": "Si encontráis el libro, ___ inmediatamente.",
+     "o": [
+      "traédmelo",
+      "traedme lo",
+      "me lo traed",
+      "traérmelo"
+     ],
+     "a": 0,
+     "e": "vosotros 肯定命令 + me + lo 后置连写：traédmelo。"
+    },
+    {
+     "s": "No ___ (vosotros) nervios delante del emperador.",
+     "o": [
+      "mostréis",
+      "mostrad",
+      "mostráis",
+      "muestres"
+     ],
+     "a": 0,
+     "e": "vosotros 否定命令：no mostréis。"
+    },
+    {
+     "s": "Por favor, ___ (ustedes) asiento.",
+     "o": [
+      "tomen",
+      "toman",
+      "tomad",
+      "tome"
+     ],
+     "a": 0,
+     "e": "ustedes 命令：tomen。"
+    },
+    {
+     "s": "Esa carta es peligrosa. ¡No ___ leas!",
+     "o": [
+      "la",
+      "le",
+      "lo",
+      "se"
+     ],
+     "a": 0,
+     "e": "carta 阴性：no la leas。"
+    },
+    {
+     "s": "___ (nosotros) una alianza para sobrevivir.",
+     "o": [
+      "Hagamos",
+      "Hacemos",
+      "Haced",
+      "Hagan"
+     ],
+     "a": 0,
+     "e": "nosotros 命令（让我们）：hagamos。"
+    },
+    {
+     "s": "___ (tú) tranquila, todo saldrá bien.",
+     "o": [
+      "Quédate",
+      "Te quedas",
+      "Quédese",
+      "Te quedes"
+     ],
+     "a": 0,
+     "e": "代词式动词 tú 命令：quédate。"
+    },
+    {
+     "s": "No ___ (tú) tarde a la reunión de la mañana.",
+     "o": [
+      "llegues",
+      "llegas",
+      "llega",
+      "llegue"
+     ],
+     "a": 0,
+     "e": "否定命令：no llegues。"
+    },
+    {
+     "s": "___ (vosotros) temprano; mañana hay audiencia.",
+     "o": [
+      "Acostaos",
+      "Acostados",
+      "Os acostad",
+      "Acostáos"
+     ],
+     "a": 0,
+     "e": "vosotros 代词式命令：去 -d 加 -os：acostaos。"
+    },
+    {
+     "s": "Si el ministro pregunta por el plan, no ___ expliques.",
+     "o": [
+      "se lo",
+      "le lo",
+      "lo le",
+      "se le"
+     ],
+     "a": 0,
+     "e": "le + lo → se lo；否定命令前置。"
+    },
+    {
+     "s": "Señora, ___ (usted) aquí y espere un momento.",
+     "o": [
+      "siéntese",
+      "siéntate",
+      "se siente",
+      "sentaos"
+     ],
+     "a": 0,
+     "e": "usted 代词式肯定命令：siéntese。"
+    },
+    {
+     "s": "___ (tú) el teléfono, que estamos en el palacio.",
+     "o": [
+      "Apaga",
+      "Apagas",
+      "Apagues",
+      "Apague"
+     ],
+     "a": 0,
+     "e": "tú 肯定命令：apaga。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "«成何体统» es una serie china de comedia histórica que se estrenó en iQIYI el 6 de febrero de 2026. Tiene 32 episodios y está basada en una novela muy popular. Los protagonistas son Wang Churan y Cheng Lei.",
+    "La historia empieza cuando una oficinista moderna, agotada por el trabajo, aparece de repente dentro de una novela. Allí se convierte en Yu Wanyin, una concubina malvada cuyo destino es morir al final del libro. Para salvarse, decide acercarse al emperador, Xiahou Dan… y descubre que él también viene del mundo moderno.",
+    "Los dos forman una alianza y usan sus conocimientos modernos para cambiar la historia: organizan a los ministros en tablas de Excel, ponen «objetivos» a las concubinas como si fueran empleadas y hasta usan cartas anónimas contra sus enemigos.",
+    "Imagina que Yu Wanyin le da consejos a una nueva concubina. Le diría algo así: «Primero, {0} el libro y {1} bien: ahí está todo lo que va a pasar. Segundo, no {2} de nadie, ni siquiera de mí. Tercero, si el emperador te pregunta algo, no {3} mentiras: {4} la verdad, pero solo la mitad. Y sobre todo, {5} tranquila. Si te pones nerviosa, {6} un té y {7} hasta diez».",
+    "Mi amiga y yo vimos la serie juntas y nos reímos muchísimo. Ella me dijo: «{8} la novela antes de la segunda temporada, si es que la hay». Y yo le contesté: «Vale, pero no me {9} el final»."
+   ],
+   "items": [
+    {
+     "o": [
+      "lee",
+      "lees",
+      "leas",
+      "lea"
+     ],
+     "a": 0,
+     "e": "tú 肯定命令：lee。"
+    },
+    {
+     "o": [
+      "apréndetelo",
+      "te lo aprende",
+      "apréndete lo",
+      "aprendételo"
+     ],
+     "a": 0,
+     "e": "aprenderse algo：tú 命令 aprende + te + lo，后置连写并加重音。"
+    },
+    {
+     "o": [
+      "te fíes",
+      "te fías",
+      "fíate",
+      "se fíe"
+     ],
+     "a": 0,
+     "e": "否定命令 + 代词前置：no te fíes。"
+    },
+    {
+     "o": [
+      "le digas",
+      "le dices",
+      "dile",
+      "le di"
+     ],
+     "a": 0,
+     "e": "否定命令：no le digas。"
+    },
+    {
+     "o": [
+      "dile",
+      "le di",
+      "dígale",
+      "le digas"
+     ],
+     "a": 0,
+     "e": "肯定命令 + 代词后置：dile。"
+    },
+    {
+     "o": [
+      "mantente",
+      "te mantén",
+      "manténte",
+      "mantenerte"
+     ],
+     "a": 0,
+     "e": "mantenerse 的 tú 命令：mantente（不加重音）。"
+    },
+    {
+     "o": [
+      "tómate",
+      "te toma",
+      "tomate",
+      "te tomes"
+     ],
+     "a": 0,
+     "e": "tomarse 的 tú 命令：tómate。"
+    },
+    {
+     "o": [
+      "cuenta",
+      "cuentas",
+      "cuentes",
+      "contá"
+     ],
+     "a": 0,
+     "e": "contar 的 tú 命令：cuenta。"
+    },
+    {
+     "o": [
+      "Léete",
+      "Te lees",
+      "Léate",
+      "Leerte"
+     ],
+     "a": 0,
+     "e": "leerse 的 tú 命令：léete。"
+    },
+    {
+     "o": [
+      "cuentes",
+      "cuentas",
+      "cuenta",
+      "contarás"
+     ],
+     "a": 0,
+     "e": "否定命令：no me cuentes。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "古代宫殿",
+     "imgQuery": "ancient chinese palace hall",
+     "body": [
+      "«成何体统» se estrenó en exclusiva en iQIYI el 6 de febrero de 2026. Está basada en la novela del mismo nombre y la dirigieron Liu Haibo y Wang Li. Tiene 32 episodios.",
+      "La protagonista es una trabajadora moderna que entra en una novela y se convierte en una concubina destinada a morir. Para cambiar su destino, se alía con el emperador, que también es un viajero del mundo moderno. Juntos intentan sobrevivir y cambiar el final del libro.",
+      "Según la agencia de noticias Xinhua, una de las razones de su éxito es que mezcla humor y crítica social: detrás de las bromas, la serie habla del cansancio y de los problemas de los trabajadores de hoy."
+     ],
+     "items": [
+      {
+       "s": "¿Cuántos episodios tiene la serie?",
+       "o": [
+        "24.",
+        "30.",
+        "32.",
+        "40."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "Tiene 32 episodios"
+      },
+      {
+       "s": "¿Qué le pasa a la protagonista al principio?",
+       "o": [
+        "Pierde su trabajo.",
+        "Entra en una novela.",
+        "Viaja a Corea.",
+        "Se casa."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "entra en una novela"
+      },
+      {
+       "s": "¿Qué tiene de especial el emperador?",
+       "o": [
+        "Es muy viejo.",
+        "También viene del mundo moderno.",
+        "No habla.",
+        "Es un actor."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "también es un viajero del mundo moderno"
+      },
+      {
+       "s": "Según Xinhua, ¿por qué tuvo éxito la serie?",
+       "o": [
+        "Por sus efectos especiales.",
+        "Porque mezcla humor y crítica social.",
+        "Por su música.",
+        "Porque es muy corta."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "mezcla humor y crítica social"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "办公室倦怠",
+     "imgQuery": "tired office worker desk night",
+     "body": [
+      "El «burnout» o síndrome de estar quemado es un tipo de agotamiento causado por el estrés del trabajo. Las personas que lo sufren se sienten cansadas todo el tiempo, pierden la motivación y tienen problemas para concentrarse.",
+      "Los expertos dan algunos consejos para prevenirlo: no contestes correos fuera del horario laboral; haz pausas cortas cada hora; aprende a decir «no» cuando tengas demasiadas tareas; y, sobre todo, no te olvides de dormir bien.",
+      "También recomiendan buscar actividades que nos hagan reír. Quizá por eso las comedias como «成何体统» tienen tanto éxito entre los jóvenes trabajadores."
+     ],
+     "items": [
+      {
+       "s": "¿Qué es el «burnout»?",
+       "o": [
+        "Una enfermedad de la piel.",
+        "Un agotamiento causado por el estrés del trabajo.",
+        "Un tipo de deporte.",
+        "Una serie."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "un tipo de agotamiento causado por el estrés del trabajo"
+      },
+      {
+       "s": "¿Cuál de estos síntomas se menciona?",
+       "o": [
+        "Fiebre alta.",
+        "Pérdida de motivación.",
+        "Dolor de muelas.",
+        "Hambre."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "pierden la motivación"
+      },
+      {
+       "s": "¿Qué NO recomiendan los expertos?",
+       "o": [
+        "Hacer pausas cortas.",
+        "Contestar correos fuera del horario.",
+        "Dormir bien.",
+        "Aprender a decir «no»."
+       ],
+       "a": 1,
+       "e": "第二段：不要在下班后回邮件。",
+       "ev": "no contestes correos fuera del horario laboral"
+      },
+      {
+       "s": "¿Por qué tienen éxito las comedias entre los jóvenes trabajadores, según el texto?",
+       "o": [
+        "Porque son gratis.",
+        "Porque les hacen reír y ayudan contra el estrés.",
+        "Porque son cortas.",
+        "Porque son en inglés."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "buscar actividades que nos hagan reír"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "读书俱乐部",
+     "imgQuery": "book club reading friends",
+     "body": [
+      "Cada vez más series chinas están basadas en novelas publicadas por internet. Muchas de ellas empiezan como historias por capítulos que los lectores siguen cada día en el móvil.",
+      "Según un editor, estas novelas tienen éxito porque escuchan a sus lectores: «Los autores leen los comentarios y a veces cambian la historia según lo que pide el público». Cuando una novela se hace muy popular, las productoras compran los derechos para convertirla en serie.",
+      "Para los fans, ver la adaptación es una experiencia especial. Algunos prefieren leer la novela primero; otros, en cambio, dicen: «No me cuentes nada, quiero descubrirlo en la pantalla»."
+     ],
+     "items": [
+      {
+       "s": "¿Cómo empiezan muchas de estas novelas?",
+       "o": [
+        "Como películas.",
+        "Como historias por capítulos en internet.",
+        "Como obras de teatro.",
+        "Como canciones."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "empiezan como historias por capítulos"
+      },
+      {
+       "s": "Según el editor, ¿por qué tienen éxito?",
+       "o": [
+        "Porque son cortas.",
+        "Porque escuchan a sus lectores.",
+        "Porque son gratis.",
+        "Porque tienen fotos."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "porque escuchan a sus lectores"
+      },
+      {
+       "s": "¿Qué hacen las productoras con una novela muy popular?",
+       "o": [
+        "La prohíben.",
+        "Compran los derechos para hacer una serie.",
+        "La traducen.",
+        "La venden en papel."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "las productoras compran los derechos para convertirla en serie"
+      },
+      {
+       "s": "¿Qué dicen algunos fans?",
+       "o": [
+        "Que prefieren no saber nada antes de ver la serie.",
+        "Que odian las novelas.",
+        "Que solo ven series coreanas.",
+        "Que no tienen móvil."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "No me cuentes nada, quiero descubrirlo en la pantalla"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Querida Lucía: Mañana empiezas tus prácticas en una empresa. ¡Enhorabuena! Como yo ya llevo dos años trabajando, te doy algunos consejos. {0}",
+    "Primero, llega cinco minutos antes el primer día. {1}",
+    "Segundo, no tengas miedo de preguntar cuando no sepas algo. {2}",
+    "Tercero, apunta todo en una libreta. {3}",
+    "Y por último, no te lleves el trabajo a casa. {4} ¡Mucha suerte! Un abrazo, Marta."
+   ],
+   "options": [
+    "Seguro que algunos te sirven.",
+    "Así causarás buena impresión desde el principio.",
+    "Es mejor preguntar dos veces que equivocarse una.",
+    "Los primeros días recibirás mucha información y es fácil olvidarla.",
+    "Descansar también forma parte de hacer bien tu trabajo.",
+    "Las empresas nunca contratan a estudiantes.",
+    "No le hables a nadie durante la primera semana."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "与“给你一些建议”呼应。"
+    },
+    {
+     "a": 1,
+     "e": "提前到的好处。"
+    },
+    {
+     "a": 2,
+     "e": "解释为什么不要怕问。"
+    },
+    {
+     "a": 3,
+     "e": "解释为什么要记笔记。"
+    },
+    {
+     "a": 4,
+     "e": "与“不要把工作带回家”呼应。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "decir",
+    "poner",
+    "tener",
+    "salir",
+    "hacer",
+    "venir",
+    "ir",
+    "ser",
+    "irse",
+    "sentarse"
+   ],
+   "items": [
+    {
+     "s": "Hijo, ___ la verdad: ¿quién ha roto el jarrón?",
+     "a": [
+      "di",
+      "dime"
+     ]
+    },
+    {
+     "s": "___ (tú) aquí ahora mismo, que te necesito.",
+     "a": [
+      "Ven"
+     ]
+    },
+    {
+     "s": "No ___ (tú) de casa sin abrigo; hace mucho frío.",
+     "a": [
+      "salgas"
+     ]
+    },
+    {
+     "s": "___ (tú) cuidado con la escalera.",
+     "a": [
+      "Ten"
+     ]
+    },
+    {
+     "s": "Niños, ___ en silencio, por favor.",
+     "a": [
+      "sentaos"
+     ]
+    },
+    {
+     "s": "___ (tú) bueno con tu hermana.",
+     "a": [
+      "Sé"
+     ]
+    },
+    {
+     "s": "No ___ (vosotros) todavía, la fiesta acaba de empezar.",
+     "a": [
+      "os vayáis"
+     ]
+    },
+    {
+     "s": "___ (tú) la mesa, que vamos a comer.",
+     "a": [
+      "Pon"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Mi primo Jaime trabaja en una gran empresa de Madrid. El año pasado estaba tan estresado que dormía solo cinco horas y siempre estaba de mal humor. Un día, su jefa le dijo: «Tómate una semana de vacaciones y no mires el correo».",
+    "Jaime le hizo caso. Se fue a un pueblo de la montaña, apagó el móvil y pasó los días caminando y leyendo. Cuando volvió, se sentía otra persona.",
+    "Desde entonces sigue tres reglas: no contesta mensajes de trabajo después de las siete, sale a pasear cada día a la hora de comer y, los domingos, ve una comedia. «Mi favorita es una serie china sobre una oficinista que entra en una novela», dice.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Cómo estaba Jaime el año pasado?",
+     "a": "Muy estresado: dormía poco y estaba de mal humor."
+    },
+    {
+     "s": "¿Qué le dijo su jefa?",
+     "a": "Que se tomara una semana de vacaciones y no mirara el correo."
+    },
+    {
+     "s": "¿Qué hizo en el pueblo?",
+     "a": "Apagó el móvil y pasó los días caminando y leyendo."
+    },
+    {
+     "s": "¿Qué hace ahora los domingos?",
+     "a": "Ve una comedia."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "假设你穿越进了一部你喜欢的剧或小说,遇到了一位刚刚穿越过来的新人。请给他/她写一份“生存指南”,内容包括:<br>(1) 你们穿越到了哪部作品,那里是什么样的;<br>(2) 至少五条建议(要做和不要做的事);<br>(3) 最后的鼓励。<br>请使用肯定和否定命令式,注意代词的位置。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Guía de supervivencia",
+   "closing": "¡Mucha suerte!"
+  }
+ ],
+ "points": [
+  {
+   "t": "各人称的命令式",
+   "q": "1、2、6、7、9、11、15、16、23、43–50",
+   "r": "tú: habla / no hables；usted: hable；vosotros: hablad / no habléis；ustedes: hablen；nosotros: hablemos。",
+   "l": []
+  },
+  {
+   "t": "代词式动词的命令式",
+   "q": "10、12、14、17、21、22、24",
+   "r": "quédate, siéntese, acostaos（vosotros 去 -d 加 -os）, mantente, tómate, léete。",
+   "l": []
+  },
+  {
+   "t": "宾语代词的位置",
+   "q": "3、4、5、8、13、17、19、20、25",
+   "r": "肯定命令后置连写（traédmelo, dile）；否定命令前置（no se lo expliques, no me cuentes）；le + lo → se lo。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la oficinista",
+   "n.f.",
+   "办公室职员",
+   "Una oficinista moderna."
+  ],
+  [
+   "la concubina",
+   "n.f.",
+   "妃子",
+   "Una concubina malvada."
+  ],
+  [
+   "malvado, -a",
+   "adj.",
+   "邪恶的",
+   "Una concubina malvada."
+  ],
+  [
+   "el destino",
+   "n.m.",
+   "命运",
+   "Su destino es morir."
+  ],
+  [
+   "la alianza",
+   "n.f.",
+   "联盟",
+   "Forman una alianza."
+  ],
+  [
+   "anónimo, -a",
+   "adj.",
+   "匿名的",
+   "Cartas anónimas."
+  ],
+  [
+   "fiarse de",
+   "v.",
+   "信任",
+   "No te fíes de nadie."
+  ],
+  [
+   "aliarse con",
+   "v.",
+   "与……结盟",
+   "Se alía con el emperador."
+  ],
+  [
+   "el agotamiento",
+   "n.m.",
+   "精疲力竭",
+   "Un tipo de agotamiento."
+  ],
+  [
+   "prevenir",
+   "v.",
+   "预防",
+   "Para prevenirlo."
+  ],
+  [
+   "la adaptación",
+   "n.f.",
+   "改编作品",
+   "Ver la adaptación."
+  ],
+  [
+   "las prácticas",
+   "n.f.pl.",
+   "实习",
+   "Empiezas tus prácticas."
+  ],
+  [
+   "causar buena impresión",
+   "短语",
+   "留下好印象",
+   "Causarás buena impresión."
+  ],
+  [
+   "hacer caso",
+   "短语",
+   "听从",
+   "Jaime le hizo caso."
+  ]
+ ]
+}

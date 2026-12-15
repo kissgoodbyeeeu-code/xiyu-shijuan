@@ -2,13 +2,13 @@
  "id": "b1-11",
  "level": "B1",
  "no": 11,
- "title": "《The WONDERfools》：如果你有超能力",
- "theme": "韩剧",
- "focus": "条件句：si + 虚拟式过去时 / 条件式",
+ "title": "ITZY：“舞台女王”的 TUNNEL VISION",
+ "theme": "女团",
+ "focus": "关系从句进阶：lo que, el/la que, donde, cuyo",
  "minutes": 90,
  "units": [
-  "b1-02",
-  "b1-04",
+  "b1-08",
+  "b1-07",
   "b1-01"
  ],
  "sections": [
@@ -19,169 +19,169 @@
    "pts": 1,
    "items": [
     {
-     "s": "Si ___ superpoderes, ayudaría a la gente.",
+     "s": "ITZY es un grupo ___ actuaciones son famosas en todo el mundo.",
      "o": [
-      "tuviera",
-      "tengo",
-      "tendría",
-      "tenga"
+      "cuyas",
+      "cuyos",
+      "que sus",
+      "quien"
      ],
      "a": 0,
-     "e": "与现实相反的假设：si + 虚拟式过去时。"
+     "e": "cuyo 与后面的名词（actuaciones）性数一致：cuyas。"
     },
     {
-     "s": "Si pudiera volar, ___ a Corea en una hora.",
+     "s": "El estadio ___ empezó la gira está en Seúl.",
      "o": [
-      "iría",
-      "iré",
-      "voy",
-      "fuera"
+      "donde",
+      "que",
+      "quien",
+      "cuyo"
      ],
      "a": 0,
-     "e": "主句用条件式。"
+     "e": "地点：donde = en el que。"
     },
     {
-     "s": "Si mañana ___ buen tiempo, iremos a la playa.",
+     "s": "___ más me gusta de ITZY es su energía.",
      "o": [
-      "hace",
-      "hiciera",
-      "haría",
-      "haga"
+      "Lo que",
+      "El que",
+      "Que",
+      "Cual"
      ],
      "a": 0,
-     "e": "真实可能的条件：si + 陈述式现在时。"
+     "e": "中性 lo que 作主语。"
     },
     {
-     "s": "¿Qué harías si ___ invisible?",
+     "s": "Yeji es la miembro ___ más admiro.",
      "o": [
-      "fueras",
-      "eres",
-      "serías",
-      "seas"
+      "a la que",
+      "que la",
+      "cuya",
+      "donde"
      ],
      "a": 0,
-     "e": "ser 的虚拟式过去时：fueras。"
+     "e": "admirar a alguien：a la que / a quien。"
     },
     {
-     "s": "Si ___ (yo) más tiempo, vería más series.",
+     "s": "Los países ___ visitaron son muchísimos.",
      "o": [
-      "tuviera",
-      "tendría",
-      "tenía",
-      "tenga"
+      "que",
+      "quienes",
+      "cuyos",
+      "donde"
      ],
      "a": 0,
-     "e": "假设：tuviera。"
+     "e": "指物 que（visitar 的宾语）。"
     },
     {
-     "s": "Si me ___ (tú) antes, te habría esperado.",
+     "s": "Esa es la canción con ___ ganaron su primer premio.",
      "o": [
-      "hubieras avisado",
-      "avisaras",
-      "avisas",
-      "avisarías"
+      "la que",
+      "que",
+      "lo que",
+      "cuya"
      ],
      "a": 0,
-     "e": "对过去的假设（了解）：si + 虚拟式过去完成时。"
+     "e": "介词 + la que。"
     },
     {
-     "s": "Si ___ (nosotros) en 1999, no tendríamos móviles inteligentes.",
+     "s": "Tengo una amiga ___ hermano trabaja en JYP.",
      "o": [
-      "viviéramos",
-      "vivimos",
-      "viviríamos",
-      "vivamos"
+      "cuyo",
+      "cuya",
+      "que su",
+      "quien"
      ],
      "a": 0,
-     "e": "与现实相反：viviéramos。"
+     "e": "cuyo + hermano（阳性单数）。"
     },
     {
-     "s": "Yo que tú, no ___ eso.",
+     "s": "No entiendo ___ quieres decir.",
      "o": [
-      "diría",
-      "diré",
-      "digo",
-      "dijera"
+      "lo que",
+      "que",
+      "el que",
+      "cual"
      ],
      "a": 0,
-     "e": "yo que tú + 条件式。"
+     "e": "“你想说的”：lo que。"
     },
     {
-     "s": "Si ___ a Cha Eun-woo, le pediría una foto.",
+     "s": "El día ___ las conocí fue el más feliz de mi vida.",
      "o": [
-      "conociera",
-      "conozco",
-      "conocería",
-      "conozca"
+      "en que",
+      "donde",
+      "cuyo",
+      "quien"
      ],
      "a": 0,
-     "e": "假设：conociera。"
+     "e": "时间：en que / que。"
     },
     {
-     "s": "Si estudias, ___ el examen.",
+     "s": "Las fans, ___ llevaban horas esperando, gritaron al verlas.",
      "o": [
-      "aprobarás",
-      "aprobarías",
-      "aprobaras",
-      "apruebes"
+      "que",
+      "cuyas",
+      "lo que",
+      "donde"
      ],
      "a": 0,
-     "e": "真实条件：si + 现在时，主句将来时。"
+     "e": "非限定从句指人：que / quienes。"
     },
     {
-     "s": "Si mis amigos ___ superhéroes, seríamos un equipo muy raro.",
+     "s": "Ellas cantaron en Londres, ___ fue un sueño para muchos fans europeos.",
      "o": [
-      "fueran",
-      "son",
-      "serían",
-      "sean"
+      "lo que",
+      "que",
+      "la que",
+      "cual"
      ],
      "a": 0,
-     "e": "与现实相反的假设。"
+     "e": "指代前面整件事：lo que。"
     },
     {
-     "s": "Si ___ (tú) leer la mente, ¿lo usarías?",
+     "s": "El escenario sobre ___ bailaron era enorme.",
      "o": [
-      "pudieras",
-      "puedes",
-      "podrías",
-      "puedas"
+      "el que",
+      "que",
+      "lo que",
+      "quien"
      ],
      "a": 0,
-     "e": "poder 的虚拟式过去时：pudieras。"
+     "e": "介词 sobre + el que。"
     },
     {
-     "s": "Si no ___ tanto ruido, podría dormir.",
+     "s": "Chaeryeong, ___ debut en solitario fue en noviembre, es muy talentosa.",
      "o": [
-      "hubiera",
-      "hay",
-      "habría",
-      "haya"
+      "cuyo",
+      "cuya",
+      "que su",
+      "la que"
      ],
      "a": 0,
-     "e": "haber 的虚拟式过去时：hubiera。"
+     "e": "cuyo + debut（阳性）。"
     },
     {
-     "s": "Si ___ (vosotros) a mi casa, os prepararía tteokbokki.",
+     "s": "Todo ___ necesitas para el concierto está en esta lista.",
      "o": [
-      "vinierais",
-      "venís",
-      "vendríais",
-      "vengáis"
+      "lo que",
+      "que",
+      "el que",
+      "cuanto que"
      ],
      "a": 0,
-     "e": "venir 的虚拟式过去时：vinierais。"
+     "e": "todo lo que。"
     },
     {
-     "s": "Si ganara la lotería, ___ un viaje para toda mi familia.",
+     "s": "___ quiera comprar entradas debe registrarse antes.",
      "o": [
-      "organizaría",
-      "organizaré",
-      "organizo",
-      "organizara"
+      "Quien",
+      "Que",
+      "Lo que",
+      "Cuyo"
      ],
      "a": 0,
-     "e": "主句条件式。"
+     "e": "泛指的人：Quien。"
     }
    ]
   },
@@ -191,111 +191,112 @@
    "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
    "pts": 1,
    "text": [
-    "«The WONDERfools» es una serie coreana de Netflix de 2026, dirigida por Yoo In-sik, el director de «Extraordinary Attorney Woo». Los protagonistas son Park Eun-bin y Cha Eun-woo.",
-    "La historia ocurre a finales de 1999, cuando mucha gente tenía miedo del «efecto 2000». En la pequeña ciudad de Haeseong, unas personas torpes y normales {0} de repente superpoderes. El problema es que no saben usarlos bien.",
-    "Park Eun-bin interpreta a Eun Chae-ni, una chica que se ve envuelta en un incidente inesperado y descubre sus poderes. Cha Eun-woo es Lee Un-jeong, un funcionario que investiga una serie de desapariciones misteriosas.",
-    "Después de ver la serie, mi profesora de español nos preguntó: «¿Qué {1} si {2} un superpoder?». Mi compañero Dani dijo que si {3} volar, nunca {4} tarde a clase. Lucía contestó que si {5} hacerse invisible, {6} en el camerino de su grupo favorito. Y yo dije que si {7} elegir, {8} el poder de hablar todos los idiomas. Así, ¡no {9} que estudiar para este examen!"
+    "ITZY es un grupo de chicas de JYP Entertainment {0} miembros son Yeji, Lia, Ryujin, Chaeryeong y Yuna. Por la fuerza de sus coreografías, en Corea las llaman «las reinas de la actuación».",
+    "En noviembre de 2025 publicaron el mini álbum «TUNNEL VISION», con el {1} también dieron nombre a su tercera gira mundial. La gira comenzó en febrero de 2026 en el Jamsil Indoor Stadium de Seúl, {2} el grupo dio tres conciertos seguidos.",
+    "Después viajaron a Australia y Nueva Zelanda, y más tarde a varias ciudades asiáticas. En septiembre actuaron en Londres, {3} emocionó a muchos fans europeos, y el último concierto fue en Singapur, a principios de octubre.",
+    "Además, en junio fueron cabezas de cartel del festival Mawazine, en Rabat (Marruecos), {4} demostró que su público es realmente internacional.",
+    "Mi prima, {5} habitación está llena de pósteres de ITZY, fue a uno de los conciertos de Asia. Me dijo que {6} más le impresionó fue la energía de las chicas: «Bailaban como si fuera el primer día». Lo único {7} no le gustó fue la cola, {8} duró casi cinco horas. Ahora está ahorrando para el próximo concierto, {9} fecha todavía no se sabe."
    ],
    "items": [
     {
      "o": [
-      "consiguen",
-      "consigan",
-      "conseguirían",
-      "consiguieran"
+      "cuyos",
+      "cuyas",
+      "que sus",
+      "los que"
      ],
      "a": 0,
-     "e": "叙述剧情：现在时。"
+     "e": "cuyo + miembros（阳性复数）。"
     },
     {
      "o": [
-      "haríais",
-      "haréis",
-      "hacéis",
-      "hicierais"
+      "que",
+      "cual",
+      "quien",
+      "lo que"
      ],
      "a": 0,
-     "e": "假设提问：条件式。"
+     "e": "con el que：el 已给出。"
     },
     {
      "o": [
-      "tuvierais",
-      "tenéis",
-      "tendríais",
-      "tengáis"
+      "donde",
+      "que",
+      "cuyo",
+      "quien"
      ],
      "a": 0,
-     "e": "si + 虚拟式过去时。"
+     "e": "地点：donde。"
     },
     {
      "o": [
-      "pudiera",
-      "puede",
-      "podría",
-      "pueda"
+      "lo que",
+      "que",
+      "la que",
+      "cuyo"
      ],
      "a": 0,
-     "e": "转述中的假设：si pudiera。"
+     "e": "指代“在伦敦演出”这件事：lo que。"
     },
     {
      "o": [
-      "llegaría",
-      "llegará",
-      "llega",
-      "llegara"
+      "lo que",
+      "que",
+      "el que",
+      "cuyo"
      ],
      "a": 0,
-     "e": "主句条件式。"
+     "e": "指代前面整件事：lo que。"
     },
     {
      "o": [
-      "pudiera",
-      "podría",
-      "puede",
-      "pueda"
+      "cuya",
+      "cuyo",
+      "que su",
+      "la que"
      ],
      "a": 0,
-     "e": "si + 虚拟式过去时。"
+     "e": "cuya + habitación（阴性）。"
     },
     {
      "o": [
-      "se colaría",
-      "se colará",
-      "se cuela",
-      "se colara"
+      "lo que",
+      "que",
+      "el que",
+      "quien"
      ],
      "a": 0,
-     "e": "主句条件式：colarse = 溜进去。"
+     "e": "lo que más le impresionó。"
     },
     {
      "o": [
-      "pudiera",
-      "podría",
-      "puedo",
-      "pueda"
+      "que",
+      "lo que",
+      "cual",
+      "cuyo"
      ],
      "a": 0,
-     "e": "si + 虚拟式过去时。"
+     "e": "Lo único que…"
     },
     {
      "o": [
-      "elegiría",
-      "elegiré",
-      "elijo",
-      "eligiera"
+      "que",
+      "lo que",
+      "donde",
+      "cuya"
      ],
      "a": 0,
-     "e": "主句条件式。"
+     "e": "非限定从句修饰 la cola：que。"
     },
     {
      "o": [
-      "tendría",
-      "tendré",
-      "tengo",
-      "tuviera"
+      "cuya",
+      "cuyo",
+      "que su",
+      "la que"
      ],
      "a": 0,
-     "e": "主句条件式：no tendría que estudiar。"
+     "e": "cuya + fecha（阴性）。"
     }
    ]
   },
@@ -307,181 +308,181 @@
    "passages": [
     {
      "label": "A",
-     "pic": "1999 年的小城",
-     "imgQuery": "small town 1999 retro street",
+     "pic": "舞蹈练习室",
+     "imgQuery": "dance practice room mirror",
      "body": [
-      "«The WONDERfools» llegó a Netflix en 2026 y, según los datos de la plataforma, fue uno de los k-dramas más vistos de la primera mitad del año.",
-      "La serie está ambientada en las semanas anteriores al año 2000. En Haeseong, una pequeña ciudad coreana, empiezan a desaparecer personas sin dejar rastro y aparece un grupo misterioso. Al mismo tiempo, tres vecinos muy torpes reciben superpoderes que no saben controlar.",
-      "La serie mezcla acción, comedia y nostalgia: hay teléfonos antiguos, cintas de vídeo y canciones de finales de los noventa."
+      "ITZY debutó en 2019 con la canción «DALLA DALLA» y ese mismo año ganó varios premios a mejor artista nuevo. Desde entonces ha publicado tres álbumes de estudio y más de diez mini álbumes.",
+      "Lo que más destaca la crítica es su forma de actuar en directo: coreografías difíciles, mucha energía y una voz estable incluso mientras bailan. Por eso, muchos medios coreanos las llaman «reinas de la actuación».",
+      "Su tercera gira mundial, «TUNNEL VISION», que empezó en Seúl en febrero de 2026, terminó en Singapur en octubre. Poco después, Chaeryeong anunció su debut como solista."
      ],
      "items": [
       {
-       "s": "¿Qué dice el texto sobre el éxito de la serie?",
+       "s": "¿Con qué canción debutó ITZY?",
        "o": [
-        "Que nadie la vio.",
-        "Que fue uno de los k-dramas más vistos del primer semestre.",
-        "Que solo se vio en Corea.",
-        "Que fue cancelada."
+        "«DALLA DALLA».",
+        "«TUNNEL VISION».",
+        "«Motto».",
+        "«LOVE DIVE»."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "fue uno de los k-dramas más vistos de la primera mitad del año"
+       "ev": "debutó en 2019 con la canción «DALLA DALLA»"
       },
       {
-       "s": "¿Cuándo ocurre la historia?",
+       "s": "¿Qué destaca la crítica?",
        "o": [
-        "En 2026.",
-        "En las semanas anteriores al año 2000.",
-        "En el siglo XIX.",
-        "En el futuro."
+        "Sus vídeos.",
+        "Su forma de actuar en directo.",
+        "Sus letras.",
+        "Su ropa."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "en las semanas anteriores al año 2000"
+       "ev": "Lo que más destaca la crítica es su forma de actuar en directo"
       },
       {
-       "s": "¿Qué problema tienen los tres vecinos?",
+       "s": "¿Dónde terminó la gira «TUNNEL VISION»?",
        "o": [
-        "No tienen dinero.",
-        "No saben controlar sus poderes.",
-        "Viven lejos.",
-        "Están enfermos."
+        "En Seúl.",
+        "En Londres.",
+        "En Singapur.",
+        "En Rabat."
        ],
-       "a": 1,
-       "e": "第二段。",
-       "ev": "superpoderes que no saben controlar"
+       "a": 2,
+       "e": "第三段。",
+       "ev": "terminó en Singapur en octubre"
       },
       {
-       "s": "¿Qué elementos de nostalgia aparecen?",
+       "s": "¿Qué anunció Chaeryeong?",
        "o": [
-        "Móviles modernos.",
-        "Teléfonos antiguos, cintas de vídeo y canciones de los noventa.",
-        "Coches eléctricos.",
-        "Redes sociales."
+        "Que dejaba el grupo.",
+        "Su debut como solista.",
+        "Una película.",
+        "Un libro."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "hay teléfonos antiguos, cintas de vídeo y canciones"
+       "ev": "Chaeryeong anunció su debut como solista"
       }
      ]
     },
     {
      "label": "B",
-     "pic": "千年虫",
-     "imgQuery": "millennium bug computer 2000",
+     "pic": "摩洛哥音乐节",
+     "imgQuery": "morocco festival stage night",
      "body": [
-      "A finales de los años noventa, mucha gente temía el llamado «efecto 2000». Se creía que, al llegar el 1 de enero de 2000, muchos ordenadores interpretarían el año «00» como 1900 y que eso provocaría errores en bancos, aeropuertos y hospitales.",
-      "Los gobiernos y las empresas gastaron enormes cantidades de dinero para revisar sus sistemas. Cuando llegó el año nuevo, los problemas fueron mucho menores de lo que se esperaba.",
-      "Hoy algunos piensan que el miedo fue exagerado. Otros, en cambio, creen que si no se hubiera trabajado tanto, el caos habría sido real."
+      "Mawazine es un gran festival de música que se celebra cada año en Rabat, la capital de Marruecos. Por su escenario han pasado artistas de todo el mundo, desde estrellas del pop hasta cantantes árabes tradicionales.",
+      "En junio de 2026, ITZY fue uno de los grupos principales del festival. Para muchos espectadores, que nunca habían visto un concierto de K-pop, fue una auténtica sorpresa.",
+      "Para muchos medios, su presencia en el festival demostró que el K-pop ya tiene un público importante en el norte de África, algo que pocos esperaban hace unos años."
      ],
      "items": [
       {
-       "s": "¿Qué se temía con el «efecto 2000»?",
+       "s": "¿Dónde se celebra Mawazine?",
        "o": [
-        "Que hubiera un terremoto.",
-        "Que los ordenadores confundieran el año 2000 con 1900.",
-        "Que se acabara internet.",
-        "Que llegaran extraterrestres."
+        "En Casablanca.",
+        "En Rabat.",
+        "En Madrid.",
+        "En El Cairo."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "muchos ordenadores interpretarían el año «00» como 1900"
+       "ev": "se celebra cada año en Rabat"
       },
       {
-       "s": "¿Qué hicieron los gobiernos y las empresas?",
+       "s": "¿Qué tipo de artistas actúan allí?",
        "o": [
-        "Nada.",
-        "Revisaron sus sistemas.",
-        "Cerraron los bancos.",
-        "Prohibieron los ordenadores."
+        "Solo cantantes árabes.",
+        "Artistas de todo el mundo.",
+        "Solo grupos de K-pop.",
+        "Solo DJ."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "han pasado artistas de todo el mundo"
+      },
+      {
+       "s": "¿Qué fue el concierto para muchos espectadores?",
+       "o": [
+        "Una decepción.",
+        "Una auténtica sorpresa.",
+        "Algo normal.",
+        "Un concierto aburrido."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "gastaron enormes cantidades de dinero para revisar sus sistemas"
+       "ev": "fue una auténtica sorpresa"
       },
       {
-       "s": "¿Qué pasó al llegar el año 2000?",
+       "s": "Según muchos medios, ¿qué demostró su presencia en el festival?",
        "o": [
-        "Hubo un caos total.",
-        "Los problemas fueron menores de lo esperado.",
-        "Se apagaron todas las luces.",
-        "Los aviones no volaron."
+        "Que el K-pop tiene un público importante en el norte de África.",
+        "Que el festival era pequeño.",
+        "Que ITZY vive en Marruecos.",
+        "Que el K-pop no interesa a nadie."
        ],
-       "a": 1,
-       "e": "第二段。",
-       "ev": "los problemas fueron mucho menores de lo que se esperaba"
-      },
-      {
-       "s": "¿Qué opinan hoy algunas personas?",
-       "o": [
-        "Que todo fue una broma.",
-        "Que sin tanto trabajo el caos habría sido real.",
-        "Que fue culpa de los bancos.",
-        "Que volverá a pasar mañana."
-       ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "si no se hubiera trabajado tanto, el caos habría sido real"
+       "ev": "el K-pop ya tiene un público importante en el norte de África"
       }
      ]
     },
     {
      "label": "C",
-     "pic": "超级英雄",
-     "imgQuery": "superhero cape child",
+     "pic": "自信",
+     "imgQuery": "confident girl mirror smile",
      "body": [
-      "¿Por qué nos gustan tanto los superhéroes? Según algunos psicólogos, porque nos permiten imaginar qué haríamos si fuéramos más fuertes, más rápidos o más valientes de lo que somos.",
-      "Sin embargo, los héroes más queridos no suelen ser perfectos. Tienen miedos, cometen errores y dudan. Por eso series como «The WONDERfools» funcionan tan bien: sus protagonistas son personas corrientes, un poco torpes, que tienen que aprender a ser héroes.",
-      "«Si un héroe fuera perfecto, no podríamos identificarnos con él», explica un guionista. «Lo que nos emociona es ver a alguien normal que decide hacer algo extraordinario.»"
+      "Desde su debut, ITZY ha cantado muchas canciones cuyo mensaje es el mismo: quererse a uno mismo tal como es. Para muchas adolescentes, este mensaje ha sido muy importante.",
+      "Según una psicóloga, lo que necesitan los jóvenes no es escuchar que son perfectos, sino aprender a aceptar sus defectos. «Las canciones que hablan de autoestima ayudan, pero lo que de verdad cambia las cosas es el apoyo de las personas con las que convives», explica.",
+      "Por eso recomienda a los padres que escuchen la música que gusta a sus hijos: puede ser una buena forma de empezar una conversación."
      ],
      "items": [
       {
-       "s": "Según los psicólogos, ¿por qué nos gustan los superhéroes?",
+       "s": "¿Cuál es el mensaje de muchas canciones de ITZY?",
        "o": [
-        "Porque son ricos.",
-        "Porque nos permiten imaginar cómo seríamos con más poder.",
-        "Porque son graciosos.",
-        "Porque son reales."
+        "Ser famoso.",
+        "Quererse a uno mismo tal como es.",
+        "Ganar dinero.",
+        "Estudiar mucho."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "nos permiten imaginar qué haríamos si fuéramos más fuertes"
+       "ev": "quererse a uno mismo tal como es"
       },
       {
-       "s": "¿Cómo son los héroes más queridos?",
+       "s": "Según la psicóloga, ¿qué necesitan los jóvenes?",
        "o": [
-        "Perfectos.",
-        "Tienen miedos y cometen errores.",
-        "Nunca dudan.",
-        "Muy serios."
+        "Escuchar que son perfectos.",
+        "Aprender a aceptar sus defectos.",
+        "Más canciones.",
+        "Menos amigos."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "Tienen miedos, cometen errores y dudan"
+       "ev": "aprender a aceptar sus defectos"
       },
       {
-       "s": "¿Por qué funciona bien «The WONDERfools», según el texto?",
+       "s": "¿Qué es lo que de verdad cambia las cosas?",
        "o": [
-        "Porque tiene mucha violencia.",
-        "Porque sus protagonistas son personas corrientes.",
-        "Porque es muy corta.",
-        "Porque los héroes son famosos."
+        "Las canciones.",
+        "El apoyo de las personas cercanas.",
+        "Los conciertos.",
+        "Las redes sociales."
        ],
        "a": 1,
-       "e": "第二段。",
-       "ev": "sus protagonistas son personas corrientes"
+       "e": "第二段引语。",
+       "ev": "el apoyo de las personas con las que convives"
       },
       {
-       "s": "Según el guionista, ¿qué nos emociona?",
+       "s": "¿Qué recomienda a los padres?",
        "o": [
-        "Ver efectos especiales.",
-        "Ver a alguien normal hacer algo extraordinario.",
-        "Ver héroes perfectos.",
-        "Ver finales tristes."
+        "Prohibir la música.",
+        "Escuchar la música que gusta a sus hijos.",
+        "Comprar entradas.",
+        "Aprender a bailar."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "ver a alguien normal que decide hacer algo extraordinario"
+       "ev": "recomienda a los padres que escuchen la música que gusta a sus hijos"
       }
      ]
     }
@@ -493,41 +494,41 @@
    "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
    "pts": 2,
    "text": [
-    "Si pudieras viajar en el tiempo, ¿a qué año irías? Hicimos esta pregunta a cinco estudiantes de nuestro instituto. {0}",
-    "Marta, de 15 años, iría a 1999. {1} Dice que le encantaría saber cómo era la vida sin redes sociales.",
-    "Pablo elegiría el año 3000. {2}",
-    "Ana viajaría a la época de sus abuelos. {3}",
-    "Y Leo, el más práctico, iría solo a la semana pasada. {4} ¡Ojalá fuera tan fácil!"
+    "Si quieres aprender coreografías de K-pop, no hace falta que vayas a una academia cara. {0}",
+    "Primero, elige una canción cuyo ritmo no sea demasiado rápido. {1}",
+    "Después, busca un vídeo de práctica en el que se vea a las artistas de espaldas o en espejo. {2}",
+    "Divide la coreografía en partes pequeñas y repite cada una hasta que te salga sin pensar. {3}",
+    "Por último, grábate. {4} ¡Y sobre todo, diviértete!"
    ],
    "options": [
-    "Sus respuestas fueron muy diferentes.",
-    "Si viviera en esa época, iría a ver conciertos de los grupos de los noventa.",
-    "Si pudiera ver el futuro, sabría si los coches vuelan de verdad.",
-    "Le gustaría conocerlos cuando eran jóvenes.",
-    "Así podría repetir el examen de matemáticas.",
-    "Todos querían ir al mismo año.",
-    "Ninguno quiso contestar."
+    "Lo que necesitas es paciencia, un espejo y un poco de espacio.",
+    "Las canciones lentas son las que mejor funcionan para empezar.",
+    "Así podrás copiar los movimientos sin confundir la derecha y la izquierda.",
+    "Lo que parece imposible el primer día será fácil en una semana.",
+    "Verte en vídeo es la mejor forma de descubrir lo que tienes que mejorar.",
+    "Las academias de baile cierran en verano.",
+    "ITZY nunca ha publicado vídeos de práctica."
    ],
    "items": [
     {
      "a": 0,
-     "e": "总起：回答各不相同。"
+     "e": "总起：不需要贵的舞蹈学校，需要的是……"
     },
     {
      "a": 1,
-     "e": "解释为什么去 1999 年。"
+     "e": "解释为什么选慢节奏的歌。"
     },
     {
      "a": 2,
-     "e": "解释为什么去 3000 年。"
+     "e": "镜像视频的好处。"
     },
     {
      "a": 3,
-     "e": "解释为什么去祖父母的年代。"
+     "e": "与“分段重复”呼应。"
     },
     {
      "a": 4,
-     "e": "与“最实际”、只回到上周呼应。"
+     "e": "录像的作用。"
     }
    ]
   },
@@ -537,64 +538,65 @@
    "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
    "pts": 1,
    "bank": [
-    "tener",
-    "ser",
-    "poder",
-    "ir",
-    "saber",
-    "hacer",
-    "venir",
-    "estar",
-    "decir",
-    "querer"
+    "que",
+    "quien",
+    "donde",
+    "lo que",
+    "cuyo",
+    "cuya",
+    "el que",
+    "la que",
+    "los que",
+    "cuyos"
    ],
    "items": [
     {
-     "s": "Si ___ (yo) hablar coreano, vería las series sin subtítulos.",
+     "s": "La chica ___ madre es profesora se sienta a mi lado.",
      "a": [
-      "supiera"
+      "cuya"
      ]
     },
     {
-     "s": "Si ___ (tú) más cuidado, no se te romperían las cosas.",
+     "s": "Es el parque ___ ensayamos los sábados.",
      "a": [
-      "tuvieras"
+      "donde"
      ]
     },
     {
-     "s": "Si mi hermano ___ más alto, jugaría al baloncesto.",
+     "s": "No sé ___ pasó ayer en clase.",
      "a": [
-      "fuera"
+      "lo que"
      ]
     },
     {
-     "s": "Si ___ (nosotros) a Seúl, visitaríamos el palacio Gyeongbokgung.",
+     "s": "El cantante ___ canciones escucho siempre es de Corea.",
      "a": [
-      "fuéramos"
+      "cuyas"
      ]
     },
     {
-     "s": "Si no ___ tanto frío, saldríamos a pasear.",
+     "s": "El chico con ___ hablaste es mi primo.",
      "a": [
-      "hiciera"
+      "el que",
+      "quien"
      ]
     },
     {
-     "s": "Si ___ (vosotros) aquí, os lo explicaría mejor.",
+     "s": "Los libros ___ me prestaste son muy interesantes.",
      "a": [
-      "estuvierais"
+      "que"
      ]
     },
     {
-     "s": "Si ___ (yo) volver atrás, haría las cosas de otra manera.",
+     "s": "Es una escritora ___ libro me cambió la vida.",
      "a": [
-      "pudiera"
+      "cuyo"
      ]
     },
     {
-     "s": "Si mis primos ___ a verme, lo pasaríamos genial.",
+     "s": "Esa es la razón por ___ no vine.",
      "a": [
-      "vinieran"
+      "la que"
      ]
     }
    ]
@@ -605,27 +607,27 @@
    "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
    "pts": 2,
    "body": [
-    "Mi abuelo siempre dice que si pudiera elegir un superpoder, elegiría la memoria perfecta. «Si me acordara de todo, no perdería las gafas tres veces al día», bromea.",
-    "Pero cuando le pregunto en serio, me cuenta otra cosa. Dice que, si pudiera volver atrás, pasaría más tiempo con su padre, que murió cuando él era joven. «Si tuviera una sola hora más con él, le diría que estoy orgulloso de todo lo que me enseñó.»",
-    "Desde que me contó eso, intento llamar a mis padres más a menudo. Al fin y al cabo, el tiempo que tenemos con las personas que queremos es el único superpoder real.",
-    "<span style=\"float:right\">（虚构故事）</span>"
+    "Laura tiene dieciséis años y es la capitana de un grupo de baile K-pop de su instituto. El grupo, cuyo nombre es «MIDNIGHT», tiene seis miembros y ensaya tres tardes a la semana en el gimnasio del centro.",
+    "Este año participaron en un concurso nacional donde tenían que bailar una canción de ITZY. Lo que más les costó fue sincronizar los movimientos: cada una tenía un ritmo diferente. Pero la profesora de educación física, a la que pidieron ayuda, les enseñó a contar los tiempos en voz alta.",
+    "Al final quedaron segundas. «Lo importante no fue el premio, sino lo que aprendimos juntas», dice Laura.",
+    "<span style=\"float:right\">（虚构人物）</span>"
    ],
    "items": [
     {
-     "s": "¿Qué superpoder elegiría el abuelo, en broma?",
-     "a": "La memoria perfecta."
+     "s": "¿Cuántos miembros tiene el grupo de Laura?",
+     "a": "Seis."
     },
     {
-     "s": "¿Por qué lo elegiría?",
-     "a": "Para no perder las gafas tres veces al día."
+     "s": "¿Dónde ensaya el grupo?",
+     "a": "En el gimnasio del instituto."
     },
     {
-     "s": "¿Qué haría si pudiera volver atrás?",
-     "a": "Pasaría más tiempo con su padre."
+     "s": "¿Qué fue lo más difícil para ellas?",
+     "a": "Sincronizar los movimientos."
     },
     {
-     "s": "¿Qué hace el narrador desde entonces?",
-     "a": "Intenta llamar a sus padres más a menudo."
+     "s": "¿Qué fue lo importante para Laura?",
+     "a": "Lo que aprendieron juntas, no el premio."
     }
    ]
   },
@@ -634,121 +636,121 @@
    "title": "书面表达",
    "pts": 25,
    "words": 90,
-   "prompt": "如果你一天之内拥有一种超能力,你会选择什么?请写一篇短文,内容包括:<br>(1) 你会选择哪种超能力,为什么;<br>(2) 你会用它做什么(至少三件事);<br>(3) 这一天结束后,你会有什么感受。<br>请正确使用 si + 虚拟式过去时 + 条件式。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
-   "opening": "Si tuviera un superpoder…",
+   "prompt": "请写一篇短文,介绍一个对你很重要的地方(比如练舞的地方、家附近的咖啡馆、学校的某个角落),内容包括:<br>(1) 这个地方在哪里,是什么样子;<br>(2) 你在那里做什么、和谁一起;<br>(3) 它为什么对你重要。<br>请至少使用五个关系代词,其中包括 lo que、donde 和 cuyo/cuya。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Un lugar especial para mí",
    "closing": "(tu nombre)"
   }
  ],
  "points": [
   {
-   "t": "与现实相反的条件句",
-   "q": "1、2、4、5、7、9、11–15、17–26、43–50",
-   "r": "si + 虚拟式过去时，主句条件式：Si tuviera superpoderes, ayudaría a la gente。",
+   "t": "cuyo / cuya / cuyos / cuyas",
+   "q": "1、7、13、16、21、25、43、46、49",
+   "r": "表示所属“……的”，与后面被拥有的名词性数一致：un grupo cuyas actuaciones…",
    "l": []
   },
   {
-   "t": "虚拟式过去时的构成",
-   "q": "全卷",
-   "r": "简单过去时第三人称复数去 -ron 加 -ra：tuvieron → tuviera，fueron → fuera，pudieron → pudiera，hicieron → hiciera，vinieron → viniera。",
+   "t": "lo que",
+   "q": "3、8、11、14、19、20、22、23、45",
+   "r": "中性关系代词，指代事物或整句：Lo que más me gusta es…；…, lo que emocionó a muchos fans。",
    "l": []
   },
   {
-   "t": "真实条件句",
-   "q": "3、10",
-   "r": "si + 陈述式现在时，主句将来时或现在时：Si estudias, aprobarás。",
+   "t": "介词 + 冠词 + que / donde",
+   "q": "2、4、6、9、12、18、44、47、50",
+   "r": "con el que, sobre el que, a la que, por la que；地点 donde。",
    "l": []
   },
   {
-   "t": "对过去的假设（了解）",
-   "q": "6、阅读 B",
-   "r": "si + 虚拟式过去完成时，主句条件完成时：Si me hubieras avisado, te habría esperado。",
+   "t": "quien 泛指",
+   "q": "15",
+   "r": "Quien quiera… = 任何想……的人。",
    "l": []
   }
  ],
  "vocab": [
   [
-   "ambientado, -a",
-   "adj.",
-   "以……为背景的",
-   "Está ambientada en 1999."
-  ],
-  [
-   "torpe",
-   "adj.",
-   "笨拙的",
-   "Personas torpes."
-  ],
-  [
-   "el superpoder",
-   "n.m.",
-   "超能力",
-   "Tienen superpoderes."
-  ],
-  [
-   "verse envuelto/a en",
-   "短语",
-   "被卷入",
-   "Se ve envuelta en un incidente."
-  ],
-  [
-   "el funcionario",
-   "n.m.",
-   "公务员",
-   "Un funcionario investiga."
-  ],
-  [
-   "la desaparición",
+   "la actuación",
    "n.f.",
-   "失踪",
-   "Desapariciones misteriosas."
+   "表演，舞台",
+   "Sus actuaciones son famosas."
   ],
   [
-   "colarse",
-   "v.",
-   "溜进",
-   "Se colaría en el camerino."
+   "seguido, -a",
+   "adj.",
+   "连续的",
+   "Tres conciertos seguidos."
   ],
   [
-   "sin dejar rastro",
-   "短语",
-   "无影无踪",
-   "Desaparecen sin dejar rastro."
+   "el cabeza de cartel",
+   "n.m.",
+   "压轴艺人",
+   "Fueron cabezas de cartel."
   ],
   [
-   "la nostalgia",
+   "la cola",
    "n.f.",
-   "怀旧",
-   "Mezcla acción y nostalgia."
+   "排队的队伍",
+   "La cola duró cinco horas."
   ],
   [
-   "temer",
-   "v.",
-   "害怕",
-   "Mucha gente temía el efecto 2000."
-  ],
-  [
-   "exagerado, -a",
+   "estable",
    "adj.",
-   "夸张的",
-   "El miedo fue exagerado."
+   "稳定的",
+   "Una voz estable."
   ],
   [
-   "corriente",
+   "el / la solista",
+   "n.",
+   "独唱歌手，solo 歌手",
+   "Su debut como solista."
+  ],
+  [
+   "auténtico, -a",
    "adj.",
-   "普通的",
-   "Personas corrientes."
+   "真正的",
+   "Fue una auténtica sorpresa."
   ],
   [
-   "identificarse con",
+   "la autoestima",
+   "n.f.",
+   "自尊，自信",
+   "Canciones sobre autoestima."
+  ],
+  [
+   "el defecto",
+   "n.m.",
+   "缺点",
+   "Aceptar sus defectos."
+  ],
+  [
+   "convivir",
    "v.",
-   "认同，代入",
-   "No podríamos identificarnos con él."
+   "共同生活",
+   "Las personas con las que convives."
   ],
   [
-   "al fin y al cabo",
+   "de espaldas",
    "短语",
-   "毕竟",
-   "Al fin y al cabo, el tiempo es lo más importante."
+   "背对着",
+   "Se ve a las artistas de espaldas."
+  ],
+  [
+   "sincronizar",
+   "v.",
+   "同步",
+   "Sincronizar los movimientos."
+  ],
+  [
+   "la capitana",
+   "n.f.",
+   "队长",
+   "Es la capitana del grupo."
+  ],
+  [
+   "costar",
+   "v.",
+   "难以……；花费",
+   "Lo que más les costó…"
   ]
  ]
 }

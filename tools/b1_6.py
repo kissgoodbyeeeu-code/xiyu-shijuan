@@ -1,7 +1,7 @@
 from b1h import *
 
 # ================= B1-13 女团：ITZY =================
-B1('b1-13', 13, 'ITZY：“舞台女王”的 TUNNEL VISION', '女团', '关系从句进阶：lo que, el/la que, donde, cuyo', ['b1-08', 'b1-07', 'b1-01'], [
+B1('b1-11', 11, 'ITZY：“舞台女王”的 TUNNEL VISION', '女团', '关系从句进阶：lo que, el/la que, donde, cuyo', ['b1-08', 'b1-07', 'b1-01'], [
   mc('ITZY es un grupo ___ actuaciones son famosas en todo el mundo.', ['cuyas', 'cuyos', 'que sus', 'quien'], 'A', 'cuyo 与后面的名词（actuaciones）性数一致：cuyas。'),
   mc('El estadio ___ empezó la gira está en Seúl.', ['donde', 'que', 'quien', 'cuyo'], 'A', '地点：donde = en el que。'),
   mc('___ más me gusta de ITZY es su energía.', ['Lo que', 'El que', 'Que', 'Cual'], 'A', '中性 lo que 作主语。'),
@@ -98,7 +98,7 @@ B1('b1-13', 13, 'ITZY：“舞台女王”的 TUNNEL VISION', '女团', '关系�
  [['la actuación', 'n.f.', '表演，舞台', 'Sus actuaciones son famosas.'], ['seguido, -a', 'adj.', '连续的', 'Tres conciertos seguidos.'], ['el cabeza de cartel', 'n.m.', '压轴艺人', 'Fueron cabezas de cartel.'], ['la cola', 'n.f.', '排队的队伍', 'La cola duró cinco horas.'], ['estable', 'adj.', '稳定的', 'Una voz estable.'], ['el / la solista', 'n.', '独唱歌手，solo 歌手', 'Su debut como solista.'], ['auténtico, -a', 'adj.', '真正的', 'Fue una auténtica sorpresa.'], ['la autoestima', 'n.f.', '自尊，自信', 'Canciones sobre autoestima.'], ['el defecto', 'n.m.', '缺点', 'Aceptar sus defectos.'], ['convivir', 'v.', '共同生活', 'Las personas con las que convives.'], ['de espaldas', '短语', '背对着', 'Se ve a las artistas de espaldas.'], ['sincronizar', 'v.', '同步', 'Sincronizar los movimientos.'], ['la capitana', 'n.f.', '队长', 'Es la capitana del grupo.'], ['costar', 'v.', '难以……；花费', 'Lo que más les costó…']])
 
 # ================= B1-14 明星：张凌赫 =================
-B1('b1-14', 14, '张凌赫：从《少女大人》到《逐玉》', '明星', '评价句中的虚拟式：me parece…que, es increíble que, me sorprende que', ['b1-05', 'b1-04', 'b1-06'], [
+B1('b1-16', 16, '张凌赫：从《少女大人》到《逐玉》', '明星', '评价句中的虚拟式：me parece…que, es increíble que, me sorprende que', ['b1-05', 'b1-04', 'b1-06'], [
   mc('Me parece increíble que una serie china ___ tanto éxito en Netflix.', ['tenga', 'tiene', 'tendrá', 'tuvo'], 'A', 'Me parece + 形容词 + que + 虚拟式。'),
   mc('Me parece que Zhang Linghe ___ un actor muy versátil.', ['es', 'sea', 'fuera', 'será que'], 'A', 'Me parece que（= creo que）+ 陈述式。'),
   mc('Es normal que los fans ___ emocionados con el final.', ['estén', 'están', 'estarán', 'estaban'], 'A', 'Es normal que + 虚拟式。'),
@@ -195,7 +195,7 @@ B1('b1-14', 14, '张凌赫：从《少女大人》到《逐玉》', '明星', '�
  [['versátil', 'adj.', '多才多艺的', 'Un actor versátil.'], ['la ingeniería', 'n.f.', '工程学', 'Estudió ingeniería eléctrica.'], ['el consejero', 'n.m.', '谋士；顾问', 'Un consejero misterioso.'], ['el marqués', 'n.m.', '侯爵，侯爷', 'Interpreta a un marqués.'], ['el fenómeno', 'n.m.', '现象级事物', 'Fue un fenómeno.'], ['a propósito', '短语', '故意地', 'No lo hizo a propósito.'], ['batir récords', '短语', '打破纪录', 'Batió récords.'], ['la carnicera', 'n.f.', '女屠户', 'Una carnicera de pueblo.'], ['el cliché', 'n.m.', '套路', 'No sigue los clichés.'], ['el insomnio', 'n.m.', '失眠', 'Sufre insomnio.'], ['la consulta', 'n.f.', '诊所；咨询', 'Acude a su consulta.'], ['la formación', 'n.f.', '教育背景', 'Formación científica.'], ['dominar', 'v.', '掌握', 'Domina muchos géneros.'], ['amateur', 'adj.', '业余的', 'Un grupo de teatro amateur.']])
 
 # ================= B1-15 女团：ILLIT =================
-B1('b1-15', 15, 'ILLIT：《BREAK EVEN》冲进 Billboard 200 前十', '女团', '让步与目的：aunque, a pesar de que, para que, sin que', ['b1-04', 'b1-05', 'b1-03'], [
+B1('b1-13', 13, 'ILLIT：《BREAK EVEN》冲进 Billboard 200 前十', '女团', '让步与目的：aunque, a pesar de que, para que, sin que', ['b1-04', 'b1-05', 'b1-03'], [
   mc('Aunque ILLIT ___ un grupo joven, ya tiene muchos éxitos.', ['es', 'sea', 'fuera', 'será'], 'A', 'aunque + 陈述式：说话人承认这是事实（“虽然是”）。'),
   mc('Aunque ___ mañana, iré al concierto.', ['llueva', 'llueve', 'lloverá', 'llovió'], 'A', 'aunque + 虚拟式：不确定的假设（“即使下雨”）。'),
   mc('A pesar de que ___ cansadas, las chicas sonrieron hasta el final.', ['estaban', 'estuvieran', 'estén', 'estarán'], 'A', '已知事实：陈述式。'),

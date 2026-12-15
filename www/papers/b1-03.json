@@ -2,14 +2,14 @@
  "id": "b1-03",
  "level": "B1",
  "no": 3,
- "title": "《Teach You a Lesson》：校园里的规则",
- "theme": "韩剧",
- "focus": "命令式：肯定、否定与代词位置",
+ "title": "IVE：《REVIVE+》与第二次世界巡演",
+ "theme": "女团",
+ "focus": "虚拟式：愿望与情感",
  "minutes": 90,
  "units": [
-  "b1-07",
-  "b1-05",
-  "b1-09"
+  "b1-04",
+  "b1-03",
+  "b1-01"
  ],
  "sections": [
   {
@@ -19,169 +19,169 @@
    "pts": 1,
    "items": [
     {
-     "s": "Por favor, ___ (tú) el móvil durante la clase.",
+     "s": "Ojalá IVE ___ a España en su próxima gira.",
      "o": [
-      "apaga",
-      "apagas",
-      "apague",
-      "apagues"
+      "venga",
+      "viene",
+      "vendrá",
+      "vino"
      ],
      "a": 0,
-     "e": "tú 的肯定命令式 = 第三人称单数现在时：apaga。"
+     "e": "Ojalá + 虚拟式现在时：venga。"
     },
     {
-     "s": "No ___ (tú) en los pasillos.",
+     "s": "Espero que te ___ el nuevo álbum.",
      "o": [
-      "corras",
-      "corre",
-      "corres",
-      "corra"
+      "guste",
+      "gusta",
+      "gustará",
+      "gustó"
      ],
      "a": 0,
-     "e": "否定命令式用虚拟式：no corras。"
+     "e": "esperar que + 虚拟式。"
     },
     {
-     "s": "Chicos, ___ los libros en la página 20.",
+     "s": "Me alegra que las chicas ___ tan unidas.",
      "o": [
-      "abrid",
-      "abrir",
-      "abrís",
-      "abráis"
+      "estén",
+      "están",
+      "estarán",
+      "estuvieron"
      ],
      "a": 0,
-     "e": "vosotros 肯定命令式：原形去 -r 加 -d：abrid。"
+     "e": "情感动词 + que + 虚拟式。"
     },
     {
-     "s": "Señor director, ___ (usted) asiento, por favor.",
+     "s": "Quiero ___ el concierto en primera fila.",
      "o": [
-      "tome",
-      "toma",
-      "tomas",
-      "tomad"
+      "ver",
+      "vea",
+      "veo",
+      "veré"
      ],
      "a": 0,
-     "e": "usted 命令式 = 虚拟式：tome。"
+     "e": "主语相同（我想我看）用原形。"
     },
     {
-     "s": "Si tienes un problema, ___ a un profesor.",
+     "s": "Quiero que tú ___ el concierto conmigo.",
      "o": [
-      "díselo",
-      "dísele",
-      "dilo se",
-      "se lo di"
+      "veas",
+      "ves",
+      "ver",
+      "verás"
      ],
      "a": 0,
-     "e": "肯定命令式代词后置并连写：díselo（se + lo）。"
+     "e": "主语不同用 que + 虚拟式。"
     },
     {
-     "s": "No ___ (vosotros) eso en clase.",
+     "s": "A los fans les molesta que la gente ___ las entradas a precios altísimos.",
      "o": [
-      "hagáis",
-      "haced",
-      "hacéis",
-      "hagas"
+      "revenda",
+      "revende",
+      "revenderá",
+      "revendió"
      ],
      "a": 0,
-     "e": "vosotros 否定命令式：no hagáis。"
+     "e": "情感（molestar）+ que + 虚拟式。"
     },
     {
-     "s": "___ (tú) aquí ahora mismo.",
+     "s": "¡Que ___ un buen viaje, chicas!",
      "o": [
-      "Ven",
-      "Vienes",
-      "Venga",
-      "Vengas"
+      "tengáis",
+      "tenéis",
+      "tendréis",
+      "tened"
      ],
      "a": 0,
-     "e": "venir 的 tú 命令式不规则：ven。"
+     "e": "祝愿：¡Que + 虚拟式!"
     },
     {
-     "s": "___ (tú) la verdad, por favor.",
+     "s": "Siento que no ___ (tú) venir a la fiesta.",
      "o": [
-      "Di",
-      "Dice",
-      "Digas",
-      "Dices"
+      "puedas",
+      "puedes",
+      "podrás",
+      "podías"
      ],
      "a": 0,
-     "e": "decir 的 tú 命令式：di。"
+     "e": "sentir que（遗憾）+ 虚拟式。"
     },
     {
-     "s": "No ___ (tú) tarde otra vez.",
+     "s": "Tengo miedo de que se ___ las entradas en un minuto.",
      "o": [
-      "llegues",
-      "llegas",
-      "llega",
-      "llegue"
+      "agoten",
+      "agotan",
+      "agotarán",
+      "agotaron"
      ],
      "a": 0,
-     "e": "llegar 否定命令：no llegues（g → gu）。"
+     "e": "tener miedo de que + 虚拟式。"
     },
     {
-     "s": "El libro es de Ana. No ___ lo des a nadie más.",
+     "s": "Me encanta que Wonyoung ___ tan positiva siempre.",
      "o": [
-      "se",
-      "le",
-      "lo",
-      "te"
+      "sea",
+      "es",
+      "será",
+      "fue"
      ],
      "a": 0,
-     "e": "le/les 在 lo/la 前变 se：no se lo des。"
+     "e": "ser 的虚拟式：sea。"
     },
     {
-     "s": "___ (ustedes) con atención, por favor.",
+     "s": "Esperamos que el grupo ___ muchos premios este año.",
      "o": [
-      "Escuchen",
-      "Escuchad",
-      "Escuchan",
-      "Escucha"
+      "gane",
+      "gana",
+      "ganará",
+      "ganó"
      ],
      "a": 0,
-     "e": "ustedes 命令式 = 虚拟式：escuchen。"
+     "e": "esperar que + 虚拟式。"
     },
     {
-     "s": "Levántate y ___ a clase.",
+     "s": "Ojalá ___ (yo) conseguir una foto firmada.",
      "o": [
-      "ve",
-      "vas",
-      "vayas",
-      "id"
+      "pueda",
+      "puedo",
+      "podré",
+      "pude"
      ],
      "a": 0,
-     "e": "ir 的 tú 命令式：ve。"
+     "e": "poder 虚拟式：pueda（o→ue）。"
     },
     {
-     "s": "Pon la mochila en el suelo, no la ___ en la mesa.",
+     "s": "Es una pena que el concierto ___ tan corto.",
      "o": [
-      "pongas",
-      "pon",
-      "pones",
-      "ponga"
+      "sea",
+      "es",
+      "será",
+      "fue"
      ],
      "a": 0,
-     "e": "否定命令：no la pongas。"
+     "e": "Es una pena que + 虚拟式。"
     },
     {
-     "s": "___ (nosotros) un descanso de cinco minutos.",
+     "s": "Estoy contenta de ___ en el club de fans.",
      "o": [
-      "Hagamos",
-      "Hacemos",
-      "Haced",
-      "Hagan"
+      "estar",
+      "esté",
+      "estoy",
+      "estaré"
      ],
      "a": 0,
-     "e": "nosotros 命令式 = 虚拟式：hagamos（让我们……）。"
+     "e": "主语相同用原形：estoy contenta de estar。"
     },
     {
-     "s": "Sé amable con tus compañeros y no les ___.",
+     "s": "No soporto que me ___ spoilers.",
      "o": [
-      "grites",
-      "gritas",
-      "grita",
-      "grite"
+      "hagan",
+      "hacen",
+      "harán",
+      "hicieron"
      ],
      "a": 0,
-     "e": "否定命令：no les grites。"
+     "e": "no soportar que + 虚拟式；hacer → hagan。"
     }
    ]
   },
@@ -191,112 +191,112 @@
    "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
    "pts": 1,
    "text": [
-    "«Teach You a Lesson» es una serie coreana de Netflix de 2026, basada en un webtoon. Sus protagonistas son Kim Moo-yul, Lee Sung-min, Jin Ki-joo y Pyo Ji-hoon. Fue la serie coreana más vista de Netflix ese año.",
-    "La historia ocurre en un futuro en el que el respeto en los colegios ha desaparecido. Para {0} el orden, el gobierno crea un equipo especial de inspectores. Su líder es Na Hwa-jin, un hombre tranquilo pero muy decidido.",
-    "En el primer episodio, Na Hwa-jin llega a un instituto donde el hijo de un político poderoso hace lo que {1}. Nadie se atreve a {2} nada. Pero Na Hwa-jin entra en la clase y dice: «{3} el móvil y {4} al profesor. Y no {5} que tu padre te salve».",
-    "La serie mezcla acción, humor y temas sociales. Muchos profesores comentaron en las redes que les {6} ver una historia que habla de sus problemas reales.",
-    "Mi profesora de español la vio y nos dio un consejo divertido: «Si algún día no me escucháis, no {7} preocupéis: ¡{8} al inspector Na!». Toda la clase {9} a reír."
+    "IVE es un grupo de seis chicas de la agencia Starship: An Yujin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo. El 23 de febrero de 2026 publicaron su segundo álbum completo, «REVIVE+», con las canciones «Bang Bang» y «Blackhole».",
+    "Antes del lanzamiento, las chicas visitaron un famoso programa de noticias. Jang Wonyoung contó que de pequeña soñaba con ser presentadora de noticias y que le {0} mucho estar allí. Las demás dijeron que esperaban que los fans {1} el álbum tanto como ellas.",
+    "Poco después empezó su segunda gira mundial, «SHOW WHAT I AM», con un concierto en Kuala Lumpur el 4 de abril. Después {2} por Asia, Australia, Nueva Zelanda y Norteamérica.",
+    "Mi prima vive en Toronto y consiguió una entrada para julio. Me escribió: «¡No me {3} que vaya a verlas! Ojalá {4} «Bang Bang» al final». Yo le contesté: «¡Qué envidia! Espero que lo {5} genial y que me {6} muchos vídeos». Ella me prometió: «Te mando todo, y ojalá algún día {7} juntas a un concierto».",
+    "Ahora solo espero que IVE {8} a Europa pronto. ¡Ojalá no {9} mucho tiempo!"
    ],
    "items": [
     {
      "o": [
-      "recuperar",
-      "recupera",
-      "recupere",
-      "recuperó"
+      "hacía ilusión",
+      "hace ilusión",
+      "haga ilusión",
+      "hará ilusión"
      ],
      "a": 0,
-     "e": "para + 原形。"
+     "e": "转述过去的感受：le hacía ilusión。"
     },
     {
      "o": [
-      "quiere",
-      "quiera",
-      "querrá",
-      "quería"
+      "disfrutaran",
+      "disfrutan",
+      "disfrutarán",
+      "disfrutaron"
      ],
      "a": 0,
-     "e": "“想干什么就干什么”：hace lo que quiere。"
+     "e": "主句过去时 esperaban → que + 虚拟式过去时（B1 了解）。"
     },
     {
      "o": [
-      "decirle",
-      "decirse",
-      "diciéndole",
-      "dile"
+      "viajaron",
+      "viajan",
+      "viajarán",
+      "viajen"
      ],
      "a": 0,
-     "e": "atreverse a + 原形，代词后接：decirle。"
+     "e": "叙述过去：简单过去时。"
     },
     {
      "o": [
-      "Guarda",
-      "Guardas",
-      "Guardes",
-      "Guardar"
+      "creo",
+      "creí",
+      "crea",
+      "creeré"
      ],
      "a": 0,
-     "e": "tú 肯定命令：guarda。"
+     "e": "¡No me lo creo! 这里口语“我不敢相信”：no me creo que + 虚拟式。"
     },
     {
      "o": [
-      "escucha",
-      "escuchas",
-      "escuches",
-      "escuchar"
+      "canten",
+      "cantan",
+      "cantarán",
+      "cantaron"
      ],
      "a": 0,
-     "e": "tú 肯定命令：escucha。"
+     "e": "Ojalá + 虚拟式。"
     },
     {
      "o": [
-      "esperes",
-      "esperas",
-      "espera",
-      "esperar"
+      "pases",
+      "pasas",
+      "pasarás",
+      "pasaste"
      ],
      "a": 0,
-     "e": "否定命令：no esperes。"
+     "e": "esperar que + 虚拟式：pasarlo genial。"
     },
     {
      "o": [
-      "encantó",
-      "encanté",
-      "encantaron",
-      "encantaba"
+      "mandes",
+      "mandas",
+      "mandarás",
+      "mandaste"
      ],
      "a": 0,
-     "e": "ver una historia 作主语，单数：encantó。"
+     "e": "与上一空并列：que me mandes。"
     },
     {
      "o": [
-      "os",
-      "se",
-      "nos",
-      "les"
+      "vayamos",
+      "vamos",
+      "iremos",
+      "fuimos"
      ],
      "a": 0,
-     "e": "preocuparse 的 vosotros 形式：no os preocupéis。"
+     "e": "Ojalá + 虚拟式：ir → vayamos。"
     },
     {
      "o": [
-      "llamaré",
-      "llamad",
-      "llamaría",
-      "llame"
+      "venga",
+      "viene",
+      "vendrá",
+      "vino"
      ],
      "a": 0,
-     "e": "老师说“我会叫纳督察来”：将来时。"
+     "e": "esperar que + 虚拟式。"
     },
     {
      "o": [
-      "se echó",
-      "echó",
-      "se echaba",
-      "echaría"
+      "tarden",
+      "tardan",
+      "tardarán",
+      "tardaron"
      ],
      "a": 0,
-     "e": "echarse a reír = 突然笑起来。"
+     "e": "Ojalá + 虚拟式。"
     }
    ]
   },
@@ -308,183 +308,182 @@
    "passages": [
     {
      "label": "A",
-     "pic": "学校走廊",
-     "imgQuery": "school hallway lockers",
+     "pic": "专辑发布会",
+     "imgQuery": "album showcase stage",
      "body": [
-      "Según Netflix, «Teach You a Lesson» fue la serie coreana nueva más vista de la plataforma en 2026. Está basada en un webtoon y fue creada por un equipo de tres guionistas y directores.",
-      "La serie cuenta la historia de un departamento especial que el gobierno crea para proteger a los profesores. Sus inspectores van de colegio en colegio para resolver casos difíciles: estudiantes violentos, padres que amenazan a los profesores o alumnos que difunden mentiras en internet.",
-      "El protagonista, Na Hwa-jin, es un antiguo miembro de las fuerzas especiales. No grita ni pierde la calma, pero siempre consigue que los demás le respeten."
+      "El segundo álbum completo de IVE, «REVIVE+», salió el 23 de febrero de 2026 y llegó al número uno en listas de Corea y de otros países. Fue su primer álbum completo desde «I've IVE», de 2023.",
+      "Un mes antes, el grupo había ganado dos premios importantes en la 40.ª edición de los Golden Disc Awards: uno por el mini álbum «IVE EMPATHY» y otro por la canción «REBEL HEART».",
+      "Además, sus últimos mini álbumes, «IVE EMPATHY» y «IVE SECRET», superaron cada uno el millón de copias vendidas. Para muchos críticos, IVE es uno de los grupos más sólidos de su generación."
      ],
      "items": [
       {
-       "s": "¿En qué se basa la serie?",
+       "s": "¿Qué consiguió «REVIVE+»?",
        "o": [
-        "En una novela.",
-        "En un webtoon.",
-        "En una historia real.",
-        "En una película."
+        "Ser número uno en varias listas.",
+        "Ganar un Grammy.",
+        "Vender diez copias.",
+        "Nada especial."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "llegó al número uno en listas de Corea y de otros países"
+      },
+      {
+       "s": "¿Cuál fue su álbum completo anterior?",
+       "o": [
+        "«IVE SECRET».",
+        "«I've IVE».",
+        "«IVE EMPATHY».",
+        "«REBEL HEART»."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "Está basada en un webtoon"
+       "ev": "su primer álbum completo desde «I've IVE», de 2023"
       },
       {
-       "s": "¿Para qué crea el gobierno el departamento especial?",
+       "s": "¿Cuántos premios ganaron en los Golden Disc Awards?",
        "o": [
-        "Para proteger a los profesores.",
-        "Para cerrar colegios.",
-        "Para vigilar a los padres.",
-        "Para organizar exámenes."
-       ],
-       "a": 0,
-       "e": "第二段。",
-       "ev": "para proteger a los profesores"
-      },
-      {
-       "s": "¿Cuál de estos casos NO se menciona?",
-       "o": [
-        "Estudiantes violentos.",
-        "Padres que amenazan.",
-        "Profesores que roban.",
-        "Mentiras en internet."
-       ],
-       "a": 2,
-       "e": "文中没有提到老师偷东西。",
-       "ev": "estudiantes violentos, padres que amenazan a los profesores o alumnos que difunden mentiras"
-      },
-      {
-       "s": "¿Cómo es Na Hwa-jin?",
-       "o": [
-        "Grita mucho.",
-        "Tranquilo pero consigue respeto.",
-        "Muy nervioso.",
-        "Débil."
+        "Uno.",
+        "Dos.",
+        "Tres.",
+        "Cuatro."
        ],
        "a": 1,
-       "e": "第三段。",
-       "ev": "No grita ni pierde la calma, pero siempre consigue que los demás le respeten"
+       "e": "第二段。",
+       "ev": "había ganado dos premios importantes"
+      },
+      {
+       "s": "¿Qué opinan muchos críticos?",
+       "o": [
+        "Que el grupo es muy sólido.",
+        "Que el grupo va a separarse.",
+        "Que sus canciones son tristes.",
+        "Que venden poco."
+       ],
+       "a": 0,
+       "e": "最后一句。",
+       "ev": "IVE es uno de los grupos más sólidos de su generación"
       }
      ]
     },
     {
      "label": "B",
-     "pic": "学校规章",
-     "imgQuery": "school rules notice board",
+     "pic": "心愿墙",
+     "imgQuery": "wish wall sticky notes",
      "body": [
-      "Normas de convivencia del IES Miramar:",
-      "1. Llega puntual. Si llegas tarde, pide permiso antes de entrar. 2. No uses el móvil en clase; guárdalo en la mochila. 3. Respeta a tus compañeros: no insultes ni te rías de nadie.",
-      "4. Cuida el material del centro. Si rompes algo, comunícaselo al profesor. 5. Si ves un caso de acoso, no te quedes callado: cuéntaselo a un adulto de confianza o escribe al buzón anónimo.",
-      "6. Y lo más importante: pide ayuda cuando la necesites. ¡Estamos aquí para escucharte!",
-      "<span style=\"float:right\">（虚构学校）</span>"
+      "En la entrada del concierto de IVE en Sídney, los organizadores pusieron un «muro de deseos» donde los fans podían dejar mensajes. Estos son algunos de ellos:",
+      "«Ojalá Rei vuelva a cantar en japonés.» — Yui, 15 años. «Espero que las chicas descansen bien después de la gira; trabajan demasiado.» — Liam, 19 años. «Quiero que mi madre se convierta en DIVE como yo. ¡Hoy es su primer concierto!» — Sofía, 14 años.",
+      "«Me alegra que la música me haya hecho tantos amigos.» — Tom, 22 años. Al final de la noche, el muro estaba completamente lleno.",
+      "<span style=\"float:right\">（虚构情景）</span>"
      ],
      "items": [
       {
-       "s": "¿Qué debes hacer si llegas tarde?",
+       "s": "¿Qué era el «muro de deseos»?",
        "o": [
-        "Entrar sin hablar.",
-        "Pedir permiso antes de entrar.",
-        "Volver a casa.",
-        "Esperar fuera toda la clase."
+        "Un muro para pintar.",
+        "Un lugar para dejar mensajes.",
+        "Una pantalla gigante.",
+        "Una tienda."
        ],
        "a": 1,
-       "e": "第 1 条。",
-       "ev": "Si llegas tarde, pide permiso antes de entrar"
+       "e": "第一段。",
+       "ev": "donde los fans podían dejar mensajes"
       },
       {
-       "s": "¿Dónde tienes que guardar el móvil?",
+       "s": "¿Qué desea Liam?",
        "o": [
-        "En la mesa.",
-        "En la mochila.",
-        "En el bolsillo.",
-        "En la secretaría."
+        "Que Rei cante en japonés.",
+        "Que las chicas descansen bien.",
+        "Conocer a Wonyoung.",
+        "Ir a Corea."
        ],
        "a": 1,
-       "e": "第 2 条。",
-       "ev": "guárdalo en la mochila"
+       "e": "Liam 的留言。",
+       "ev": "Espero que las chicas descansen bien después de la gira"
       },
       {
-       "s": "Si ves un caso de acoso, ¿qué puedes hacer?",
+       "s": "¿Por qué es especial el día para la madre de Sofía?",
        "o": [
-        "Quedarte callado.",
-        "Contárselo a un adulto o escribir al buzón anónimo.",
-        "Grabarlo con el móvil.",
-        "Irte a casa."
+        "Es su cumpleaños.",
+        "Es su primer concierto.",
+        "Conoce al grupo.",
+        "Trabaja en el concierto."
        ],
        "a": 1,
-       "e": "第 5 条。",
-       "ev": "cuéntaselo a un adulto de confianza o escribe al buzón anónimo"
+       "e": "Sofía 的留言。",
+       "ev": "¡Hoy es su primer concierto!"
       },
       {
-       "s": "Según las normas, ¿qué es lo más importante?",
+       "s": "¿Por qué está contento Tom?",
        "o": [
-        "Sacar buenas notas.",
-        "Pedir ayuda cuando la necesites.",
-        "Llegar pronto.",
-        "No romper nada."
+        "Porque ganó un premio.",
+        "Porque la música le ha dado muchos amigos.",
+        "Porque es su cumpleaños.",
+        "Porque tiene entradas VIP."
        ],
        "a": 1,
-       "e": "第 6 条。",
-       "ev": "pide ayuda cuando la necesites"
+       "e": "Tom 的留言。",
+       "ev": "Me alegra que la música me haya hecho tantos amigos"
       }
      ]
     },
     {
      "label": "C",
-     "pic": "老师与学生",
-     "imgQuery": "teacher student classroom respect",
+     "pic": "新闻演播室",
+     "imgQuery": "news studio anchor desk",
      "body": [
-      "En los últimos años, muchos profesores en Corea y en otros países han denunciado que sufren estrés por la presión de algunos padres y alumnos. Por eso, varias asociaciones de docentes celebraron que una serie popular hablara de este tema.",
-      "Sin embargo, no todos están de acuerdo con la forma en que lo hace. Algunos críticos piensan que la serie es demasiado violenta y que los problemas de la escuela no se resuelven «dando lecciones» a la fuerza, sino con diálogo y apoyo psicológico.",
-      "Lo que nadie discute es que la serie ha abierto un debate importante: ¿cómo podemos conseguir que la escuela sea un lugar seguro y respetuoso para todos?"
+      "Muchos ídolos del K-pop tenían otros sueños antes de debutar. Jang Wonyoung, de IVE, contó en un programa de noticias que de niña quería ser presentadora. «Es una experiencia nueva estar aquí y me hace mucha ilusión», dijo.",
+      "Los psicólogos explican que los sueños de la infancia no desaparecen: a menudo se transforman. Una niña que quería presentar noticias puede convertirse en una artista que se comunica con millones de personas.",
+      "«Lo importante no es que cumplamos exactamente el sueño que teníamos, sino que mantengamos la ilusión», explica una psicóloga de Madrid. Su consejo para los jóvenes: probar cosas diferentes sin miedo a equivocarse."
      ],
      "items": [
       {
-       "s": "¿Por qué celebraron la serie algunas asociaciones de profesores?",
+       "s": "¿Qué quería ser Jang Wonyoung de niña?",
        "o": [
-        "Porque era gratis.",
-        "Porque hablaba de un problema que sufren los docentes.",
-        "Porque era muy corta.",
-        "Porque salían profesores reales."
+        "Médica.",
+        "Presentadora de noticias.",
+        "Profesora.",
+        "Bailarina de ballet."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "celebraron que una serie popular hablara de este tema"
+       "ev": "de niña quería ser presentadora"
       },
       {
-       "s": "¿Qué critican algunos expertos?",
+       "s": "Según los psicólogos, ¿qué pasa con los sueños de la infancia?",
        "o": [
-        "Que es demasiado violenta.",
-        "Que es aburrida.",
-        "Que los actores son jóvenes.",
-        "Que no tiene humor."
-       ],
-       "a": 0,
-       "e": "第二段。",
-       "ev": "la serie es demasiado violenta"
-      },
-      {
-       "s": "Según esos críticos, ¿cómo deberían resolverse los problemas?",
-       "o": [
-        "Con castigos duros.",
-        "Con diálogo y apoyo psicológico.",
-        "Con más policía.",
-        "Cambiando de colegio."
+        "Desaparecen.",
+        "Se transforman.",
+        "Se cumplen siempre.",
+        "Se olvidan."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "con diálogo y apoyo psicológico"
+       "ev": "a menudo se transforman"
       },
       {
-       "s": "¿Cuál es la idea principal del último párrafo?",
+       "s": "Según la psicóloga, ¿qué es lo importante?",
        "o": [
-        "La serie es mala.",
-        "La serie ha abierto un debate importante.",
-        "Los profesores deben dejar su trabajo.",
-        "Las escuelas son peligrosas."
+        "Cumplir el sueño exacto.",
+        "Mantener la ilusión.",
+        "Ganar dinero.",
+        "Ser famoso."
        ],
        "a": 1,
-       "e": "最后一段。",
-       "ev": "la serie ha abierto un debate importante"
+       "e": "第三段引语。",
+       "ev": "sino que mantengamos la ilusión"
+      },
+      {
+       "s": "¿Qué aconseja a los jóvenes?",
+       "o": [
+        "No cambiar nunca.",
+        "Probar cosas diferentes sin miedo.",
+        "Estudiar solo una carrera.",
+        "Dejar los estudios."
+       ],
+       "a": 1,
+       "e": "最后一句。",
+       "ev": "probar cosas diferentes sin miedo a equivocarse"
       }
      ]
     }
@@ -496,41 +495,41 @@
    "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
    "pts": 2,
    "text": [
-    "¿Empiezas el curso en un instituto nuevo? Es normal estar nervioso. {0}",
-    "El primer día, preséntate a tus compañeros con una sonrisa. {1} A veces una sola frase basta para empezar una amistad.",
-    "Apúntate a alguna actividad extraescolar, como el club de teatro o el equipo de baloncesto. {2}",
-    "Si tienes dudas, no tengas miedo de preguntar. {3} Los profesores y los compañeros mayores suelen estar encantados de ayudar.",
-    "Y sobre todo, sé tú mismo. {4} Con el tiempo, encontrarás a las personas que te valoran tal como eres."
+    "Querida Liz: Te escribo esta carta antes de tu concierto en Melbourne. {0} Aunque seguramente nunca la leas, necesito decirte algunas cosas.",
+    "Primero, gracias por tu voz. {1} Cuando estoy triste, me pongo vuestras canciones y todo parece más fácil.",
+    "Segundo, espero que cuides tu salud. {2} No olvides descansar y comer bien.",
+    "Por último, me alegra mucho que seáis un grupo tan unido. {3} Ojalá sigáis juntas muchos años más.",
+    "Esta noche cantaré todas las canciones contigo. {4} ¡Te quiero mucho! Emma."
    ],
    "options": [
-    "Sigue estos consejos y verás qué rápido te adaptas.",
-    "No esperes a que los demás den el primer paso.",
-    "Allí conocerás a gente con tus mismas aficiones.",
-    "Nadie nace sabiéndolo todo.",
-    "No intentes cambiar para gustar a todo el mundo.",
-    "Los institutos nuevos siempre son mejores que los antiguos.",
-    "Compra todos los libros antes del verano."
+    "Llevo tres días escribiéndola.",
+    "Me encanta que siempre cantes con tanta emoción.",
+    "Sé que las giras son muy cansadas.",
+    "Se nota que os queréis de verdad.",
+    "Espero que me oigas desde el escenario.",
+    "Las entradas eran carísimas.",
+    "Mi canción favorita es de otro grupo."
    ],
    "items": [
     {
      "a": 0,
-     "e": "总起，引出下面的建议。"
+     "e": "与“写这封信”呼应。"
     },
     {
      "a": 1,
-     "e": "与“主动介绍自己”呼应。"
+     "e": "“谢谢你的声音”→ 喜欢你唱歌。"
     },
     {
      "a": 2,
-     "e": "解释参加课外活动的好处。"
+     "e": "解释为什么担心健康。"
     },
     {
      "a": 3,
-     "e": "解释为什么不要怕问问题。"
+     "e": "与“团结”呼应。"
     },
     {
      "a": 4,
-     "e": "与“做你自己”呼应。"
+     "e": "与“今晚我会和你一起唱”呼应。"
     }
    ]
   },
@@ -541,64 +540,64 @@
    "pts": 1,
    "bank": [
     "venir",
-    "decir",
-    "poner",
-    "salir",
-    "hacer",
-    "tener",
-    "ir",
     "ser",
-    "callarse",
-    "sentarse"
+    "tener",
+    "poder",
+    "ir",
+    "hacer",
+    "saber",
+    "estar",
+    "decir",
+    "salir"
    ],
    "items": [
     {
-     "s": "Marta, ___ los deberes antes de ver la tele.",
+     "s": "Ojalá ___ buen tiempo el día del concierto.",
      "a": [
-      "haz"
+      "haga"
      ]
     },
     {
-     "s": "Hijo, ___ paciencia con tu hermano pequeño.",
+     "s": "Espero que mis padres me ___ ir a la fiesta.",
      "a": [
-      "ten"
+      "dejen",
+      "digan"
      ]
     },
     {
-     "s": "Niños, ___ ahora mismo y escuchad.",
+     "s": "Me alegra que ___ (tú) aquí conmigo.",
      "a": [
-      "sentaos",
-      "callaos"
+      "estés"
      ]
     },
     {
-     "s": "Pablo, ___ buena persona y ayuda a tu amigo.",
-     "a": [
-      "sé"
-     ]
-    },
-    {
-     "s": "No ___ (tú) de casa sin las llaves.",
-     "a": [
-      "salgas"
-     ]
-    },
-    {
-     "s": "___ (tú) la mesa, que vamos a cenar.",
-     "a": [
-      "Pon"
-     ]
-    },
-    {
-     "s": "Si te preguntan, no les ___ (tú) nada.",
+     "s": "Quiero que me ___ (tú) la verdad.",
      "a": [
       "digas"
      ]
     },
     {
-     "s": "___ (tú) a la secretaría y pide el formulario.",
+     "s": "Ojalá ___ (nosotros) suerte en el sorteo de entradas.",
      "a": [
-      "Ve"
+      "tengamos"
+     ]
+    },
+    {
+     "s": "Es una pena que no ___ (vosotros) venir.",
+     "a": [
+      "podáis"
+     ]
+    },
+    {
+     "s": "Mis amigos esperan que el nuevo álbum ___ pronto.",
+     "a": [
+      "salga"
+     ]
+    },
+    {
+     "s": "¡Que te ___ bien en el examen!",
+     "a": [
+      "vaya"
      ]
     }
    ]
@@ -609,27 +608,27 @@
    "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
    "pts": 2,
    "body": [
-    "Querido Leo: Mañana empiezas en el instituto y sé que estás nervioso. Como soy tu hermana mayor, te doy algunos consejos.",
-    "Primero, no llegues tarde: el primer día es importante. Lleva siempre una botella de agua y algo de comer. Segundo, no tengas vergüenza de hablar con tus compañeros; la mayoría también está nerviosa.",
-    "Tercero, si alguien te molesta o te trata mal, no te calles: cuéntaselo a un profesor o a mí. Y por último, diviértete. Estos años pasan muy rápido. Te quiere, Sara.",
-    "<span style=\"float:right\">（虚构书信）</span>"
+    "Hola, me llamo Nora y tengo dieciséis años. Desde que descubrí a IVE, mi vida ha cambiado un poco. Antes era muy tímida y no hablaba con nadie en clase. Pero un día vi a una compañera con una funda de móvil de IVE y le pregunté si era fan.",
+    "Ahora somos inseparables. Los viernes ensayamos coreografías en el parque y grabamos vídeos. Mi madre dice que le alegra que tenga una amiga tan buena. Mi sueño es que algún día vayamos juntas a un concierto en Seúl.",
+    "Ojalá mis padres me dejen ir cuando cumpla dieciocho años. ¡Ya estoy ahorrando!",
+    "<span style=\"float:right\">（虚构人物）</span>"
    ],
    "items": [
     {
-     "s": "¿Por qué escribe Sara a Leo?",
-     "a": "Porque Leo empieza mañana en el instituto y está nervioso."
+     "s": "¿Cómo era Nora antes?",
+     "a": "Muy tímida; no hablaba con nadie en clase."
     },
     {
-     "s": "¿Qué debe llevar Leo siempre?",
-     "a": "Una botella de agua y algo de comer."
+     "s": "¿Cómo conoció a su amiga?",
+     "a": "Vio su funda de móvil de IVE y le preguntó si era fan."
     },
     {
-     "s": "¿Por qué no debe tener vergüenza de hablar?",
-     "a": "Porque la mayoría de sus compañeros también está nerviosa."
+     "s": "¿Qué hacen los viernes?",
+     "a": "Ensayan coreografías en el parque y graban vídeos."
     },
     {
-     "s": "¿Qué debe hacer si alguien le trata mal?",
-     "a": "Contárselo a un profesor o a su hermana."
+     "s": "¿Cuál es su sueño?",
+     "a": "Ir juntas a un concierto en Seúl."
     }
    ]
   },
@@ -638,121 +637,121 @@
    "title": "书面表达",
    "pts": 25,
    "words": 90,
-   "prompt": "一位西班牙同学下学期要来你的学校交换学习。请给他/她写一封邮件,给出建议,内容包括:<br>(1) 学校的作息和规定;<br>(2) 至少四条建议(做什么、不要做什么);<br>(3) 欢迎他/她的话。<br>请使用肯定和否定命令式,并注意代词的位置。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
-   "opening": "Hola, Daniel:",
-   "closing": "¡Te esperamos!<br>(tu nombre)"
+   "prompt": "你最喜欢的组合即将开始新的世界巡演。请给组合中的一位成员写一封信,内容包括:<br>(1) 你为什么喜欢她;<br>(2) 你对她和巡演的祝愿(至少三个);<br>(3) 你自己的一个愿望。<br>请使用 ojalá、espero que、me alegra que、quiero que 等结构。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Querida …:",
+   "closing": "Con cariño,<br>(tu nombre)"
   }
  ],
  "points": [
   {
-   "t": "tú / vosotros 的肯定命令式",
-   "q": "1、3、7、8、12、19–20、43–50",
-   "r": "tú：第三人称单数现在时（habla）；vosotros：原形去 -r 加 -d（hablad）。不规则 tú：ven, di, haz, pon, sal, ten, ve, sé。",
+   "t": "虚拟式现在时的构成",
+   "q": "全卷",
+   "r": "-ar → -e（hable）；-er/-ir → -a（coma, viva）；不规则：sea, esté, vaya, haga, tenga, venga, diga, salga, pueda。",
    "l": []
   },
   {
-   "t": "否定命令式与 usted(es)",
-   "q": "2、4、6、9、11、13、14、15、21",
-   "r": "否定命令及 usted/ustedes/nosotros 一律用虚拟式现在时：no corras, tome usted, escuchen, hagamos。",
+   "t": "愿望：ojalá / esperar que / querer que",
+   "q": "1、2、5、7、11、12、20–25、43–50",
+   "r": "主语不同 → que + 虚拟式；主语相同 → 原形（Quiero ver / Quiero que veas）。",
    "l": []
   },
   {
-   "t": "代词的位置",
-   "q": "5、10、15、18、23",
-   "r": "肯定命令代词后置连写（díselo, sentaos）；否定命令代词前置（no se lo des）；le/les + lo/la → se lo/la。",
+   "t": "情感：alegrar, molestar, sentir, tener miedo de",
+   "q": "3、6、8、9、10、13、15",
+   "r": "情感动词 + que + 虚拟式：Me alegra que estén unidas。",
    "l": []
   },
   {
-   "t": "七选五：建议类文章",
-   "q": "38–42",
-   "r": "每条建议后通常跟原因或结果，注意代词和逻辑词。",
+   "t": "祝愿句 ¡Que…!",
+   "q": "7、50",
+   "r": "¡Que tengáis un buen viaje! ¡Que te vaya bien!",
    "l": []
   }
  ],
  "vocab": [
   [
-   "el respeto",
+   "el lanzamiento",
    "n.m.",
-   "尊重",
-   "El respeto ha desaparecido."
+   "发行",
+   "Antes del lanzamiento del álbum."
   ],
   [
-   "el orden",
-   "n.m.",
-   "秩序",
-   "Recuperar el orden."
-  ],
-  [
-   "el inspector",
-   "n.m.",
-   "督察",
-   "Un equipo de inspectores."
-  ],
-  [
-   "decidido, -a",
-   "adj.",
-   "果断的",
-   "Un hombre muy decidido."
-  ],
-  [
-   "atreverse a",
-   "v.",
-   "敢于",
-   "Nadie se atreve a decirle nada."
-  ],
-  [
-   "poderoso, -a",
-   "adj.",
-   "有权势的",
-   "Un político poderoso."
-  ],
-  [
-   "amenazar",
-   "v.",
-   "威胁",
-   "Padres que amenazan."
-  ],
-  [
-   "difundir",
-   "v.",
-   "传播",
-   "Difunden mentiras."
-  ],
-  [
-   "la convivencia",
+   "la presentadora",
    "n.f.",
-   "共处",
-   "Normas de convivencia."
+   "主持人",
+   "Quería ser presentadora."
   ],
   [
-   "el acoso",
-   "n.m.",
-   "霸凌；骚扰",
-   "Un caso de acoso."
+   "hacer ilusión",
+   "短语",
+   "令人期待/高兴",
+   "Me hace mucha ilusión."
   ],
   [
-   "el buzón",
-   "n.m.",
-   "信箱",
-   "El buzón anónimo."
-  ],
-  [
-   "denunciar",
+   "agotarse",
    "v.",
-   "揭露；举报",
-   "Han denunciado el estrés."
+   "售罄",
+   "Se agotaron las entradas."
   ],
   [
-   "el docente",
-   "n.m.",
-   "教师",
-   "Asociaciones de docentes."
-  ],
-  [
-   "adaptarse",
+   "revender",
    "v.",
-   "适应",
-   "Te adaptarás rápido."
+   "倒卖",
+   "Revenden las entradas."
+  ],
+  [
+   "unido, -a",
+   "adj.",
+   "团结的",
+   "Un grupo muy unido."
+  ],
+  [
+   "sólido, -a",
+   "adj.",
+   "稳固的，扎实的",
+   "Un grupo sólido."
+  ],
+  [
+   "el muro",
+   "n.m.",
+   "墙",
+   "El muro de deseos."
+  ],
+  [
+   "transformarse",
+   "v.",
+   "转变",
+   "Los sueños se transforman."
+  ],
+  [
+   "mantener",
+   "v.",
+   "保持",
+   "Mantener la ilusión."
+  ],
+  [
+   "equivocarse",
+   "v.",
+   "犯错",
+   "Sin miedo a equivocarse."
+  ],
+  [
+   "inseparable",
+   "adj.",
+   "形影不离的",
+   "Somos inseparables."
+  ],
+  [
+   "la funda",
+   "n.f.",
+   "套子；手机壳",
+   "Una funda de móvil."
+  ],
+  [
+   "soportar",
+   "v.",
+   "忍受",
+   "No soporto los spoilers."
   ]
  ]
 }

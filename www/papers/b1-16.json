@@ -1,0 +1,758 @@
+{
+ "id": "b1-16",
+ "level": "B1",
+ "no": 16,
+ "title": "张凌赫：从《少女大人》到《逐玉》",
+ "theme": "明星",
+ "focus": "评价句中的虚拟式：me parece…que, es increíble que, me sorprende que",
+ "minutes": 90,
+ "units": [
+  "b1-05",
+  "b1-04",
+  "b1-06"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Me parece increíble que una serie china ___ tanto éxito en Netflix.",
+     "o": [
+      "tenga",
+      "tiene",
+      "tendrá",
+      "tuvo"
+     ],
+     "a": 0,
+     "e": "Me parece + 形容词 + que + 虚拟式。"
+    },
+    {
+     "s": "Me parece que Zhang Linghe ___ un actor muy versátil.",
+     "o": [
+      "es",
+      "sea",
+      "fuera",
+      "será que"
+     ],
+     "a": 0,
+     "e": "Me parece que（= creo que）+ 陈述式。"
+    },
+    {
+     "s": "Es normal que los fans ___ emocionados con el final.",
+     "o": [
+      "estén",
+      "están",
+      "estarán",
+      "estaban"
+     ],
+     "a": 0,
+     "e": "Es normal que + 虚拟式。"
+    },
+    {
+     "s": "Me sorprende que ___ ingeniería antes de ser actor.",
+     "o": [
+      "estudiara",
+      "estudió",
+      "estudia",
+      "estudiará"
+     ],
+     "a": 0,
+     "e": "对过去事实的情感评价：que + 虚拟式过去时（B1 了解）。"
+    },
+    {
+     "s": "Es lógico que la serie ___ en tantos países.",
+     "o": [
+      "se vea",
+      "se ve",
+      "se verá",
+      "se vio"
+     ],
+     "a": 0,
+     "e": "Es lógico que + 虚拟式。"
+    },
+    {
+     "s": "Es evidente que el público ___ esta pareja.",
+     "o": [
+      "adora",
+      "adore",
+      "adorara",
+      "adorase"
+     ],
+     "a": 0,
+     "e": "Es evidente que（确定）+ 陈述式。"
+    },
+    {
+     "s": "Me parece genial que ___ (ellos) una segunda temporada.",
+     "o": [
+      "hagan",
+      "hacen",
+      "harán",
+      "hicieron"
+     ],
+     "a": 0,
+     "e": "评价 + 虚拟式。"
+    },
+    {
+     "s": "Es una lástima que la serie ___ ya.",
+     "o": [
+      "termine",
+      "termina",
+      "terminará",
+      "terminaba"
+     ],
+     "a": 0,
+     "e": "Es una lástima que + 虚拟式。"
+    },
+    {
+     "s": "Es raro que no ___ (tú) visto «逐玉».",
+     "o": [
+      "hayas",
+      "has",
+      "habías",
+      "habrás"
+     ],
+     "a": 0,
+     "e": "虚拟式现在完成时：hayas visto。"
+    },
+    {
+     "s": "Me molesta que la gente ___ spoilers en los comentarios.",
+     "o": [
+      "ponga",
+      "pone",
+      "pondrá",
+      "puso"
+     ],
+     "a": 0,
+     "e": "Me molesta que + 虚拟式。"
+    },
+    {
+     "s": "Está claro que ___ el actor del momento.",
+     "o": [
+      "es",
+      "sea",
+      "fuera",
+      "esté"
+     ],
+     "a": 0,
+     "e": "Está claro que（确定）+ 陈述式。"
+    },
+    {
+     "s": "Es fantástico que un actor ___ tantos géneros distintos.",
+     "o": [
+      "domine",
+      "domina",
+      "dominará",
+      "dominó"
+     ],
+     "a": 0,
+     "e": "评价 + 虚拟式。"
+    },
+    {
+     "s": "No es verdad que solo ___ papeles históricos.",
+     "o": [
+      "haga",
+      "hace",
+      "hará",
+      "hizo"
+     ],
+     "a": 0,
+     "e": "否定 + 虚拟式。"
+    },
+    {
+     "s": "Es mejor ___ la serie en versión original.",
+     "o": [
+      "ver",
+      "veas",
+      "vea",
+      "vemos"
+     ],
+     "a": 0,
+     "e": "无人称评价且没有具体主语：es mejor + 原形。"
+    },
+    {
+     "s": "Me alegra mucho que mi serie favorita ___ ganado un premio.",
+     "o": [
+      "haya",
+      "ha",
+      "había",
+      "habrá"
+     ],
+     "a": 0,
+     "e": "que + 虚拟式现在完成时：haya ganado。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "Zhang Linghe es un actor chino que mide 1,90 metros y que estudió ingeniería eléctrica en la universidad. Mucha gente se sorprende de que un estudiante de ingeniería {0} acabado siendo actor. Debutó en 2020 con la serie «少女大人» y se hizo muy conocido en 2022 gracias a «苍兰诀».",
+    "Desde entonces ha hecho papeles muy distintos: un consejero misterioso en «宁安如梦», un médico tradicional chino en «爱你» y un marqués en «逐玉». Es impresionante que en pocos años {1} pasar de papeles secundarios a protagonista.",
+    "«逐玉», que se estrenó en marzo de 2026 junto a Tian Xiwei, fue un fenómeno. Según varios medios, fue la única serie china que entró en el top 100 global de Netflix y estuvo cuatro semanas en el top 10 de series de habla no inglesa. Es lógico que el actor {2} ahora uno de los más buscados de su generación.",
+    "A mi madre le parece extraño que yo {3} tantas horas viendo series chinas, pero a mí me parece normal: ¡es la mejor forma de aprender chino! Lo que sí me molesta es que mis amigos me {4} spoilers. Ayer, por ejemplo, mi amiga me contó el final antes de que yo lo {5}. Me pareció fatal que lo {6}, aunque ella dice que no lo hizo a propósito.",
+    "De todos modos, es evidente que Zhang Linghe {7} en su mejor momento. Me encantaría que {8} pronto una serie moderna. ¡Ojalá no {9} mucho!"
+   ],
+   "items": [
+    {
+     "o": [
+      "haya",
+      "ha",
+      "había",
+      "habrá"
+     ],
+     "a": 0,
+     "e": "sorprenderse de que + 虚拟式现在完成时。"
+    },
+    {
+     "o": [
+      "haya conseguido",
+      "ha conseguido",
+      "consiguió",
+      "conseguirá"
+     ],
+     "a": 0,
+     "e": "评价 + 虚拟式现在完成时。"
+    },
+    {
+     "o": [
+      "sea",
+      "es",
+      "será",
+      "era"
+     ],
+     "a": 0,
+     "e": "Es lógico que + 虚拟式。"
+    },
+    {
+     "o": [
+      "pase",
+      "paso",
+      "pasaré",
+      "pasé"
+     ],
+     "a": 0,
+     "e": "parecer extraño que + 虚拟式。"
+    },
+    {
+     "o": [
+      "cuenten",
+      "cuentan",
+      "contarán",
+      "contaron"
+     ],
+     "a": 0,
+     "e": "me molesta que + 虚拟式。"
+    },
+    {
+     "o": [
+      "viera",
+      "vi",
+      "veo",
+      "vería"
+     ],
+     "a": 0,
+     "e": "antes de que + 虚拟式（过去语境用虚拟式过去时）。"
+    },
+    {
+     "o": [
+      "hiciera",
+      "hizo",
+      "hace",
+      "haría"
+     ],
+     "a": 0,
+     "e": "过去的评价：me pareció fatal que + 虚拟式过去时。"
+    },
+    {
+     "o": [
+      "está",
+      "esté",
+      "estuviera",
+      "estará que"
+     ],
+     "a": 0,
+     "e": "es evidente que（确定）+ 陈述式。"
+    },
+    {
+     "o": [
+      "hiciera",
+      "hace",
+      "hará",
+      "haga ya"
+     ],
+     "a": 0,
+     "e": "Me encantaría que + 虚拟式过去时。"
+    },
+    {
+     "o": [
+      "tarde",
+      "tarda",
+      "tardará",
+      "tardó"
+     ],
+     "a": 0,
+     "e": "Ojalá + 虚拟式。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "古风侯爷",
+     "imgQuery": "ancient chinese general costume",
+     "body": [
+      "«逐玉» se estrenó en marzo de 2026 y, desde el primer día, batió récords en las plataformas chinas. La protagonizan Tian Xiwei, que interpreta a Fan Changyu, una carnicera de pueblo muy fuerte y valiente, y Zhang Linghe, que da vida a Xie Zheng, un marqués que ha perdido su posición.",
+      "A muchos espectadores les gustó que la historia no siguiera los clichés habituales: los dos protagonistas son fuertes y se salvan el uno al otro.",
+      "Fuera de China, la serie también tuvo un gran éxito: se emitió en más de 190 países y regiones, y estuvo varias semanas entre las series de habla no inglesa más vistas de Netflix."
+     ],
+     "items": [
+      {
+       "s": "¿A quién interpreta Tian Xiwei?",
+       "o": [
+        "A una princesa.",
+        "A una carnicera de pueblo.",
+        "A una médica.",
+        "A una profesora."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "una carnicera de pueblo muy fuerte y valiente"
+      },
+      {
+       "s": "¿Quién es Xie Zheng?",
+       "o": [
+        "Un marqués que ha perdido su posición.",
+        "Un cocinero.",
+        "Un estudiante.",
+        "Un emperador."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "un marqués que ha perdido su posición"
+      },
+      {
+       "s": "¿Qué les gustó a muchos espectadores?",
+       "o": [
+        "Que no siguiera los clichés habituales.",
+        "Que fuera muy corta.",
+        "Que no hubiera amor.",
+        "Que fuera en inglés."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "que la historia no siguiera los clichés habituales"
+      },
+      {
+       "s": "¿En cuántos países y regiones se emitió?",
+       "o": [
+        "En unos 20.",
+        "En más de 190.",
+        "Solo en China.",
+        "En 12."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "se emitió en más de 190 países y regiones"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "中医诊所",
+     "imgQuery": "traditional chinese medicine clinic herbs",
+     "body": [
+      "En «爱你» (2025), Zhang Linghe interpreta a He Suye, un médico de medicina tradicional china amable y paciente. La protagonista es Shen Xifan, la gerente de un hotel que sufre insomnio y que acude a su consulta.",
+      "A diferencia de otras series con mucha acción, esta tiene un ritmo tranquilo y está llena de pequeños momentos cotidianos. Muchos espectadores dijeron que verla les ayudaba a relajarse después de un día de trabajo.",
+      "Según la plataforma iQIYI, fue la serie china más vista de su versión internacional en 2025."
+     ],
+     "items": [
+      {
+       "s": "¿Qué profesión tiene He Suye?",
+       "o": [
+        "Profesor.",
+        "Médico de medicina tradicional china.",
+        "Cocinero.",
+        "Abogado."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "un médico de medicina tradicional china"
+      },
+      {
+       "s": "¿Qué problema tiene la protagonista?",
+       "o": [
+        "Insomnio.",
+        "Miedo a volar.",
+        "No tiene trabajo.",
+        "Está perdida."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "sufre insomnio"
+      },
+      {
+       "s": "¿Cómo es el ritmo de la serie?",
+       "o": [
+        "Muy rápido.",
+        "Tranquilo.",
+        "Violento.",
+        "Irregular."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "tiene un ritmo tranquilo"
+      },
+      {
+       "s": "¿Qué consiguió la serie en 2025, según iQIYI?",
+       "o": [
+        "Ser la más vista de su versión internacional.",
+        "Ganar un Oscar.",
+        "Ser cancelada.",
+        "Rodarse en Europa."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "fue la serie china más vista de su versión internacional en 2025"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "理工科学生",
+     "imgQuery": "engineering student lab",
+     "body": [
+      "Es cada vez más frecuente que actores y cantantes tengan estudios universitarios que no tienen nada que ver con el arte. En China, por ejemplo, Zhang Linghe estudió ingeniería eléctrica, y en otros países hay actores que han estudiado medicina, derecho o matemáticas.",
+      "Según una profesora de arte dramático, no es extraño que personas con formación científica sean buenos actores. «Para interpretar un papel hay que analizar, observar y entender cómo funcionan las cosas. Es lógico que esas habilidades sirvan en un rodaje», explica.",
+      "Su consejo para los jóvenes: no tener miedo de cambiar de camino. «Lo que aprendes nunca se pierde.»"
+     ],
+     "items": [
+      {
+       "s": "¿Qué es cada vez más frecuente?",
+       "o": [
+        "Que los actores no estudien.",
+        "Que los actores tengan estudios no artísticos.",
+        "Que los actores sean médicos.",
+        "Que los cantantes no canten."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "tengan estudios universitarios que no tienen nada que ver con el arte"
+      },
+      {
+       "s": "¿Qué estudió Zhang Linghe?",
+       "o": [
+        "Medicina.",
+        "Ingeniería eléctrica.",
+        "Derecho.",
+        "Matemáticas."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "Zhang Linghe estudió ingeniería eléctrica"
+      },
+      {
+       "s": "Según la profesora, ¿qué habilidades sirven en un rodaje?",
+       "o": [
+        "Analizar, observar y entender.",
+        "Cantar y bailar.",
+        "Correr rápido.",
+        "Hablar idiomas."
+       ],
+       "a": 0,
+       "e": "第二段引语。",
+       "ev": "hay que analizar, observar y entender"
+      },
+      {
+       "s": "¿Cuál es su consejo para los jóvenes?",
+       "o": [
+        "Estudiar solo arte.",
+        "No tener miedo de cambiar de camino.",
+        "Dejar los estudios.",
+        "Ser ingeniero."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "no tener miedo de cambiar de camino"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Querido diario: Hoy he terminado «逐玉» y no sé qué hacer con mi vida. {0}",
+    "Lo que más me ha gustado es la protagonista. {1} Además, me parece genial que no necesite que nadie la salve.",
+    "Eso sí, me ha dado pena que algunos personajes secundarios desaparezcan tan pronto. {2}",
+    "Mi hermano dice que es ridículo que llore con una serie. {3}",
+    "Ahora necesito una serie nueva. {4} ¡Mañana empiezo «爱你»!"
+   ],
+   "options": [
+    "Es increíble que una serie de 40 episodios se me haya hecho tan corta.",
+    "Es raro que en una serie histórica la chica sea la más fuerte de todas.",
+    "Me habría gustado que la serie hablara más de ellos.",
+    "Pero él lloró viendo un partido de fútbol la semana pasada.",
+    "Mi amiga me ha recomendado otra del mismo actor.",
+    "No me gustan nada las series históricas.",
+    "Es la primera serie que veo en mi vida."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "“看完了不知道干什么”→ 40 集也觉得短。"
+    },
+    {
+     "a": 1,
+     "e": "解释为什么喜欢女主。"
+    },
+    {
+     "a": 2,
+     "e": "与“配角消失太早”呼应。"
+    },
+    {
+     "a": 3,
+     "e": "对哥哥的反驳。"
+    },
+    {
+     "a": 4,
+     "e": "与“需要新剧”“明天开始看《爱你》”呼应。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "ser",
+    "tener",
+    "estar",
+    "venir",
+    "hacer",
+    "poder",
+    "saber",
+    "ir",
+    "decir",
+    "haber"
+   ],
+   "items": [
+    {
+     "s": "Es increíble que mi abuela ___ usar TikTok.",
+     "a": [
+      "sepa"
+     ]
+    },
+    {
+     "s": "Me parece raro que no ___ nadie en casa.",
+     "a": [
+      "haya",
+      "esté"
+     ]
+    },
+    {
+     "s": "Es normal que ___ (tú) nervioso antes de un examen.",
+     "a": [
+      "estés"
+     ]
+    },
+    {
+     "s": "Es una pena que no ___ (vosotros) venir a la fiesta.",
+     "a": [
+      "podáis"
+     ]
+    },
+    {
+     "s": "Me sorprende que ___ (ellos) tanto calor en diciembre.",
+     "a": [
+      "haga"
+     ]
+    },
+    {
+     "s": "Es lógico que ___ (tú) sueño: te acostaste a las tres.",
+     "a": [
+      "tengas"
+     ]
+    },
+    {
+     "s": "Me parece fatal que me ___ mentiras.",
+     "a": [
+      "digan",
+      "digas"
+     ]
+    },
+    {
+     "s": "Es fantástico que mi primo ___ a vivir a mi ciudad.",
+     "a": [
+      "venga",
+      "vaya"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Mi prima Lucía estudia ingeniería industrial, pero su verdadera pasión es el teatro. Desde los catorce años actúa en un grupo de teatro amateur de su barrio.",
+    "Sus padres querían que estudiara una carrera «con futuro», y ella aceptó. Sin embargo, le parece importante no abandonar el teatro. «Es verdad que tengo menos tiempo libre, pero es increíble lo que aprendo en el escenario: a hablar en público, a trabajar en equipo y a no tener miedo», dice.",
+    "Cuando le conté que Zhang Linghe había estudiado ingeniería, se rio: «¡Entonces todavía hay esperanza para mí!».",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Qué estudia Lucía?",
+     "a": "Ingeniería industrial."
+    },
+    {
+     "s": "¿Desde cuándo hace teatro?",
+     "a": "Desde los catorce años."
+    },
+    {
+     "s": "¿Qué aprende en el escenario?",
+     "a": "A hablar en público, a trabajar en equipo y a no tener miedo."
+    },
+    {
+     "s": "¿Por qué se rio cuando le hablaron de Zhang Linghe?",
+     "a": "Porque él también estudió ingeniería y llegó a ser actor."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "请写一篇影评,评价你最近看过的一部剧或电影,内容包括:<br>(1) 作品的基本信息和剧情简介;<br>(2) 你喜欢和不喜欢的地方;<br>(3) 你是否推荐,为什么。<br>请至少使用五个评价结构:me parece + adj. + que, es increíble que, me sorprende que, es una pena que, es evidente que…,注意何时用虚拟式。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Mi opinión sobre…",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "评价句 + 虚拟式",
+   "q": "1、3、5、7、8、10、12、16–21、43–50",
+   "r": "Me parece / Es + 形容词或名词（increíble, normal, lógico, una pena）+ que + 虚拟式。",
+   "l": []
+  },
+  {
+   "t": "确定性表达 + 陈述式",
+   "q": "2、6、11、23",
+   "r": "Me parece que, Es evidente que, Está claro que, Es verdad que + 陈述式。",
+   "l": []
+  },
+  {
+   "t": "虚拟式现在完成时",
+   "q": "9、15、16、17",
+   "r": "haya, hayas, haya… + 过去分词：对已完成的事表示评价或情感。",
+   "l": []
+  },
+  {
+   "t": "无具体主语用原形",
+   "q": "14",
+   "r": "Es mejor ver la serie en versión original。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "versátil",
+   "adj.",
+   "多才多艺的",
+   "Un actor versátil."
+  ],
+  [
+   "la ingeniería",
+   "n.f.",
+   "工程学",
+   "Estudió ingeniería eléctrica."
+  ],
+  [
+   "el consejero",
+   "n.m.",
+   "谋士；顾问",
+   "Un consejero misterioso."
+  ],
+  [
+   "el marqués",
+   "n.m.",
+   "侯爵，侯爷",
+   "Interpreta a un marqués."
+  ],
+  [
+   "el fenómeno",
+   "n.m.",
+   "现象级事物",
+   "Fue un fenómeno."
+  ],
+  [
+   "a propósito",
+   "短语",
+   "故意地",
+   "No lo hizo a propósito."
+  ],
+  [
+   "batir récords",
+   "短语",
+   "打破纪录",
+   "Batió récords."
+  ],
+  [
+   "la carnicera",
+   "n.f.",
+   "女屠户",
+   "Una carnicera de pueblo."
+  ],
+  [
+   "el cliché",
+   "n.m.",
+   "套路",
+   "No sigue los clichés."
+  ],
+  [
+   "el insomnio",
+   "n.m.",
+   "失眠",
+   "Sufre insomnio."
+  ],
+  [
+   "la consulta",
+   "n.f.",
+   "诊所；咨询",
+   "Acude a su consulta."
+  ],
+  [
+   "la formación",
+   "n.f.",
+   "教育背景",
+   "Formación científica."
+  ],
+  [
+   "dominar",
+   "v.",
+   "掌握",
+   "Domina muchos géneros."
+  ],
+  [
+   "amateur",
+   "adj.",
+   "业余的",
+   "Un grupo de teatro amateur."
+  ]
+ ]
+}

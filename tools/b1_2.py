@@ -100,7 +100,7 @@ B1('b1-02', 2, '《嫁金钗》：如果是你，你会怎么做？', '国剧', 
  [['estrenarse', 'v.', '首播，首映', 'Se estrenó el 16 de octubre.'], ['emitir', 'v.', '播出', 'Se emitió en CCTV-8.'], ['interpretar', 'v.', '饰演', 'Interpreta a dos personajes.'], ['el heredero', 'n.m.', '继承人；世子', 'Un joven heredero.'], ['herido, -a', 'adj.', '受伤的', 'Está gravemente herido.'], ['ocupar el lugar de', '短语', '代替某人的位置', 'Ocupa su lugar.'], ['confiar en', 'v.', '信任', 'No confía en ella.'], ['humilde', 'adj.', '出身卑微的；谦逊的', 'Una chica humilde.'], ['caprichoso, -a', 'adj.', '任性的', 'Una joven caprichosa.'], ['el reproche', 'n.m.', '责备', 'No le haría reproches.'], ['apuntarse a', 'v.', '报名参加', 'Podrías apuntarte a un club.'], ['distinguir', 'v.', '区分', 'No pudo distinguirlas.'], ['el intercambio', 'n.m.', '交换', 'Un compañero de intercambio.'], ['la grabación', 'n.f.', '录音', 'Escucha tus grabaciones.']])
 
 # ================= B1-03 韩剧：Teach You a Lesson =================
-B1('b1-03', 3, '《Teach You a Lesson》：校园里的规则', '韩剧', '命令式：肯定、否定与代词位置', ['b1-07', 'b1-05', 'b1-09'], [
+B1('b1-04', 4, '《Teach You a Lesson》：校园里的规则', '韩剧', '命令式：肯定、否定与代词位置', ['b1-07', 'b1-05', 'b1-09'], [
   mc('Por favor, ___ (tú) el móvil durante la clase.', ['apaga', 'apagas', 'apague', 'apagues'], 'A', 'tú 的肯定命令式 = 第三人称单数现在时：apaga。'),
   mc('No ___ (tú) en los pasillos.', ['corras', 'corre', 'corres', 'corra'], 'A', '否定命令式用虚拟式：no corras。'),
   mc('Chicos, ___ los libros en la página 20.', ['abrid', 'abrir', 'abrís', 'abráis'], 'A', 'vosotros 肯定命令式：原形去 -r 加 -d：abrid。'),

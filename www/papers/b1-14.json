@@ -2,14 +2,14 @@
  "id": "b1-14",
  "level": "B1",
  "no": 14,
- "title": "张凌赫：从《少女大人》到《逐玉》",
+ "title": "王安宇：“运动员专业户”的成长",
  "theme": "明星",
- "focus": "评价句中的虚拟式：me parece…que, es increíble que, me sorprende que",
+ "focus": "过去时态综合：简单过去时、未完成过去时、过去完成时",
  "minutes": 90,
  "units": [
-  "b1-05",
-  "b1-04",
-  "b1-06"
+  "b1-06",
+  "b1-10",
+  "b1-08"
  ],
  "sections": [
   {
@@ -19,169 +19,169 @@
    "pts": 1,
    "items": [
     {
-     "s": "Me parece increíble que una serie china ___ tanto éxito en Netflix.",
+     "s": "Wang Anyu ___ en 1998 en la provincia de Zhejiang.",
      "o": [
-      "tenga",
-      "tiene",
-      "tendrá",
-      "tuvo"
+      "nació",
+      "nacía",
+      "había nacido",
+      "nace"
      ],
      "a": 0,
-     "e": "Me parece + 形容词 + que + 虚拟式。"
+     "e": "过去一次性事件：简单过去时。"
     },
     {
-     "s": "Me parece que Zhang Linghe ___ un actor muy versátil.",
+     "s": "De niña, mi madre ___ muchas horas leyendo.",
      "o": [
-      "es",
-      "sea",
-      "fuera",
-      "será que"
+      "pasaba",
+      "pasó",
+      "había pasado",
+      "pase"
      ],
      "a": 0,
-     "e": "Me parece que（= creo que）+ 陈述式。"
+     "e": "过去的习惯：未完成过去时。"
     },
     {
-     "s": "Es normal que los fans ___ emocionados con el final.",
+     "s": "Cuando entró en la universidad, ya ___ mucho para el examen.",
      "o": [
-      "estén",
-      "están",
-      "estarán",
-      "estaban"
-     ],
-     "a": 0,
-     "e": "Es normal que + 虚拟式。"
-    },
-    {
-     "s": "Me sorprende que ___ ingeniería antes de ser actor.",
-     "o": [
-      "estudiara",
+      "había estudiado",
       "estudió",
-      "estudia",
+      "estudiaba",
+      "estudie"
+     ],
+     "a": 0,
+     "e": "先于“进入大学”的动作：过去完成时。"
+    },
+    {
+     "s": "En 2018 ___ en un programa de talentos musicales.",
+     "o": [
+      "participó",
+      "participaba",
+      "había participado",
+      "participe"
+     ],
+     "a": 0,
+     "e": "过去具体事件：简单过去时。"
+    },
+    {
+     "s": "Mientras rodaba «炽道», ___ todos los días en el estadio.",
+     "o": [
+      "entrenaba",
+      "entrenó",
+      "había entrenado",
+      "entrene"
+     ],
+     "a": 0,
+     "e": "mientras + 过去持续动作：未完成过去时。"
+    },
+    {
+     "s": "Aquel día ___ mucho calor y el rodaje fue muy duro.",
+     "o": [
+      "hacía",
+      "hizo ya",
+      "había hecho",
+      "haga"
+     ],
+     "a": 0,
+     "e": "过去的背景描写：未完成过去时。"
+    },
+    {
+     "s": "Cuando lo vi en la tele, no sabía que antes ___ cantante.",
+     "o": [
+      "había sido",
+      "fue",
+      "era",
+      "sea"
+     ],
+     "a": 0,
+     "e": "比“看到”更早：过去完成时。"
+    },
+    {
+     "s": "El año pasado ___ en tres películas.",
+     "o": [
+      "actuó",
+      "actuaba",
+      "había actuado",
+      "actúe"
+     ],
+     "a": 0,
+     "e": "el año pasado + 简单过去时（整体看作完成的动作）。"
+    },
+    {
+     "s": "Estaba viendo «小巷人家» cuando mi madre ___.",
+     "o": [
+      "llegó",
+      "llegaba",
+      "había llegado",
+      "llegue"
+     ],
+     "a": 0,
+     "e": "进行中的动作被另一个动作打断：未完成 + 简单过去时。"
+    },
+    {
+     "s": "Mis padres me dijeron que de jóvenes ___ al cine cada semana.",
+     "o": [
+      "iban",
+      "fueron",
+      "habían ido ya",
+      "vayan"
+     ],
+     "a": 0,
+     "e": "过去的习惯：未完成过去时。"
+    },
+    {
+     "s": "Antes de ser actor, ___ locución y presentación en la universidad.",
+     "o": [
+      "había estudiado",
+      "estudiaba",
+      "estudie",
       "estudiará"
      ],
      "a": 0,
-     "e": "对过去事实的情感评价：que + 虚拟式过去时（B1 了解）。"
+     "e": "antes de + 另一个过去时间：过去完成时。"
     },
     {
-     "s": "Es lógico que la serie ___ en tantos países.",
+     "s": "Ayer ___ (yo) dos episodios seguidos.",
      "o": [
-      "se vea",
-      "se ve",
-      "se verá",
-      "se vio"
+      "vi",
+      "veía",
+      "había visto",
+      "vea"
      ],
      "a": 0,
-     "e": "Es lógico que + 虚拟式。"
+     "e": "ayer + 简单过去时。"
     },
     {
-     "s": "Es evidente que el público ___ esta pareja.",
+     "s": "Cuando era pequeño, mi hermano ___ ser deportista.",
      "o": [
-      "adora",
-      "adore",
-      "adorara",
-      "adorase"
+      "quería",
+      "quiso",
+      "había querido",
+      "quiera"
      ],
      "a": 0,
-     "e": "Es evidente que（确定）+ 陈述式。"
+     "e": "过去的愿望/状态：未完成过去时。"
     },
     {
-     "s": "Me parece genial que ___ (ellos) una segunda temporada.",
+     "s": "No pude ver el final porque ___ el móvil sin batería.",
      "o": [
-      "hagan",
-      "hacen",
-      "harán",
-      "hicieron"
+      "me había quedado con",
+      "me quedo con",
+      "me quedaré con",
+      "me quede con"
      ],
      "a": 0,
-     "e": "评价 + 虚拟式。"
+     "e": "原因先于“看不了”：过去完成时。"
     },
     {
-     "s": "Es una lástima que la serie ___ ya.",
+     "s": "Durante tres años ___ en la serie «欢乐颂».",
      "o": [
-      "termine",
-      "termina",
-      "terminará",
-      "terminaba"
+      "trabajó",
+      "trabajaba",
+      "había trabajado",
+      "trabaje"
      ],
      "a": 0,
-     "e": "Es una lástima que + 虚拟式。"
-    },
-    {
-     "s": "Es raro que no ___ (tú) visto «逐玉».",
-     "o": [
-      "hayas",
-      "has",
-      "habías",
-      "habrás"
-     ],
-     "a": 0,
-     "e": "虚拟式现在完成时：hayas visto。"
-    },
-    {
-     "s": "Me molesta que la gente ___ spoilers en los comentarios.",
-     "o": [
-      "ponga",
-      "pone",
-      "pondrá",
-      "puso"
-     ],
-     "a": 0,
-     "e": "Me molesta que + 虚拟式。"
-    },
-    {
-     "s": "Está claro que ___ el actor del momento.",
-     "o": [
-      "es",
-      "sea",
-      "fuera",
-      "esté"
-     ],
-     "a": 0,
-     "e": "Está claro que（确定）+ 陈述式。"
-    },
-    {
-     "s": "Es fantástico que un actor ___ tantos géneros distintos.",
-     "o": [
-      "domine",
-      "domina",
-      "dominará",
-      "dominó"
-     ],
-     "a": 0,
-     "e": "评价 + 虚拟式。"
-    },
-    {
-     "s": "No es verdad que solo ___ papeles históricos.",
-     "o": [
-      "haga",
-      "hace",
-      "hará",
-      "hizo"
-     ],
-     "a": 0,
-     "e": "否定 + 虚拟式。"
-    },
-    {
-     "s": "Es mejor ___ la serie en versión original.",
-     "o": [
-      "ver",
-      "veas",
-      "vea",
-      "vemos"
-     ],
-     "a": 0,
-     "e": "无人称评价且没有具体主语：es mejor + 原形。"
-    },
-    {
-     "s": "Me alegra mucho que mi serie favorita ___ ganado un premio.",
-     "o": [
-      "haya",
-      "ha",
-      "había",
-      "habrá"
-     ],
-     "a": 0,
-     "e": "que + 虚拟式现在完成时：haya ganado。"
+     "e": "durante + 明确时段：简单过去时。"
     }
    ]
   },
@@ -191,112 +191,112 @@
    "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
    "pts": 1,
    "text": [
-    "Zhang Linghe es un actor chino que mide 1,90 metros y que estudió ingeniería eléctrica en la universidad. Mucha gente se sorprende de que un estudiante de ingeniería {0} acabado siendo actor. Debutó en 2020 con la serie «少女大人» y se hizo muy conocido en 2022 gracias a «苍兰诀».",
-    "Desde entonces ha hecho papeles muy distintos: un consejero misterioso en «宁安如梦», un médico tradicional chino en «爱你» y un marqués en «逐玉». Es impresionante que en pocos años {1} pasar de papeles secundarios a protagonista.",
-    "«逐玉», que se estrenó en marzo de 2026 junto a Tian Xiwei, fue un fenómeno. Según varios medios, fue la única serie china que entró en el top 100 global de Netflix y estuvo cuatro semanas en el top 10 de series de habla no inglesa. Es lógico que el actor {2} ahora uno de los más buscados de su generación.",
-    "A mi madre le parece extraño que yo {3} tantas horas viendo series chinas, pero a mí me parece normal: ¡es la mejor forma de aprender chino! Lo que sí me molesta es que mis amigos me {4} spoilers. Ayer, por ejemplo, mi amiga me contó el final antes de que yo lo {5}. Me pareció fatal que lo {6}, aunque ella dice que no lo hizo a propósito.",
-    "De todos modos, es evidente que Zhang Linghe {7} en su mejor momento. Me encantaría que {8} pronto una serie moderna. ¡Ojalá no {9} mucho!"
+    "Wang Anyu {0} el 3 de febrero de 1998 en Yuyao, una ciudad de la provincia de Zhejiang. De joven {1} un estudiante muy aplicado: en el examen de acceso a la universidad {2} 614 puntos. En 2016 entró en la Universidad de Comunicación de China, donde estudió locución y presentación.",
+    "En 2018 participó en un programa de talentos musicales, pero su carrera de actor no {3} hasta 2019, cuando protagonizó una serie histórica. Al año siguiente se hizo más popular con «二十不惑», en la que {4} a un joven practicante de esgrima.",
+    "En 2022 llegó «炽道», donde interpretaba a un saltador de altura. Para preparar el papel, el actor {5} durante meses para estar en forma. Como antes ya {6} a deportistas en otras series, los fans empezaron a llamarlo en broma «el actor atleta».",
+    "Después vinieron papeles muy diferentes: participó en varias temporadas de «欢乐颂» y en 2024 protagonizó «小巷人家», una serie familiar ambientada en las décadas de los setenta y ochenta.",
+    "Mi madre vio «小巷人家» conmigo. Al terminar, me contó que, cuando ella {7} joven, su familia también {8} en un barrio parecido y que los vecinos se {9} mucho. ¡Fue la primera vez que vi a mi madre llorar con una serie!"
    ],
    "items": [
     {
      "o": [
-      "haya",
-      "ha",
-      "había",
-      "habrá"
+      "nació",
+      "nacía",
+      "había nacido",
+      "naciera"
      ],
      "a": 0,
-     "e": "sorprenderse de que + 虚拟式现在完成时。"
+     "e": "出生：简单过去时。"
     },
     {
      "o": [
-      "haya conseguido",
-      "ha conseguido",
-      "consiguió",
-      "conseguirá"
+      "era",
+      "fue",
+      "había sido",
+      "sea"
      ],
      "a": 0,
-     "e": "评价 + 虚拟式现在完成时。"
+     "e": "过去的特征：未完成过去时。"
     },
     {
      "o": [
-      "sea",
-      "es",
-      "será",
-      "era"
+      "obtuvo",
+      "obtenía",
+      "había obtenido",
+      "obtenga"
      ],
      "a": 0,
-     "e": "Es lógico que + 虚拟式。"
+     "e": "一次性的具体结果：简单过去时。"
     },
     {
      "o": [
-      "pase",
-      "paso",
-      "pasaré",
-      "pasé"
+      "empezó",
+      "empezaba",
+      "había empezado",
+      "empiece"
      ],
      "a": 0,
-     "e": "parecer extraño que + 虚拟式。"
+     "e": "具体开始时间：简单过去时。"
     },
     {
      "o": [
-      "cuenten",
-      "cuentan",
-      "contarán",
-      "contaron"
+      "interpretaba",
+      "interpretó",
+      "había interpretado",
+      "interprete"
      ],
      "a": 0,
-     "e": "me molesta que + 虚拟式。"
+     "e": "描述剧中角色：未完成过去时（也可用简单过去时，这里强调描述）。"
     },
     {
      "o": [
-      "viera",
-      "vi",
-      "veo",
-      "vería"
+      "entrenó",
+      "entrenaba",
+      "había entrenado",
+      "entrene"
      ],
      "a": 0,
-     "e": "antes de que + 虚拟式（过去语境用虚拟式过去时）。"
+     "e": "durante meses 视为完成的整体：简单过去时。"
     },
     {
      "o": [
-      "hiciera",
-      "hizo",
-      "hace",
-      "haría"
+      "había interpretado",
+      "interpretó",
+      "interpretaba",
+      "interprete"
      ],
      "a": 0,
-     "e": "过去的评价：me pareció fatal que + 虚拟式过去时。"
+     "e": "antes ya + 过去完成时。"
     },
     {
      "o": [
-      "está",
-      "esté",
-      "estuviera",
-      "estará que"
+      "era",
+      "fue",
+      "había sido",
+      "sea"
      ],
      "a": 0,
-     "e": "es evidente que（确定）+ 陈述式。"
+     "e": "cuando era joven：过去的状态。"
     },
     {
      "o": [
-      "hiciera",
-      "hace",
-      "hará",
-      "haga ya"
+      "vivía",
+      "vivió",
+      "había vivido",
+      "viva"
      ],
      "a": 0,
-     "e": "Me encantaría que + 虚拟式过去时。"
+     "e": "过去的状态：未完成过去时。"
     },
     {
      "o": [
-      "tarde",
-      "tarda",
-      "tardará",
-      "tardó"
+      "ayudaban",
+      "ayudaron",
+      "habían ayudado",
+      "ayuden"
      ],
      "a": 0,
-     "e": "Ojalá + 虚拟式。"
+     "e": "过去的习惯：未完成过去时。"
     }
    ]
   },
@@ -308,181 +308,181 @@
    "passages": [
     {
      "label": "A",
-     "pic": "古风侯爷",
-     "imgQuery": "ancient chinese general costume",
+     "pic": "跳高运动",
+     "imgQuery": "high jump athlete stadium",
      "body": [
-      "«逐玉» se estrenó en marzo de 2026 y, desde el primer día, batió récords en las plataformas chinas. La protagonizan Tian Xiwei, que interpreta a Fan Changyu, una carnicera de pueblo muy fuerte y valiente, y Zhang Linghe, que da vida a Xie Zheng, un marqués que ha perdido su posición.",
-      "A muchos espectadores les gustó que la historia no siguiera los clichés habituales: los dos protagonistas son fuertes y se salvan el uno al otro.",
-      "Fuera de China, la serie también tuvo un gran éxito: se emitió en más de 190 países y regiones, y estuvo varias semanas entre las series de habla no inglesa más vistas de Netflix."
+      "Wang Anyu es conocido por sus papeles de deportista. En «二十不惑» (2020) era un joven que practicaba esgrima y en «炽道» (2022) interpretó a un saltador de altura junto a la actriz Jin Chen.",
+      "Para este último papel, el actor hizo un entrenamiento físico muy intenso. Muchos espectadores comentaron que las escenas deportivas parecían reales y que su personaje maduraba de forma natural a lo largo de la serie.",
+      "Gracias a estos papeles, algunos fans empezaron a llamarlo, con cariño, «el actor atleta»."
      ],
      "items": [
       {
-       "s": "¿A quién interpreta Tian Xiwei?",
+       "s": "¿Qué deporte practicaba su personaje en «二十不惑»?",
        "o": [
-        "A una princesa.",
-        "A una carnicera de pueblo.",
-        "A una médica.",
-        "A una profesora."
+        "Natación.",
+        "Esgrima.",
+        "Fútbol.",
+        "Baloncesto."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "una carnicera de pueblo muy fuerte y valiente"
+       "ev": "era un joven que practicaba esgrima"
       },
       {
-       "s": "¿Quién es Xie Zheng?",
+       "s": "¿A quién interpretó en «炽道»?",
        "o": [
-        "Un marqués que ha perdido su posición.",
-        "Un cocinero.",
-        "Un estudiante.",
-        "Un emperador."
+        "A un entrenador.",
+        "A un saltador de altura.",
+        "A un médico.",
+        "A un cantante."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第一段。",
-       "ev": "un marqués que ha perdido su posición"
+       "ev": "interpretó a un saltador de altura"
       },
       {
-       "s": "¿Qué les gustó a muchos espectadores?",
+       "s": "¿Qué comentaron muchos espectadores?",
        "o": [
-        "Que no siguiera los clichés habituales.",
-        "Que fuera muy corta.",
-        "Que no hubiera amor.",
-        "Que fuera en inglés."
+        "Que las escenas deportivas parecían reales.",
+        "Que la serie era aburrida.",
+        "Que no sabía actuar.",
+        "Que era muy corta."
        ],
        "a": 0,
        "e": "第二段。",
-       "ev": "que la historia no siguiera los clichés habituales"
+       "ev": "las escenas deportivas parecían reales"
       },
       {
-       "s": "¿En cuántos países y regiones se emitió?",
+       "s": "¿Cómo lo llaman algunos fans?",
        "o": [
-        "En unos 20.",
-        "En más de 190.",
-        "Solo en China.",
-        "En 12."
+        "«El príncipe».",
+        "«El actor atleta».",
+        "«El hermano mayor».",
+        "«El estudiante»."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "se emitió en más de 190 países y regiones"
+       "ev": "«el actor atleta»"
       }
      ]
     },
     {
      "label": "B",
-     "pic": "中医诊所",
-     "imgQuery": "traditional chinese medicine clinic herbs",
+     "pic": "老街坊",
+     "imgQuery": "old neighborhood alley china 1980s",
      "body": [
-      "En «爱你» (2025), Zhang Linghe interpreta a He Suye, un médico de medicina tradicional china amable y paciente. La protagonista es Shen Xifan, la gerente de un hotel que sufre insomnio y que acude a su consulta.",
-      "A diferencia de otras series con mucha acción, esta tiene un ritmo tranquilo y está llena de pequeños momentos cotidianos. Muchos espectadores dijeron que verla les ayudaba a relajarse después de un día de trabajo.",
-      "Según la plataforma iQIYI, fue la serie china más vista de su versión internacional en 2025."
+      "«小巷人家» (2024) es una serie familiar que se desarrolla en una ciudad china entre finales de los años setenta y los años ochenta. Cuenta la vida de dos familias vecinas que comparten un pequeño callejón.",
+      "En aquella época, los vecinos se conocían todos. Las puertas solían estar abiertas, los niños jugaban juntos en la calle y, cuando alguien tenía un problema, los demás ayudaban. Wang Anyu interpreta a uno de los jóvenes del barrio, que crece a lo largo de la serie.",
+      "Muchos espectadores mayores dijeron que la serie les había recordado su propia juventud."
      ],
      "items": [
       {
-       "s": "¿Qué profesión tiene He Suye?",
+       "s": "¿En qué época se desarrolla la serie?",
        "o": [
-        "Profesor.",
-        "Médico de medicina tradicional china.",
-        "Cocinero.",
-        "Abogado."
+        "En los años cincuenta.",
+        "Entre finales de los setenta y los ochenta.",
+        "En 2024.",
+        "En el futuro."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "un médico de medicina tradicional china"
+       "ev": "entre finales de los años setenta y los años ochenta"
       },
       {
-       "s": "¿Qué problema tiene la protagonista?",
+       "s": "¿De qué trata?",
        "o": [
-        "Insomnio.",
-        "Miedo a volar.",
-        "No tiene trabajo.",
-        "Está perdida."
+        "De dos familias vecinas.",
+        "De una guerra.",
+        "De un concurso.",
+        "De un viaje."
        ],
        "a": 0,
        "e": "第一段。",
-       "ev": "sufre insomnio"
+       "ev": "la vida de dos familias vecinas"
       },
       {
-       "s": "¿Cómo es el ritmo de la serie?",
+       "s": "¿Cómo era la vida en el barrio en aquella época?",
        "o": [
-        "Muy rápido.",
-        "Tranquilo.",
-        "Violento.",
-        "Irregular."
+        "Los vecinos no se hablaban.",
+        "Los vecinos se conocían y se ayudaban.",
+        "Nadie salía a la calle.",
+        "Todos eran ricos."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "tiene un ritmo tranquilo"
+       "ev": "los vecinos se conocían todos"
       },
       {
-       "s": "¿Qué consiguió la serie en 2025, según iQIYI?",
+       "s": "¿Qué dijeron muchos espectadores mayores?",
        "o": [
-        "Ser la más vista de su versión internacional.",
-        "Ganar un Oscar.",
-        "Ser cancelada.",
-        "Rodarse en Europa."
+        "Que la serie era falsa.",
+        "Que les había recordado su juventud.",
+        "Que no la entendían.",
+        "Que era demasiado larga."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第三段。",
-       "ev": "fue la serie china más vista de su versión internacional en 2025"
+       "ev": "la serie les había recordado su propia juventud"
       }
      ]
     },
     {
      "label": "C",
-     "pic": "理工科学生",
-     "imgQuery": "engineering student lab",
+     "pic": "演员训练",
+     "imgQuery": "actor training gym coach",
      "body": [
-      "Es cada vez más frecuente que actores y cantantes tengan estudios universitarios que no tienen nada que ver con el arte. En China, por ejemplo, Zhang Linghe estudió ingeniería eléctrica, y en otros países hay actores que han estudiado medicina, derecho o matemáticas.",
-      "Según una profesora de arte dramático, no es extraño que personas con formación científica sean buenos actores. «Para interpretar un papel hay que analizar, observar y entender cómo funcionan las cosas. Es lógico que esas habilidades sirvan en un rodaje», explica.",
-      "Su consejo para los jóvenes: no tener miedo de cambiar de camino. «Lo que aprendes nunca se pierde.»"
+      "Cuando un actor tiene que interpretar a un deportista, a veces necesita meses de preparación. Algunos actores aprenden a nadar, a boxear o a jugar al baloncesto desde cero.",
+      "Según un entrenador que ha trabajado en varios rodajes, lo más difícil no es aprender los movimientos, sino conseguir que el cuerpo parezca el de un atleta de verdad. «Cuando empezamos, muchos actores no habían hecho deporte en años. Al final del rodaje, algunos ya entrenaban por placer», cuenta.",
+      "Para el entrenador, esa es la mejor recompensa: que el deporte se quede en la vida del actor cuando termina la serie."
      ],
      "items": [
       {
-       "s": "¿Qué es cada vez más frecuente?",
+       "s": "¿Qué necesitan a veces los actores que interpretan a deportistas?",
        "o": [
-        "Que los actores no estudien.",
-        "Que los actores tengan estudios no artísticos.",
-        "Que los actores sean médicos.",
-        "Que los cantantes no canten."
-       ],
-       "a": 1,
-       "e": "第一段。",
-       "ev": "tengan estudios universitarios que no tienen nada que ver con el arte"
-      },
-      {
-       "s": "¿Qué estudió Zhang Linghe?",
-       "o": [
-        "Medicina.",
-        "Ingeniería eléctrica.",
-        "Derecho.",
-        "Matemáticas."
-       ],
-       "a": 1,
-       "e": "第一段。",
-       "ev": "Zhang Linghe estudió ingeniería eléctrica"
-      },
-      {
-       "s": "Según la profesora, ¿qué habilidades sirven en un rodaje?",
-       "o": [
-        "Analizar, observar y entender.",
-        "Cantar y bailar.",
-        "Correr rápido.",
-        "Hablar idiomas."
+        "Meses de preparación.",
+        "Un día de práctica.",
+        "Ropa especial.",
+        "Nada."
        ],
        "a": 0,
-       "e": "第二段引语。",
-       "ev": "hay que analizar, observar y entender"
+       "e": "第一段。",
+       "ev": "a veces necesita meses de preparación"
       },
       {
-       "s": "¿Cuál es su consejo para los jóvenes?",
+       "s": "Según el entrenador, ¿qué es lo más difícil?",
        "o": [
-        "Estudiar solo arte.",
-        "No tener miedo de cambiar de camino.",
-        "Dejar los estudios.",
-        "Ser ingeniero."
+        "Aprender los movimientos.",
+        "Que el cuerpo parezca el de un atleta.",
+        "Memorizar el guion.",
+        "Llegar puntual."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "conseguir que el cuerpo parezca el de un atleta de verdad"
+      },
+      {
+       "s": "¿Cómo estaban muchos actores al empezar?",
+       "o": [
+        "Muy en forma.",
+        "No habían hecho deporte en años.",
+        "Eran atletas profesionales.",
+        "Estaban lesionados."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "muchos actores no habían hecho deporte en años"
+      },
+      {
+       "s": "¿Cuál es la mejor recompensa para el entrenador?",
+       "o": [
+        "Ganar dinero.",
+        "Que el deporte se quede en la vida del actor.",
+        "Salir en la serie.",
+        "Conocer a famosos."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "no tener miedo de cambiar de camino"
+       "ev": "que el deporte se quede en la vida del actor"
       }
      ]
     }
@@ -494,41 +494,41 @@
    "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
    "pts": 2,
    "text": [
-    "Querido diario: Hoy he terminado «逐玉» y no sé qué hacer con mi vida. {0}",
-    "Lo que más me ha gustado es la protagonista. {1} Además, me parece genial que no necesite que nadie la salve.",
-    "Eso sí, me ha dado pena que algunos personajes secundarios desaparezcan tan pronto. {2}",
-    "Mi hermano dice que es ridículo que llore con una serie. {3}",
-    "Ahora necesito una serie nueva. {4} ¡Mañana empiezo «爱你»!"
+    "Cuando tenía doce años, odiaba la clase de educación física. {0} Siempre era la última en las carreras y nadie me elegía para su equipo.",
+    "Todo cambió un verano. Mi prima, que había empezado a jugar al voleibol, me invitó a un entrenamiento. {1}",
+    "Al principio fue un desastre. {2} Pero la entrenadora no se rio de mí; al contrario, me dijo que tenía buenos reflejos.",
+    "Seguí yendo todos los sábados. {3}",
+    "Hoy tengo diecisiete años y juego en el equipo de mi ciudad. {4} Si alguien me hubiera dicho entonces que acabaría así, no me lo habría creído."
    ],
    "options": [
-    "Es increíble que una serie de 40 episodios se me haya hecho tan corta.",
-    "Es raro que en una serie histórica la chica sea la más fuerte de todas.",
-    "Me habría gustado que la serie hablara más de ellos.",
-    "Pero él lloró viendo un partido de fútbol la semana pasada.",
-    "Mi amiga me ha recomendado otra del mismo actor.",
-    "No me gustan nada las series históricas.",
-    "Es la primera serie que veo en mi vida."
+    "Me sentía torpe y lenta.",
+    "Acepté porque no tenía nada mejor que hacer.",
+    "No tocaba la pelota y me caía cada dos minutos.",
+    "Poco a poco, el deporte que odiaba se convirtió en mi pasión.",
+    "El mes pasado ganamos el campeonato regional.",
+    "Mi prima nunca había jugado al voleibol.",
+    "La entrenadora me echó del equipo."
    ],
    "items": [
     {
      "a": 0,
-     "e": "“看完了不知道干什么”→ 40 集也觉得短。"
+     "e": "解释为什么讨厌体育课。"
     },
     {
      "a": 1,
-     "e": "解释为什么喜欢女主。"
+     "e": "接受邀请的理由。"
     },
     {
      "a": 2,
-     "e": "与“配角消失太早”呼应。"
+     "e": "描述“开始时一团糟”。"
     },
     {
      "a": 3,
-     "e": "对哥哥的反驳。"
+     "e": "坚持的结果。"
     },
     {
      "a": 4,
-     "e": "与“需要新剧”“明天开始看《爱你》”呼应。"
+     "e": "现在的成就。"
     }
    ]
   },
@@ -538,67 +538,64 @@
    "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
    "pts": 1,
    "bank": [
+    "nacer",
     "ser",
-    "tener",
+    "vivir",
+    "empezar",
+    "ganar",
     "estar",
-    "venir",
-    "hacer",
-    "poder",
-    "saber",
-    "ir",
-    "decir",
-    "haber"
+    "tener",
+    "decidir",
+    "ver",
+    "conocer"
    ],
    "items": [
     {
-     "s": "Es increíble que mi abuela ___ usar TikTok.",
+     "s": "Mi abuela ___ en un pueblo pequeño en 1950.",
      "a": [
-      "sepa"
+      "nació"
      ]
     },
     {
-     "s": "Me parece raro que no ___ nadie en casa.",
+     "s": "Cuando ___ niña, vivía cerca del mar.",
      "a": [
-      "haya",
-      "esté"
+      "era"
      ]
     },
     {
-     "s": "Es normal que ___ (tú) nervioso antes de un examen.",
+     "s": "Antes de mudarnos a Madrid, ya ___ (nosotros) en tres ciudades.",
      "a": [
-      "estés"
+      "habíamos vivido"
      ]
     },
     {
-     "s": "Es una pena que no ___ (vosotros) venir a la fiesta.",
+     "s": "El concierto ___ a las nueve y terminó a medianoche.",
      "a": [
-      "podáis"
+      "empezó"
      ]
     },
     {
-     "s": "Me sorprende que ___ (ellos) tanto calor en diciembre.",
+     "s": "Mientras ___ (yo) en la ducha, sonó el teléfono.",
      "a": [
-      "haga"
+      "estaba"
      ]
     },
     {
-     "s": "Es lógico que ___ (tú) sueño: te acostaste a las tres.",
+     "s": "El año pasado nuestro equipo ___ el campeonato.",
      "a": [
-      "tengas"
+      "ganó"
      ]
     },
     {
-     "s": "Me parece fatal que me ___ mentiras.",
+     "s": "No sabía que ya ___ (tú) esa película.",
      "a": [
-      "digan",
-      "digas"
+      "habías visto"
      ]
     },
     {
-     "s": "Es fantástico que mi primo ___ a vivir a mi ciudad.",
+     "s": "Cuando ___ (yo) quince años, decidí aprender español.",
      "a": [
-      "venga",
-      "vaya"
+      "tenía"
      ]
     }
    ]
@@ -609,27 +606,27 @@
    "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
    "pts": 2,
    "body": [
-    "Mi prima Lucía estudia ingeniería industrial, pero su verdadera pasión es el teatro. Desde los catorce años actúa en un grupo de teatro amateur de su barrio.",
-    "Sus padres querían que estudiara una carrera «con futuro», y ella aceptó. Sin embargo, le parece importante no abandonar el teatro. «Es verdad que tengo menos tiempo libre, pero es increíble lo que aprendo en el escenario: a hablar en público, a trabajar en equipo y a no tener miedo», dice.",
-    "Cuando le conté que Zhang Linghe había estudiado ingeniería, se rio: «¡Entonces todavía hay esperanza para mí!».",
+    "Mi tío Jorge fue saltador de altura en los años noventa. De joven entrenaba seis días a la semana y soñaba con ir a los Juegos Olímpicos.",
+    "Un día, durante una competición importante, se lesionó la rodilla. Los médicos le dijeron que no podría volver a competir. Al principio se sintió perdido, porque nunca había pensado en hacer otra cosa.",
+    "Con el tiempo, decidió estudiar para ser entrenador. Hoy entrena a jóvenes atletas y dice que, aunque nunca llegó a los Juegos, ha ayudado a tres de sus alumnos a conseguirlo.",
     "<span style=\"float:right\">（虚构人物）</span>"
    ],
    "items": [
     {
-     "s": "¿Qué estudia Lucía?",
-     "a": "Ingeniería industrial."
+     "s": "¿Qué deporte practicaba el tío Jorge?",
+     "a": "El salto de altura."
     },
     {
-     "s": "¿Desde cuándo hace teatro?",
-     "a": "Desde los catorce años."
+     "s": "¿Con qué soñaba de joven?",
+     "a": "Con ir a los Juegos Olímpicos."
     },
     {
-     "s": "¿Qué aprende en el escenario?",
-     "a": "A hablar en público, a trabajar en equipo y a no tener miedo."
+     "s": "¿Por qué se sintió perdido después de la lesión?",
+     "a": "Porque nunca había pensado en hacer otra cosa."
     },
     {
-     "s": "¿Por qué se rio cuando le hablaron de Zhang Linghe?",
-     "a": "Porque él también estudió ingeniería y llegó a ser actor."
+     "s": "¿A qué se dedica hoy?",
+     "a": "Es entrenador de jóvenes atletas."
     }
    ]
   },
@@ -638,121 +635,115 @@
    "title": "书面表达",
    "pts": 25,
    "words": 90,
-   "prompt": "请写一篇影评,评价你最近看过的一部剧或电影,内容包括:<br>(1) 作品的基本信息和剧情简介;<br>(2) 你喜欢和不喜欢的地方;<br>(3) 你是否推荐,为什么。<br>请至少使用五个评价结构:me parece + adj. + que, es increíble que, me sorprende que, es una pena que, es evidente que…,注意何时用虚拟式。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
-   "opening": "Mi opinión sobre…",
+   "prompt": "请讲述你学会一项新技能(比如一项运动、一种乐器、一门语言)的经历,内容包括:<br>(1) 开始之前你是什么样的;<br>(2) 学习过程中发生了什么(困难和转折);<br>(3) 现在的你和你的感受。<br>请综合使用简单过去时、未完成过去时和过去完成时。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Cómo aprendí a…",
    "closing": "(tu nombre)"
   }
  ],
  "points": [
   {
-   "t": "评价句 + 虚拟式",
-   "q": "1、3、5、7、8、10、12、16–21、43–50",
-   "r": "Me parece / Es + 形容词或名词（increíble, normal, lógico, una pena）+ que + 虚拟式。",
+   "t": "简单过去时 vs 未完成过去时",
+   "q": "1、2、4–6、8–10、12、13、15–21、43–50",
+   "r": "简单过去时：完成的具体动作、明确时段（nació, durante tres años trabajó）；未完成过去时：背景、描写、习惯（era, hacía calor, iban al cine）。",
    "l": []
   },
   {
-   "t": "确定性表达 + 陈述式",
-   "q": "2、6、11、23",
-   "r": "Me parece que, Es evidente que, Está claro que, Es verdad que + 陈述式。",
+   "t": "过去完成时",
+   "q": "3、7、11、14、22、45、49",
+   "r": "“过去的过去”：Cuando entró en la universidad, ya había estudiado mucho。",
    "l": []
   },
   {
-   "t": "虚拟式现在完成时",
-   "q": "9、15、16、17",
-   "r": "haya, hayas, haya… + 过去分词：对已完成的事表示评价或情感。",
-   "l": []
-  },
-  {
-   "t": "无具体主语用原形",
-   "q": "14",
-   "r": "Es mejor ver la serie en versión original。",
+   "t": "被打断的动作",
+   "q": "9、47",
+   "r": "Estaba viendo la serie cuando llegó mi madre。",
    "l": []
   }
  ],
  "vocab": [
   [
-   "versátil",
+   "aplicado, -a",
    "adj.",
-   "多才多艺的",
-   "Un actor versátil."
+   "勤奋的",
+   "Era un estudiante aplicado."
   ],
   [
-   "la ingeniería",
+   "la locución",
    "n.f.",
-   "工程学",
-   "Estudió ingeniería eléctrica."
+   "播音",
+   "Estudió locución."
   ],
   [
-   "el consejero",
-   "n.m.",
-   "谋士；顾问",
-   "Un consejero misterioso."
-  ],
-  [
-   "el marqués",
-   "n.m.",
-   "侯爵，侯爷",
-   "Interpreta a un marqués."
-  ],
-  [
-   "el fenómeno",
-   "n.m.",
-   "现象级事物",
-   "Fue un fenómeno."
-  ],
-  [
-   "a propósito",
-   "短语",
-   "故意地",
-   "No lo hizo a propósito."
-  ],
-  [
-   "batir récords",
-   "短语",
-   "打破纪录",
-   "Batió récords."
-  ],
-  [
-   "la carnicera",
+   "la esgrima",
    "n.f.",
-   "女屠户",
-   "Una carnicera de pueblo."
+   "击剑",
+   "Practicaba esgrima."
   ],
   [
-   "el cliché",
+   "el saltador de altura",
    "n.m.",
-   "套路",
-   "No sigue los clichés."
+   "跳高运动员",
+   "Interpretó a un saltador de altura."
   ],
   [
-   "el insomnio",
+   "el atleta",
    "n.m.",
-   "失眠",
-   "Sufre insomnio."
+   "运动员",
+   "El actor atleta."
   ],
   [
-   "la consulta",
-   "n.f.",
-   "诊所；咨询",
-   "Acude a su consulta."
-  ],
-  [
-   "la formación",
-   "n.f.",
-   "教育背景",
-   "Formación científica."
-  ],
-  [
-   "dominar",
+   "madurar",
    "v.",
-   "掌握",
-   "Domina muchos géneros."
+   "成熟",
+   "Su personaje madura."
   ],
   [
-   "amateur",
-   "adj.",
-   "业余的",
-   "Un grupo de teatro amateur."
+   "el callejón",
+   "n.m.",
+   "小巷",
+   "Comparten un callejón."
+  ],
+  [
+   "desarrollarse",
+   "v.",
+   "发生，展开",
+   "La serie se desarrolla en los ochenta."
+  ],
+  [
+   "desde cero",
+   "短语",
+   "从零开始",
+   "Aprenden desde cero."
+  ],
+  [
+   "por placer",
+   "短语",
+   "出于兴趣",
+   "Entrenaban por placer."
+  ],
+  [
+   "los reflejos",
+   "n.m.pl.",
+   "反应能力",
+   "Tenía buenos reflejos."
+  ],
+  [
+   "el campeonato",
+   "n.m.",
+   "锦标赛",
+   "Ganamos el campeonato."
+  ],
+  [
+   "lesionarse",
+   "v.",
+   "受伤",
+   "Se lesionó la rodilla."
+  ],
+  [
+   "la rodilla",
+   "n.f.",
+   "膝盖",
+   "Se lesionó la rodilla."
   ]
  ]
 }
