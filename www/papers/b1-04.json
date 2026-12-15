@@ -1,0 +1,757 @@
+{
+ "id": "b1-04",
+ "level": "B1",
+ "no": 4,
+ "title": "IVE：《REVIVE+》与第二次世界巡演",
+ "theme": "女团",
+ "focus": "虚拟式：愿望与情感",
+ "minutes": 90,
+ "units": [
+  "b1-04",
+  "b1-03",
+  "b1-01"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Ojalá IVE ___ a España en su próxima gira.",
+     "o": [
+      "venga",
+      "viene",
+      "vendrá",
+      "vino"
+     ],
+     "a": 0,
+     "e": "Ojalá + 虚拟式现在时：venga。"
+    },
+    {
+     "s": "Espero que te ___ el nuevo álbum.",
+     "o": [
+      "guste",
+      "gusta",
+      "gustará",
+      "gustó"
+     ],
+     "a": 0,
+     "e": "esperar que + 虚拟式。"
+    },
+    {
+     "s": "Me alegra que las chicas ___ tan unidas.",
+     "o": [
+      "estén",
+      "están",
+      "estarán",
+      "estuvieron"
+     ],
+     "a": 0,
+     "e": "情感动词 + que + 虚拟式。"
+    },
+    {
+     "s": "Quiero ___ el concierto en primera fila.",
+     "o": [
+      "ver",
+      "vea",
+      "veo",
+      "veré"
+     ],
+     "a": 0,
+     "e": "主语相同（我想我看）用原形。"
+    },
+    {
+     "s": "Quiero que tú ___ el concierto conmigo.",
+     "o": [
+      "veas",
+      "ves",
+      "ver",
+      "verás"
+     ],
+     "a": 0,
+     "e": "主语不同用 que + 虚拟式。"
+    },
+    {
+     "s": "A los fans les molesta que la gente ___ las entradas a precios altísimos.",
+     "o": [
+      "revenda",
+      "revende",
+      "revenderá",
+      "revendió"
+     ],
+     "a": 0,
+     "e": "情感（molestar）+ que + 虚拟式。"
+    },
+    {
+     "s": "¡Que ___ un buen viaje, chicas!",
+     "o": [
+      "tengáis",
+      "tenéis",
+      "tendréis",
+      "tened"
+     ],
+     "a": 0,
+     "e": "祝愿：¡Que + 虚拟式!"
+    },
+    {
+     "s": "Siento que no ___ (tú) venir a la fiesta.",
+     "o": [
+      "puedas",
+      "puedes",
+      "podrás",
+      "podías"
+     ],
+     "a": 0,
+     "e": "sentir que（遗憾）+ 虚拟式。"
+    },
+    {
+     "s": "Tengo miedo de que se ___ las entradas en un minuto.",
+     "o": [
+      "agoten",
+      "agotan",
+      "agotarán",
+      "agotaron"
+     ],
+     "a": 0,
+     "e": "tener miedo de que + 虚拟式。"
+    },
+    {
+     "s": "Me encanta que Wonyoung ___ tan positiva siempre.",
+     "o": [
+      "sea",
+      "es",
+      "será",
+      "fue"
+     ],
+     "a": 0,
+     "e": "ser 的虚拟式：sea。"
+    },
+    {
+     "s": "Esperamos que el grupo ___ muchos premios este año.",
+     "o": [
+      "gane",
+      "gana",
+      "ganará",
+      "ganó"
+     ],
+     "a": 0,
+     "e": "esperar que + 虚拟式。"
+    },
+    {
+     "s": "Ojalá ___ (yo) conseguir una foto firmada.",
+     "o": [
+      "pueda",
+      "puedo",
+      "podré",
+      "pude"
+     ],
+     "a": 0,
+     "e": "poder 虚拟式：pueda（o→ue）。"
+    },
+    {
+     "s": "Es una pena que el concierto ___ tan corto.",
+     "o": [
+      "sea",
+      "es",
+      "será",
+      "fue"
+     ],
+     "a": 0,
+     "e": "Es una pena que + 虚拟式。"
+    },
+    {
+     "s": "Estoy contenta de ___ en el club de fans.",
+     "o": [
+      "estar",
+      "esté",
+      "estoy",
+      "estaré"
+     ],
+     "a": 0,
+     "e": "主语相同用原形：estoy contenta de estar。"
+    },
+    {
+     "s": "No soporto que me ___ spoilers.",
+     "o": [
+      "hagan",
+      "hacen",
+      "harán",
+      "hicieron"
+     ],
+     "a": 0,
+     "e": "no soportar que + 虚拟式；hacer → hagan。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "IVE es un grupo de seis chicas de la agencia Starship: An Yujin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo. El 23 de febrero de 2026 publicaron su segundo álbum completo, «REVIVE+», con las canciones «Bang Bang» y «Blackhole».",
+    "Antes del lanzamiento, las chicas visitaron un famoso programa de noticias. Jang Wonyoung contó que de pequeña soñaba con ser presentadora de noticias y que le {0} mucho estar allí. Las demás dijeron que esperaban que los fans {1} el álbum tanto como ellas.",
+    "Poco después empezó su segunda gira mundial, «SHOW WHAT I AM», con un concierto en Kuala Lumpur el 4 de abril. Después {2} por Asia, Australia, Nueva Zelanda y Norteamérica.",
+    "Mi prima vive en Toronto y consiguió una entrada para julio. Me escribió: «¡No me {3} que vaya a verlas! Ojalá {4} «Bang Bang» al final». Yo le contesté: «¡Qué envidia! Espero que lo {5} genial y que me {6} muchos vídeos». Ella me prometió: «Te mando todo, y ojalá algún día {7} juntas a un concierto».",
+    "Ahora solo espero que IVE {8} a Europa pronto. ¡Ojalá no {9} mucho tiempo!"
+   ],
+   "items": [
+    {
+     "o": [
+      "hacía ilusión",
+      "hace ilusión",
+      "haga ilusión",
+      "hará ilusión"
+     ],
+     "a": 0,
+     "e": "转述过去的感受：le hacía ilusión。"
+    },
+    {
+     "o": [
+      "disfrutaran",
+      "disfrutan",
+      "disfrutarán",
+      "disfrutaron"
+     ],
+     "a": 0,
+     "e": "主句过去时 esperaban → que + 虚拟式过去时（B1 了解）。"
+    },
+    {
+     "o": [
+      "viajaron",
+      "viajan",
+      "viajarán",
+      "viajen"
+     ],
+     "a": 0,
+     "e": "叙述过去：简单过去时。"
+    },
+    {
+     "o": [
+      "creo",
+      "creí",
+      "crea",
+      "creeré"
+     ],
+     "a": 0,
+     "e": "¡No me lo creo! 这里口语“我不敢相信”：no me creo que + 虚拟式。"
+    },
+    {
+     "o": [
+      "canten",
+      "cantan",
+      "cantarán",
+      "cantaron"
+     ],
+     "a": 0,
+     "e": "Ojalá + 虚拟式。"
+    },
+    {
+     "o": [
+      "pases",
+      "pasas",
+      "pasarás",
+      "pasaste"
+     ],
+     "a": 0,
+     "e": "esperar que + 虚拟式：pasarlo genial。"
+    },
+    {
+     "o": [
+      "mandes",
+      "mandas",
+      "mandarás",
+      "mandaste"
+     ],
+     "a": 0,
+     "e": "与上一空并列：que me mandes。"
+    },
+    {
+     "o": [
+      "vayamos",
+      "vamos",
+      "iremos",
+      "fuimos"
+     ],
+     "a": 0,
+     "e": "Ojalá + 虚拟式：ir → vayamos。"
+    },
+    {
+     "o": [
+      "venga",
+      "viene",
+      "vendrá",
+      "vino"
+     ],
+     "a": 0,
+     "e": "esperar que + 虚拟式。"
+    },
+    {
+     "o": [
+      "tarden",
+      "tardan",
+      "tardarán",
+      "tardaron"
+     ],
+     "a": 0,
+     "e": "Ojalá + 虚拟式。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "专辑发布会",
+     "imgQuery": "album showcase stage",
+     "body": [
+      "El segundo álbum completo de IVE, «REVIVE+», salió el 23 de febrero de 2026 y llegó al número uno en listas de Corea y de otros países. Fue su primer álbum completo desde «I've IVE», de 2023.",
+      "Un mes antes, el grupo había ganado dos premios importantes en la 40.ª edición de los Golden Disc Awards: uno por el mini álbum «IVE EMPATHY» y otro por la canción «REBEL HEART».",
+      "Además, sus últimos mini álbumes, «IVE EMPATHY» y «IVE SECRET», superaron cada uno el millón de copias vendidas. Para muchos críticos, IVE es uno de los grupos más sólidos de su generación."
+     ],
+     "items": [
+      {
+       "s": "¿Qué consiguió «REVIVE+»?",
+       "o": [
+        "Ser número uno en varias listas.",
+        "Ganar un Grammy.",
+        "Vender diez copias.",
+        "Nada especial."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "llegó al número uno en listas de Corea y de otros países"
+      },
+      {
+       "s": "¿Cuál fue su álbum completo anterior?",
+       "o": [
+        "«IVE SECRET».",
+        "«I've IVE».",
+        "«IVE EMPATHY».",
+        "«REBEL HEART»."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "su primer álbum completo desde «I've IVE», de 2023"
+      },
+      {
+       "s": "¿Cuántos premios ganaron en los Golden Disc Awards?",
+       "o": [
+        "Uno.",
+        "Dos.",
+        "Tres.",
+        "Cuatro."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "había ganado dos premios importantes"
+      },
+      {
+       "s": "¿Qué opinan muchos críticos?",
+       "o": [
+        "Que el grupo es muy sólido.",
+        "Que el grupo va a separarse.",
+        "Que sus canciones son tristes.",
+        "Que venden poco."
+       ],
+       "a": 0,
+       "e": "最后一句。",
+       "ev": "IVE es uno de los grupos más sólidos de su generación"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "心愿墙",
+     "imgQuery": "wish wall sticky notes",
+     "body": [
+      "En la entrada del concierto de IVE en Sídney, los organizadores pusieron un «muro de deseos» donde los fans podían dejar mensajes. Estos son algunos de ellos:",
+      "«Ojalá Rei vuelva a cantar en japonés.» — Yui, 15 años. «Espero que las chicas descansen bien después de la gira; trabajan demasiado.» — Liam, 19 años. «Quiero que mi madre se convierta en DIVE como yo. ¡Hoy es su primer concierto!» — Sofía, 14 años.",
+      "«Me alegra que la música me haya hecho tantos amigos.» — Tom, 22 años. Al final de la noche, el muro estaba completamente lleno.",
+      "<span style=\"float:right\">（虚构情景）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué era el «muro de deseos»?",
+       "o": [
+        "Un muro para pintar.",
+        "Un lugar para dejar mensajes.",
+        "Una pantalla gigante.",
+        "Una tienda."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "donde los fans podían dejar mensajes"
+      },
+      {
+       "s": "¿Qué desea Liam?",
+       "o": [
+        "Que Rei cante en japonés.",
+        "Que las chicas descansen bien.",
+        "Conocer a Wonyoung.",
+        "Ir a Corea."
+       ],
+       "a": 1,
+       "e": "Liam 的留言。",
+       "ev": "Espero que las chicas descansen bien después de la gira"
+      },
+      {
+       "s": "¿Por qué es especial el día para la madre de Sofía?",
+       "o": [
+        "Es su cumpleaños.",
+        "Es su primer concierto.",
+        "Conoce al grupo.",
+        "Trabaja en el concierto."
+       ],
+       "a": 1,
+       "e": "Sofía 的留言。",
+       "ev": "¡Hoy es su primer concierto!"
+      },
+      {
+       "s": "¿Por qué está contento Tom?",
+       "o": [
+        "Porque ganó un premio.",
+        "Porque la música le ha dado muchos amigos.",
+        "Porque es su cumpleaños.",
+        "Porque tiene entradas VIP."
+       ],
+       "a": 1,
+       "e": "Tom 的留言。",
+       "ev": "Me alegra que la música me haya hecho tantos amigos"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "新闻演播室",
+     "imgQuery": "news studio anchor desk",
+     "body": [
+      "Muchos ídolos del K-pop tenían otros sueños antes de debutar. Jang Wonyoung, de IVE, contó en un programa de noticias que de niña quería ser presentadora. «Es una experiencia nueva estar aquí y me hace mucha ilusión», dijo.",
+      "Los psicólogos explican que los sueños de la infancia no desaparecen: a menudo se transforman. Una niña que quería presentar noticias puede convertirse en una artista que se comunica con millones de personas.",
+      "«Lo importante no es que cumplamos exactamente el sueño que teníamos, sino que mantengamos la ilusión», explica una psicóloga de Madrid. Su consejo para los jóvenes: probar cosas diferentes sin miedo a equivocarse."
+     ],
+     "items": [
+      {
+       "s": "¿Qué quería ser Jang Wonyoung de niña?",
+       "o": [
+        "Médica.",
+        "Presentadora de noticias.",
+        "Profesora.",
+        "Bailarina de ballet."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "de niña quería ser presentadora"
+      },
+      {
+       "s": "Según los psicólogos, ¿qué pasa con los sueños de la infancia?",
+       "o": [
+        "Desaparecen.",
+        "Se transforman.",
+        "Se cumplen siempre.",
+        "Se olvidan."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "a menudo se transforman"
+      },
+      {
+       "s": "Según la psicóloga, ¿qué es lo importante?",
+       "o": [
+        "Cumplir el sueño exacto.",
+        "Mantener la ilusión.",
+        "Ganar dinero.",
+        "Ser famoso."
+       ],
+       "a": 1,
+       "e": "第三段引语。",
+       "ev": "sino que mantengamos la ilusión"
+      },
+      {
+       "s": "¿Qué aconseja a los jóvenes?",
+       "o": [
+        "No cambiar nunca.",
+        "Probar cosas diferentes sin miedo.",
+        "Estudiar solo una carrera.",
+        "Dejar los estudios."
+       ],
+       "a": 1,
+       "e": "最后一句。",
+       "ev": "probar cosas diferentes sin miedo a equivocarse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Querida Liz: Te escribo esta carta antes de tu concierto en Melbourne. {0} Aunque seguramente nunca la leas, necesito decirte algunas cosas.",
+    "Primero, gracias por tu voz. {1} Cuando estoy triste, me pongo vuestras canciones y todo parece más fácil.",
+    "Segundo, espero que cuides tu salud. {2} No olvides descansar y comer bien.",
+    "Por último, me alegra mucho que seáis un grupo tan unido. {3} Ojalá sigáis juntas muchos años más.",
+    "Esta noche cantaré todas las canciones contigo. {4} ¡Te quiero mucho! Emma."
+   ],
+   "options": [
+    "Llevo tres días escribiéndola.",
+    "Me encanta que siempre cantes con tanta emoción.",
+    "Sé que las giras son muy cansadas.",
+    "Se nota que os queréis de verdad.",
+    "Espero que me oigas desde el escenario.",
+    "Las entradas eran carísimas.",
+    "Mi canción favorita es de otro grupo."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "与“写这封信”呼应。"
+    },
+    {
+     "a": 1,
+     "e": "“谢谢你的声音”→ 喜欢你唱歌。"
+    },
+    {
+     "a": 2,
+     "e": "解释为什么担心健康。"
+    },
+    {
+     "a": 3,
+     "e": "与“团结”呼应。"
+    },
+    {
+     "a": 4,
+     "e": "与“今晚我会和你一起唱”呼应。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "venir",
+    "ser",
+    "tener",
+    "poder",
+    "ir",
+    "hacer",
+    "saber",
+    "estar",
+    "decir",
+    "salir"
+   ],
+   "items": [
+    {
+     "s": "Ojalá ___ buen tiempo el día del concierto.",
+     "a": [
+      "haga"
+     ]
+    },
+    {
+     "s": "Espero que mis padres me ___ ir a la fiesta.",
+     "a": [
+      "dejen",
+      "digan"
+     ]
+    },
+    {
+     "s": "Me alegra que ___ (tú) aquí conmigo.",
+     "a": [
+      "estés"
+     ]
+    },
+    {
+     "s": "Quiero que me ___ (tú) la verdad.",
+     "a": [
+      "digas"
+     ]
+    },
+    {
+     "s": "Ojalá ___ (nosotros) suerte en el sorteo de entradas.",
+     "a": [
+      "tengamos"
+     ]
+    },
+    {
+     "s": "Es una pena que no ___ (vosotros) venir.",
+     "a": [
+      "podáis"
+     ]
+    },
+    {
+     "s": "Mis amigos esperan que el nuevo álbum ___ pronto.",
+     "a": [
+      "salga"
+     ]
+    },
+    {
+     "s": "¡Que te ___ bien en el examen!",
+     "a": [
+      "vaya"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Hola, me llamo Nora y tengo dieciséis años. Desde que descubrí a IVE, mi vida ha cambiado un poco. Antes era muy tímida y no hablaba con nadie en clase. Pero un día vi a una compañera con una funda de móvil de IVE y le pregunté si era fan.",
+    "Ahora somos inseparables. Los viernes ensayamos coreografías en el parque y grabamos vídeos. Mi madre dice que le alegra que tenga una amiga tan buena. Mi sueño es que algún día vayamos juntas a un concierto en Seúl.",
+    "Ojalá mis padres me dejen ir cuando cumpla dieciocho años. ¡Ya estoy ahorrando!",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Cómo era Nora antes?",
+     "a": "Muy tímida; no hablaba con nadie en clase."
+    },
+    {
+     "s": "¿Cómo conoció a su amiga?",
+     "a": "Vio su funda de móvil de IVE y le preguntó si era fan."
+    },
+    {
+     "s": "¿Qué hacen los viernes?",
+     "a": "Ensayan coreografías en el parque y graban vídeos."
+    },
+    {
+     "s": "¿Cuál es su sueño?",
+     "a": "Ir juntas a un concierto en Seúl."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "你最喜欢的组合即将开始新的世界巡演。请给组合中的一位成员写一封信,内容包括:<br>(1) 你为什么喜欢她;<br>(2) 你对她和巡演的祝愿(至少三个);<br>(3) 你自己的一个愿望。<br>请使用 ojalá、espero que、me alegra que、quiero que 等结构。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Querida …:",
+   "closing": "Con cariño,<br>(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "虚拟式现在时的构成",
+   "q": "全卷",
+   "r": "-ar → -e（hable）；-er/-ir → -a（coma, viva）；不规则：sea, esté, vaya, haga, tenga, venga, diga, salga, pueda。",
+   "l": []
+  },
+  {
+   "t": "愿望：ojalá / esperar que / querer que",
+   "q": "1、2、5、7、11、12、20–25、43–50",
+   "r": "主语不同 → que + 虚拟式；主语相同 → 原形（Quiero ver / Quiero que veas）。",
+   "l": []
+  },
+  {
+   "t": "情感：alegrar, molestar, sentir, tener miedo de",
+   "q": "3、6、8、9、10、13、15",
+   "r": "情感动词 + que + 虚拟式：Me alegra que estén unidas。",
+   "l": []
+  },
+  {
+   "t": "祝愿句 ¡Que…!",
+   "q": "7、50",
+   "r": "¡Que tengáis un buen viaje! ¡Que te vaya bien!",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el lanzamiento",
+   "n.m.",
+   "发行",
+   "Antes del lanzamiento del álbum."
+  ],
+  [
+   "la presentadora",
+   "n.f.",
+   "主持人",
+   "Quería ser presentadora."
+  ],
+  [
+   "hacer ilusión",
+   "短语",
+   "令人期待/高兴",
+   "Me hace mucha ilusión."
+  ],
+  [
+   "agotarse",
+   "v.",
+   "售罄",
+   "Se agotaron las entradas."
+  ],
+  [
+   "revender",
+   "v.",
+   "倒卖",
+   "Revenden las entradas."
+  ],
+  [
+   "unido, -a",
+   "adj.",
+   "团结的",
+   "Un grupo muy unido."
+  ],
+  [
+   "sólido, -a",
+   "adj.",
+   "稳固的，扎实的",
+   "Un grupo sólido."
+  ],
+  [
+   "el muro",
+   "n.m.",
+   "墙",
+   "El muro de deseos."
+  ],
+  [
+   "transformarse",
+   "v.",
+   "转变",
+   "Los sueños se transforman."
+  ],
+  [
+   "mantener",
+   "v.",
+   "保持",
+   "Mantener la ilusión."
+  ],
+  [
+   "equivocarse",
+   "v.",
+   "犯错",
+   "Sin miedo a equivocarse."
+  ],
+  [
+   "inseparable",
+   "adj.",
+   "形影不离的",
+   "Somos inseparables."
+  ],
+  [
+   "la funda",
+   "n.f.",
+   "套子；手机壳",
+   "Una funda de móvil."
+  ],
+  [
+   "soportar",
+   "v.",
+   "忍受",
+   "No soporto los spoilers."
+  ]
+ ]
+}

@@ -1,0 +1,756 @@
+{
+ "id": "b1-06",
+ "level": "B1",
+ "no": 6,
+ "title": "《Boyfriend on Demand》：订阅一个男朋友？",
+ "theme": "韩剧",
+ "focus": "虚拟式：建议、怀疑、否定与 para que",
+ "minutes": 90,
+ "units": [
+  "b1-05",
+  "b1-03",
+  "b1-04"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "No creo que el amor ___ comprarse con una aplicación.",
+     "o": [
+      "pueda",
+      "puede",
+      "podrá",
+      "podía"
+     ],
+     "a": 0,
+     "e": "no creer que + 虚拟式。"
+    },
+    {
+     "s": "Creo que la serie ___ muy divertida.",
+     "o": [
+      "es",
+      "sea",
+      "fuera",
+      "esté"
+     ],
+     "a": 0,
+     "e": "creer que（肯定）+ 陈述式。"
+    },
+    {
+     "s": "Te recomiendo que ___ los diez episodios de una vez.",
+     "o": [
+      "veas",
+      "ves",
+      "verás",
+      "ver"
+     ],
+     "a": 0,
+     "e": "recomendar que + 虚拟式。"
+    },
+    {
+     "s": "Es posible que ___ una segunda temporada.",
+     "o": [
+      "haya",
+      "hay",
+      "habrá",
+      "había"
+     ],
+     "a": 0,
+     "e": "Es posible que + 虚拟式：haya。"
+    },
+    {
+     "s": "Dudo que Mi-rae ___ feliz con un novio virtual.",
+     "o": [
+      "sea",
+      "es",
+      "será",
+      "fue"
+     ],
+     "a": 0,
+     "e": "dudar que + 虚拟式。"
+    },
+    {
+     "s": "Es verdad que Jisoo ___ muy bien en la serie.",
+     "o": [
+      "actúa",
+      "actúe",
+      "actuara",
+      "actuando"
+     ],
+     "a": 0,
+     "e": "Es verdad que（肯定事实）+ 陈述式。"
+    },
+    {
+     "s": "Te lo explico para que lo ___.",
+     "o": [
+      "entiendas",
+      "entiendes",
+      "entender",
+      "entenderás"
+     ],
+     "a": 0,
+     "e": "para que + 虚拟式。"
+    },
+    {
+     "s": "Estudio coreano para ___ las series sin subtítulos.",
+     "o": [
+      "entender",
+      "entienda",
+      "entiendo",
+      "entenderé"
+     ],
+     "a": 0,
+     "e": "主语相同：para + 原形。"
+    },
+    {
+     "s": "Es necesario que ___ (nosotros) a dormir antes de las doce.",
+     "o": [
+      "vayamos",
+      "vamos",
+      "iremos",
+      "fuimos"
+     ],
+     "a": 0,
+     "e": "Es necesario que + 虚拟式。"
+    },
+    {
+     "s": "Tal vez ___ razón, pero no estoy segura.",
+     "o": [
+      "tengas",
+      "tendrás",
+      "tendrías",
+      "tuviste"
+     ],
+     "a": 0,
+     "e": "tal vez 表示较大怀疑时多用虚拟式。"
+    },
+    {
+     "s": "Mi madre me pide que no ___ tanto tiempo con el móvil.",
+     "o": [
+      "pase",
+      "paso",
+      "pasaré",
+      "pasar"
+     ],
+     "a": 0,
+     "e": "pedir que + 虚拟式。"
+    },
+    {
+     "s": "No es cierto que la serie ___ solo para chicas.",
+     "o": [
+      "sea",
+      "es",
+      "será",
+      "era"
+     ],
+     "a": 0,
+     "e": "No es cierto que + 虚拟式。"
+    },
+    {
+     "s": "Está claro que la tecnología ___ nuestras relaciones.",
+     "o": [
+      "cambia",
+      "cambie",
+      "cambiara",
+      "cambiase"
+     ],
+     "a": 0,
+     "e": "Está claro que（肯定）+ 陈述式。"
+    },
+    {
+     "s": "Aconsejo a mis amigos que ___ la serie con humor.",
+     "o": [
+      "vean",
+      "ven",
+      "verán",
+      "vieron"
+     ],
+     "a": 0,
+     "e": "aconsejar que + 虚拟式。"
+    },
+    {
+     "s": "Es importante que la gente ___ tiempo para estar con amigos reales.",
+     "o": [
+      "tenga",
+      "tiene",
+      "tendrá",
+      "tuvo"
+     ],
+     "a": 0,
+     "e": "Es importante que + 虚拟式。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "«Boyfriend on Demand» es una comedia romántica coreana que se estrenó en Netflix el 6 de marzo de 2026, con sus diez episodios disponibles el mismo día. La protagonista es Jisoo, de BLACKPINK, junto al actor Seo In-guk.",
+    "Jisoo interpreta a Seo Mi-rae, una productora de webtoons que está agotada por el trabajo y no cree que el amor {0} la pena. Un día descubre un servicio de realidad virtual que permite «suscribirse» a novios perfectos. Al principio, le parece una solución ideal: no hay discusiones ni decepciones.",
+    "Sin embargo, poco a poco, Mi-rae empieza a dudar de que una relación virtual {1} sustituir a una persona real. Además, su compañero de trabajo, Park Kyeong-nam, interpretado por Seo In-guk, se convierte en alguien cada vez más importante para ella.",
+    "Mi amiga Laura me recomendó que {2} la serie. Me dijo: «Es probable que al principio te {3} un poco rara, pero te aseguro que te {4} a reír». Yo no creía que {5} a gustarme, pero me equivoqué.",
+    "Ahora le digo a todo el mundo que la {6}. Eso sí, también les aconsejo que no {7} demasiado tiempo con el móvil. ¡Es mejor que {8} con sus amigos de verdad y que no {9} su vida en la pantalla!"
+   ],
+   "items": [
+    {
+     "o": [
+      "valga",
+      "vale",
+      "valdrá",
+      "valía"
+     ],
+     "a": 0,
+     "e": "no creer que + 虚拟式：valer la pena → valga。"
+    },
+    {
+     "o": [
+      "pueda",
+      "puede",
+      "podrá",
+      "podía"
+     ],
+     "a": 0,
+     "e": "dudar de que + 虚拟式。"
+    },
+    {
+     "o": [
+      "viera",
+      "veo",
+      "veré",
+      "vería"
+     ],
+     "a": 0,
+     "e": "主句过去时 recomendó → que + 虚拟式过去时（B1 了解）。"
+    },
+    {
+     "o": [
+      "parezca",
+      "parece",
+      "parecerá",
+      "pareció"
+     ],
+     "a": 0,
+     "e": "Es probable que + 虚拟式。"
+    },
+    {
+     "o": [
+      "vas a echar",
+      "eches",
+      "echaste",
+      "echarías"
+     ],
+     "a": 0,
+     "e": "te aseguro que（肯定）+ 陈述式：vas a echar(te) a reír。"
+    },
+    {
+     "o": [
+      "fuera",
+      "iba",
+      "va",
+      "irá"
+     ],
+     "a": 0,
+     "e": "no creía que + 虚拟式过去时：fuera a gustarme。"
+    },
+    {
+     "o": [
+      "vea",
+      "ve",
+      "verá",
+      "vio"
+     ],
+     "a": 0,
+     "e": "decir（命令/建议含义）+ que + 虚拟式。"
+    },
+    {
+     "o": [
+      "pasen",
+      "pasan",
+      "pasarán",
+      "pasaron"
+     ],
+     "a": 0,
+     "e": "aconsejar que + 虚拟式。"
+    },
+    {
+     "o": [
+      "quede",
+      "queda",
+      "quedará",
+      "quedó"
+     ],
+     "a": 0,
+     "e": "Es mejor que + 虚拟式（la gente → quede）。"
+    },
+    {
+     "o": [
+      "viva",
+      "vive",
+      "vivirá",
+      "vivió"
+     ],
+     "a": 0,
+     "e": "并列：que no viva。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "虚拟现实眼镜",
+     "imgQuery": "virtual reality headset woman",
+     "body": [
+      "«Boyfriend on Demand» llegó a Netflix el 6 de marzo de 2026 con sus diez episodios. La dirigió Kim Jung-sik y la protagonizan Jisoo y Seo In-guk. Además de ellos, varios actores conocidos interpretan a los distintos «novios del mes» de la protagonista.",
+      "La serie mezcla romance, fantasía y una crítica divertida a las relaciones digitales. Mi-rae, agotada por el trabajo, encuentra en la realidad virtual una forma de escapar, pero descubre que lo que de verdad necesita está mucho más cerca.",
+      "Según varios medios especializados, fue uno de los k-dramas más comentados de la primera mitad de 2026."
+     ],
+     "items": [
+      {
+       "s": "¿Cuántos episodios tiene la serie?",
+       "o": [
+        "Ocho.",
+        "Diez.",
+        "Doce.",
+        "Dieciséis."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "con sus diez episodios"
+      },
+      {
+       "s": "¿Quiénes interpretan a los «novios del mes»?",
+       "o": [
+        "Varios actores conocidos.",
+        "Jisoo.",
+        "Robots reales.",
+        "Fans de BLACKPINK."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "varios actores conocidos interpretan a los distintos «novios del mes»"
+      },
+      {
+       "s": "¿Por qué usa Mi-rae la realidad virtual?",
+       "o": [
+        "Para trabajar más.",
+        "Para escapar del cansancio.",
+        "Para estudiar.",
+        "Para hacer deporte."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "encuentra en la realidad virtual una forma de escapar"
+      },
+      {
+       "s": "¿Qué descubre Mi-rae?",
+       "o": [
+        "Que lo que necesita está más cerca.",
+        "Que quiere vivir en el mundo virtual.",
+        "Que odia su trabajo.",
+        "Que no necesita amigos."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "lo que de verdad necesita está mucho más cerca"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "手机屏幕时间",
+     "imgQuery": "phone screen time teenager",
+     "body": [
+      "Según una encuesta realizada a 1.000 adolescentes españoles, el 60 % pasa más de cuatro horas al día con el móvil fuera del horario escolar. Además, uno de cada tres reconoce que a veces prefiere hablar por mensajes que en persona.",
+      "Los psicólogos no creen que el móvil sea malo en sí mismo, pero recomiendan que los jóvenes establezcan límites. «Es importante que haya momentos sin pantallas, por ejemplo durante las comidas o una hora antes de dormir», explica una experta.",
+      "También sugieren que las familias den ejemplo: es difícil que un adolescente deje el móvil si sus padres no lo hacen.",
+      "<span style=\"float:right\">（虚构调查数据）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Cuántos adolescentes pasan más de cuatro horas con el móvil?",
+       "o": [
+        "El 30 %.",
+        "El 40 %.",
+        "El 60 %.",
+        "El 90 %."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "el 60 % pasa más de cuatro horas al día"
+      },
+      {
+       "s": "¿Qué opinan los psicólogos del móvil?",
+       "o": [
+        "Que es muy peligroso.",
+        "Que no es malo en sí mismo.",
+        "Que hay que prohibirlo.",
+        "Que es la mejor herramienta."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "no creen que el móvil sea malo en sí mismo"
+      },
+      {
+       "s": "¿Cuándo recomiendan no usar pantallas?",
+       "o": [
+        "En clase de informática.",
+        "Durante las comidas y antes de dormir.",
+        "Por la mañana.",
+        "Los fines de semana."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "durante las comidas o una hora antes de dormir"
+      },
+      {
+       "s": "¿Qué deben hacer las familias?",
+       "o": [
+        "Comprar más móviles.",
+        "Dar ejemplo.",
+        "Quitar el wifi.",
+        "No hacer nada."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "sugieren que las familias den ejemplo"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "情侣咖啡",
+     "imgQuery": "couple cafe conversation",
+     "body": [
+      "¿Puede una inteligencia artificial ser una buena pareja? Algunas aplicaciones ofrecen ya «compañeros virtuales» que conversan, recuerdan lo que les cuentas y nunca se enfadan.",
+      "Para algunas personas solitarias, estas aplicaciones son un apoyo. Sin embargo, muchos expertos dudan de que puedan sustituir una relación real. «Una relación sana necesita conflictos, acuerdos y crecimiento mutuo. Es imposible que una máquina te dé todo eso», opina un sociólogo.",
+      "Quizá por eso las historias como la de Mi-rae tienen tanto éxito: nos hacen reír, pero también nos obligan a preguntarnos qué esperamos del amor."
+     ],
+     "items": [
+      {
+       "s": "¿Qué hacen los «compañeros virtuales»?",
+       "o": [
+        "Cocinan.",
+        "Conversan y recuerdan lo que les cuentas.",
+        "Trabajan por ti.",
+        "Hacen los deberes."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "conversan, recuerdan lo que les cuentas y nunca se enfadan"
+      },
+      {
+       "s": "¿Para quién pueden ser un apoyo?",
+       "o": [
+        "Para personas solitarias.",
+        "Para niños pequeños.",
+        "Para profesores.",
+        "Para deportistas."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "Para algunas personas solitarias"
+      },
+      {
+       "s": "Según el sociólogo, ¿qué necesita una relación sana?",
+       "o": [
+        "Regalos caros.",
+        "Conflictos, acuerdos y crecimiento mutuo.",
+        "Mucha tecnología.",
+        "Silencio."
+       ],
+       "a": 1,
+       "e": "第二段引语。",
+       "ev": "necesita conflictos, acuerdos y crecimiento mutuo"
+      },
+      {
+       "s": "¿Por qué tienen éxito historias como la de Mi-rae?",
+       "o": [
+        "Porque son tristes.",
+        "Porque nos hacen reír y pensar sobre el amor.",
+        "Porque son cortas.",
+        "Porque son reales."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "nos hacen reír, pero también nos obligan a preguntarnos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "¿Sientes que pasas demasiado tiempo con el móvil? No te preocupes: no es necesario que lo dejes del todo. {0}",
+    "Primero, te recomiendo que desactives las notificaciones de las redes sociales. {1}",
+    "Segundo, es buena idea que dejes el móvil fuera de tu habitación por la noche. {2}",
+    "Tercero, propón a tus amigos que quedéis sin móviles una vez a la semana. {3}",
+    "Por último, no esperes que todo cambie en un día. {4} Lo importante es que tú controles el móvil, y no al revés."
+   ],
+   "options": [
+    "Basta con que cambies algunos hábitos.",
+    "Así no mirarás la pantalla cada dos minutos.",
+    "Dormirás mejor y te despertarás con más energía.",
+    "Es posible que al principio os parezca raro, pero acabaréis disfrutándolo.",
+    "Los hábitos necesitan tiempo para cambiar.",
+    "Los móviles nuevos son más caros que nunca.",
+    "Mi aplicación favorita es de música."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "“不必完全戒掉”→ 只需改变一些习惯。"
+    },
+    {
+     "a": 1,
+     "e": "关闭通知的结果。"
+    },
+    {
+     "a": 2,
+     "e": "手机放卧室外的好处。"
+    },
+    {
+     "a": 3,
+     "e": "与“约朋友不带手机”呼应。"
+    },
+    {
+     "a": 4,
+     "e": "解释“别指望一天改变”。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "ser",
+    "tener",
+    "poder",
+    "haber",
+    "venir",
+    "saber",
+    "hacer",
+    "estar",
+    "ir",
+    "decir"
+   ],
+   "items": [
+    {
+     "s": "No creo que mañana ___ examen.",
+     "a": [
+      "haya"
+     ]
+    },
+    {
+     "s": "Es posible que mis primos ___ a cenar el domingo.",
+     "a": [
+      "vengan"
+     ]
+    },
+    {
+     "s": "Te lo cuento para que lo ___ (tú).",
+     "a": [
+      "sepas"
+     ]
+    },
+    {
+     "s": "Dudo que Ana ___ en casa a estas horas.",
+     "a": [
+      "esté"
+     ]
+    },
+    {
+     "s": "Mis padres quieren que ___ los deberes antes de cenar.",
+     "a": [
+      "haga"
+     ]
+    },
+    {
+     "s": "Es necesario que ___ (nosotros) paciencia.",
+     "a": [
+      "tengamos"
+     ]
+    },
+    {
+     "s": "No es verdad que el examen ___ difícil.",
+     "a": [
+      "sea"
+     ]
+    },
+    {
+     "s": "El médico me recomienda que ___ a pie al instituto.",
+     "a": [
+      "vaya"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "El mes pasado mi hermana mayor descargó una aplicación de «amigo virtual». Al principio me pareció divertido: le preguntaba qué ropa ponerse o qué película ver, y la aplicación siempre le respondía con amabilidad.",
+    "Pero un día noté que pasaba más tiempo hablando con la aplicación que con nosotros. Mis padres le pidieron que la usara menos, pero ella no les hizo caso.",
+    "Al final, fue la propia aplicación la que la ayudó: le recomendó que llamara a una amiga a la que no veía desde hacía meses. Quedaron ese mismo día y mi hermana volvió a casa sonriendo. Ahora usa la aplicación solo de vez en cuando.",
+    "<span style=\"float:right\">（虚构故事）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Para qué usaba la hermana la aplicación al principio?",
+     "a": "Para preguntar qué ropa ponerse o qué película ver."
+    },
+    {
+     "s": "¿Qué problema notó el narrador?",
+     "a": "Que su hermana pasaba más tiempo con la aplicación que con la familia."
+    },
+    {
+     "s": "¿Qué le recomendó la aplicación?",
+     "a": "Que llamara a una amiga a la que no veía desde hacía meses."
+    },
+    {
+     "s": "¿Cómo usa la aplicación ahora?",
+     "a": "Solo de vez en cuando."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "有人说:“将来人们会更喜欢和虚拟伙伴聊天,而不是和真人交往。”你同意吗?请写一篇短文,内容包括:<br>(1) 你的观点;<br>(2) 至少两个理由或例子;<br>(3) 给同龄人的建议。<br>请使用 no creo que、es posible que、es importante que、te recomiendo que 等结构。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "¿Amigos reales o virtuales?",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "怀疑与否定 + 虚拟式",
+   "q": "1、5、12、16、17、43、46、49",
+   "r": "no creer que, dudar que, no es cierto/verdad que + 虚拟式；creer que, es verdad que, está claro que（肯定）+ 陈述式。",
+   "l": []
+  },
+  {
+   "t": "建议、请求 + 虚拟式",
+   "q": "3、11、14、18、22–25、48、50",
+   "r": "recomendar / aconsejar / pedir / decir（命令）+ que + 虚拟式。",
+   "l": []
+  },
+  {
+   "t": "无人称评价句",
+   "q": "4、9、15、19、24",
+   "r": "Es posible / necesario / importante / mejor que + 虚拟式。",
+   "l": []
+  },
+  {
+   "t": "para que vs para",
+   "q": "7、8、45",
+   "r": "主语不同 para que + 虚拟式；主语相同 para + 原形。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la suscripción",
+   "n.f.",
+   "订阅",
+   "Una suscripción mensual."
+  ],
+  [
+   "agotado, -a",
+   "adj.",
+   "筋疲力尽的",
+   "Está agotada por el trabajo."
+  ],
+  [
+   "valer la pena",
+   "短语",
+   "值得",
+   "No cree que valga la pena."
+  ],
+  [
+   "la decepción",
+   "n.f.",
+   "失望",
+   "No hay decepciones."
+  ],
+  [
+   "sustituir",
+   "v.",
+   "替代",
+   "No puede sustituir a una persona."
+  ],
+  [
+   "equivocarse",
+   "v.",
+   "弄错",
+   "Me equivoqué."
+  ],
+  [
+   "la encuesta",
+   "n.f.",
+   "调查",
+   "Según una encuesta."
+  ],
+  [
+   "establecer límites",
+   "短语",
+   "设定界限",
+   "Establecer límites."
+  ],
+  [
+   "dar ejemplo",
+   "短语",
+   "以身作则",
+   "Las familias deben dar ejemplo."
+  ],
+  [
+   "solitario, -a",
+   "adj.",
+   "孤独的",
+   "Personas solitarias."
+  ],
+  [
+   "sano, -a",
+   "adj.",
+   "健康的",
+   "Una relación sana."
+  ],
+  [
+   "mutuo, -a",
+   "adj.",
+   "相互的",
+   "Crecimiento mutuo."
+  ],
+  [
+   "desactivar",
+   "v.",
+   "关闭",
+   "Desactiva las notificaciones."
+  ],
+  [
+   "hacer caso",
+   "短语",
+   "听从",
+   "No les hizo caso."
+  ]
+ ]
+}
