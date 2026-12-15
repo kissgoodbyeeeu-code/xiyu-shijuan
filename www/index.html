@@ -8,7 +8,21 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tinos:ital,wght@0,400;0,700;1,400&family=Noto+Serif+SC:wght@400;700;900&family=Noto+Sans+SC:wght@400;500;700;900&family=Caveat:wght@500&family=Ma+Shan+Zheng&display=swap">
-<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="app.css" id="appcss">
+<meta name="xv" content="0">
+<script>
+/* hot-update boot: use a downloaded newer version unless it failed to start last time */
+(function () {
+  var m = document.querySelector('meta[name=xv]'), built = { v: +(m && m.content) || 0, files: {} };
+  var B = window.__BOOT = { built: built, over: null };
+  try {
+    var u = JSON.parse(localStorage.getItem('sxupd') || 'null'), bad = +(localStorage.getItem('sxupbad') || 0), boot = localStorage.getItem('sxbooting');
+    if (u && boot && +boot === u.v) { localStorage.setItem('sxupbad', u.v); bad = u.v; }
+    localStorage.removeItem('sxbooting');
+    if (u && u.v > built.v && u.v !== bad) B.over = u;
+  } catch (e) {}
+})();
+</script>
 </head>
 <body>
 <div id="bgl"></div><div id="bgv"></div>
@@ -29,6 +43,27 @@
   <a href="#settings" data-t="settings" data-n="3"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>设置</a>
 </nav>
 <canvas id="confetti"></canvas>
-<script src="app.js"></script>
+<script>
+(function () {
+  var o = window.__BOOT.over, f = (o && o.files) || {};
+  function go(js, css) {
+    if (css) { var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st); var l = document.getElementById('appcss'); if (l) l.disabled = true; }
+    var s = document.createElement('script'); if (js) s.textContent = js; else s.src = 'app.js'; document.body.appendChild(s);
+  }
+  if (!o || !(f['app.js'] || f['app.css'])) return go();
+  try { localStorage.setItem('sxbooting', o.v); } catch (e) {}
+  var r = indexedDB.open('sxkv', 1);
+  r.onupgradeneeded = function () { r.result.createObjectStore('up'); r.result.createObjectStore('aud'); };
+  r.onerror = function () { go(); };
+  r.onsuccess = function () {
+    try {
+      var t = r.result.transaction('up', 'readonly').objectStore('up'), js = null, css = null, n = 0;
+      var done = function () { if (++n === 2) go(f['app.js'] ? js : null, f['app.css'] ? css : null); };
+      var a = t.get('app.js'); a.onsuccess = function () { js = a.result; done(); }; a.onerror = done;
+      var c = t.get('app.css'); c.onsuccess = function () { css = c.result; done(); }; c.onerror = done;
+    } catch (e) { go(); }
+  };
+})();
+</script>
 </body>
 </html>

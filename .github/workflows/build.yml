@@ -1,0 +1,134 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+env:
+  REPO_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Get existing audio
+        run: |
+          if git ls-remote --exit-code "$REPO_URL" audio >/dev/null; then git clone -q --depth 1 -b audio "$REPO_URL" "$RUNNER_TEMP/audio"
+          else mkdir -p "$RUNNER_TEMP/audio" && cd "$RUNNER_TEMP/audio" && git init -q -b audio; fi
+      - name: Generate missing clips
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q piper-tts
+          python tools/tts_texts.py www > "$RUNNER_TEMP/clips.tsv"; wc -l "$RUNNER_TEMP/clips.tsv"
+          mkdir -p "$RUNNER_TEMP/voices"
+          declare -A M=([sharvard]=es/es_ES/sharvard/medium/es_ES-sharvard-medium [davefx]=es/es_ES/davefx/medium/es_ES-davefx-medium [carlfm]=es/es_ES/carlfm/x_low/es_ES-carlfm-x_low)
+          for v in sharvard davefx carlfm; do
+            m="$RUNNER_TEMP/voices/$v.onnx"
+            curl -sSfL -o "$m" "https://huggingface.co/rhasspy/piper-voices/resolve/main/${M[$v]}.onnx"
+            curl -sSfL -o "$m.json" "https://huggingface.co/rhasspy/piper-voices/resolve/main/${M[$v]}.onnx.json"
+            python tools/tts_gen.py "$RUNNER_TEMP/clips.tsv" "$RUNNER_TEMP/audio" $v "$m" > "$RUNNER_TEMP/$v.log" 2>&1 &
+          done
+          fail=0; for j in $(jobs -p); do wait $j || fail=1; done
+          tail -n 4 "$RUNNER_TEMP"/*.log; exit $fail
+      - name: Push audio
+        run: |
+          cd "$RUNNER_TEMP/audio" && git add -A
+          if git -c user.name=ci -c user.email=ci@local commit -qm "audio ${GITHUB_SHA::7}"; then git push -q "$REPO_URL" audio; fi
+          du -sh */ | cat
+
+  web:
+    needs: audio
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stamp version and publish hot update
+        run: |
+          git fetch -q --depth 1 origin audio
+          for v in sharvard davefx carlfm; do mkdir -p www/audio/$v; git show FETCH_HEAD:$v/manifest.json > www/audio/$v/manifest.json; done
+          python3 tools/mkversion.py www ${{ github.run_number }}
+          mkdir -p "$RUNNER_TEMP/web" && cp -r www/. "$RUNNER_TEMP/web/" && cd "$RUNNER_TEMP/web"
+          git init -q -b web && git add -A && git -c user.name=ci -c user.email=ci@local commit -qm "web ${{ github.run_number }}"
+          git push -qf "$REPO_URL" web
+      - uses: actions/upload-artifact@v4
+        with: { name: www, path: www }
+
+  ios:
+    needs: web
+    runs-on: macos-15-intel
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use built web files
+        run: rm -rf www
+      - uses: actions/download-artifact@v4
+        with: { name: www, path: www }
+      - name: Add audio
+        run: |
+          git clone -q --depth 1 -b audio "$REPO_URL" "$RUNNER_TEMP/audio"
+          for v in sharvard davefx carlfm; do cp -R "$RUNNER_TEMP/audio/$v/." www/audio/$v/; done
+          du -sh www/audio
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Build unsigned IPA
+        run: |
+          exec > >(tee -a "$RUNNER_TEMP/build.log") 2>&1
+          set -o pipefail
+          npm install
+          if [ ! -d ios ]; then npx cap add ios; fi
+          npx cap sync ios
+          ICON=$(find ios/App/App/Assets.xcassets/AppIcon.appiconset -name '*.png' | head -1); if [ -n "$ICON" ]; then cp resources/icon.png "$ICON"; fi
+          cd ios/App
+          if [ -d App.xcworkspace ]; then TARGET="-workspace App.xcworkspace"; else TARGET="-project App.xcodeproj"; fi
+          xcodebuild $TARGET -scheme App -configuration Release -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/App.xcarchive" archive CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" -quiet
+          mkdir -p "$RUNNER_TEMP/Payload" && cp -R "$RUNNER_TEMP/App.xcarchive/Products/Applications/App.app" "$RUNNER_TEMP/Payload/"
+          cd "$RUNNER_TEMP" && zip -qry XiyuShijuan.ipa Payload && ls -la XiyuShijuan.ipa
+      - name: Publish IPA
+        run: |
+          mkdir -p "$RUNNER_TEMP/out" && cp "$RUNNER_TEMP/XiyuShijuan.ipa" "$RUNNER_TEMP/out/" && cd "$RUNNER_TEMP/out"
+          git init -q -b ipa && git add . && git -c user.name=ci -c user.email=ci@local commit -qm "IPA ${{ github.run_number }}"
+          git push -qf "$REPO_URL" ipa
+      - name: Publish log on failure
+        if: failure()
+        run: |
+          mkdir -p "$RUNNER_TEMP/log" && cd "$RUNNER_TEMP/log" && (tail -c 200000 "$RUNNER_TEMP/build.log" > build.log 2>/dev/null || echo none > build.log)
+          git init -q -b log && git add . && git -c user.name=ci -c user.email=ci@local commit -qm log && git push -qf "$REPO_URL" log
+
+  windows:
+    needs: web
+    runs-on: windows-latest
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use built web files
+        run: rm -rf www
+      - uses: actions/download-artifact@v4
+        with: { name: www, path: www }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Build installer
+        run: |
+          git clone -q --depth 1 -b audio "$REPO_URL" "$RUNNER_TEMP/audio"
+          for v in sharvard davefx carlfm; do cp -R "$RUNNER_TEMP/audio/$v/." www/audio/$v/; done
+          cd desktop && rm -rf www && cp -r ../www www && cp ../resources/icon.png icon.png
+          node -e "const p=require('./package.json');p.version='1.7.${{ github.run_number }}';require('fs').writeFileSync('package.json',JSON.stringify(p,null,2))"
+          npm install --no-audit --no-fund
+          npx electron-builder --win --publish never
+          ls -la dist
+      - name: Publish installer
+        run: |
+          mkdir -p "$RUNNER_TEMP/out" && cp desktop/dist/*.exe "$RUNNER_TEMP/out/XiyuShijuan-Setup.exe" && cd "$RUNNER_TEMP/out"
+          git init -q -b exe && git add . && git -c user.name=ci -c user.email=ci@local commit -qm "EXE ${{ github.run_number }}"
+          git push -qf "$REPO_URL" exe

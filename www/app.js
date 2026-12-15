@@ -19,10 +19,25 @@ const imgKey = (pid, l) => `img:${pid}:${l}`;
 const getImg = (pid, l) => { try { return localStorage.getItem(imgKey(pid, l)); } catch { return null; } };
 function toast(t) { document.querySelectorAll('.toast').forEach(x => x.remove()); const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.classList.add('out'), 2400); setTimeout(() => d.remove(), 2800); }
 
+/* ---------- local key-value store (updates + downloaded audio) ---------- */
+const KV = (() => {
+  let dbp;
+  const open = () => dbp ??= new Promise((ok, no) => { const r = indexedDB.open('sxkv', 1); r.onupgradeneeded = () => { r.result.createObjectStore('up'); r.result.createObjectStore('aud'); }; r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+  const tx = async (st, mode, f) => { const db = await open(); return new Promise((ok, no) => { const t = db.transaction(st, mode), req = f(t.objectStore(st)); t.oncomplete = () => ok(req?.result); t.onerror = () => no(t.error); }); };
+  return { get: (st, k) => tx(st, 'readonly', s => s.get(k)), put: (st, k, v) => tx(st, 'readwrite', s => s.put(v, k)), del: (st, k) => tx(st, 'readwrite', s => s.delete(k)), keys: st => tx(st, 'readonly', s => s.getAllKeys()) };
+})();
+/* hot update: files changed since this build are kept in IndexedDB and win over the built-in copies */
+const BOOT = window.__BOOT || { v: 0, over: null };
+async function getFile(path) {
+  const o = BOOT.over;
+  if (o && o.files && path in o.files) { try { const t = await KV.get('up', path); if (t != null) return t; } catch {} }
+  const r = await fetch(path); if (!r.ok) throw new Error(path + ' ' + r.status); return r.text();
+}
+
 /* ---------- papers ---------- */
 let INDEX = null; const PC = {};
-const getIndex = async () => INDEX ??= await (await fetch('papers/index.json')).json();
-const getPaper = async id => PC[id] ??= await (await fetch(`papers/${id}.json`)).json();
+const getIndex = async () => INDEX ??= JSON.parse(await getFile('papers/index.json'));
+const getPaper = async id => PC[id] ??= JSON.parse(await getFile(`papers/${id}.json`));
 /* papers v2 shuffled the options; remap answers saved under the old order */
 function migRec(P, R) {
   if (P.ver !== 2 || R.v === 2) return false;
@@ -124,7 +139,7 @@ const setLv = l => document.documentElement.style.setProperty('--lv', `var(--${l
 const I = {
   back: '<path d="M15 18l-6-6 6-6"/>', lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
   flame: '<path d="M12 2c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5 1-8.5z" fill="currentColor" stroke="none"/>',
-  play: '<path d="M8 5l11 7-11 7z" fill="currentColor" stroke="none"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  play: '<path d="M8 5l11 7-11 7z" fill="currentColor" stroke="none"/>', vol: '<path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>', stop: '<rect x="6.5" y="6.5" width="11" height="11" rx="2" fill="currentColor" stroke="none"/>', pause: '<path d="M8 5.5v13M16 5.5v13" stroke-width="3"/>', clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', trash: '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',
   copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/>',
   key: '<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/>', cpu: '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
@@ -283,7 +298,7 @@ async function switchHomeLv(l) {
 
 /* ---------- learn ---------- */
 const LC = {};
-const getLearn = async lv => LC[lv] ??= await (await fetch(`learn/${lv.toLowerCase()}.json`)).json();
+const getLearn = async lv => LC[lv] ??= JSON.parse(await getFile(`learn/${lv.toLowerCase()}.json`));
 S.learn ??= {};
 const unitLv = id => id.slice(0, 2).toUpperCase();
 async function unitById(id) { const d = await getLearn(unitLv(id)); const i = d.units.findIndex(u => u.id === id); return { d, u: d.units[i], i }; }
@@ -329,7 +344,7 @@ async function switchLTab(t) {
 
 /* ---------- textbook vocabulary (课文单词) ---------- */
 const WC = {};
-const getWords = async lv => { if (lv in WC) return WC[lv]; try { const r = await fetch(`words/${lv.toLowerCase()}.json`); WC[lv] = r.ok ? await r.json() : null; } catch { WC[lv] = null; } return WC[lv]; };
+const getWords = async lv => { if (lv in WC) return WC[lv]; try { WC[lv] = JSON.parse(await getFile(`words/${lv.toLowerCase()}.json`)); } catch { WC[lv] = null; } return WC[lv]; };
 const CNN = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二', '十三', '十四', '十五', '十六'];
 S.wu ??= {};
 const uKey = (lv, n, t, j) => `U|${lv}|${n}|${t}|${j}`;
@@ -357,12 +372,12 @@ async function vWordUnit(key) {
   <div class="wrapc${S.trz ? ' trz' : ''}" id="wuw">
     <div class="uhero st"><em>Unidad ${u.n} · ${unitWords(u).length} 个词</em><h2>${esc(u.title)}</h2><i>${esc(u.zh)}</i></div>
     ${u.texts.map((t, ti) => `
-      <div class="sec-h"><h2>${esc(t.t.split('·')[0].trim())}</h2><span>${esc(t.zh)}</span></div>
+      <div class="sec-h"><h2>${esc(t.t.split('·')[0].trim())}</h2>${sayBtn(`data-sayall="t${ti}"`, ' 朗读')}<span>${esc(t.zh)}</span></div>
       <article class="glass ktext st" style="--i:${ti + 1}"><h3>${esc((t.t.split('·')[1] || t.t).trim())}</h3>
-        ${t.p.map(p => { const m = p[0].match(/^([A-ZÁÉÍÓÚÑ][\wáéíóúñ]*(?: [A-ZÁÉÍÓÚÑ][\wáéíóúñ]*)?): (.*)$/); return `<p class="ktp">${m ? `<b class="spk">${esc(m[1])}</b>${esc(m[2])}` : esc(p[0])}<span class="kz">${esc(p[1])}</span></p>`; }).join('')}
+        ${t.p.map(p => { const m = p[0].match(/^([A-ZÁÉÍÓÚÑ][\wáéíóúñ]*(?: [A-ZÁÉÍÓÚÑ][\wáéíóúñ]*)?): (.*)$/); return `<p class="ktp say" data-sg="t${ti}">${m ? `<b class="spk">${esc(m[1])}</b>${esc(m[2])}` : esc(p[0])}<span class="kz">${esc(p[1])}</span></p>`; }).join('')}
       </article>
       <div class="glass wlist st" style="--i:${ti + 2}"><div class="wlh">${esc(t.t.split('·')[0].trim())} 词汇 <small>${t.w.length}</small></div>
-        ${t.w.map((w, j) => { const k = uKey(lv, u.n, ti, j); return `<div class="wl"><b>${esc(w[0])}</b><em>${esc(w[1])}</em><span>${esc(w[2])}</span><button data-ustar="${k}" aria-pressed="${!!S.words[k]}" aria-label="收藏">${ic('star')}</button></div>`; }).join('')}
+        ${t.w.map((w, j) => { const k = uKey(lv, u.n, ti, j); return `<div class="wl"><b>${esc(w[0])}${sayW(w[0])}</b><em>${esc(w[1])}</em><span>${esc(w[2])}</span><button data-ustar="${k}" aria-pressed="${!!S.words[k]}" aria-label="收藏">${ic('star')}</button></div>`; }).join('')}
       </div>`).join('')}
     <button class="bigbtn${all ? ' done' : ''}" data-uall="${key}">${ic('star')} ${all ? '本单元单词已全部加入生词本' : '本单元单词全部加入生词本'}</button>
     <div class="sec-h"><h2>单元自测</h2><span>${st?.best != null ? `最好成绩 ${st.best} 分` : '10 题，80 分过关'}</span></div>
@@ -405,7 +420,7 @@ function ringGo() { requestAnimationFrame(() => requestAnimationFrame(() => app.
 const renderBlock = b => b.h ? `<h3 class="bh">${esc(b.h)}</h3>`
   : b.p ? `<p class="bp">${esc(b.p)}</p>`
   : b.t ? `<div class="tbw"><table class="lt${b.t[0].length > 2 ? ' k' : ''}">${b.t.map((r, i) => `<tr>${r.map(c => i === 0 ? `<th>${esc(c)}</th>` : `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`
-  : b.ex ? `<div class="exl">${b.ex.map(e => `<div><b>${esc(e[0])}</b><span>${esc(e[1])}</span></div>`).join('')}</div>`
+  : b.ex ? `<div class="exl">${b.ex.map(e => `<div><b class="say">${esc(e[0])}</b><span>${esc(e[1])}</span></div>`).join('')}</div>`
   : b.tip ? `<div class="ltip"><b>易错提醒</b>${esc(b.tip)}</div>` : '';
 let uq = {};
 async function vUnit(id) {
@@ -445,7 +460,7 @@ async function vVocabTheme(key) {
   <header class="top"><div class="row"><button class="back" data-go="#learn" aria-label="返回">${ic('back')}</button><span class="chip">${lv}</span><h1>主题词汇</h1></div></header>
   <div class="wrapc"><div class="uhero st"><em>${t.w.length} 个词</em><h2>${esc(t.th)}</h2><i>Vocabulario</i></div>
   <button class="bigbtn${all ? ' done' : ''}" data-vall="${key}" style="margin:14px 0">${ic('star')} ${all ? '已全部加入生词本' : '全部加入生词本'}</button>
-  ${t.w.map((w, j) => { const k = `L|${lv}|${i}|${j}`; return `<div class="glass wd st" style="--i:${Math.min(j + 1, 12)}"><b>${esc(w[0])}<small>${esc(w[1])}</small></b><span class="zh">${esc(w[2])}</span><i>${esc(w[3])}</i><button data-lstar="${k}" aria-pressed="${!!S.words[k]}" aria-label="收藏">${ic('star')}</button></div>`; }).join('')}
+  ${t.w.map((w, j) => { const k = `L|${lv}|${i}|${j}`; return `<div class="glass wd st" style="--i:${Math.min(j + 1, 12)}"><b>${esc(w[0])}<small>${esc(w[1])}</small>${sayW(w[0])}</b><span class="zh">${esc(w[2])}</span><i class="say">${esc(w[3])}</i><button data-lstar="${k}" aria-pressed="${!!S.words[k]}" aria-label="收藏">${ic('star')}</button></div>`; }).join('')}
   </div></div>`;
 }
 async function toggleLStar(k, force) {
@@ -490,10 +505,10 @@ function vWords() {
   const known = ws.filter(w => w[1].k).length;
   let body;
   if (!ws.length) body = `<div class="empty st">${ic('star')}<b style="color:var(--ink);font-size:17px">生词本还是空的</b>交卷后打开「考点·词汇」，点 ★ 把重点词收进来。</div>`;
-  else if (wm === 'list') body = ws.map(([k, w], i) => `<div class="glass wd st" style="--i:${Math.min(i, 10)}"><b>${esc(w.w)}<small>${esc(w.pos)}</small></b><span class="zh">${esc(w.zh)}</span><i>${esc(w.eg)}</i><button data-unstar="${esc(k)}" aria-label="移出生词本">${ic('x')}</button></div>`).join('');
+  else if (wm === 'list') body = ws.map(([k, w], i) => `<div class="glass wd st" style="--i:${Math.min(i, 10)}"><b>${esc(w.w)}<small>${esc(w.pos)}</small>${sayW(w.w)}</b><span class="zh">${esc(w.zh)}</span><i class="say">${esc(w.eg)}</i><button data-unstar="${esc(k)}" aria-label="移出生词本">${ic('x')}</button></div>`).join('');
   else {
     fcI = fcI % ws.length; const [k, w] = ws[fcI];
-    body = `<div class="fcard" id="fcard"><div class="in" data-flip><div class="f"><div><b>${esc(w.w)}</b><small>${esc(w.pos)}${w.k ? ' · 已记住' : ''}</small></div><span class="hint">点卡片翻面</span></div><div class="b glass"><div><span class="zh">${esc(w.zh)}</span><i>${esc(w.eg)}</i></div><span class="hint" style="color:var(--mute)">点卡片翻回去</span></div></div></div>
+    body = `<div class="fcard" id="fcard"><div class="in" data-flip><div class="f"><div><b>${esc(w.w)}</b><small>${esc(w.pos)}${w.k ? ' · 已记住' : ''}</small>${sayW(w.w)}</div><span class="hint">点卡片翻面</span></div><div class="b glass"><div><span class="zh">${esc(w.zh)}</span><i>${esc(w.eg)}</i></div><span class="hint" style="color:var(--mute)">点卡片翻回去</span></div></div></div>
     <div class="fnav2"><button class="no" data-fc="0">${ic('x')}还不熟</button><button class="yes" data-fc="1" data-k="${esc(k)}">${ic('check')}记住了</button></div><p class="fcount">${fcI + 1} / ${ws.length} · 已记住 ${known}</p>`;
   }
   app.innerHTML = `<div class="view"><header class="ph"><div class="tt"><small>Mi vocabulario</small><h1>生词本</h1></div><div class="streak" style="color:#e0a400">${ic('star')}<span data-count="${ws.length}">0</span></div></header><div class="wrapc">
@@ -519,14 +534,19 @@ function vSettings(still) {
     <div class="row"><span class="ic" style="background:#ff9f0a">${ic('plug')}</span><span class="lb">测试连接</span><button class="lnk" id="testai">测试</button></div>
     <p class="msg" id="msg"></p>
   </div>
+  <p class="grp">语音朗读</p>
+  ${voiceHtml()}
   <p class="grp">多端同步</p>
   ${syncHtml()}
+  <p class="grp">更新</p>
+  ${updateHtml()}
   <p class="grp">数据</p>
   <div class="glass list st" style="--i:3">
     <div class="row"><span class="ic" style="background:#30b0c7">${ic('copy')}</span><span class="lb">复制备份<small>做题记录、学习进度、错题、生词</small></span><button class="lnk" id="copyback">复制</button></div>
     <div class="row"><span class="ic" style="background:#ff3b30">${ic('trash')}</span><span class="lb">清空做题记录</span><button class="lnk danger" id="clearrec">清空</button></div>
   </div>
-  <p class="about">西语试卷 v1.6 · ${SY.token ? '已开启同步，手机和电脑数据一致' : '未开启同步，数据只保存在本机'}</p></div></div>`;
+  <p class="about">西语试卷 v1.7 · ${SY.token ? '已开启同步，手机和电脑数据一致' : '未开启同步，数据只保存在本机'}</p></div></div>`;
+  paintUp();
   if (still) scrollTo(0, y);
 }
 
@@ -823,7 +843,7 @@ const wordsBox = s => `<div class="box words">${s.bank.map(w => `<span>${esc(w)}
 function head(s, si) {
   const c = K.filter(o => o.si === si).length;
   const sc = s.type === 'essay' ? `(共 1 小题;满分 ${s.pts} 分)` : `(${s.type === 'reading' && s.passages.length > 1 ? `共 ${s.passages.length} 篇,` : '共 '}${c} 小题;每小题 ${s.pts} 分,满分 ${c * s.pts} 分)`;
-  return `<p class="sh"><b>${CN[si]}、${s.title}</b>${sc}</p>${s.instr ? `<p class="si">${s.instr}</p>` : ''}`;
+  return `<p class="sh"><b>${CN[si]}、${s.title}</b>${sc}</p>${s.instr ? `<p class="si">${s.instr}</p>` : ''}${R.done && ['cloze', 'seven', 'vocab'].includes(s.type) ? `<p class="ra sayr">${sayBtn(`data-sayfill="${si}"`, ' 听正确原文')}</p>` : ''}`;
 }
 function blocks() {
   const B = [];
@@ -838,7 +858,7 @@ function blocks() {
         ks.forEach(k => B.push(`<div class="crow" data-q="${k}"><span>${KM[k].num}.</span>${opts(k, KM[k].q.o)}${mk(k)}</div>${ex(k)}`)); break;
       case 'reading':
         s.passages.forEach((p, pi) => {
-          p.body.forEach((t, i) => B.push((pi === 0 && i === 0 ? h() : '') + (i === 0 && p.label ? `<p class="ra">${esc(p.label)}</p>` : '') + `<p class="pp">${i === 0 ? fig(p) : ''}${t}</p>`));
+          p.body.forEach((t, i) => B.push((pi === 0 && i === 0 ? h() : '') + (i === 0 && p.label ? `<p class="ra">${esc(p.label)}${sayBtn(`data-sayall="r${si}-${pi}"`, ' 朗读')}</p>` : '') + `<p class="pp say" data-sg="r${si}-${pi}">${i === 0 ? fig(p) : ''}${t}</p>`));
           ks.filter(k => KM[k].pi === pi).forEach(k => B.push(qb(k)));
         }); break;
       case 'seven':
@@ -850,7 +870,7 @@ function blocks() {
         B.push(h() + wordsBox(s));
         ks.forEach(k => { const o = KM[k]; B.push(`<div class="q"><p><span class="n">${o.num}.</span>${esc(o.q.s).replace('___', inp(k))}${fixW(k)}</p></div>`); }); break;
       case 'qa':
-        s.body.forEach((t, i) => B.push((i === 0 ? h() : '') + `<p class="pp">${t}</p>`));
+        s.body.forEach((t, i) => B.push((i === 0 ? h() + `<p class="ra sayr">${sayBtn(`data-sayall="q${si}"`, ' 朗读短文')}</p>` : '') + `<p class="pp say" data-sg="q${si}">${t}</p>`));
         ks.forEach(k => { const o = KM[k], g = R.qa?.[k]; B.push(`<div class="q"><p><span class="n">${o.num}.</span>${esc(o.q.s)}${R.done && g ? mk(k) : ''}</p><div style="padding-left:1.7em">${inp(k, 'long')}${R.done ? `<div class="ex" style="padding-left:0">${g?.comment ? esc(g.comment) + '　' : ''}参考:${esc(o.q.a)}</div>` : ''}</div></div>`); }); break;
       case 'essay': essayBlocks(B, s, h()); break;
     }
@@ -1043,7 +1063,7 @@ async function rkd() {
     `<h4 class="kh">本卷考点</h4>` +
     ((P.points || []).map(k => `<div class="kp"><h5>${esc(k.t)}<span>第 ${esc(k.q)} 题</span></h5><p>${esc(k.r)}</p>${k.l?.length ? `<ul>${k.l.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div>`).join('') || '<div class="lock">这张卷子没有整理考点</div>') +
     `<h4 class="kh">重点词汇（${vs.length}）</h4>` +
-    (R.done ? vs.map((w, i) => `<div class="vw"><b>${esc(w[0])}<small>${esc(w[1])}</small></b><span class="zh">${esc(w[2])}</span><i>${esc(w[3])}</i><button data-star="${i}" aria-pressed="${!!S.words[P.id + '|' + i]}" aria-label="加入生词本">★</button></div>`).join('') + '<p class="xn" style="margin-top:12px">点 ★ 加入生词本</p>'
+    (R.done ? vs.map((w, i) => `<div class="vw"><b>${esc(w[0])}<small>${esc(w[1])}</small>${sayW(w[0])}</b><span class="zh">${esc(w[2])}</span><i>${esc(w[3])}</i><button data-star="${i}" aria-pressed="${!!S.words[P.id + '|' + i]}" aria-label="加入生词本">★</button></div>`).join('') + '<p class="xn" style="margin-top:12px">点 ★ 加入生词本</p>'
       : '<div class="lock">交卷后解锁，避免提前看到答案</div>');
 }
 
@@ -1053,11 +1073,11 @@ function fxTabs() {
   P.sections.forEach((s, si) => {
     const ks = K.filter(o => o.si === si).map(o => o.k);
     if (s.type === 'cloze') T.push({ n: '完形填空', mode: 'card', ks, pass: c => s.text.map(p => `<p class="pp">${blanks(p, si, c)}</p>`).join('') });
-    if (s.type === 'reading') s.passages.forEach((p, pi) => T.push({ n: '阅读 ' + (p.label || pi + 1), mode: 'card', ks: ks.filter(k => KM[k].pi === pi), pass: () => p.body.map(t => `<p class="pp">${hl(t, p.items)}</p>`).join('') }));
+    if (s.type === 'reading') s.passages.forEach((p, pi) => T.push({ n: '阅读 ' + (p.label || pi + 1), mode: 'card', ks: ks.filter(k => KM[k].pi === pi), pass: () => p.body.map(t => `<p class="pp say">${hl(t, p.items)}</p>`).join('') }));
     if (s.type === 'seven') T.push({ n: '七选五', mode: 'card', ks, pass: c => s.text.map(p => `<p class="pp">${blanks(p, si, c)}</p>`).join('') });
     if (s.type === 'vocab') T.push({ n: '词汇运用', mode: 'only', pass: () => s.text.map(p => `<p class="pp">${vocabP(p, si)}</p>`).join('') });
     if (s.type === 'wordbank') T.push({ n: '选词填空', mode: 'list', ks, pass: () => wordsBox(s) });
-    if (s.type === 'qa') T.push({ n: '阅读表达', mode: 'list', ks, pass: () => s.body.map(t => `<p class="pp">${t}</p>`).join('') });
+    if (s.type === 'qa') T.push({ n: '阅读表达', mode: 'list', ks, pass: () => s.body.map(t => `<p class="pp say">${t}</p>`).join('') });
   });
   return T;
 }
@@ -1198,6 +1218,209 @@ document.addEventListener('change', e => { const f = e.target.files?.[0]; if (f 
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && P) { ['fx', 'xp', 'kd'].forEach(id => $('#' + id)?.classList.remove('on')); $('#res')?.classList.remove('on'); document.body.style.overflow = ''; } });
 document.addEventListener('visibilitychange', () => { if (document.hidden) { if (P && !R.done) R.time = Math.floor((Date.now() - t0) / 1000); save(); } });
 
+/* ---------- speech: pre-recorded clips, system voice as fallback ---------- */
+const REPO_RAW = 'https://raw.githubusercontent.com/kissgoodbyeeeu-code/xiyu-shijuan/';
+const VOICES = [['sharvard', 'Sharvard'], ['davefx', 'Davefx'], ['carlfm', 'Carlfm']];
+S.set.voice ??= 'sharvard'; S.set.spd ??= 1; S.set.tap ??= true;
+const SAY = (() => {
+  // must match tools/tts_texts.py exactly
+  const CJK = /[　-鿿＀-￯]/, LET = /[A-Za-zÁÉÍÓÚÑáéíóúñü]/;
+  const clean = t => t.replace(/\s+/g, ' ').trim();
+  const isLower = c => c !== c.toUpperCase() && c === c.toLowerCase();
+  function ranges(t) {
+    const END = /[.!?…]+[»”"')]*\s+/g, out = []; let st = 0, m;
+    while ((m = END.exec(t))) { const nx = t[END.lastIndex]; if (nx && !isLower(nx)) { out.push([st, END.lastIndex]); st = END.lastIndex; } }
+    out.push([st, t.length]); return out;
+  }
+  const ok = x => x && LET.test(x) && !CJK.test(x);
+  const sentences = t => ranges(t).map(([a, b]) => clean(t.slice(a, b))).filter(ok);
+  const wordSay = w => clean(w.replace(/,\s*-\w+/g, '').replace(/\([^)]*\)/g, '').replace(/ \/ /g, ', ').replace(/\//g, ', '));
+  const fnv = (b, h) => { for (const c of b) h = Math.imul(h ^ c, 16777619) >>> 0; return h; };
+  const key = t => { const b = new TextEncoder().encode(t); return fnv(b, 2166136261).toString(16).padStart(8, '0') + fnv(b, 3735928559).toString(16).padStart(8, '0'); };
+  return { clean, ranges, ok, sentences, wordSay, key };
+})();
+
+/* which clips exist: built into the app (BASE) or published later (REM) */
+const AUD = { base: {}, rem: {}, url: new Map() };
+async function loadManifests() {
+  try { const vj = await (await fetch('version.json')).json(); BOOT.built = { v: Math.max(vj.v || 0, BOOT.built?.v || 0), files: vj.files || {} }; } catch {}
+  for (const [v] of VOICES) {
+    try { AUD.base[v] = new Set((await (await fetch(`audio/${v}/manifest.json`)).json()).keys); } catch { AUD.base[v] = new Set(); }
+    try { const t = BOOT.over?.files?.[`audio/${v}/manifest.json`] ? await KV.get('up', `audio/${v}/manifest.json`) : null; AUD.rem[v] = t ? new Set(JSON.parse(t).keys) : new Set(); } catch { AUD.rem[v] = new Set(); }
+  }
+}
+const clipPath = (v, k) => `audio/${v}/${k.slice(0, 2)}/${k}.m4a`;
+function clipUrlSync(k) { const v = S.set.voice; if (AUD.base[v]?.has(k)) return clipPath(v, k); return AUD.url.get(v + k) || null; }
+async function clipUrl(k) {
+  const v = S.set.voice, u = clipUrlSync(k); if (u) return u;
+  if (!AUD.rem[v]?.has(k)) return null;
+  let b = null; try { b = await KV.get('aud', v + k); } catch {}
+  if (!b) { try { const r = await fetch(REPO_RAW + clipPath(v, k)); if (r.ok) { b = await r.blob(); KV.put('aud', v + k, b).catch(() => {}); } } catch {} }
+  if (!b) return null;
+  const url = URL.createObjectURL(b); AUD.url.set(v + k, url); return url;
+}
+async function prefetchNew() {
+  const v = S.set.voice, need = [...(AUD.rem[v] || [])].filter(k => !AUD.base[v]?.has(k));
+  if (!need.length) return;
+  let have = new Set(); try { have = new Set(await KV.keys('aud')); } catch {}
+  for (const k of need) { if (have.has(v + k)) continue; try { const r = await fetch(REPO_RAW + clipPath(v, k)); if (r.ok) await KV.put('aud', v + k, await r.blob()); } catch { break; } }
+}
+
+/* player */
+const PL = { au: new Audio(), q: [], i: 0, on: false, gen: 0, all: false };
+PL.au.preload = 'auto';
+let esVoice = null;
+const pickVoice = () => { try { const vs = speechSynthesis.getVoices(); esVoice = vs.find(v => v.lang === 'es-ES') || vs.find(v => /^es/.test(v.lang)) || null; } catch {} };
+try { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; } catch {}
+function sysSay(t, g) {
+  return new Promise(ok => {
+    try { const u = new SpeechSynthesisUtterance(t); u.lang = 'es-ES'; if (esVoice) u.voice = esVoice; u.rate = S.set.spd; u.onend = u.onerror = ok; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch { ok(); }
+  });
+}
+function playUrl(url) {
+  return new Promise(ok => {
+    const a = PL.au; a.onended = a.onerror = () => ok(); a.src = url; a.playbackRate = S.set.spd; a.preservesPitch = true; a.webkitPreservesPitch = true;
+    const p = a.play(); if (p) p.catch(() => ok());
+  });
+}
+function markSaying(item) {
+  document.querySelectorAll('.sn.saying').forEach(e => e.classList.remove('saying'));
+  if (item?.p) item.p.querySelectorAll(`.sn[data-sk="${item.k}"]`).forEach(e => e.classList.add('saying'));
+  if (item?.btn) item.btn.classList.add('saying');
+  if (PL.all && item?.p) { const e = item.p.querySelector(`.sn[data-sk="${item.k}"]`); if (e) { const r = e.getBoundingClientRect(); if (r.top < 70 || r.bottom > innerHeight - 140) e.scrollIntoView({ block: 'center', behavior: 'smooth' }); } }
+}
+function sayStop() {
+  PL.gen++; PL.on = false; PL.all = false; try { PL.au.pause(); } catch {} try { speechSynthesis.cancel(); } catch {}
+  document.querySelectorAll('.saying').forEach(e => e.classList.remove('saying')); paintBar();
+}
+async function sayQueue(items, all) {
+  sayStop(); const g = ++PL.gen; PL.q = items; PL.i = 0; PL.on = true; PL.all = !!all; paintBar();
+  const first = clipUrlSync(items[0]?.k); // start the first clip inside the tap so iOS allows playback
+  for (; PL.i < items.length && g === PL.gen; PL.i++) {
+    const it = items[PL.i]; markSaying(it); paintBar();
+    const url = PL.i === 0 && first ? first : await clipUrl(it.k);
+    if (g !== PL.gen) return;
+    if (url) await playUrl(url); else await sysSay(it.t);
+    if (g !== PL.gen) return;
+    if (PL.all && PL.i < items.length - 1) await new Promise(r => setTimeout(r, 160));
+  }
+  if (g === PL.gen) sayStop();
+}
+const sayText = (t, extra) => { t = SAY.clean(t); if (!SAY.ok(t)) return; sayQueue([{ k: SAY.key(t), t, ...extra }]); };
+function paintBar() {
+  let b = $('#sayb');
+  if (!PL.all || !PL.on) { b?.classList.remove('on'); return; }
+  if (!b) { b = document.createElement('div'); b.id = 'sayb'; b.className = 'glass'; document.body.appendChild(b); }
+  b.innerHTML = `<span class="sayi">${ic('vol')}</span><span class="sayt">朗读中 ${PL.i + 1} / ${PL.q.length}</span><button data-spd>${S.set.spd}×</button><button data-saystop aria-label="停止">${ic('stop')}</button>`;
+  requestAnimationFrame(() => b.classList.add('on'));
+}
+
+/* wrap sentences of every .say element so each one can be tapped and highlighted */
+const SAY_SKIP = '.fig,.spk,.kz,button,input,textarea,svg,label,[style*="float"],.nosay';
+function speakify(p) {
+  p.dataset.sy = 1;
+  const nodes = [], w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, { acceptNode: n => { const c = n.parentElement.closest(SAY_SKIP); return c && p.contains(c) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; } });
+  let full = '', n; while ((n = w.nextNode())) { nodes.push([n, full.length]); full += n.data; }
+  if (!SAY.ok(full)) return;
+  const R = SAY.ranges(full).map(([a, b]) => { const t = SAY.clean(full.slice(a, b)); return { a, b, t, k: SAY.ok(t) ? SAY.key(t) : null }; });
+  for (const [node, off] of nodes) {
+    const txt = node.data, end = off + txt.length, frag = document.createDocumentFragment();
+    for (const r of R) {
+      const a = Math.max(r.a, off), b = Math.min(r.b, end); if (a >= b) continue;
+      const piece = txt.slice(a - off, b - off);
+      if (r.k && piece.trim()) { const sp = document.createElement('span'); sp.className = 'sn'; sp.dataset.sk = r.k; sp.dataset.st = r.t; sp.textContent = piece; frag.appendChild(sp); }
+      else frag.appendChild(document.createTextNode(piece));
+    }
+    node.replaceWith(frag);
+  }
+}
+let syT = 0;
+new MutationObserver(() => { if (syT) return; syT = requestAnimationFrame(() => { syT = 0; document.querySelectorAll('.say:not([data-sy])').forEach(speakify); }); }).observe(document.body, { childList: true, subtree: true });
+function groupItems(g) {
+  const out = []; let last = null;
+  document.querySelectorAll(`[data-sg="${g}"]`).forEach(p => p.querySelectorAll('.sn').forEach(e => { const k = e.dataset.sk; if (last && last.k === k && last.p === p) return; last = { k, t: e.dataset.st, p }; out.push(last); }));
+  return out;
+}
+function fillItems(si) {
+  const s = P?.sections?.[si]; if (!s) return [];
+  const f = n => s.type === 'cloze' ? s.items[n].o[s.items[n].a] : s.type === 'seven' ? s.options[s.items[n].a] : s.words[n];
+  const strip = h => { const d = document.createElement('div'); d.innerHTML = h.replace(/<span[^>]*float[^>]*>.*?<\/span>/g, ''); return d.textContent; };
+  return s.text.flatMap(p => SAY.sentences(strip(p.replace(/\{(\d+)\}/g, (_, d) => f(+d))))).map(t => ({ k: SAY.key(t), t }));
+}
+const sayBtn = (attr, label = '') => `<button class="sayb2" ${attr} aria-label="朗读">${ic('vol')}${label}</button>`;
+const sayW = w => { const t = SAY.wordSay(w || ''); return SAY.ok(t) ? `<button class="sayw" data-sayw="${esc(t)}" aria-label="发音">${ic('vol')}</button>` : ''; };
+document.addEventListener('click', e => {
+  const t = e.target;
+  const w = t.closest('[data-sayw]'); if (w) { e.stopPropagation(); e.preventDefault(); sayText(w.dataset.sayw, { btn: w }); return; }
+  const g = t.closest('[data-sayall]'); if (g) { e.preventDefault(); const items = groupItems(g.dataset.sayall); if (PL.all && PL.on && PL.q[0]?.k === items[0]?.k) sayStop(); else if (items.length) sayQueue(items, true); return; }
+  const f = t.closest('[data-sayfill]'); if (f) { e.preventDefault(); const items = fillItems(+f.dataset.sayfill); if (PL.all && PL.on) sayStop(); else if (items.length) sayQueue(items, true); return; }
+  if (t.closest('[data-saystop]')) { sayStop(); return; }
+  if (t.closest('[data-spd]')) { const L2 = [0.75, 1, 1.25]; S.set.spd = L2[(L2.indexOf(S.set.spd) + 1) % 3]; save(); PL.au.playbackRate = S.set.spd; paintBar(); document.querySelectorAll('[data-spd]').forEach(b => b.textContent = S.set.spd + '×'); return; }
+  const sn = t.closest('.sn');
+  if (sn && S.set.tap && !t.closest('a,button,input,label,.op') && !getSelection()?.toString()) { const p = sn.closest('.say'); sayQueue([{ k: sn.dataset.sk, t: sn.dataset.st, p }]); }
+}, true);
+window.addEventListener('hashchange', () => sayStop());
+
+/* ---------- hot update from GitHub ---------- */
+const UP = { busy: false, msg: '' };
+async function checkUpdate(manual) {
+  if (UP.busy) return; UP.busy = true; paintUp();
+  try {
+    const base = REPO_RAW + 'web/';
+    const r = await fetch(base + 'version.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status === 404 ? '还没有发布更新' : '检查失败（' + r.status + '）');
+    const rv = await r.json(), built = BOOT.built || { v: 0, files: {} }, cur = Math.max(built.v || 0, BOOT.over?.v || 0);
+    if (!(rv.v > cur)) { UP.msg = '已是最新版本'; if (manual) toast('已是最新版本'); return; }
+    const need = Object.entries(rv.files).filter(([p, h]) => built.files?.[p] !== h);
+    const old = BOOT.over?.files || {};
+    let n = 0;
+    for (const [p, h] of need) {
+      if (old[p] === h && (await KV.get('up', p)) != null) continue;
+      const fr = await fetch(base + p + '?h=' + h, { cache: 'no-store' }); if (!fr.ok) throw new Error('下载 ' + p + ' 失败');
+      await KV.put('up', p, await fr.text()); n++;
+    }
+    const files = Object.fromEntries(need), codeChanged = ['app.js', 'app.css'].some(p => files[p] !== old[p]);
+    localStorage.setItem('sxupd', JSON.stringify({ v: rv.v, files }));
+    BOOT.over = { v: rv.v, files };
+    INDEX = null; for (const k in PC) delete PC[k]; for (const k in LC) delete LC[k]; for (const k in WC) delete WC[k];
+    await loadManifests(); prefetchNew();
+    UP.msg = `已更新到第 ${rv.v} 版`;
+    if (codeChanged) { UP.ready = true; showUpBanner(); }
+    else { if (!P) { const y = scrollY; await route(); scrollTo(0, y); } toast(n ? '内容已自动更新' : '已是最新版本'); }
+  } catch (e) { UP.msg = e.message; if (manual) toast(e.message); }
+  finally { UP.busy = false; paintUp(); }
+}
+function showUpBanner() {
+  if ($('#upb')) return;
+  const b = document.createElement('div'); b.id = 'upb'; b.className = 'glass';
+  b.innerHTML = `<span>新版本已下载好</span><button data-uprestart>立即重启</button><button data-upclose aria-label="稍后">${ic('x')}</button>`;
+  document.body.appendChild(b); requestAnimationFrame(() => b.classList.add('on'));
+}
+function paintUp() { const el = $('#upst'); if (el) el.innerHTML = UP.busy ? '<span class="spin"></span> 正在检查…' : esc(UP.msg || `当前第 ${Math.max(BOOT.built?.v || 0, BOOT.over?.v || 0)} 版`); }
+document.addEventListener('click', e => {
+  if (e.target.closest('[data-uprestart]')) { if (P) { save(); } location.reload(); }
+  if (e.target.closest('[data-upclose]')) $('#upb')?.remove();
+  if (e.target.closest('#upnow')) checkUpdate(true);
+  const v = e.target.closest('[data-voice]'); if (v) { S.set.voice = v.dataset.voice; save(); AUD.url.clear(); document.querySelectorAll('[data-voice]').forEach(b => b.setAttribute('aria-pressed', b.dataset.voice === S.set.voice)); sayText('Hola, así sueno yo. ¿Te gusta mi voz?'); prefetchNew(); }
+  const sp = e.target.closest('[data-spd2]'); if (sp) { S.set.spd = +sp.dataset.spd2; save(); document.querySelectorAll('[data-spd2]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.spd2 === S.set.spd)); sayText('Hola, así sueno yo. ¿Te gusta mi voz?'); }
+});
+let lastUpCheck = 0;
+const upSoon = () => { if (Date.now() - lastUpCheck > 30 * 60e3) { lastUpCheck = Date.now(); setTimeout(() => checkUpdate(), 3000); } };
+document.addEventListener('visibilitychange', () => { if (!document.hidden) upSoon(); });
+function voiceHtml() {
+  const seg = (attr, cur, opts) => `<div class="seg3">${opts.map(([k, n]) => `<button ${attr}="${k}" aria-pressed="${cur === k}">${n}</button>`).join('')}</div>`;
+  return `<div class="glass list st" style="--i:2">
+    <div class="row"><span class="lb">声音<small>点一下试听</small></span>${seg('data-voice', S.set.voice, VOICES)}</div>
+    <div class="row"><span class="lb">语速</span>${seg('data-spd2', S.set.spd, [[0.75, '慢'], [1, '正常'], [1.25, '快']])}</div>
+    <div class="row"><span class="lb">点句子朗读<small>点课文或阅读里的任意一句就读出来</small></span><input type="checkbox" class="sw" id="saytap" ${S.set.tap ? 'checked' : ''}></div>
+  </div>`;
+}
+function updateHtml() {
+  return `<div class="glass list st" style="--i:3"><div class="row"><span class="ic" style="background:#5856d6">${ic('sync')}</span><span class="lb">自动更新<small id="upst"></small></span><button class="lnk" id="upnow">检查更新</button></div>
+  <p class="msg">新卷子、新内容和修复会在打开 App 时自动下载，不用重新安装。</p></div>`;
+}
+document.addEventListener('change', e => { if (e.target.id === 'saytap') { S.set.tap = e.target.checked; save(); } });
+
 /* ---------- sync (GitHub Gist) ---------- */
 const SYNC_FILE = 'xiyu-sync.json', SYNC_DESC = '西语试卷 · 同步数据（请勿删除）', NOSYNC = ['ap', 'set', 'sync'];
 const DEVICE = /Electron/.test(navigator.userAgent) ? 'Windows 电脑' : /iPad/.test(navigator.userAgent) ? 'iPad' : 'iPhone';
@@ -1312,6 +1535,9 @@ window.addEventListener('hashchange', () => { if (!location.hash.startsWith('#pa
 if (/Electron/.test(navigator.userAgent)) document.documentElement.classList.add('electron');
 
 applyAp();
-migrateAll().finally(() => route().then(() => setTimeout(() => syncNow(), 800)));
+loadManifests().then(() => migrateAll()).finally(() => route().then(() => {
+  try { localStorage.removeItem('sxbooting'); } catch {}
+  setTimeout(() => syncNow(), 800); upSoon(); setTimeout(prefetchNew, 8000);
+}));
 walls();
 })();

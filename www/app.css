@@ -844,3 +844,32 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
  .b-learn,.b-phrase{grid-column:span 2}
  .setv .ph,.setv .wrapc{max-width:860px}
 }
+/* v1.7 speech */
+.sn{border-radius:4px;transition:background .2s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
+.sn.saying{background:color-mix(in srgb,var(--lv,#ffb020) 26%,transparent);box-shadow:0 0 0 2px color-mix(in srgb,var(--lv,#ffb020) 26%,transparent)}
+.pg .sn.saying{background:rgb(255 214 64 / .55);box-shadow:0 0 0 2px rgb(255 214 64 / .55)}
+.sayb2{display:inline-flex;align-items:center;gap:4px;border:0;border-radius:999px;padding:3px 10px 3px 7px;margin-left:8px;font:600 12.5px var(--ui);color:var(--lv,#3a8dff);background:color-mix(in srgb,var(--lv,#3a8dff) 12%,transparent);vertical-align:2px;cursor:pointer}
+.sayb2 svg{width:15px;height:15px}
+.pg .sayb2{color:#555;background:rgb(0 0 0 / .06);font-family:var(--ui)}
+.sayr{text-align:left;margin:4px 0 6px}
+.sayr .sayb2{margin-left:0}
+.sec-h .sayb2{margin-left:10px;margin-right:auto;vertical-align:0}
+.sayw,.wd .sayw,.vw .sayw{display:inline-grid;place-items:center;grid-row:auto;grid-column:auto;width:28px;height:28px;margin-left:6px;padding:0;border:0;border-radius:50%;background:color-mix(in srgb,var(--lv,#3a8dff) 12%,transparent);color:var(--lv,#3a8dff);vertical-align:-4px;cursor:pointer;flex:none}
+.sayw svg{width:16px;height:16px}
+.sayw.saying{background:var(--lv,#3a8dff);color:#fff}
+.wl b{display:flex;align-items:center;gap:6px;min-width:0}
+.wl .sayw,.wl button.sayw{display:inline-grid;margin:0;width:26px;height:26px;flex:none;border-radius:50%;background:color-mix(in srgb,var(--lv,#3a8dff) 12%,transparent);color:var(--lv,#3a8dff)}
+.fcard .f .sayw{display:grid;margin:14px auto 0;width:44px;height:44px;background:rgb(255 255 255 / .22);color:#fff}
+.fcard .f .sayw svg{width:22px;height:22px}
+#sayb{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 92px);transform:translate(-50%,30px);opacity:0;pointer-events:none;z-index:60;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 14px;border-radius:999px;transition:.3s cubic-bezier(.2,.9,.3,1.2);font-size:14px;font-weight:600;white-space:nowrap}
+#sayb.on{transform:translate(-50%,0);opacity:1;pointer-events:auto}
+.inpaper #sayb{bottom:calc(env(safe-area-inset-bottom) + 84px)}
+#sayb .sayi svg{width:18px;height:18px;color:var(--lv,#3a8dff)}
+#sayb button{border:0;border-radius:999px;min-width:40px;height:34px;padding:0 10px;font:700 13px var(--ui);background:color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink);display:grid;place-items:center}
+#sayb button svg{width:15px;height:15px}
+#upb{position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 12px);transform:translate(-50%,-30px);opacity:0;z-index:70;display:flex;align-items:center;gap:8px;padding:8px 8px 8px 16px;border-radius:999px;transition:.35s cubic-bezier(.2,.9,.3,1.2);font-size:14px;font-weight:600;white-space:nowrap}
+#upb.on{transform:translate(-50%,0);opacity:1}
+#upb button{border:0;border-radius:999px;height:34px;padding:0 14px;font:700 13px var(--ui);background:var(--lv,#3a8dff);color:#fff}
+#upb button[data-upclose]{background:none;color:var(--mute);padding:0 6px}
+#upb button svg{width:16px;height:16px}
+@media (min-width:1000px){#sayb{left:calc(50% + var(--side) / 2);bottom:28px}.inpaper #sayb{left:50%}}
