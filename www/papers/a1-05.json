@@ -23,55 +23,85 @@
      "o": [
       "es",
       "está",
-      "hay",
-      "son"
+      "son",
+      "hay"
      ],
      "a": 0,
-     "e": "性格用 ser。"
+     "e": "性格用 ser。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "Hoy Ana ___ triste.",
      "o": [
-      "es",
-      "está",
+      "son",
       "hay",
-      "son"
+      "está",
+      "es"
      ],
-     "a": 1,
-     "e": "暂时的心情用 estar。"
+     "a": 2,
+     "e": "暂时的心情用 estar。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "La universidad ___ en una ciudad grande.",
      "o": [
       "es",
       "está",
-      "hay",
-      "son"
+      "son",
+      "hay"
      ],
      "a": 1,
-     "e": "位置用 estar。"
+     "e": "位置用 estar。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "En la serie ___ muchos personajes.",
      "o": [
       "están",
+      "es",
       "son",
-      "hay",
-      "es"
+      "hay"
      ],
-     "a": 2,
-     "e": "引出“有很多人物”用 hay。"
+     "a": 3,
+     "e": "引出“有很多人物”用 hay。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Bai Jingting ___ actor.",
      "o": [
+      "hay",
       "es",
       "está",
-      "hay",
       "soy"
      ],
-     "a": 0,
-     "e": "职业用 ser。"
+     "a": 1,
+     "e": "职业用 ser。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Mis padres ___ en casa ahora.",
@@ -82,51 +112,81 @@
       "es"
      ],
      "a": 1,
-     "e": "位置用 estar。"
+     "e": "位置用 estar。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "¿Qué hora ___?",
      "o": [
-      "es",
-      "está",
       "hay",
-      "son"
+      "está",
+      "son",
+      "es"
      ],
-     "a": 0,
-     "e": "问时间：¿Qué hora es?"
+     "a": 3,
+     "e": "问时间：¿Qué hora es?",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Estoy muy ___ porque tengo un examen.",
      "o": [
+      "nervios",
       "nerviosa",
-      "nervioso es",
       "nerviosas",
-      "nervios"
+      "nervioso es"
      ],
-     "a": 0,
-     "e": "女生说：estoy nerviosa。"
+     "a": 1,
+     "e": "女生说：estoy nerviosa。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "El café ___ muy caliente. ¡Cuidado!",
      "o": [
       "es",
-      "está",
       "hay",
+      "está",
       "son"
      ],
-     "a": 1,
-     "e": "此刻很烫：estar caliente。"
+     "a": 2,
+     "e": "此刻很烫：estar caliente。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Ana y yo ___ amigas.",
      "o": [
       "somos",
-      "estamos",
       "hay",
+      "estamos",
       "son"
      ],
      "a": 0,
-     "e": "关系用 ser，nosotras → somos。"
+     "e": "关系用 ser，nosotras → somos。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     }
    ]
   },
@@ -144,82 +204,130 @@
     {
      "o": [
       "es",
-      "está",
       "hay",
-      "son"
-     ],
-     "a": 0,
-     "e": "身份：es una serie。"
-    },
-    {
-     "o": [
-      "es",
-      "está",
-      "hay",
-      "son"
-     ],
-     "a": 0,
-     "e": "性质：es romántica。"
-    },
-    {
-     "o": [
-      "es",
-      "está",
-      "hay",
-      "son"
-     ],
-     "a": 0,
-     "e": "性格：es tranquila。"
-    },
-    {
-     "o": [
       "son",
-      "están",
+      "está"
+     ],
+     "a": 0,
+     "e": "身份：es una serie。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "está",
+      "son",
       "hay",
       "es"
      ],
-     "a": 0,
-     "e": "关系：son compañeros。"
+     "a": 3,
+     "e": "性质：es romántica。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
       "hay",
+      "está",
+      "es",
+      "son"
+     ],
+     "a": 2,
+     "e": "性格：es tranquila。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "es",
       "están",
+      "son",
+      "hay"
+     ],
+     "a": 2,
+     "e": "关系：son compañeros。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "están",
+      "hay",
       "son",
       "es"
      ],
-     "a": 0,
-     "e": "引出“有很多场景”：hay。"
+     "a": 1,
+     "e": "引出“有很多场景”：hay。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "está",
-      "es",
       "hay",
-      "son"
+      "son",
+      "está",
+      "es"
      ],
-     "a": 0,
-     "e": "场景发生地点（位置）：está en un restaurante。"
+     "a": 2,
+     "e": "场景发生地点（位置）：está en un restaurante。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "estoy",
       "soy",
-      "hay",
-      "es"
+      "estoy",
+      "es",
+      "hay"
      ],
-     "a": 0,
-     "e": "心情：estoy contenta。"
+     "a": 1,
+     "e": "心情：estoy contenta。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "guapo",
       "guapa",
-      "guapos",
-      "guapas"
+      "guapas",
+      "guapos"
      ],
      "a": 0,
-     "e": "形容男生：guapo。"
+     "e": "形容男生：guapo。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     }
    ]
   },
@@ -244,48 +352,72 @@
        "o": [
         "2023.",
         "2024.",
-        "2025.",
-        "2026."
+        "2026.",
+        "2025."
        ],
-       "a": 2,
+       "a": 3,
        "e": "Se estrena en 2025。",
-       "ev": "Se estrena en 2025"
+       "ev": "Se estrena en 2025",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿A quién interpreta Zhang Ruonan?",
        "o": [
-        "A Sang Yan.",
         "A Wen Yifan.",
         "A una profesora.",
-        "A la madre."
+        "A la madre.",
+        "A Sang Yan."
        ],
-       "a": 1,
+       "a": 0,
        "e": "Ella interpreta a Wen Yifan。",
-       "ev": "Ella interpreta a Wen Yifan"
+       "ev": "Ella interpreta a Wen Yifan",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Dónde se conocen los protagonistas?",
        "o": [
-        "En el trabajo.",
-        "En el instituto.",
         "En un restaurante.",
-        "En un viaje."
+        "En el trabajo.",
+        "En un viaje.",
+        "En el instituto."
        ],
-       "a": 1,
+       "a": 3,
        "e": "Son compañeros de clase en el instituto。",
-       "ev": "Son compañeros de clase en el instituto"
+       "ev": "Son compañeros de clase en el instituto",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿En qué está basada la serie?",
        "o": [
-        "En una película.",
+        "En un videojuego.",
         "En una novela.",
         "En una canción.",
-        "En un videojuego."
+        "En una película."
        ],
        "a": 1,
        "e": "está basada en una novela muy famosa。",
-       "ev": "está basada en una novela"
+       "ev": "está basada en una novela",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       }
      ]
     },
@@ -303,26 +435,38 @@
       {
        "s": "¿Cómo es la habitación?",
        "o": [
-        "Grande y fea.",
-        "Pequeña pero bonita.",
         "Muy oscura.",
-        "Muy grande."
+        "Muy grande.",
+        "Grande y fea.",
+        "Pequeña pero bonita."
        ],
-       "a": 1,
+       "a": 3,
        "e": "es pequeña, pero es muy bonita。",
-       "ev": "es pequeña, pero es muy bonita"
+       "ev": "es pequeña, pero es muy bonita",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué hay en la pared?",
        "o": [
-        "Una ventana.",
         "Un póster.",
-        "Una foto de familia.",
-        "Un reloj."
+        "Una ventana.",
+        "Un reloj.",
+        "Una foto de familia."
        ],
-       "a": 1,
+       "a": 0,
        "e": "En la pared hay un póster。",
-       "ev": "En la pared hay un póster"
+       "ev": "En la pared hay un póster",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Dónde está la mesa?",
@@ -334,19 +478,31 @@
        ],
        "a": 0,
        "e": "La mesa está al lado de la ventana。",
-       "ev": "La mesa está al lado de la ventana"
+       "ev": "La mesa está al lado de la ventana",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cómo está hoy la chica?",
        "o": [
         "Enfadada.",
+        "Muy contenta.",
         "Un poco cansada.",
-        "Enferma.",
-        "Muy contenta."
+        "Enferma."
        ],
-       "a": 1,
+       "a": 2,
        "e": "Hoy estoy un poco cansada。",
-       "ev": "Hoy estoy un poco cansada"
+       "ev": "Hoy estoy un poco cansada",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       }
      ]
     }
@@ -473,5 +629,6 @@
    "楼层；公寓",
    "Está en el segundo piso."
   ]
- ]
+ ],
+ "ver": 2
 }

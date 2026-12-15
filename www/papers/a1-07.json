@@ -22,34 +22,52 @@
      "s": "—¿___ se llama la serie? —«Can This Love Be Translated?».",
      "o": [
       "Cómo",
-      "Qué",
       "Dónde",
-      "Cuándo"
+      "Cuándo",
+      "Qué"
      ],
      "a": 0,
-     "e": "问名字：¿Cómo se llama…?"
+     "e": "问名字：¿Cómo se llama…?",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "—¿___ es el protagonista? —Kim Seon-ho.",
      "o": [
+      "Cuánto",
       "Quién",
-      "Qué",
       "Cuál",
-      "Cuánto"
+      "Qué"
      ],
-     "a": 0,
-     "e": "问人：quién。"
+     "a": 1,
+     "e": "问人：quién。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "—¿___ idiomas habla Ho-jin? —Muchos.",
      "o": [
-      "Cuántos",
+      "Qué tal",
       "Cuántas",
       "Cuánto",
-      "Qué tal"
+      "Cuántos"
      ],
-     "a": 0,
-     "e": "idiomas 阳性复数 → cuántos。"
+     "a": 3,
+     "e": "idiomas 阳性复数 → cuántos。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "—¿___ es la serie? —De 2026.",
@@ -60,73 +78,115 @@
       "Por qué"
      ],
      "a": 0,
-     "e": "问年份：¿De cuándo es?"
+     "e": "问年份：¿De cuándo es?",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "—¿___ ves la serie? —En Netflix.",
      "o": [
-      "Dónde",
-      "Cuándo",
       "Quién",
-      "Cuál"
+      "Dónde",
+      "Cuál",
+      "Cuándo"
      ],
-     "a": 0,
-     "e": "问地点：dónde。"
+     "a": 1,
+     "e": "问地点：dónde。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "—¿___ te gusta la serie? —Porque es divertida.",
      "o": [
-      "Por qué",
-      "Porque",
       "Qué",
-      "Cómo"
+      "Porque",
+      "Cómo",
+      "Por qué"
      ],
-     "a": 0,
-     "e": "问原因：por qué（分开写、带重音）。"
+     "a": 3,
+     "e": "问原因：por qué（分开写、带重音）。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "—¿___ es tu personaje favorito? —Mu-hee.",
      "o": [
+      "Cuánto",
       "Cuál",
       "Qué",
-      "Quiénes",
-      "Cuánto"
+      "Quiénes"
      ],
-     "a": 0,
-     "e": "在几个中选：cuál。"
+     "a": 1,
+     "e": "在几个中选：cuál。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "—¿___ ves la serie? —Con mi madre.",
      "o": [
+      "De quién",
       "Con quién",
-      "Quién",
       "A quién",
-      "De quién"
+      "Quién"
      ],
-     "a": 0,
-     "e": "介词放在疑问词前：con quién。"
+     "a": 1,
+     "e": "介词放在疑问词前：con quién。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "—¿___ episodios ves al día? —Dos.",
      "o": [
-      "Cuántos",
-      "Cuántas",
+      "Qué tal",
       "Cuál",
-      "Qué tal"
+      "Cuántas",
+      "Cuántos"
      ],
-     "a": 0,
-     "e": "episodios 阳性复数 → cuántos。"
+     "a": 3,
+     "e": "episodios 阳性复数 → cuántos。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "—¿___ estás? —Muy bien, gracias.",
      "o": [
+      "Quién",
       "Cómo",
-      "Qué",
       "Dónde",
-      "Quién"
+      "Qué"
      ],
-     "a": 0,
-     "e": "问候：¿Cómo estás?"
+     "a": 1,
+     "e": "问候：¿Cómo estás?",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     }
    ]
   },
@@ -144,83 +204,131 @@
    "items": [
     {
      "o": [
-      "Qué",
       "Cuál",
       "Quién",
+      "Qué",
       "Cómo"
      ],
-     "a": 0,
-     "e": "qué + 名词：¿Qué serie?"
+     "a": 2,
+     "e": "qué + 名词：¿Qué serie?",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "Quiénes",
-      "Quién",
       "Qué",
-      "Cuáles"
+      "Quién",
+      "Cuáles",
+      "Quiénes"
      ],
-     "a": 0,
-     "e": "问多个人：quiénes。"
+     "a": 3,
+     "e": "问多个人：quiénes。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
       "Cómo",
-      "Qué",
       "Cuál",
+      "Qué",
       "Dónde"
      ],
      "a": 0,
-     "e": "问“怎么样”：cómo。"
+     "e": "问“怎么样”：cómo。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
       "Dónde",
-      "Cuándo",
       "Quién",
-      "Cuánto"
+      "Cuánto",
+      "Cuándo"
      ],
      "a": 0,
-     "e": "回答 En Netflix → dónde。"
+     "e": "回答 En Netflix → dónde。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
       "Con quién",
-      "Quién",
+      "Cuál",
       "Con qué",
-      "Cuál"
+      "Quién"
      ],
      "a": 0,
-     "e": "回答 Con mi hermana → con quién。"
+     "e": "回答 Con mi hermana → con quién。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
       "Por qué",
-      "Porque",
       "Qué",
-      "Cómo"
+      "Cómo",
+      "Porque"
      ],
      "a": 0,
-     "e": "问原因 por qué。"
+     "e": "问原因 por qué。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "Cuántos",
       "Cuántas",
       "Cuánto",
-      "Qué tal"
+      "Qué tal",
+      "Cuántos"
      ],
-     "a": 0,
-     "e": "episodios → cuántos。"
+     "a": 3,
+     "e": "episodios → cuántos。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "cuál",
-      "qué",
       "quién",
-      "cómo"
+      "cuál",
+      "cómo",
+      "qué"
      ],
-     "a": 0,
-     "e": "ser 前在几个中选：cuál es。"
+     "a": 1,
+     "e": "ser 前在几个中选：cuál es。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -243,50 +351,74 @@
       {
        "s": "¿Quién es Ho-jin?",
        "o": [
-        "Un actor.",
-        "Un intérprete.",
+        "Un médico.",
         "Un cantante.",
-        "Un médico."
+        "Un intérprete.",
+        "Un actor."
        ],
-       "a": 1,
+       "a": 2,
        "e": "Ho-jin, un intérprete。",
-       "ev": "un intérprete que habla varios idiomas"
+       "ev": "un intérprete que habla varios idiomas",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Quién es Mu-hee?",
        "o": [
-        "Una actriz famosa.",
-        "Una profesora.",
         "Una periodista.",
-        "Una estudiante."
+        "Una estudiante.",
+        "Una profesora.",
+        "Una actriz famosa."
        ],
-       "a": 0,
+       "a": 3,
        "e": "Mu-hee, una actriz muy famosa。",
-       "ev": "una actriz muy famosa"
+       "ev": "una actriz muy famosa",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué hacen juntos?",
        "o": [
         "Estudian.",
-        "Viajan a otros países.",
         "Cocinan.",
+        "Viajan a otros países.",
         "Bailan."
        ],
-       "a": 1,
+       "a": 2,
        "e": "viajan juntos a otros países。",
-       "ev": "viajan juntos a otros países"
+       "ev": "viajan juntos a otros países",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué dice el texto sobre su éxito?",
        "o": [
         "Nadie la ve.",
         "Es una de las más vistas en Netflix en 2026.",
-        "Es solo para niños.",
-        "No está en Netflix."
+        "No está en Netflix.",
+        "Es solo para niños."
        ],
        "a": 1,
        "e": "una de las series coreanas más vistas。",
-       "ev": "una de las series coreanas más vistas"
+       "ev": "una de las series coreanas más vistas",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       }
      ]
     },
@@ -303,50 +435,74 @@
       {
        "s": "¿Qué quieren aprender Pablo y Marta?",
        "o": [
+        "Francés.",
         "Inglés.",
         "Chino y coreano.",
-        "Japonés.",
-        "Francés."
+        "Japonés."
        ],
-       "a": 1,
+       "a": 2,
        "e": "Queremos aprender chino y coreano。",
-       "ev": "Queremos aprender chino y coreano"
+       "ev": "Queremos aprender chino y coreano",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Dónde es el intercambio?",
        "o": [
         "En un bar.",
+        "En casa.",
         "En la biblioteca del barrio.",
-        "En la universidad.",
-        "En casa."
+        "En la universidad."
        ],
-       "a": 1,
+       "a": 2,
        "e": "En la biblioteca del barrio。",
-       "ev": "En la biblioteca del barrio"
+       "ev": "En la biblioteca del barrio",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cuándo es?",
        "o": [
-        "Los lunes.",
         "Los miércoles a las seis.",
-        "Los viernes.",
-        "Los sábados."
+        "Los sábados.",
+        "Los lunes.",
+        "Los viernes."
        ],
-       "a": 1,
+       "a": 0,
        "e": "Los miércoles a las seis。",
-       "ev": "Los miércoles a las seis"
+       "ev": "Los miércoles a las seis",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Cuánto cuesta?",
        "o": [
-        "Cinco euros.",
         "Diez euros.",
+        "Cinco euros.",
         "Es gratis.",
         "No se dice."
        ],
        "a": 2,
        "e": "¡Es gratis!",
-       "ev": "¡Es gratis!"
+       "ev": "¡Es gratis!",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       }
      ]
     }
@@ -475,5 +631,6 @@
    "回答",
    "Yo contesto: seis meses."
   ]
- ]
+ ],
+ "ver": 2
 }

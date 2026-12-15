@@ -22,90 +22,138 @@
     {
      "s": "Cuando Fan Changyu ___ al joven en la nieve, él estaba casi muerto.",
      "o": [
+      "encuentra",
       "encontró",
-      "encontraba",
       "ha encontrado",
-      "encuentra"
+      "encontraba"
      ],
-     "a": 0,
-     "e": "背景 + 突发事件：找到是一次性事件。"
+     "a": 1,
+     "e": "背景 + 突发事件：找到是一次性事件。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "El joven ___ un nombre falso porque tenía enemigos.",
      "o": [
-      "usaba",
+      "usará",
       "usó",
-      "usa",
-      "usará"
+      "usaba",
+      "usa"
      ],
-     "a": 0,
-     "e": "过去持续的状态/做法，用未完成过去时。"
+     "a": 2,
+     "e": "过去持续的状态/做法，用未完成过去时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "—¿Viste el último episodio? —Sí, ___ vi anoche.",
      "o": [
+      "los",
       "lo",
       "la",
-      "le",
-      "los"
+      "le"
      ],
-     "a": 0,
-     "e": "el episodio 阳性单数 → lo。"
+     "a": 1,
+     "e": "el episodio 阳性单数 → lo。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "—¿Le diste el regalo a tu madre? —Sí, ___ di ayer.",
      "o": [
-      "se lo",
-      "le lo",
       "lo le",
-      "se la"
+      "se la",
+      "se lo",
+      "le lo"
      ],
-     "a": 0,
-     "e": "le + lo → se lo。"
+     "a": 2,
+     "e": "le + lo → se lo。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Antes Tian Xiwei ___ papeles muy dulces.",
      "o": [
       "hacía",
-      "hizo",
       "ha hecho",
-      "hace"
+      "hace",
+      "hizo"
      ],
      "a": 0,
-     "e": "antes + 过去的习惯/常态，用未完成过去时。"
+     "e": "antes + 过去的习惯/常态，用未完成过去时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Mientras ellos ___, alguien entró en la tienda.",
      "o": [
-      "hablaban",
-      "hablaron",
       "han hablado",
-      "hablan"
+      "hablaban",
+      "hablan",
+      "hablaron"
      ],
-     "a": 0,
-     "e": "mientras 引导背景动作。"
+     "a": 1,
+     "e": "mientras 引导背景动作。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "La serie ___ en marzo de 2026.",
      "o": [
-      "se estrenó",
       "se estrenaba",
       "se ha estrenado",
-      "estrenó se"
+      "estrenó se",
+      "se estrenó"
      ],
-     "a": 0,
-     "e": "具体时间的一次性事件。"
+     "a": 3,
+     "e": "具体时间的一次性事件。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Mis amigas no conocían la serie, así que ___ la recomendé.",
      "o": [
-      "les",
+      "le",
       "los",
       "las",
-      "le"
+      "les"
      ],
-     "a": 0,
-     "e": "“推荐给她们”：间接宾语 les。"
+     "a": 3,
+     "e": "“推荐给她们”：间接宾语 les。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     }
    ]
   },
@@ -125,71 +173,113 @@
      "o": [
       "era",
       "fue",
-      "estaba",
-      "es siendo"
+      "es siendo",
+      "estaba"
      ],
      "a": 0,
-     "e": "介绍人物身份背景，用未完成过去时 era。"
+     "e": "介绍人物身份背景，用未完成过去时 era。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "nevaba",
       "nevó",
-      "ha nevado",
-      "nieva"
+      "nieva",
+      "ha nevado"
      ],
      "a": 0,
-     "e": "天气描写是背景。"
+     "e": "天气描写是背景。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "llevó",
-      "llevaba",
+      "ha llevado",
       "lleva",
-      "ha llevado"
+      "llevaba",
+      "llevó"
      ],
-     "a": 0,
-     "e": "一连串完成的动作：encontró → llevó → cuidó。"
+     "a": 3,
+     "e": "一连串完成的动作：encontró → llevó → cuidó。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "era",
+      "será",
       "fue",
-      "es",
-      "será"
+      "es"
      ],
      "a": 0,
-     "e": "他当时自称的身份，背景用 era。"
+     "e": "他当时自称的身份，背景用 era。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "aceptó",
       "aceptaba",
-      "acepta",
-      "ha aceptado"
-     ],
-     "a": 0,
-     "e": "一次性的回应，用简单过去时。"
-    },
-    {
-     "o": [
-      "se fueron",
-      "se iban",
-      "iban",
-      "fueron"
+      "aceptó",
+      "ha aceptado",
+      "acepta"
      ],
      "a": 1,
-     "e": "irse + 副动词表示逐渐：se iban enamorando（过程，未完成过去时）。"
+     "e": "一次性的回应，用简单过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "la",
-      "lo",
-      "le",
-      "las"
+      "fueron",
+      "se iban",
+      "se fueron",
+      "iban"
      ],
-     "a": 0,
-     "e": "la 指 la serie。"
+     "a": 1,
+     "e": "irse + 副动词表示逐渐：se iban enamorando（过程，未完成过去时）。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "lo",
+      "las",
+      "le",
+      "la"
+     ],
+     "a": 3,
+     "e": "la 指 la serie。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
@@ -199,7 +289,13 @@
       "le"
      ],
      "a": 0,
-     "e": "la 仍然指 la serie：la vimos entera。"
+     "e": "la 仍然指 la serie：la vimos entera。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -223,49 +319,73 @@
        "s": "¿Dónde se pudo ver la serie desde el primer día?",
        "o": [
         "Solo en la televisión.",
-        "En Tencent Video y Netflix.",
         "Solo en el cine.",
-        "En YouTube."
+        "En YouTube.",
+        "En Tencent Video y Netflix."
        ],
-       "a": 1,
+       "a": 3,
        "e": "Tencent Video y Netflix la emitió al mismo tiempo。",
-       "ev": "Netflix la emitió al mismo tiempo"
+       "ev": "Netflix la emitió al mismo tiempo",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Cuál era el trabajo de la familia de Changyu?",
        "o": [
-        "Vendían ropa.",
-        "Vendían carne.",
+        "Eran médicos.",
         "Eran soldados.",
-        "Eran médicos."
+        "Vendían carne.",
+        "Vendían ropa."
        ],
-       "a": 1,
+       "a": 2,
        "e": "hija de un carnicero … el puesto de carne。",
-       "ev": "trabaja sola en el puesto de carne"
+       "ev": "trabaja sola en el puesto de carne",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Quién es en realidad Yan Zheng?",
        "o": [
-        "Un estudiante pobre.",
-        "El marqués Xie Zheng.",
         "El hermano de Changyu.",
+        "El marqués Xie Zheng.",
+        "Un estudiante pobre.",
         "Un carnicero."
        ],
        "a": 1,
        "e": "en realidad es el marqués Xie Zheng。",
-       "ev": "en realidad es el marqués Xie Zheng"
+       "ev": "en realidad es el marqués Xie Zheng",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Por qué se va Changyu con el ejército?",
        "o": [
-        "Para buscar a su hermana.",
-        "Para ganar dinero.",
         "Porque la obligan.",
+        "Para ganar dinero.",
+        "Para buscar a su hermana.",
         "Para vender carne."
        ],
-       "a": 0,
+       "a": 2,
        "e": "para buscar a su hermana。",
-       "ev": "para buscar a su hermana"
+       "ev": "para buscar a su hermana",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -284,49 +404,73 @@
        "s": "¿Por qué le gusta Changyu a Iris?",
        "o": [
         "Porque es una princesa.",
+        "Porque canta bien.",
         "Porque es fuerte, divertida y trabajadora.",
-        "Porque es rica.",
-        "Porque canta bien."
+        "Porque es rica."
        ],
-       "a": 1,
+       "a": 2,
        "e": "es fuerte, divertida y trabaja mucho。",
-       "ev": "es fuerte, divertida y trabaja mucho"
+       "ev": "es fuerte, divertida y trabaja mucho",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cómo parecía Xie Zheng al principio?",
        "o": [
         "Fuerte y enfadado.",
+        "Malo y cruel.",
         "Frágil y tranquilo.",
-        "Rico y feliz.",
-        "Malo y cruel."
+        "Rico y feliz."
        ],
-       "a": 1,
+       "a": 2,
        "e": "parecía frágil y tranquilo。",
-       "ev": "parecía frágil y tranquilo"
+       "ev": "parecía frágil y tranquilo",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué hicieron Iris y Carla cuando supieron la verdad?",
        "o": [
-        "Se rieron.",
         "Lloraron por teléfono.",
         "Dejaron de ver la serie.",
-        "Escribieron a los actores."
+        "Escribieron a los actores.",
+        "Se rieron."
        ],
-       "a": 1,
+       "a": 0,
        "e": "lloramos por teléfono durante media hora。",
-       "ev": "lloramos por teléfono durante media hora"
+       "ev": "lloramos por teléfono durante media hora",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "En «Yo no lo sabía», «lo» se refiere a ___.",
        "o": [
-        "el papel",
-        "que el actor adelgazó para el papel",
         "el teléfono",
-        "el pasado de Xie Zheng"
+        "el pasado de Xie Zheng",
+        "el papel",
+        "que el actor adelgazó para el papel"
        ],
-       "a": 1,
+       "a": 3,
        "e": "lo 可以代替前面整句话的内容。",
-       "ev": "Yo no lo sabía"
+       "ev": "Yo no lo sabía",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       }
      ]
     }
@@ -461,5 +605,6 @@
    "脆弱的",
    "Parecía frágil."
   ]
- ]
+ ],
+ "ver": 2
 }

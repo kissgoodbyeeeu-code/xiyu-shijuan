@@ -21,167 +21,257 @@
     {
      "s": "«APT.» ___ el 18 de octubre de 2024.",
      "o": [
-      "fue lanzada",
-      "fue lanzado por",
       "se lanzaron",
-      "lanzó"
+      "fue lanzada",
+      "lanzó",
+      "fue lanzado por"
      ],
-     "a": 0,
-     "e": "被动：la canción → lanzada。"
+     "a": 1,
+     "e": "被动：la canción → lanzada。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Nadie imaginaba que una canción inspirada en un juego de bebida coreano ___ tanto éxito.",
      "o": [
-      "tuviera",
-      "tiene",
       "tendrá",
-      "tenga"
+      "tenga",
+      "tiene",
+      "tuviera"
      ],
-     "a": 0,
-     "e": "主句过去 + 否定/不确定 → 虚拟式过去时。"
+     "a": 3,
+     "e": "主句过去 + 否定/不确定 → 虚拟式过去时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Si Rosé no ___ grabado la canción con Bruno Mars, quizá no habría llegado tan lejos.",
      "o": [
-      "hubiera",
       "habría",
       "había",
+      "hubiera",
       "haya"
      ],
-     "a": 0,
-     "e": "与过去事实相反：si + 虚拟式过去完成时。"
+     "a": 2,
+     "e": "与过去事实相反：si + 虚拟式过去完成时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Rosé contó que la idea ___ de un juego que jugaba con sus amigos.",
      "o": [
-      "había surgido",
-      "surja",
       "surgiera",
-      "surgirá"
+      "surja",
+      "surgirá",
+      "había surgido"
      ],
-     "a": 0,
-     "e": "间接引语：过去完成时。"
+     "a": 3,
+     "e": "间接引语：过去完成时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Es increíble que una canción en parte coreana ___ el top 5 del Hot 100.",
      "o": [
-      "alcanzara",
       "alcanzó",
+      "alcanzara",
       "alcanza",
       "alcanzará"
      ],
-     "a": 0,
-     "e": "价值判断 + 过去事件：虚拟式过去时（或现在完成时虚拟式）。"
+     "a": 1,
+     "e": "价值判断 + 过去事件：虚拟式过去时（或现在完成时虚拟式）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "___ que la escuché, no he podido sacármela de la cabeza.",
      "o": [
       "Desde",
+      "Cuando",
       "Hace",
-      "Lleva",
-      "Cuando"
+      "Lleva"
      ],
      "a": 0,
-     "e": "desde que：自从。"
+     "e": "desde que：自从。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Aunque ___ el coreano, cualquiera puede cantar el estribillo.",
      "o": [
-      "no se hable",
+      "no hablará",
       "no se hablaba",
-      "no hablaba",
-      "no hablará"
+      "no se hable",
+      "no hablaba"
      ],
-     "a": 0,
-     "e": "aunque + 虚拟式：假设情况。"
+     "a": 2,
+     "e": "aunque + 虚拟式：假设情况。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "La canción ___ nominada a tres premios Grammy.",
      "o": [
-      "fue",
+      "había",
       "estuvo",
-      "se",
-      "había"
+      "fue",
+      "se"
      ],
-     "a": 0,
-     "e": "ser + 过去分词。"
+     "a": 2,
+     "e": "ser + 过去分词。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Me dijo que ___ el vídeo más de cien veces.",
      "o": [
       "había visto",
       "haya visto",
-      "viera",
-      "vería"
+      "vería",
+      "viera"
      ],
      "a": 0,
-     "e": "间接引语：过去完成时。"
+     "e": "间接引语：过去完成时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "Ojalá Rosé ___ a España algún día.",
      "o": [
-      "venga",
-      "viene",
       "vendrá",
-      "vino"
+      "viene",
+      "vino",
+      "venga"
      ],
-     "a": 0,
-     "e": "ojalá + 虚拟式现在时：可能实现的愿望。"
+     "a": 3,
+     "e": "ojalá + 虚拟式现在时：可能实现的愿望。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Cuando ___ el próximo álbum, haré una fiesta.",
      "o": [
+      "saldrá",
       "salga",
       "sale",
-      "saldrá",
       "salió"
      ],
-     "a": 0,
-     "e": "将来时间从句：cuando + 虚拟式。"
+     "a": 1,
+     "e": "将来时间从句：cuando + 虚拟式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Es la primera artista de K-pop ___ nominada en las categorías generales de los Grammy.",
      "o": [
+      "donde",
       "que ha sido",
-      "cuya",
       "lo cual",
-      "donde"
+      "cuya"
      ],
-     "a": 0,
-     "e": "关系从句：la primera artista que…"
+     "a": 1,
+     "e": "关系从句：la primera artista que…",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "El juego, ___ nombre da título a la canción, es muy popular en Corea.",
      "o": [
-      "cuyo",
-      "cuya",
+      "el cual",
       "que su",
-      "el cual"
+      "cuyo",
+      "cuya"
      ],
-     "a": 0,
-     "e": "cuyo nombre。"
+     "a": 2,
+     "e": "cuyo nombre。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Por mucho que la ___, no me canso de ella.",
      "o": [
       "escuche",
       "escuchara",
-      "escucharé",
-      "escuchaba"
+      "escuchaba",
+      "escucharé"
      ],
      "a": 0,
-     "e": "por mucho que + 虚拟式（假设/泛指）。"
+     "e": "por mucho que + 虚拟式（假设/泛指）。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "La canción estuvo quince semanas en el número 1 de la lista Global Excl. US; ___, batió un récord.",
      "o": [
       "por consiguiente",
-      "dado que",
       "aunque",
-      "puesto que"
+      "puesto que",
+      "dado que"
      ],
      "a": 0,
-     "e": "结果：por consiguiente。"
+     "e": "结果：por consiguiente。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -200,103 +290,163 @@
    "items": [
     {
      "o": [
-      "está",
-      "es",
       "fue",
-      "ha"
+      "es",
+      "ha",
+      "está"
      ],
-     "a": 0,
-     "e": "estar + 过去分词：状态（inspirada en）。"
+     "a": 3,
+     "e": "estar + 过去分词：状态（inspirada en）。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "llegara",
+      "llegó",
       "llega",
-      "llegará",
-      "llegó"
+      "llegara",
+      "llegará"
      ],
-     "a": 0,
-     "e": "esperar（过去，否定含义）+ 虚拟式过去时。"
+     "a": 2,
+     "e": "esperar（过去，否定含义）+ 虚拟式过去时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
+      "siempre",
       "jamás",
       "nunca no",
-      "ya",
-      "siempre"
+      "ya"
      ],
-     "a": 0,
-     "e": "la posición más alta jamás alcanzada."
+     "a": 1,
+     "e": "la posición más alta jamás alcanzada.",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "con lo cual",
       "cuyo",
-      "por lo que no",
-      "sin que"
+      "sin que",
+      "por lo que no"
      ],
      "a": 0,
-     "e": "con lo cual = 因此（指代前句）。"
+     "e": "con lo cual = 因此（指代前句）。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "fue",
+      "había",
       "estuvo",
       "se",
-      "había"
+      "fue"
      ],
-     "a": 0,
-     "e": "被动：fue nominada。"
+     "a": 3,
+     "e": "被动：fue nominada。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
       "abrió",
+      "abra",
       "abría",
-      "había abierto",
-      "abra"
+      "había abierto"
      ],
      "a": 0,
-     "e": "一次性过去事件：简单过去时。"
+     "e": "一次性过去事件：简单过去时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "hubiera",
       "habría",
       "había",
-      "haya"
+      "haya",
+      "hubiera"
      ],
-     "a": 0,
-     "e": "si + 虚拟式过去完成时。"
+     "a": 3,
+     "e": "si + 虚拟式过去完成时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "habría tenido",
       "haya tenido",
       "tenía",
+      "habría tenido",
       "tuvo"
      ],
-     "a": 0,
-     "e": "主句：条件完成时。"
+     "a": 2,
+     "e": "主句：条件完成时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "eligiéramos",
-      "elegimos",
       "elegiremos",
-      "elijamos"
+      "elijamos",
+      "eligiéramos",
+      "elegimos"
      ],
-     "a": 0,
-     "e": "pedir（过去）+ que + 虚拟式过去时。"
+     "a": 2,
+     "e": "pedir（过去）+ que + 虚拟式过去时。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
       "había visto",
-      "ha visto",
       "vio",
-      "viera"
+      "viera",
+      "ha visto"
      ],
      "a": 0,
-     "e": "间接引语：过去完成时。"
+     "e": "间接引语：过去完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿En qué se inspiró la canción?",
        "o": [
-        "En una película.",
         "En un juego de bebida coreano.",
         "En una novela.",
+        "En una película.",
         "En un viaje."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "inspirada en un juego de bebida coreano"
+       "ev": "inspirada en un juego de bebida coreano",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Cuál fue la posición más alta de la canción en el Hot 100?",
        "o": [
-        "La 1.",
-        "La 5.",
+        "La 15.",
         "La 8.",
-        "La 15."
+        "La 1.",
+        "La 5."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "alcanzó después el número 5"
+       "ev": "alcanzó después el número 5",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Cuántas semanas permaneció en el Hot 100?",
        "o": [
+        "8.",
         "15.",
         "45.",
-        "8.",
         "5."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "permaneció cuarenta y cinco semanas en esa lista"
+       "ev": "permaneció cuarenta y cinco semanas en esa lista",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué hicieron Rosé y Bruno Mars en la ceremonia de los Grammy de 2026?",
        "o": [
         "Presentaron un premio.",
-        "Abrieron la gala.",
         "No asistieron.",
-        "Cerraron la gala."
+        "Cerraron la gala.",
+        "Abrieron la gala."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "se encargaron de abrir la gala"
+       "ev": "se encargaron de abrir la gala",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -379,50 +553,74 @@
       {
        "s": "¿Qué habría sido difícil imaginar hace veinte años?",
        "o": [
-        "Que existieran las radios.",
-        "Que canciones en coreano sonaran en medio mundo.",
         "Que la gente escuchara música.",
-        "Que existiera internet."
+        "Que existiera internet.",
+        "Que canciones en coreano sonaran en medio mundo.",
+        "Que existieran las radios."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "habría sido difícil imaginar que canciones en coreano sonaran"
+       "ev": "habría sido difícil imaginar que canciones en coreano sonaran",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "Según algunos estudiosos, ¿qué explica el éxito del K-pop además de la música?",
        "o": [
+        "La publicidad en televisión.",
         "Un modelo de producción que cuida cada detalle.",
         "Los precios bajos.",
-        "La suerte.",
-        "La publicidad en televisión."
+        "La suerte."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第二段。",
-       "ev": "un modelo de producción que cuida cada detalle"
+       "ev": "un modelo de producción que cuida cada detalle",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿De qué advierten otros?",
        "o": [
         "De que la música es aburrida.",
         "De la enorme presión sobre los artistas.",
-        "De que el streaming desaparecerá.",
-        "De que no hay fans."
+        "De que no hay fans.",
+        "De que el streaming desaparecerá."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "la presión sobre los artistas es enorme"
+       "ev": "la presión sobre los artistas es enorme",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Cuál es, según el texto, el desafío del K-pop?",
        "o": [
         "Vender más discos.",
-        "Crecer sin olvidar a las personas que lo hacen posible.",
         "Cantar solo en inglés.",
-        "Dejar las giras."
+        "Dejar las giras.",
+        "Crecer sin olvidar a las personas que lo hacen posible."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "seguir creciendo sin olvidar a las personas que lo hacen posible"
+       "ev": "seguir creciendo sin olvidar a las personas que lo hacen posible",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿Qué han observado varias aplicaciones de idiomas?",
        "o": [
-        "Que nadie estudia coreano.",
         "Que el interés por el coreano aumentó notablemente.",
-        "Que el inglés ya no interesa.",
-        "Que los jóvenes no usan el móvil."
+        "Que nadie estudia coreano.",
+        "Que los jóvenes no usan el móvil.",
+        "Que el inglés ya no interesa."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "el interés por el coreano aumentó notablemente"
+       "ev": "el interés por el coreano aumentó notablemente",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Por qué valoran los profesores esta motivación?",
        "o": [
-        "Porque es barata.",
         "Porque facilita la memorización y hace el estudio menos pesado.",
         "Porque sustituye a la gramática.",
+        "Porque es barata.",
         "Porque es obligatoria."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "facilita la memorización y hace que el estudio resulte menos pesado"
+       "ev": "facilita la memorización y hace que el estudio resulte menos pesado",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué hace falta para alcanzar un nivel avanzado?",
        "o": [
-        "Solo escuchar música.",
-        "Estudiar gramática de forma sistemática.",
         "Viajar al país.",
-        "Ver series sin subtítulos."
+        "Estudiar gramática de forma sistemática.",
+        "Ver series sin subtítulos.",
+        "Solo escuchar música."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "también hace falta estudiar gramática de forma sistemática"
+       "ev": "también hace falta estudiar gramática de forma sistemática",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Cuál sería la combinación ideal según el texto?",
        "o": [
-        "Solo cultura popular.",
         "Solo gramática.",
         "Usar la cultura popular como entrada y luego métodos estructurados.",
+        "Solo cultura popular.",
         "No estudiar."
        ],
-       "a": 2,
+       "a": 1,
        "e": "第三段。",
-       "ev": "usar la cultura popular como puerta de entrada y, después, apoyarse en métodos más estructurados"
+       "ev": "usar la cultura popular como puerta de entrada y, después, apoyarse en métodos más estructurados",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       }
      ]
     }
@@ -501,35 +723,44 @@
     "Ojalá dentro de un año pueda escribir este diario en un nivel todavía más alto. {4}"
    ],
    "options": [
-    "Me siento orgullosa, aunque todavía no sé la nota.",
-    "Por aquel entonces, me costaba incluso entender las letras más sencillas.",
-    "Sin embargo, gracias a ellas empecé a escuchar español todos los días.",
     "Por eso, aunque no me apetezca, sigo repasando un poco cada noche.",
+    "El examen fue cancelado y no lo hice.",
+    "Me siento orgullosa, aunque todavía no sé la nota.",
+    "Sin embargo, gracias a ellas empecé a escuchar español todos los días.",
     "Mientras tanto, seguiré cantando «APT.» en la ducha, por supuesto.",
-    "Nunca me ha gustado estudiar idiomas.",
-    "El examen fue cancelado y no lo hice."
+    "Por aquel entonces, me costaba incluso entender las letras más sencillas.",
+    "Nunca me ha gustado estudiar idiomas."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 2,
      "e": "与“考完 B2”呼应，表达感受。"
     },
     {
-     "a": 1,
+     "a": 5,
      "e": "与“一年前”呼应。"
     },
     {
-     "a": 2,
+     "a": 3,
      "e": "与“没人会相信”形成转折。"
     },
     {
-     "a": 3,
+     "a": 0,
      "e": "从结论引出现在的习惯。"
     },
     {
      "a": 4,
      "e": "轻松收尾。"
     }
+   ],
+   "p": [
+    3,
+    6,
+    0,
+    2,
+    4,
+    1,
+    5
    ]
   },
   {
@@ -747,5 +978,6 @@
    "adj.",
    "系统的"
   ]
- ]
+ ],
+ "ver": 2
 }

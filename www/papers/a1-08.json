@@ -21,112 +21,172 @@
     {
      "s": "Tailandia ___ en Asia.",
      "o": [
-      "está",
       "es",
-      "hay",
-      "son"
+      "son",
+      "está",
+      "hay"
      ],
-     "a": 0,
-     "e": "位置用 estar。"
+     "a": 2,
+     "e": "位置用 estar。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "En Bangkok ___ muchos templos.",
      "o": [
       "hay",
-      "están",
       "son",
-      "es"
+      "es",
+      "están"
      ],
      "a": 0,
-     "e": "“有很多寺庙”：hay。"
+     "e": "“有很多寺庙”：hay。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "El hotel de la serie ___ en una isla.",
      "o": [
-      "está",
       "es",
+      "están",
       "hay",
-      "están"
+      "está"
      ],
-     "a": 0,
-     "e": "位置：está en una isla。"
+     "a": 3,
+     "e": "位置：está en una isla。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "¿Dónde ___ los baños, por favor?",
      "o": [
-      "están",
       "hay",
-      "son",
-      "está"
+      "está",
+      "están",
+      "son"
      ],
-     "a": 0,
-     "e": "问已知东西的位置：están（复数）。"
+     "a": 2,
+     "e": "问已知东西的位置：están（复数）。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "¿___ un supermercado cerca?",
      "o": [
+      "Es",
       "Hay",
       "Está",
-      "Es",
       "Están"
      ],
-     "a": 0,
-     "e": "问“有没有”：¿Hay…?"
+     "a": 1,
+     "e": "问“有没有”：¿Hay…?",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Lisa ___ de Tailandia.",
      "o": [
-      "es",
       "está",
       "hay",
+      "es",
       "son"
      ],
-     "a": 0,
-     "e": "来源用 ser。"
+     "a": 2,
+     "e": "来源用 ser。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Hoy ___ (yo) muy cansada.",
      "o": [
-      "estoy",
-      "soy",
+      "está",
       "hay",
-      "está"
+      "estoy",
+      "soy"
      ],
-     "a": 0,
-     "e": "心情/状态：estoy。"
+     "a": 2,
+     "e": "心情/状态：estoy。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "La playa ___ muy bonita.",
      "o": [
-      "es",
       "hay",
-      "son",
-      "están"
+      "es",
+      "están",
+      "son"
      ],
-     "a": 0,
-     "e": "描述特点：es bonita。"
+     "a": 1,
+     "e": "描述特点：es bonita。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "En mi ciudad no ___ playa.",
      "o": [
-      "hay",
       "está",
+      "hay",
       "es",
       "son"
      ],
-     "a": 0,
-     "e": "hay 的否定：no hay。"
+     "a": 1,
+     "e": "hay 的否定：no hay。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Mis amigos ___ en la piscina.",
      "o": [
       "están",
       "son",
-      "hay",
-      "es"
+      "es",
+      "hay"
      ],
      "a": 0,
-     "e": "位置：están。"
+     "e": "位置：están。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     }
    ]
   },
@@ -150,7 +210,29 @@
       "Son"
      ],
      "a": 0,
-     "e": "来源：ser de。"
+     "e": "来源：ser de。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "es",
+      "hay",
+      "está",
+      "son"
+     ],
+     "a": 2,
+     "e": "城市的位置：estar。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
@@ -159,68 +241,94 @@
       "hay",
       "son"
      ],
-     "a": 0,
-     "e": "城市的位置：estar。"
+     "a": 1,
+     "e": "身份/职业：es actriz。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "es",
-      "está",
-      "hay",
-      "son"
-     ],
-     "a": 0,
-     "e": "身份/职业：es actriz。"
-    },
-    {
-     "o": [
-      "está",
-      "es",
-      "hay",
-      "están"
-     ],
-     "a": 0,
-     "e": "酒店的位置：está。"
-    },
-    {
-     "o": [
-      "hay",
       "están",
+      "hay",
       "es",
-      "son"
+      "está"
      ],
-     "a": 0,
-     "e": "“有”：hay playas…"
+     "a": 3,
+     "e": "酒店的位置：está。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
+      "hay",
       "están",
       "son",
-      "hay",
       "es"
      ],
      "a": 0,
-     "e": "estar de vacaciones = 在度假。"
+     "e": "“有”：hay playas…",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "estamos",
+      "son",
+      "hay",
+      "es",
+      "están"
+     ],
+     "a": 3,
+     "e": "estar de vacaciones = 在度假。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
       "somos",
-      "hay",
-      "están"
+      "estamos",
+      "están",
+      "hay"
      ],
-     "a": 0,
-     "e": "estar de viaje = 在旅行；nosotros → estamos。"
+     "a": 1,
+     "e": "estar de viaje = 在旅行；nosotros → estamos。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "hay",
-      "están",
       "son",
-      "es"
+      "es",
+      "están",
+      "hay"
      ],
-     "a": 0,
-     "e": "早餐里“有”水果：hay。"
+     "a": 3,
+     "e": "早餐里“有”水果：hay。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     }
    ]
   },
@@ -243,50 +351,74 @@
       {
        "s": "¿De dónde es Lisa?",
        "o": [
-        "De Corea.",
         "De Tailandia.",
+        "De Corea.",
         "De Japón.",
         "De China."
        ],
-       "a": 1,
+       "a": 0,
        "e": "Lisa … es tailandesa。",
-       "ev": "es tailandesa"
+       "ev": "es tailandesa",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cuántos idiomas habla, más o menos?",
        "o": [
+        "Cuatro.",
         "Uno.",
         "Dos.",
-        "Cuatro.",
         "Seis."
        ],
-       "a": 2,
+       "a": 0,
        "e": "泰语、韩语、英语和一点日语，共四种。",
-       "ev": "Habla tailandés, coreano, inglés y un poco de japonés"
+       "ev": "Habla tailandés, coreano, inglés y un poco de japonés",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Dónde pasa la tercera temporada de «The White Lotus»?",
        "o": [
-        "En Corea.",
-        "En Tailandia.",
         "En Japón.",
-        "En España."
+        "En Corea.",
+        "En España.",
+        "En Tailandia."
        ],
-       "a": 1,
+       "a": 3,
        "e": "pasa en Tailandia。",
-       "ev": "pasa en Tailandia"
+       "ev": "pasa en Tailandia",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Qué hay en Tailandia, según el texto?",
        "o": [
-        "Nieve y montañas.",
-        "Playas, templos y comida rica.",
         "Muchos castillos.",
-        "Desiertos."
+        "Desiertos.",
+        "Nieve y montañas.",
+        "Playas, templos y comida rica."
        ],
-       "a": 1,
+       "a": 3,
        "e": "Hay playas preciosas, templos antiguos y comida muy rica。",
-       "ev": "Hay playas preciosas, templos antiguos y comida muy rica"
+       "ev": "Hay playas preciosas, templos antiguos y comida muy rica",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       }
      ]
     },
@@ -303,50 +435,74 @@
       {
        "s": "¿Dónde está el hotel?",
        "o": [
-        "En el centro.",
         "En la playa.",
         "En la montaña.",
+        "En el centro.",
         "En el aeropuerto."
        ],
-       "a": 1,
+       "a": 0,
        "e": "está en la playa。",
-       "ev": "Nuestro hotel está en la playa"
+       "ev": "Nuestro hotel está en la playa",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Cuántas habitaciones hay?",
        "o": [
-        "Diez.",
         "Veinte.",
         "Cuarenta.",
+        "Diez.",
         "Cien."
        ],
-       "a": 2,
+       "a": 1,
        "e": "Hay cuarenta habitaciones。",
-       "ev": "Hay cuarenta habitaciones"
+       "ev": "Hay cuarenta habitaciones",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Dónde está la piscina?",
        "o": [
-        "En el primer piso.",
-        "En el jardín.",
         "En la terraza.",
-        "En el centro."
+        "En el centro.",
+        "En el jardín.",
+        "En el primer piso."
        ],
-       "a": 1,
+       "a": 2,
        "e": "La piscina está en el jardín。",
-       "ev": "La piscina está en el jardín"
+       "ev": "La piscina está en el jardín",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué hay los domingos?",
        "o": [
-        "Un mercado.",
+        "Clases de cocina.",
         "Música en directo.",
         "Una fiesta en la piscina.",
-        "Clases de cocina."
+        "Un mercado."
        ],
        "a": 1,
        "e": "Los domingos hay música en directo。",
-       "ev": "hay música en directo"
+       "ev": "hay música en directo",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       }
      ]
     }
@@ -479,5 +635,6 @@
    "步行",
    "Está a cinco minutos a pie."
   ]
- ]
+ ],
+ "ver": 2
 }

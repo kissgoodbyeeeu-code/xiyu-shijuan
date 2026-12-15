@@ -22,24 +22,36 @@
     {
      "s": "CORTIS ___ en agosto de 2025.",
      "o": [
+      "debuta",
       "debutó",
-      "ha debutado",
       "debutaba",
-      "debuta"
+      "ha debutado"
      ],
-     "a": 0,
-     "e": "具体时间用简单过去时。"
+     "a": 1,
+     "e": "具体时间用简单过去时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "¿___ alguna vez su canción «GO!»?",
      "o": [
-      "Has escuchado",
+      "Escuchas",
       "Escuchabas",
       "Escuchaste ya",
-      "Escuchas"
+      "Has escuchado"
      ],
-     "a": 0,
-     "e": "alguna vez 问经历，现在完成时。"
+     "a": 3,
+     "e": "alguna vez 问经历，现在完成时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Este año los cinco miembros ___ muchas canciones.",
@@ -50,7 +62,13 @@
       "escriben ya"
      ],
      "a": 0,
-     "e": "escribir 的过去分词不规则：escrito。"
+     "e": "escribir 的过去分词不规则：escrito。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Martin es mayor ___ Keonho.",
@@ -61,51 +79,81 @@
       "tan"
      ],
      "a": 0,
-     "e": "mayor que：比……大。"
+     "e": "mayor que：比……大。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Es el grupo ___ joven de su agencia.",
      "o": [
-      "más",
-      "muy",
       "tan",
-      "menos de"
+      "muy",
+      "menos de",
+      "más"
      ],
-     "a": 0,
-     "e": "最高级：el grupo más joven de…"
+     "a": 3,
+     "e": "最高级：el grupo más joven de…",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Todavía no ___ (yo) su concierto en directo.",
      "o": [
-      "he visto",
-      "vi",
       "veía",
+      "vi",
+      "he visto",
       "he vido"
      ],
-     "a": 0,
-     "e": "todavía no + 现在完成时；ver → visto。"
+     "a": 2,
+     "e": "todavía no + 现在完成时；ver → visto。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Los miembros ___ a la creación de sus vídeos.",
      "o": [
-      "se dedican",
       "dedican",
-      "se dedica",
-      "dedicándose"
+      "se dedican",
+      "dedicándose",
+      "se dedica"
      ],
-     "a": 0,
-     "e": "dedicarse a，主语复数。"
+     "a": 1,
+     "e": "dedicarse a，主语复数。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Su álbum se vendió ___ rápido que el de otros grupos nuevos.",
      "o": [
       "más",
-      "mejor",
       "tan",
+      "mejor",
       "muy"
      ],
      "a": 0,
-     "e": "más + 副词 + que。"
+     "e": "más + 副词 + que。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     }
    ]
   },
@@ -123,43 +171,67 @@
    "items": [
     {
      "o": [
-      "debutó",
-      "ha debutado",
       "debutaba",
-      "debuta"
+      "debutó",
+      "debuta",
+      "ha debutado"
      ],
-     "a": 0,
-     "e": "en 2019，简单过去时。"
+     "a": 1,
+     "e": "en 2019，简单过去时。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "seguir",
+      "seguido",
       "sigue",
       "siguiendo",
-      "seguido"
+      "seguir"
      ],
-     "a": 0,
-     "e": "no + 原形，与 pensar 并列。"
+     "a": 3,
+     "e": "no + 原形，与 pensar 并列。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
       "escriben",
-      "escribieron",
+      "escrito",
       "escribían",
-      "escrito"
+      "escribieron"
      ],
      "a": 0,
-     "e": "现在的情况，现在时。"
+     "e": "现在的情况，现在时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "ha batido",
-      "batía",
+      "batirá",
       "bate",
-      "batirá"
+      "batía",
+      "ha batido"
      ],
-     "a": 0,
-     "e": "desde su debut（到现在为止），现在完成时。"
+     "a": 3,
+     "e": "desde su debut（到现在为止），现在完成时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
@@ -169,37 +241,61 @@
       "entra"
      ],
      "a": 0,
-     "e": "某一次的具体成绩，简单过去时。"
+     "e": "某一次的具体成绩，简单过去时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
+      "escucho a",
       "he escuchado",
-      "escuché",
       "escuchaba",
-      "escucho a"
+      "escuché"
      ],
-     "a": 0,
-     "e": "este año 未结束，现在完成时。"
+     "a": 1,
+     "e": "este año 未结束，现在完成时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "más",
-      "tan",
+      "mejor",
       "muy",
-      "mejor"
+      "más",
+      "tan"
      ],
-     "a": 0,
-     "e": "más … que 比较。"
+     "a": 2,
+     "e": "más … que 比较。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "estoy",
-      "soy",
+      "tengo",
       "hay",
-      "tengo"
+      "estoy",
+      "soy"
      ],
-     "a": 0,
-     "e": "estar de acuerdo = 同意。"
+     "a": 2,
+     "e": "estar de acuerdo = 同意。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     }
    ]
   },
@@ -222,50 +318,74 @@
       {
        "s": "¿Qué otro grupo es de la misma agencia?",
        "o": [
-        "BLACKPINK.",
-        "BTS.",
         "aespa.",
-        "ITZY."
+        "BLACKPINK.",
+        "ITZY.",
+        "BTS."
        ],
-       "a": 1,
+       "a": 3,
        "e": "la misma agencia de BTS。",
-       "ev": "la misma agencia de BTS"
+       "ev": "la misma agencia de BTS",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Para qué viajaron a Los Ángeles?",
        "o": [
-        "Para dar un concierto.",
         "Para trabajar en su primer álbum.",
         "Para estudiar inglés.",
-        "Para grabar una serie."
+        "Para grabar una serie.",
+        "Para dar un concierto."
        ],
-       "a": 1,
+       "a": 0,
        "e": "para trabajar en su primer álbum。",
-       "ev": "para trabajar en su primer álbum"
+       "ev": "para trabajar en su primer álbum",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué es «poco común» según el texto?",
        "o": [
+        "Vender discos.",
         "Viajar a Estados Unidos.",
         "Que todos los miembros aparezcan en los créditos.",
-        "Tener cinco miembros.",
-        "Vender discos."
+        "Tener cinco miembros."
        ],
-       "a": 1,
+       "a": 2,
        "e": "Cada miembro aparece en los créditos del disco, algo poco común。",
-       "ev": "algo poco común"
+       "ev": "algo poco común",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué hacía Keonho antes?",
        "o": [
+        "Era bailarín de ballet.",
         "Era actor.",
         "Era nadador de competición.",
-        "Era profesor.",
-        "Era bailarín de ballet."
+        "Era profesor."
        ],
-       "a": 1,
+       "a": 2,
        "e": "era nadador de competición。",
-       "ev": "era nadador de competición"
+       "ev": "era nadador de competición",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       }
      ]
     },
@@ -284,49 +404,73 @@
        "s": "¿Qué pensaba Javier antes?",
        "o": [
         "Que la música era aburrida.",
+        "Que no podía cantar.",
         "Que los cantantes solo cantaban canciones de otros.",
-        "Que CORTIS era de Japón.",
-        "Que no podía cantar."
+        "Que CORTIS era de Japón."
        ],
-       "a": 1,
+       "a": 2,
        "e": "solo cantaban las canciones que otros escribían。",
-       "ev": "solo cantaban las canciones que otros escribían"
+       "ev": "solo cantaban las canciones que otros escribían",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cuántas canciones han escrito hasta ahora?",
        "o": [
         "Una.",
+        "Cinco.",
         "Dos.",
-        "Tres.",
-        "Cinco."
+        "Tres."
        ],
-       "a": 2,
+       "a": 3,
        "e": "hemos escrito tres canciones。",
-       "ev": "hemos escrito tres canciones"
+       "ev": "hemos escrito tres canciones",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cómo son sus canciones?",
        "o": [
-        "Perfectas.",
+        "Muy largas.",
         "Cada una mejor que la anterior.",
         "Todas iguales.",
-        "Muy largas."
+        "Perfectas."
        ],
        "a": 1,
        "e": "cada una es mejor que la anterior。",
-       "ev": "cada una es mejor que la anterior"
+       "ev": "cada una es mejor que la anterior",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Cómo se siente Javier?",
        "o": [
-        "Aburrido.",
+        "Enfadado.",
         "Nerviosísimo.",
         "Triste.",
-        "Enfadado."
+        "Aburrido."
        ],
        "a": 1,
        "e": "¡Estoy nerviosísimo!",
-       "ev": "Estoy nerviosísimo"
+       "ev": "Estoy nerviosísimo",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       }
      ]
     }
@@ -461,5 +605,6 @@
    "组乐队",
    "Hemos formado una banda."
   ]
- ]
+ ],
+ "ver": 2
 }

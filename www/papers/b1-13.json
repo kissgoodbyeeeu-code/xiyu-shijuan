@@ -22,89 +22,137 @@
      "s": "Aunque ILLIT ___ un grupo joven, ya tiene muchos éxitos.",
      "o": [
       "es",
-      "sea",
       "fuera",
-      "será"
+      "será",
+      "sea"
      ],
      "a": 0,
-     "e": "aunque + 陈述式：说话人承认这是事实（“虽然是”）。"
+     "e": "aunque + 陈述式：说话人承认这是事实（“虽然是”）。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Aunque ___ mañana, iré al concierto.",
      "o": [
-      "llueva",
       "llueve",
-      "lloverá",
-      "llovió"
+      "llovió",
+      "llueva",
+      "lloverá"
      ],
-     "a": 0,
-     "e": "aunque + 虚拟式：不确定的假设（“即使下雨”）。"
+     "a": 2,
+     "e": "aunque + 虚拟式：不确定的假设（“即使下雨”）。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "A pesar de que ___ cansadas, las chicas sonrieron hasta el final.",
      "o": [
-      "estaban",
+      "estarán",
       "estuvieran",
-      "estén",
-      "estarán"
+      "estaban",
+      "estén"
      ],
-     "a": 0,
-     "e": "已知事实：陈述式。"
+     "a": 2,
+     "e": "已知事实：陈述式。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Te dejo mis apuntes para que ___ el examen.",
      "o": [
+      "aprobarás",
       "apruebes",
       "apruebas",
-      "aprobarás",
       "aprobaste"
      ],
-     "a": 0,
-     "e": "para que + 虚拟式。"
+     "a": 1,
+     "e": "para que + 虚拟式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Salió de casa sin que nadie la ___.",
      "o": [
-      "viera",
       "ve",
       "vio",
-      "verá"
+      "verá",
+      "viera"
      ],
-     "a": 0,
-     "e": "sin que + 虚拟式（过去语境用虚拟式过去时）。"
+     "a": 3,
+     "e": "sin que + 虚拟式（过去语境用虚拟式过去时）。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Estudio coreano para ___ las letras.",
      "o": [
-      "entender",
       "entienda",
+      "entenderé",
       "entiendo",
-      "entenderé"
+      "entender"
      ],
-     "a": 0,
-     "e": "主语相同：para + 原形。"
+     "a": 3,
+     "e": "主语相同：para + 原形。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Aunque me ___ un millón de euros, no dejaría de estudiar.",
      "o": [
-      "dieran",
       "dan",
       "darán",
+      "dieran",
       "den"
      ],
-     "a": 0,
-     "e": "与现实相反的让步：aunque + 虚拟式过去时。"
+     "a": 2,
+     "e": "与现实相反的让步：aunque + 虚拟式过去时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Lo hago a pesar de que no me ___ mucho.",
      "o": [
-      "gusta",
-      "guste",
       "gustara",
+      "guste",
+      "gusta",
       "gustará"
      ],
-     "a": 0,
-     "e": "事实：陈述式。"
+     "a": 2,
+     "e": "事实：陈述式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Pon el volumen alto para que todos ___ la canción.",
@@ -115,7 +163,13 @@
       "oyeron"
      ],
      "a": 0,
-     "e": "oír 的虚拟式：oigan。"
+     "e": "oír 的虚拟式：oigan。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Entramos sin ___ ruido.",
@@ -126,62 +180,98 @@
       "haremos"
      ],
      "a": 0,
-     "e": "主语相同：sin + 原形。"
+     "e": "主语相同：sin + 原形。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Aunque no lo ___, el álbum tiene más de veinte versiones.",
      "o": [
+      "creíste",
       "creas",
-      "crees",
       "creerás",
-      "creíste"
+      "crees"
      ],
-     "a": 0,
-     "e": "固定说法：aunque no lo creas（信不信由你）。"
+     "a": 1,
+     "e": "固定说法：aunque no lo creas（信不信由你）。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Te explico la coreografía despacio para que no te ___.",
      "o": [
-      "pierdas",
-      "pierdes",
+      "perdiste",
       "perderás",
-      "perdiste"
+      "pierdas",
+      "pierdes"
      ],
-     "a": 0,
-     "e": "para que + 虚拟式。"
+     "a": 2,
+     "e": "para que + 虚拟式。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Aunque sus primeras canciones ___ muy dulces, el nuevo álbum es más maduro.",
      "o": [
       "eran",
+      "serán",
       "fueran",
-      "sean",
-      "serán"
+      "sean"
      ],
      "a": 0,
-     "e": "已知事实（过去）：陈述式。"
+     "e": "已知事实（过去）：陈述式。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "No puedo ver una serie sin que mi hermano me ___ el final.",
      "o": [
       "cuente",
-      "cuenta",
       "contará",
+      "cuenta",
       "contó"
      ],
      "a": 0,
-     "e": "sin que + 虚拟式。"
+     "e": "sin que + 虚拟式。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Compré dos entradas para que mi madre ___ conmigo.",
      "o": [
-      "viniera",
-      "viene",
       "vendrá",
-      "venga ya"
+      "viene",
+      "venga ya",
+      "viniera"
      ],
-     "a": 0,
-     "e": "主句过去时 → para que + 虚拟式过去时。"
+     "a": 3,
+     "e": "主句过去时 → para que + 虚拟式过去时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     }
    ]
   },
@@ -201,42 +291,66 @@
     {
      "o": [
       "pensaban",
-      "pensaran",
+      "pensarán",
       "piensen",
-      "pensarán"
+      "pensaran"
      ],
      "a": 0,
-     "e": "过去的事实：陈述式。"
+     "e": "过去的事实：陈述式。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
+      "sea",
       "era",
       "fuera",
-      "sea",
       "será"
      ],
-     "a": 0,
-     "e": "已知事实：陈述式。"
+     "a": 1,
+     "e": "已知事实：陈述式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "esfuerces",
       "esfuerzas",
-      "esforzarás",
-      "esforzaste"
+      "esforzaste",
+      "esfuerces",
+      "esforzarás"
      ],
-     "a": 0,
-     "e": "泛指的假设：aunque + 虚拟式。"
+     "a": 2,
+     "e": "泛指的假设：aunque + 虚拟式。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
       "vean",
       "ven",
-      "verán",
-      "vieron"
+      "vieron",
+      "verán"
      ],
      "a": 0,
-     "e": "para que + 虚拟式。"
+     "e": "para que + 虚拟式。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
@@ -246,57 +360,93 @@
       "sepan"
      ],
      "a": 0,
-     "e": "sin que + 虚拟式（过去语境）。"
+     "e": "sin que + 虚拟式（过去语境）。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "enfadó",
-      "enfadara",
       "enfade",
-      "enfadará"
+      "enfadará",
+      "enfadara",
+      "enfadó"
      ],
-     "a": 0,
-     "e": "已发生的事实：陈述式。"
+     "a": 3,
+     "e": "已发生的事实：陈述式。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "oiga",
+      "oyó",
       "oye",
       "oirá",
-      "oyó"
+      "oiga"
      ],
-     "a": 0,
-     "e": "para que + 虚拟式。"
+     "a": 3,
+     "e": "para que + 虚拟式。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
+      "gustará",
       "guste",
       "gusta",
-      "gustará",
       "gustó"
      ],
-     "a": 0,
-     "e": "这里表达“即使我不愿意承认”的主观让步，用虚拟式。"
+     "a": 1,
+     "e": "这里表达“即使我不愿意承认”的主观让步，用虚拟式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
+      "diré",
       "digo",
       "diga",
-      "diré",
       "dije"
      ],
-     "a": 0,
-     "e": "事实（我确实这么说）：陈述式。"
+     "a": 1,
+     "e": "事实（我确实这么说）：陈述式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
+      "quise",
       "quiera",
       "quiero",
-      "querré",
-      "quise"
+      "querré"
      ],
-     "a": 0,
-     "e": "aunque no quiera（不管我愿不愿意）：虚拟式。"
+     "a": 1,
+     "e": "aunque no quiera（不管我愿不愿意）：虚拟式。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -319,38 +469,56 @@
       {
        "s": "¿En qué puesto entró «BREAK EVEN» en el Billboard 200?",
        "o": [
-        "En el primero.",
-        "En el sexto.",
         "En el vigésimo sexto.",
-        "En el décimo."
+        "En el primero.",
+        "En el décimo.",
+        "En el sexto."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "había entrado en el sexto puesto del Billboard 200"
+       "ev": "había entrado en el sexto puesto del Billboard 200",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Cuál había sido su mejor puesto antes?",
        "o": [
         "El 6.",
+        "El 100.",
         "El 10.",
-        "El 26.",
-        "El 100."
+        "El 26."
        ],
-       "a": 2,
+       "a": 3,
        "e": "第一段。",
-       "ev": "el mejor puesto del grupo había sido el 26"
+       "ev": "el mejor puesto del grupo había sido el 26",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "Según Billboard, ¿cuál fue una de las claves?",
        "o": [
-        "Un concierto gratis.",
-        "Publicar más de 24 versiones del CD.",
         "Una colaboración con BTS.",
-        "Bajar el precio."
+        "Bajar el precio.",
+        "Un concierto gratis.",
+        "Publicar más de 24 versiones del CD."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "el grupo publicó más de 24 versiones del CD"
+       "ev": "el grupo publicó más de 24 versiones del CD",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Cuántos grupos femeninos de K-pop habían llegado antes al top 10?",
@@ -362,7 +530,13 @@
        ],
        "a": 2,
        "e": "第三段列出了 6 个。",
-       "ev": "se unió a BLACKPINK, TWICE, aespa, ITZY, NewJeans y LE SSERAFIM"
+       "ev": "se unió a BLACKPINK, TWICE, aespa, ITZY, NewJeans y LE SSERAFIM",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     },
@@ -380,49 +554,73 @@
        "s": "¿Qué son las «photocards»?",
        "o": [
         "Entradas para conciertos.",
+        "Camisetas.",
         "Pequeñas fotos que vienen en los álbumes.",
-        "Pósteres gigantes.",
-        "Camisetas."
+        "Pósteres gigantes."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段括号中的解释。",
-       "ev": "pequeñas fotos de los artistas que vienen dentro de los álbumes"
+       "ev": "pequeñas fotos de los artistas que vienen dentro de los álbumes",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Por qué muchos fans compran varios álbumes?",
        "o": [
-        "Porque son baratos.",
-        "Para conseguir a su miembro favorito.",
         "Para regalarlos.",
-        "Porque lo pide la escuela."
+        "Para conseguir a su miembro favorito.",
+        "Porque lo pide la escuela.",
+        "Porque son baratos."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "para conseguir a su miembro favorito"
+       "ev": "para conseguir a su miembro favorito",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué advierten los expertos?",
        "o": [
-        "Que es ilegal.",
         "Que puede llevar a gastar mucho dinero.",
-        "Que es aburrido.",
-        "Que las tarjetas son falsas."
+        "Que es ilegal.",
+        "Que las tarjetas son falsas.",
+        "Que es aburrido."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "puede llevar a gastar mucho dinero"
+       "ev": "puede llevar a gastar mucho dinero",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué recomiendan?",
        "o": [
         "Dejar el K-pop.",
-        "Poner un presupuesto e intercambiar tarjetas.",
         "Comprar más álbumes.",
-        "Vender las tarjetas."
+        "Vender las tarjetas.",
+        "Poner un presupuesto e intercambiar tarjetas."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "poner un presupuesto mensual e intercambiar tarjetas"
+       "ev": "poner un presupuesto mensual e intercambiar tarjetas",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿Por qué es ILLIT especialmente popular en Japón, en parte?",
        "o": [
-        "Porque vive allí.",
+        "Porque es de una agencia japonesa.",
         "Porque dos miembros son japonesas.",
         "Porque canta solo en japonés.",
-        "Porque es de una agencia japonesa."
+        "Porque vive allí."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "dos de sus miembros, Moka e Iroha, son japonesas"
+       "ev": "dos de sus miembros, Moka e Iroha, son japonesas",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Cuántos conciertos dio en su primera gira por Japón?",
        "o": [
         "Cinco.",
-        "Once.",
         "Veinte.",
+        "Once.",
         "Sesenta."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "once conciertos en cinco ciudades"
+       "ev": "once conciertos en cinco ciudades",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué consiguió «It's Me» en Japón?",
        "o": [
+        "Nada especial.",
         "Ser la única canción internacional con más de cien millones de reproducciones ese año.",
-        "Ganar un Grammy.",
         "Ser la canción más corta.",
-        "Nada especial."
+        "Ganar un Grammy."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第二段。",
-       "ev": "fue la única de un artista internacional que superó ese año los cien millones"
+       "ev": "fue la única de un artista internacional que superó ese año los cien millones",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Qué ha conseguido el grupo, según el último párrafo?",
        "o": [
-        "Vivir en Japón.",
         "Que el público lo vea casi como un grupo local.",
-        "Dejar Corea.",
-        "Cambiar de nombre."
+        "Cambiar de nombre.",
+        "Vivir en Japón.",
+        "Dejar Corea."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "que el público lo vea casi como un grupo local"
+       "ev": "que el público lo vea casi como un grupo local",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       }
      ]
     }
@@ -501,35 +723,44 @@
     "Por último, ahorra un poco cada mes para que, cuando anuncien un concierto, puedas comprar la entrada sin problemas. {4}"
    ],
    "options": [
-    "Se puede ser un gran fan sin gastar demasiado.",
-    "Elige la que más te guste y disfrútala de verdad.",
-    "Aunque no tengas el CD, sigues apoyando a tus artistas cada vez que los escuchas.",
     "Así conseguirás tus tarjetas favoritas sin comprar más álbumes.",
-    "Ver a tu grupo en directo vale más que cualquier álbum.",
+    "Se puede ser un gran fan sin gastar demasiado.",
     "Los conciertos de K-pop son siempre gratis.",
-    "Las plataformas de música están prohibidas en España."
+    "Las plataformas de música están prohibidas en España.",
+    "Aunque no tengas el CD, sigues apoyando a tus artistas cada vez que los escuchas.",
+    "Ver a tu grupo en directo vale más que cualquier álbum.",
+    "Elige la que más te guste y disfrútala de verdad."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 1,
      "e": "总起：不花太多钱也能当好粉丝。"
     },
     {
-     "a": 1,
+     "a": 6,
      "e": "与“不必买所有版本”呼应。"
     },
     {
-     "a": 2,
+     "a": 4,
      "e": "解释免费平台也能支持偶像。"
     },
     {
-     "a": 3,
+     "a": 0,
      "e": "交换小卡的好处。"
     },
     {
-     "a": 4,
+     "a": 5,
      "e": "与“存钱看演唱会”呼应。"
     }
+   ],
+   "p": [
+    3,
+    0,
+    5,
+    6,
+    2,
+    4,
+    1
    ]
   },
   {
@@ -753,5 +984,6 @@
    "意识到",
    "Se dio cuenta de que…"
   ]
- ]
+ ],
+ "ver": 2
 }

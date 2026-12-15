@@ -21,24 +21,36 @@
     {
      "s": "Si ___ superpoderes, ayudaría a la gente.",
      "o": [
-      "tuviera",
-      "tengo",
+      "tenga",
       "tendría",
-      "tenga"
+      "tuviera",
+      "tengo"
      ],
-     "a": 0,
-     "e": "与现实相反的假设：si + 虚拟式过去时。"
+     "a": 2,
+     "e": "与现实相反的假设：si + 虚拟式过去时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Si pudiera volar, ___ a Corea en una hora.",
      "o": [
-      "iría",
       "iré",
       "voy",
+      "iría",
       "fuera"
      ],
-     "a": 0,
-     "e": "主句用条件式。"
+     "a": 2,
+     "e": "主句用条件式。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Si mañana ___ buen tiempo, iremos a la playa.",
@@ -49,139 +61,217 @@
       "haga"
      ],
      "a": 0,
-     "e": "真实可能的条件：si + 陈述式现在时。"
+     "e": "真实可能的条件：si + 陈述式现在时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "¿Qué harías si ___ invisible?",
      "o": [
       "fueras",
-      "eres",
       "serías",
-      "seas"
+      "seas",
+      "eres"
      ],
      "a": 0,
-     "e": "ser 的虚拟式过去时：fueras。"
+     "e": "ser 的虚拟式过去时：fueras。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Si ___ (yo) más tiempo, vería más series.",
      "o": [
-      "tuviera",
       "tendría",
-      "tenía",
-      "tenga"
+      "tuviera",
+      "tenga",
+      "tenía"
      ],
-     "a": 0,
-     "e": "假设：tuviera。"
+     "a": 1,
+     "e": "假设：tuviera。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Si me ___ (tú) antes, te habría esperado.",
      "o": [
-      "hubieras avisado",
-      "avisaras",
+      "avisarías",
       "avisas",
-      "avisarías"
+      "hubieras avisado",
+      "avisaras"
      ],
-     "a": 0,
-     "e": "对过去的假设（了解）：si + 虚拟式过去完成时。"
+     "a": 2,
+     "e": "对过去的假设（了解）：si + 虚拟式过去完成时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Si ___ (nosotros) en 1999, no tendríamos móviles inteligentes.",
      "o": [
-      "viviéramos",
-      "vivimos",
+      "vivamos",
       "viviríamos",
-      "vivamos"
+      "vivimos",
+      "viviéramos"
      ],
-     "a": 0,
-     "e": "与现实相反：viviéramos。"
+     "a": 3,
+     "e": "与现实相反：viviéramos。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Yo que tú, no ___ eso.",
      "o": [
-      "diría",
-      "diré",
       "digo",
-      "dijera"
+      "dijera",
+      "diré",
+      "diría"
      ],
-     "a": 0,
-     "e": "yo que tú + 条件式。"
+     "a": 3,
+     "e": "yo que tú + 条件式。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Si ___ a Cha Eun-woo, le pediría una foto.",
      "o": [
-      "conociera",
-      "conozco",
       "conocería",
-      "conozca"
+      "conociera",
+      "conozca",
+      "conozco"
      ],
-     "a": 0,
-     "e": "假设：conociera。"
+     "a": 1,
+     "e": "假设：conociera。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Si estudias, ___ el examen.",
      "o": [
-      "aprobarás",
-      "aprobarías",
+      "apruebes",
       "aprobaras",
-      "apruebes"
+      "aprobarías",
+      "aprobarás"
      ],
-     "a": 0,
-     "e": "真实条件：si + 现在时，主句将来时。"
+     "a": 3,
+     "e": "真实条件：si + 现在时，主句将来时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Si mis amigos ___ superhéroes, seríamos un equipo muy raro.",
      "o": [
-      "fueran",
       "son",
       "serían",
-      "sean"
+      "sean",
+      "fueran"
      ],
-     "a": 0,
-     "e": "与现实相反的假设。"
+     "a": 3,
+     "e": "与现实相反的假设。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Si ___ (tú) leer la mente, ¿lo usarías?",
      "o": [
       "pudieras",
-      "puedes",
       "podrías",
+      "puedes",
       "puedas"
      ],
      "a": 0,
-     "e": "poder 的虚拟式过去时：pudieras。"
+     "e": "poder 的虚拟式过去时：pudieras。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Si no ___ tanto ruido, podría dormir.",
      "o": [
       "hubiera",
-      "hay",
       "habría",
+      "hay",
       "haya"
      ],
      "a": 0,
-     "e": "haber 的虚拟式过去时：hubiera。"
+     "e": "haber 的虚拟式过去时：hubiera。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Si ___ (vosotros) a mi casa, os prepararía tteokbokki.",
      "o": [
-      "vinierais",
-      "venís",
       "vendríais",
+      "venís",
+      "vinierais",
       "vengáis"
      ],
-     "a": 0,
-     "e": "venir 的虚拟式过去时：vinierais。"
+     "a": 2,
+     "e": "venir 的虚拟式过去时：vinierais。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Si ganara la lotería, ___ un viaje para toda mi familia.",
      "o": [
-      "organizaría",
-      "organizaré",
       "organizo",
-      "organizara"
+      "organizaría",
+      "organizara",
+      "organizaré"
      ],
-     "a": 0,
-     "e": "主句条件式。"
+     "a": 1,
+     "e": "主句条件式。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -199,103 +289,163 @@
    "items": [
     {
      "o": [
-      "consiguen",
-      "consigan",
       "conseguirían",
+      "consigan",
+      "consiguen",
       "consiguieran"
      ],
-     "a": 0,
-     "e": "叙述剧情：现在时。"
+     "a": 2,
+     "e": "叙述剧情：现在时。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "haríais",
-      "haréis",
       "hacéis",
-      "hicierais"
+      "haréis",
+      "hicierais",
+      "haríais"
      ],
-     "a": 0,
-     "e": "假设提问：条件式。"
+     "a": 3,
+     "e": "假设提问：条件式。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
       "tuvierais",
-      "tenéis",
       "tendríais",
+      "tenéis",
       "tengáis"
      ],
      "a": 0,
-     "e": "si + 虚拟式过去时。"
+     "e": "si + 虚拟式过去时。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "pudiera",
+      "pueda",
       "puede",
-      "podría",
-      "pueda"
+      "pudiera",
+      "podría"
      ],
-     "a": 0,
-     "e": "转述中的假设：si pudiera。"
+     "a": 2,
+     "e": "转述中的假设：si pudiera。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
       "llegaría",
-      "llegará",
       "llega",
+      "llegará",
       "llegara"
      ],
      "a": 0,
-     "e": "主句条件式。"
+     "e": "主句条件式。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "pudiera",
-      "podría",
       "puede",
-      "pueda"
+      "pudiera",
+      "pueda",
+      "podría"
      ],
-     "a": 0,
-     "e": "si + 虚拟式过去时。"
+     "a": 1,
+     "e": "si + 虚拟式过去时。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "o": [
+      "se cuela",
       "se colaría",
       "se colará",
-      "se cuela",
       "se colara"
      ],
-     "a": 0,
-     "e": "主句条件式：colarse = 溜进去。"
+     "a": 1,
+     "e": "主句条件式：colarse = 溜进去。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "pudiera",
-      "podría",
       "puedo",
-      "pueda"
+      "pueda",
+      "podría",
+      "pudiera"
      ],
-     "a": 0,
-     "e": "si + 虚拟式过去时。"
+     "a": 3,
+     "e": "si + 虚拟式过去时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
+      "eligiera",
       "elegiría",
       "elegiré",
-      "elijo",
-      "eligiera"
+      "elijo"
      ],
-     "a": 0,
-     "e": "主句条件式。"
+     "a": 1,
+     "e": "主句条件式。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "tendría",
-      "tendré",
       "tengo",
-      "tuviera"
+      "tendría",
+      "tuviera",
+      "tendré"
      ],
-     "a": 0,
-     "e": "主句条件式：no tendría que estudiar。"
+     "a": 1,
+     "e": "主句条件式：no tendría que estudiar。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -318,38 +468,56 @@
       {
        "s": "¿Qué dice el texto sobre el éxito de la serie?",
        "o": [
-        "Que nadie la vio.",
         "Que fue uno de los k-dramas más vistos del primer semestre.",
         "Que solo se vio en Corea.",
+        "Que nadie la vio.",
         "Que fue cancelada."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "fue uno de los k-dramas más vistos de la primera mitad del año"
+       "ev": "fue uno de los k-dramas más vistos de la primera mitad del año",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Cuándo ocurre la historia?",
        "o": [
         "En 2026.",
-        "En las semanas anteriores al año 2000.",
         "En el siglo XIX.",
+        "En las semanas anteriores al año 2000.",
         "En el futuro."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "en las semanas anteriores al año 2000"
+       "ev": "en las semanas anteriores al año 2000",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué problema tienen los tres vecinos?",
        "o": [
-        "No tienen dinero.",
+        "Están enfermos.",
         "No saben controlar sus poderes.",
-        "Viven lejos.",
-        "Están enfermos."
+        "No tienen dinero.",
+        "Viven lejos."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "superpoderes que no saben controlar"
+       "ev": "superpoderes que no saben controlar",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué elementos de nostalgia aparecen?",
@@ -361,7 +529,13 @@
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "hay teléfonos antiguos, cintas de vídeo y canciones"
+       "ev": "hay teléfonos antiguos, cintas de vídeo y canciones",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     },
@@ -378,50 +552,74 @@
       {
        "s": "¿Qué se temía con el «efecto 2000»?",
        "o": [
-        "Que hubiera un terremoto.",
-        "Que los ordenadores confundieran el año 2000 con 1900.",
         "Que se acabara internet.",
-        "Que llegaran extraterrestres."
+        "Que llegaran extraterrestres.",
+        "Que los ordenadores confundieran el año 2000 con 1900.",
+        "Que hubiera un terremoto."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "muchos ordenadores interpretarían el año «00» como 1900"
+       "ev": "muchos ordenadores interpretarían el año «00» como 1900",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué hicieron los gobiernos y las empresas?",
        "o": [
         "Nada.",
+        "Prohibieron los ordenadores.",
         "Revisaron sus sistemas.",
-        "Cerraron los bancos.",
-        "Prohibieron los ordenadores."
+        "Cerraron los bancos."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "gastaron enormes cantidades de dinero para revisar sus sistemas"
+       "ev": "gastaron enormes cantidades de dinero para revisar sus sistemas",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué pasó al llegar el año 2000?",
        "o": [
-        "Hubo un caos total.",
         "Los problemas fueron menores de lo esperado.",
+        "Hubo un caos total.",
         "Se apagaron todas las luces.",
         "Los aviones no volaron."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "los problemas fueron mucho menores de lo que se esperaba"
+       "ev": "los problemas fueron mucho menores de lo que se esperaba",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué opinan hoy algunas personas?",
        "o": [
         "Que todo fue una broma.",
-        "Que sin tanto trabajo el caos habría sido real.",
         "Que fue culpa de los bancos.",
-        "Que volverá a pasar mañana."
+        "Que volverá a pasar mañana.",
+        "Que sin tanto trabajo el caos habría sido real."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "si no se hubiera trabajado tanto, el caos habría sido real"
+       "ev": "si no se hubiera trabajado tanto, el caos habría sido real",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -438,50 +636,74 @@
       {
        "s": "Según los psicólogos, ¿por qué nos gustan los superhéroes?",
        "o": [
+        "Porque son reales.",
         "Porque son ricos.",
-        "Porque nos permiten imaginar cómo seríamos con más poder.",
         "Porque son graciosos.",
-        "Porque son reales."
+        "Porque nos permiten imaginar cómo seríamos con más poder."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "nos permiten imaginar qué haríamos si fuéramos más fuertes"
+       "ev": "nos permiten imaginar qué haríamos si fuéramos más fuertes",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Cómo son los héroes más queridos?",
        "o": [
-        "Perfectos.",
         "Tienen miedos y cometen errores.",
+        "Perfectos.",
         "Nunca dudan.",
         "Muy serios."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "Tienen miedos, cometen errores y dudan"
+       "ev": "Tienen miedos, cometen errores y dudan",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Por qué funciona bien «The WONDERfools», según el texto?",
        "o": [
-        "Porque tiene mucha violencia.",
         "Porque sus protagonistas son personas corrientes.",
-        "Porque es muy corta.",
-        "Porque los héroes son famosos."
+        "Porque tiene mucha violencia.",
+        "Porque los héroes son famosos.",
+        "Porque es muy corta."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "sus protagonistas son personas corrientes"
+       "ev": "sus protagonistas son personas corrientes",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "Según el guionista, ¿qué nos emociona?",
        "o": [
         "Ver efectos especiales.",
-        "Ver a alguien normal hacer algo extraordinario.",
+        "Ver finales tristes.",
         "Ver héroes perfectos.",
-        "Ver finales tristes."
+        "Ver a alguien normal hacer algo extraordinario."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "ver a alguien normal que decide hacer algo extraordinario"
+       "ev": "ver a alguien normal que decide hacer algo extraordinario",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       }
      ]
     }
@@ -500,35 +722,44 @@
     "Y Leo, el más práctico, iría solo a la semana pasada. {4} ¡Ojalá fuera tan fácil!"
    ],
    "options": [
-    "Sus respuestas fueron muy diferentes.",
-    "Si viviera en esa época, iría a ver conciertos de los grupos de los noventa.",
+    "Así podría repetir el examen de matemáticas.",
     "Si pudiera ver el futuro, sabría si los coches vuelan de verdad.",
     "Le gustaría conocerlos cuando eran jóvenes.",
-    "Así podría repetir el examen de matemáticas.",
-    "Todos querían ir al mismo año.",
-    "Ninguno quiso contestar."
+    "Si viviera en esa época, iría a ver conciertos de los grupos de los noventa.",
+    "Sus respuestas fueron muy diferentes.",
+    "Ninguno quiso contestar.",
+    "Todos querían ir al mismo año."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 4,
      "e": "总起：回答各不相同。"
     },
     {
-     "a": 1,
+     "a": 3,
      "e": "解释为什么去 1999 年。"
     },
     {
-     "a": 2,
+     "a": 1,
      "e": "解释为什么去 3000 年。"
     },
     {
-     "a": 3,
+     "a": 2,
      "e": "解释为什么去祖父母的年代。"
     },
     {
-     "a": 4,
+     "a": 0,
      "e": "与“最实际”、只回到上周呼应。"
     }
+   ],
+   "p": [
+    4,
+    2,
+    3,
+    1,
+    0,
+    6,
+    5
    ]
   },
   {
@@ -750,5 +981,6 @@
    "毕竟",
    "Al fin y al cabo, el tiempo es lo más importante."
   ]
- ]
+ ],
+ "ver": 2
 }

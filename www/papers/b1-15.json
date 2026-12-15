@@ -22,12 +22,18 @@
      "s": "Quizá BABYMONSTER ___ a España el año que viene.",
      "o": [
       "venga",
-      "viene",
       "vino",
-      "vendría ya"
+      "vendría ya",
+      "viene"
      ],
      "a": 0,
-     "e": "quizá 放在动词前表示较大不确定时多用虚拟式。"
+     "e": "quizá 放在动词前表示较大不确定时多用虚拟式。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "A lo mejor ___ (yo) entradas para el concierto de Londres.",
@@ -38,150 +44,234 @@
       "conseguiré que"
      ],
      "a": 0,
-     "e": "a lo mejor 后接陈述式。"
+     "e": "a lo mejor 后接陈述式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Es probable que el tour ___ más fechas.",
      "o": [
-      "añada",
       "añade",
+      "añada",
       "añadirá",
       "añadió"
      ],
-     "a": 0,
-     "e": "Es probable que + 虚拟式。"
+     "a": 1,
+     "e": "Es probable que + 虚拟式。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Seguramente las entradas se ___ en pocos minutos.",
      "o": [
       "agotarán",
-      "agoten",
       "agotaran",
-      "agotaron ya"
+      "agotaron ya",
+      "agoten"
      ],
      "a": 0,
-     "e": "seguramente + 陈述式（将来时）。"
+     "e": "seguramente + 陈述式（将来时）。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "—¿Dónde está Ahyeon? —___ ensayando.",
      "o": [
       "Estará",
+      "Estaría ya",
       "Esté",
-      "Estuviera",
-      "Estaría ya"
+      "Estuviera"
      ],
      "a": 0,
-     "e": "将来时表示对现在的推测。"
+     "e": "将来时表示对现在的推测。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Puede que el grupo ___ una canción nueva en el concierto.",
      "o": [
-      "estrene",
       "estrena",
       "estrenará",
-      "estrenó"
+      "estrenó",
+      "estrene"
      ],
-     "a": 0,
-     "e": "Puede que + 虚拟式。"
+     "a": 3,
+     "e": "Puede que + 虚拟式。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Dentro de cinco años, el grupo ___ todavía más famoso.",
      "o": [
+      "sería que",
       "será",
       "sea",
-      "fuera",
-      "sería que"
+      "fuera"
      ],
-     "a": 0,
-     "e": "dentro de + 时间 → 将来时。"
+     "a": 1,
+     "e": "dentro de + 时间 → 将来时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "Tal vez ___ (nosotros) a verlas en París.",
      "o": [
-      "vayamos",
-      "vamos a",
       "fuéramos",
-      "iríamos ya"
+      "vamos a",
+      "iríamos ya",
+      "vayamos"
      ],
-     "a": 0,
-     "e": "tal vez + 虚拟式（不确定性较大）。"
+     "a": 3,
+     "e": "tal vez + 虚拟式（不确定性较大）。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Probablemente ___ un concierto extra en Seúl.",
      "o": [
-      "habrá",
+      "habría ya",
       "haya habido",
-      "hubiera",
-      "habría ya"
+      "habrá",
+      "hubiera"
      ],
-     "a": 0,
-     "e": "probablemente + 陈述式（将来时）；haber → habrá。"
+     "a": 2,
+     "e": "probablemente + 陈述式（将来时）；haber → habrá。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "No creo que ___ (ellas) en México este año.",
      "o": [
+      "actuarán",
       "actúen",
       "actúan",
-      "actuarán",
       "actuaron"
      ],
-     "a": 0,
-     "e": "no creer que + 虚拟式。"
+     "a": 1,
+     "e": "no creer que + 虚拟式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Creo que el tour ___ un gran éxito.",
      "o": [
       "será",
-      "sea",
       "fuera",
+      "sea",
       "sería que"
      ],
      "a": 0,
-     "e": "creer que（肯定）+ 陈述式。"
+     "e": "creer que（肯定）+ 陈述式。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Cuando ___ la fecha de Madrid, te aviso.",
      "o": [
-      "anuncien",
-      "anuncian",
       "anunciarán",
-      "anunciaron"
+      "anunciaron",
+      "anuncien",
+      "anuncian"
      ],
-     "a": 0,
-     "e": "cuando 指将来 + 虚拟式。"
+     "a": 2,
+     "e": "cuando 指将来 + 虚拟式。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Si el concierto es en Madrid, ___ (yo) en tren.",
      "o": [
-      "iré",
       "iría",
-      "fuera",
-      "vaya"
+      "vaya",
+      "iré",
+      "fuera"
      ],
-     "a": 0,
-     "e": "si + 现在时，主句将来时。"
+     "a": 2,
+     "e": "si + 现在时，主句将来时。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "¿Qué hora ___? Creo que son las ocho.",
      "o": [
-      "será",
       "sea",
       "fuera",
-      "sería que"
+      "sería que",
+      "será"
      ],
-     "a": 0,
-     "e": "对现在时间的推测：será。"
+     "a": 3,
+     "e": "对现在时间的推测：será。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Mañana te ___ (yo) todas las fotos del concierto.",
      "o": [
       "enseñaré",
-      "enseñe",
       "enseñara",
+      "enseñe",
       "enseño ya"
      ],
      "a": 0,
-     "e": "对将来的承诺：将来时。"
+     "e": "对将来的承诺：将来时。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     }
    ]
   },
@@ -199,103 +289,163 @@
    "items": [
     {
      "o": [
-      "se ampliaría",
       "se amplía",
-      "se ampliará",
-      "se amplíe"
+      "se amplíe",
+      "se ampliaría",
+      "se ampliará"
      ],
-     "a": 0,
-     "e": "过去转述中的将来：条件式。"
+     "a": 2,
+     "e": "过去转述中的将来：条件式。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "dará",
-      "dé",
+      "daba",
       "diera",
-      "daba"
+      "dé",
+      "dará"
      ],
-     "a": 0,
-     "e": "对将来的预告：将来时。"
+     "a": 3,
+     "e": "对将来的预告：将来时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "terminará",
-      "termine",
       "terminara",
+      "termine",
+      "terminará",
       "terminaba"
      ],
-     "a": 0,
-     "e": "将来时。"
+     "a": 2,
+     "e": "将来时。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "supere",
-      "supera",
       "superará",
-      "superó"
+      "supera",
+      "superó",
+      "supere"
      ],
-     "a": 0,
-     "e": "Es probable que + 虚拟式。"
+     "a": 3,
+     "e": "Es probable que + 虚拟式。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
       "salgan",
-      "salen",
       "saldrán",
-      "salieron"
+      "salieron",
+      "salen"
      ],
      "a": 0,
-     "e": "en cuanto 指将来 + 虚拟式。"
+     "e": "en cuanto 指将来 + 虚拟式。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
       "Tendré",
+      "Tenía",
       "Tenga",
-      "Tuviera",
-      "Tenía"
+      "Tuviera"
      ],
      "a": 0,
-     "e": "对将来的推测：将来时。"
+     "e": "对将来的推测：将来时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "habrá",
       "haya",
+      "habrá",
       "hubiera",
       "había"
      ],
-     "a": 0,
-     "e": "no sé si + 陈述式（将来时）。"
+     "a": 1,
+     "e": "no sé si + 陈述式（将来时）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "viajo",
+      "viajaría ya",
       "viaje",
       "viajara",
-      "viajaría ya"
+      "viajo"
      ],
-     "a": 0,
-     "e": "a lo mejor + 陈述式。"
+     "a": 3,
+     "e": "a lo mejor + 陈述式。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "dejen",
       "dejan",
-      "dejarán",
-      "dejaron"
+      "dejaron",
+      "dejen",
+      "dejarán"
      ],
-     "a": 0,
-     "e": "quizá + 虚拟式。"
+     "a": 2,
+     "e": "quizá + 虚拟式。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "veremos",
       "vemos",
       "veamos",
+      "veremos",
       "vimos"
      ],
-     "a": 0,
-     "e": "固定说法：¡Ya veremos!（走着瞧/到时候再说）。"
+     "a": 2,
+     "e": "固定说法：¡Ya veremos!（走着瞧/到时候再说）。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -318,50 +468,74 @@
       {
        "s": "¿Dónde empezó la gira «CHOOM»?",
        "o": [
-        "En Tokio.",
         "En el Jamsil Indoor Stadium de Seúl.",
         "En Londres.",
-        "En Ciudad de México."
+        "En Ciudad de México.",
+        "En Tokio."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "con tres noches en el Jamsil Indoor Stadium de Seúl"
+       "ev": "con tres noches en el Jamsil Indoor Stadium de Seúl",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Cuánto tiempo hacía que no daban un concierto en Corea?",
        "o": [
         "Un mes.",
-        "Un año y cinco meses.",
+        "Nunca habían actuado allí.",
         "Tres años.",
-        "Nunca habían actuado allí."
+        "Un año y cinco meses."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "Era su primer concierto en Corea en un año y cinco meses"
+       "ev": "Era su primer concierto en Corea en un año y cinco meses",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Qué dijo la crítica?",
        "o": [
-        "Que estaban cansadas.",
+        "Que el concierto fue corto.",
         "Que el grupo está hecho para el directo.",
-        "Que cantaban mal.",
-        "Que el concierto fue corto."
+        "Que estaban cansadas.",
+        "Que cantaban mal."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "el grupo demostró que está hecho para el directo"
+       "ev": "el grupo demostró que está hecho para el directo",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Cuántos conciertos tendrá la nueva gira?",
        "o": [
-        "20.",
         "26.",
-        "32.",
-        "43."
+        "43.",
+        "20.",
+        "32."
        ],
-       "a": 3,
+       "a": 1,
        "e": "第三段。",
-       "ev": "La nueva tendrá 43 conciertos en 26 ciudades"
+       "ev": "La nueva tendrá 43 conciertos en 26 ciudades",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       }
      ]
     },
@@ -379,50 +553,74 @@
       {
        "s": "Según el informe, ¿qué es probable?",
        "o": [
-        "Que no haya trabajo para nadie.",
-        "Que muchos empleos futuros todavía no existan.",
         "Que todos trabajen en casa.",
-        "Que desaparezcan los médicos."
+        "Que desaparezcan los médicos.",
+        "Que no haya trabajo para nadie.",
+        "Que muchos empleos futuros todavía no existan."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "es probable que muchos de los empleos … todavía no existan"
+       "ev": "es probable que muchos de los empleos … todavía no existan",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿En qué sectores habrá más demanda?",
        "o": [
-        "Tecnología, salud y medio ambiente.",
         "Solo en agricultura.",
+        "Tecnología, salud y medio ambiente.",
         "En la moda.",
         "En el turismo."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第二段。",
-       "ev": "la tecnología, la salud y el medio ambiente"
+       "ev": "la tecnología, la salud y el medio ambiente",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Por qué crecerán las profesiones creativas?",
        "o": [
         "Porque pagan más.",
+        "Porque lo dice el gobierno.",
         "Porque las máquinas no podrán sustituir la imaginación humana.",
-        "Porque son fáciles.",
-        "Porque lo dice el gobierno."
+        "Porque son fáciles."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "las máquinas no podrán sustituir del todo la imaginación humana"
+       "ev": "las máquinas no podrán sustituir del todo la imaginación humana",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué será lo más importante, según el informe?",
        "o": [
-        "Elegir la carrera perfecta.",
+        "Trabajar muchas horas.",
         "Saber aprender cosas nuevas toda la vida.",
         "Hablar solo un idioma.",
-        "Trabajar muchas horas."
+        "Elegir la carrera perfecta."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "saber aprender cosas nuevas durante toda la vida"
+       "ev": "saber aprender cosas nuevas durante toda la vida",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿De qué países son los miembros de BABYMONSTER?",
        "o": [
-        "De Corea, Japón y Tailandia.",
-        "Solo de Corea.",
         "De China y Estados Unidos.",
-        "De España."
+        "De Corea, Japón y Tailandia.",
+        "De España.",
+        "Solo de Corea."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第一段。",
-       "ev": "tiene miembros de Corea, Japón y Tailandia"
+       "ev": "tiene miembros de Corea, Japón y Tailandia",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Qué hacen en los conciertos?",
        "o": [
-        "Hablan solo en inglés.",
         "Saludan en varios idiomas.",
         "No hablan.",
+        "Hablan solo en inglés.",
         "Solo bailan."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "suelen hablar en varios idiomas para saludar a los fans"
+       "ev": "suelen hablar en varios idiomas para saludar a los fans",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "Según los analistas, ¿para qué sirve la diversidad?",
        "o": [
         "Para ahorrar dinero.",
+        "Para cantar más alto.",
         "Para conectar con públicos de distintos países.",
-        "Para ensayar menos.",
-        "Para cantar más alto."
+        "Para ensayar menos."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "ayuda a los grupos a conectar con públicos de distintos países"
+       "ev": "ayuda a los grupos a conectar con públicos de distintos países",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué esfuerzo supone para los miembros extranjeros?",
        "o": [
-        "Aprender coreano y vivir lejos de su familia.",
-        "Viajar en avión.",
         "Comer comida picante.",
-        "Nada."
+        "Nada.",
+        "Viajar en avión.",
+        "Aprender coreano y vivir lejos de su familia."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第三段。",
-       "ev": "tienen que aprender coreano, adaptarse a otra cultura y vivir lejos de su familia"
+       "ev": "tienen que aprender coreano, adaptarse a otra cultura y vivir lejos de su familia",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       }
      ]
     }
@@ -501,25 +723,25 @@
     "Lo que sí sé es que seguiré escuchando K-pop. {4}»"
    ],
    "options": [
-    "Esto es lo que nos contó.",
-    "Me encantaría vivir un tiempo en Seúl para mejorar mi coreano.",
-    "Puede que sea productora, o tal vez organice conciertos.",
-    "Mis padres nunca me han dejado tener uno.",
     "Probablemente mis grupos favoritos serán otros, pero la emoción será la misma.",
     "Nunca he escuchado música coreana.",
-    "Ya tengo trabajo en una oficina de Madrid."
+    "Esto es lo que nos contó.",
+    "Mis padres nunca me han dejado tener uno.",
+    "Ya tengo trabajo en una oficina de Madrid.",
+    "Puede que sea productora, o tal vez organice conciertos.",
+    "Me encantaría vivir un tiempo en Seúl para mejorar mi coreano."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 2,
      "e": "引出 Irene 的回答。"
     },
     {
-     "a": 1,
+     "a": 6,
      "e": "与“住在国外”呼应。"
     },
     {
-     "a": 2,
+     "a": 5,
      "e": "与“音乐相关的工作”呼应。"
     },
     {
@@ -527,9 +749,18 @@
      "e": "与“也许会养狗”呼应。"
     },
     {
-     "a": 4,
+     "a": 0,
      "e": "与“继续听 K-pop”呼应。"
     }
+   ],
+   "p": [
+    4,
+    5,
+    0,
+    3,
+    6,
+    2,
+    1
    ]
   },
   {
@@ -751,5 +982,6 @@
    "在国外",
    "Viviré en el extranjero."
   ]
- ]
+ ],
+ "ver": 2
 }

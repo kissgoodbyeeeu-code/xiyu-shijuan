@@ -22,90 +22,138 @@
     {
      "s": "¿___ alguna vez «Squid Game»?",
      "o": [
-      "Has visto",
-      "Viste ayer",
+      "Has vido",
       "Veías",
-      "Has vido"
+      "Has visto",
+      "Viste ayer"
      ],
-     "a": 0,
-     "e": "alguna vez + 现在完成时；ver → visto。"
+     "a": 2,
+     "e": "alguna vez + 现在完成时；ver → visto。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Los jugadores participan ___ dinero.",
      "o": [
-      "por",
+      "hasta",
       "para",
-      "de",
-      "hasta"
+      "por",
+      "de"
      ],
-     "a": 0,
-     "e": "为了钱（原因/交换）：por dinero。"
+     "a": 2,
+     "e": "为了钱（原因/交换）：por dinero。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "El protagonista entra en el juego ___ pagar sus deudas.",
      "o": [
+      "en",
       "para",
-      "por",
       "desde",
-      "en"
+      "por"
      ],
-     "a": 0,
-     "e": "目的：para + 原形。"
+     "a": 1,
+     "e": "目的：para + 原形。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "La última temporada ___ en junio de 2025.",
      "o": [
-      "salió",
       "ha salido",
+      "salió",
       "salía",
       "sale"
      ],
-     "a": 0,
-     "e": "具体时间，简单过去时。"
+     "a": 1,
+     "e": "具体时间，简单过去时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Esta semana ___ (nosotros) los seis episodios de la temporada 3.",
      "o": [
       "hemos visto",
       "vimos ayer",
-      "veíamos",
-      "vemos"
+      "vemos",
+      "veíamos"
      ],
      "a": 0,
-     "e": "esta semana，现在完成时。"
+     "e": "esta semana，现在完成时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "Todavía no ___ (yo) el final. ¡No me lo digas!",
      "o": [
       "he visto",
-      "vi",
       "veía",
-      "veré"
+      "veré",
+      "vi"
      ],
      "a": 0,
-     "e": "todavía no + 现在完成时。"
+     "e": "todavía no + 现在完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "—¿Has comprado la camiseta verde? —Sí, ___ he comprado.",
      "o": [
-      "la",
+      "las",
       "lo",
       "le",
-      "las"
+      "la"
      ],
-     "a": 0,
-     "e": "la camiseta → la。"
+     "a": 3,
+     "e": "la camiseta → la。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Los juegos son infantiles, ___ son muy peligrosos.",
      "o": [
-      "pero",
-      "porque",
       "por eso",
-      "para"
+      "para",
+      "porque",
+      "pero"
      ],
-     "a": 0,
-     "e": "转折：pero。"
+     "a": 3,
+     "e": "转折：pero。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     }
    ]
   },
@@ -123,33 +171,51 @@
    "items": [
     {
      "o": [
+      "sale",
       "salió",
       "ha salido",
-      "salía",
-      "sale"
+      "salía"
      ],
-     "a": 0,
-     "e": "en 2021，简单过去时。"
+     "a": 1,
+     "e": "en 2021，简单过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "para",
-      "por",
       "de",
-      "a"
+      "por",
+      "a",
+      "para"
      ],
-     "a": 0,
-     "e": "目的：para ganar。"
+     "a": 3,
+     "e": "目的：para ganar。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
       "pero",
       "y",
-      "porque",
-      "así que"
+      "así que",
+      "porque"
      ],
      "a": 0,
-     "e": "转折：pero。"
+     "e": "转折：pero。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
@@ -159,47 +225,77 @@
       "interpretando"
      ],
      "a": 0,
-     "e": "介绍演员饰演角色，用现在时。"
+     "e": "介绍演员饰演角色，用现在时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
       "hemos visto",
-      "vimos ayer",
       "veíamos",
+      "vimos ayer",
       "veremos"
      ],
      "a": 0,
-     "e": "到现在为止的经历，现在完成时。"
+     "e": "到现在为止的经历，现在完成时。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "hemos",
+      "hayamos",
       "habemos",
-      "hemos de",
-      "hayamos"
+      "hemos",
+      "hemos de"
      ],
-     "a": 0,
-     "e": "haber 的 nosotros 形式 hemos。"
+     "a": 2,
+     "e": "haber 的 nosotros 形式 hemos。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "la",
       "lo",
-      "las",
-      "le"
+      "le",
+      "la",
+      "las"
      ],
-     "a": 0,
-     "e": "la 指 la serie。"
+     "a": 2,
+     "e": "la 指 la serie。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "durante",
+      "hasta",
       "desde",
-      "hace",
-      "hasta"
+      "durante",
+      "hace"
      ],
-     "a": 0,
-     "e": "在周末期间：durante el fin de semana。"
+     "a": 2,
+     "e": "在周末期间：durante el fin de semana。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     }
    ]
   },
@@ -222,38 +318,56 @@
       {
        "s": "¿Cuándo se estrenó la serie?",
        "o": [
-        "En 2019.",
         "En 2021.",
-        "En 2024.",
-        "En 2025."
+        "En 2019.",
+        "En 2025.",
+        "En 2024."
        ],
-       "a": 1,
+       "a": 0,
        "e": "se estrenó en Netflix en septiembre de 2021。",
-       "ev": "en septiembre de 2021"
+       "ev": "en septiembre de 2021",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué tienen en común los jugadores?",
        "o": [
-        "Son famosos.",
-        "Tienen problemas de dinero.",
         "Son niños.",
+        "Tienen problemas de dinero.",
+        "Son famosos.",
         "Son actores."
        ],
        "a": 1,
        "e": "456 personas con problemas de dinero。",
-       "ev": "456 personas con problemas de dinero"
+       "ev": "456 personas con problemas de dinero",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿De qué color es la ropa de los guardias?",
        "o": [
         "Verde.",
         "Negra.",
-        "Rosa.",
-        "Blanca."
+        "Blanca.",
+        "Rosa."
        ],
-       "a": 2,
+       "a": 3,
        "e": "los guardias, monos rosas。",
-       "ev": "los guardias, monos rosas"
+       "ev": "los guardias, monos rosas",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué consiguió Lee Jung-jae en 2022?",
@@ -265,7 +379,13 @@
        ],
        "a": 1,
        "e": "ganó el premio Emmy al mejor actor de drama en 2022。",
-       "ev": "ganó el premio Emmy"
+       "ev": "ganó el premio Emmy",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     },
@@ -283,50 +403,74 @@
       {
        "s": "¿Qué tema ha elegido la clase de Óscar?",
        "o": [
-        "Harry Potter.",
-        "«Squid Game».",
         "Los zombis.",
-        "Los superhéroes."
+        "Harry Potter.",
+        "Los superhéroes.",
+        "«Squid Game»."
        ],
-       "a": 1,
+       "a": 3,
        "e": "el tema de «Squid Game»。",
-       "ev": "Mi clase ha elegido el tema de «Squid Game»"
+       "ev": "Mi clase ha elegido el tema de «Squid Game»",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Cuánto tiempo les ha costado hacer la muñeca?",
        "o": [
         "Un día.",
-        "Una semana.",
         "Tres semanas.",
+        "Una semana.",
         "Un mes."
        ],
-       "a": 2,
+       "a": 1,
        "e": "Nos ha costado tres semanas。",
-       "ev": "Nos ha costado tres semanas"
+       "ev": "Nos ha costado tres semanas",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Cuántos estudiantes han venido?",
        "o": [
+        "Trescientos.",
         "Menos de cincuenta.",
         "Unos cien.",
-        "Más de cien.",
-        "Trescientos."
+        "Más de cien."
        ],
-       "a": 2,
+       "a": 3,
        "e": "han venido más de cien estudiantes。",
-       "ev": "han venido más de cien estudiantes"
+       "ev": "han venido más de cien estudiantes",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué le ha pasado al director?",
        "o": [
+        "Se ha enfadado.",
         "Ha ganado.",
         "Ha perdido en el primer juego.",
-        "No ha venido.",
-        "Se ha enfadado."
+        "No ha venido."
        ],
-       "a": 1,
+       "a": 2,
        "e": "ha perdido en el primer juego。",
-       "ev": "ha perdido en el primer juego"
+       "ev": "ha perdido en el primer juego",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       }
      ]
     }
@@ -461,5 +605,6 @@
    "归还",
    "Me lo ha devuelto."
   ]
- ]
+ ],
+ "ver": 2
 }

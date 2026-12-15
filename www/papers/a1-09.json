@@ -21,57 +21,87 @@
     {
      "s": "Mañana yo ___ a ver un concierto de CORTIS.",
      "o": [
-      "voy",
-      "va",
       "vamos",
-      "vas"
+      "va",
+      "vas",
+      "voy"
      ],
-     "a": 0,
-     "e": "yo → voy a + 原形。"
+     "a": 3,
+     "e": "yo → voy a + 原形。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "¿Qué ___ a hacer tú este fin de semana?",
      "o": [
       "vas",
-      "va",
+      "van",
       "voy",
-      "van"
+      "va"
      ],
      "a": 0,
-     "e": "tú → vas。"
+     "e": "tú → vas。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Los chicos van ___ grabar un vídeo.",
      "o": [
-      "a",
       "de",
-      "en",
-      "—"
+      "—",
+      "a",
+      "en"
      ],
-     "a": 0,
-     "e": "ir a + 原形，不能漏 a。"
+     "a": 2,
+     "e": "ir a + 原形，不能漏 a。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Para el examen ___ que estudiar mucho.",
      "o": [
-      "tengo",
       "voy",
       "quiero",
+      "tengo",
       "puedo"
      ],
-     "a": 0,
-     "e": "tener que = 必须。"
+     "a": 2,
+     "e": "tener que = 必须。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Nosotros ___ ir a Seúl en verano.",
      "o": [
-      "queremos",
       "quieremos",
       "quieren",
+      "queremos",
       "quiero"
      ],
-     "a": 0,
-     "e": "querer，nosotros 不变：queremos。"
+     "a": 2,
+     "e": "querer，nosotros 不变：queremos。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "¿___ (yo) pasar? —Sí, claro.",
@@ -82,51 +112,81 @@
       "Puede"
      ],
      "a": 0,
-     "e": "poder：puedo。"
+     "e": "poder：puedo。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Para entrar al concierto ___ que llevar la entrada.",
      "o": [
-      "hay",
-      "es",
       "está",
-      "tiene"
+      "tiene",
+      "es",
+      "hay"
      ],
-     "a": 0,
-     "e": "hay que + 原形 = 大家都要。"
+     "a": 3,
+     "e": "hay que + 原形 = 大家都要。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Esta tarde mis amigos y yo ___ a bailar.",
      "o": [
+      "vais",
       "vamos",
       "van",
-      "voy",
-      "vais"
+      "voy"
      ],
-     "a": 0,
-     "e": "nosotros → vamos a。"
+     "a": 1,
+     "e": "nosotros → vamos a。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "—¿Vas a venir? —No, no ___ venir, estoy enfermo.",
      "o": [
-      "puedo",
-      "quiero ir",
       "tengo",
+      "quiero ir",
+      "puedo",
       "voy"
      ],
-     "a": 0,
-     "e": "因为生病“不能来”：no puedo venir。"
+     "a": 2,
+     "e": "因为生病“不能来”：no puedo venir。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Martin ___ que practicar todos los días.",
      "o": [
-      "tiene",
-      "tienen",
       "tengo",
-      "hay"
+      "tiene",
+      "hay",
+      "tienen"
      ],
-     "a": 0,
-     "e": "él → tiene que。"
+     "a": 1,
+     "e": "él → tiene que。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -143,83 +203,131 @@
    "items": [
     {
      "o": [
+      "creo",
       "crean",
       "crea",
-      "creo",
       "creamos"
      ],
-     "a": 0,
-     "e": "ellos → crean。"
+     "a": 1,
+     "e": "ellos → crean。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "va",
-      "van",
       "vamos",
-      "voy"
+      "van",
+      "voy",
+      "va"
      ],
-     "a": 0,
-     "e": "el grupo（单数）→ va a。"
+     "a": 3,
+     "e": "el grupo（单数）→ va a。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
       "tiene",
-      "hay",
       "va",
+      "hay",
       "puede"
      ],
      "a": 0,
-     "e": "tener que = 必须。"
+     "e": "tener que = 必须。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "puedo",
       "podo",
       "puede",
-      "puedes"
+      "puedes",
+      "puedo"
      ],
-     "a": 0,
-     "e": "no puedo ir。"
+     "a": 3,
+     "e": "no puedo ir。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "ver",
-      "veo",
       "visto",
-      "viendo"
+      "viendo",
+      "veo",
+      "ver"
      ],
-     "a": 0,
-     "e": "voy a + 原形。"
+     "a": 3,
+     "e": "voy a + 原形。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "va",
       "viene",
-      "tiene",
-      "puede"
+      "puede",
+      "va",
+      "tiene"
      ],
-     "a": 0,
-     "e": "va a venir。"
+     "a": 2,
+     "e": "va a venir。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
+      "comido",
       "comer",
-      "comemos",
       "come",
-      "comido"
+      "comemos"
      ],
-     "a": 0,
-     "e": "vamos a + 原形。"
+     "a": 1,
+     "e": "vamos a + 原形。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "o": [
       "ser",
       "es",
-      "estar",
-      "hay"
+      "hay",
+      "estar"
      ],
      "a": 0,
-     "e": "va a ser una noche…"
+     "e": "va a ser una noche…",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     }
    ]
   },
@@ -242,14 +350,20 @@
       {
        "s": "¿Cuántos miembros tiene CORTIS?",
        "o": [
-        "Cuatro.",
         "Cinco.",
+        "Siete.",
         "Seis.",
-        "Siete."
+        "Cuatro."
        ],
-       "a": 1,
+       "a": 0,
        "e": "Tiene cinco miembros。",
-       "ev": "Tiene cinco miembros"
+       "ev": "Tiene cinco miembros",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
       },
       {
        "s": "¿De qué agencia es el grupo?",
@@ -261,31 +375,49 @@
        ],
        "a": 1,
        "e": "con BigHit Music。",
-       "ev": "con BigHit Music"
+       "ev": "con BigHit Music",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué quieren los chicos?",
        "o": [
-        "Pensar con libertad.",
-        "Ser actores.",
+        "Dejar la música.",
         "Vivir en Japón.",
-        "Dejar la música."
+        "Pensar con libertad.",
+        "Ser actores."
        ],
-       "a": 0,
+       "a": 2,
        "e": "quieren pensar con libertad。",
-       "ev": "quieren pensar con libertad"
+       "ev": "quieren pensar con libertad",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Dónde tiene éxito su primer álbum?",
        "o": [
-        "Solo en Corea.",
+        "En China.",
         "En Corea, Japón y Estados Unidos.",
-        "En España.",
-        "En China."
+        "Solo en Corea.",
+        "En España."
        ],
        "a": 1,
        "e": "en Corea, en Japón y en Estados Unidos。",
-       "ev": "en Corea, en Japón y en Estados Unidos"
+       "ev": "en Corea, en Japón y en Estados Unidos",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       }
      ]
     },
@@ -303,50 +435,74 @@
       {
        "s": "¿Adónde va a ir en julio?",
        "o": [
-        "A Madrid.",
-        "A la playa, en Málaga.",
         "A Corea.",
-        "A la montaña."
+        "A Madrid.",
+        "A la montaña.",
+        "A la playa, en Málaga."
        ],
-       "a": 1,
+       "a": 3,
        "e": "voy a ir a la playa … Málaga。",
-       "ev": "en Málaga"
+       "ev": "en Málaga",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Qué va a hacer en agosto?",
        "o": [
         "Un curso de baile.",
-        "Un curso de inglés.",
+        "Nada.",
         "Un viaje.",
-        "Nada."
+        "Un curso de inglés."
        ],
        "a": 0,
        "e": "voy a hacer un curso de baile K-pop。",
-       "ev": "voy a hacer un curso de baile K-pop"
+       "ev": "voy a hacer un curso de baile K-pop",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Cuánto cuesta el curso?",
        "o": [
-        "50 euros.",
-        "100 euros.",
         "150 euros.",
-        "200 euros."
+        "200 euros.",
+        "100 euros.",
+        "50 euros."
        ],
-       "a": 2,
+       "a": 0,
        "e": "cuesta 150 euros。",
-       "ev": "cuesta 150 euros"
+       "ev": "cuesta 150 euros",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Para qué va a trabajar en la tienda de su tío?",
        "o": [
-        "Para ahorrar dinero para el curso.",
         "Para aprender a cocinar.",
+        "Para ahorrar dinero para el curso.",
         "Porque le gusta.",
         "Para comprar libros."
        ],
-       "a": 0,
+       "a": 1,
        "e": "Tengo que ahorrar dinero para el curso … Por eso voy a trabajar。",
-       "ev": "Tengo que ahorrar dinero para el curso"
+       "ev": "Tengo que ahorrar dinero para el curso",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       }
      ]
     }
@@ -473,5 +629,6 @@
    "完美的",
    "¡Va a ser perfecto!"
   ]
- ]
+ ],
+ "ver": 2
 }

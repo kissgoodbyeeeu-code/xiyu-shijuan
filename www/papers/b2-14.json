@@ -21,123 +21,189 @@
     {
      "s": "ILLIT, ___ debutó en 2024, ha crecido muy rápido.",
      "o": [
-      "que",
       "cuyo",
       "lo cual",
+      "que",
       "donde"
      ],
-     "a": 0,
-     "e": "非限定关系从句：que。"
+     "a": 2,
+     "e": "非限定关系从句：que。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Es un grupo ___ canciones se escuchan en todo el mundo.",
      "o": [
-      "cuyas",
-      "cuyo",
       "que",
-      "las cuales"
+      "cuyo",
+      "las cuales",
+      "cuyas"
      ],
-     "a": 0,
-     "e": "cuyo 与后面的名词（canciones）性数一致。"
+     "a": 3,
+     "e": "cuyo 与后面的名词（canciones）性数一致。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Su álbum entró en el top 10 de Billboard, ___ sorprendió a muchos.",
      "o": [
       "lo cual",
+      "cual",
       "el cual",
-      "la cual",
-      "cual"
+      "la cual"
      ],
      "a": 0,
-     "e": "lo cual 指代整个前句。"
+     "e": "lo cual 指代整个前句。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "La ciudad en ___ empezó la gira japonesa era muy fría.",
      "o": [
-      "la que",
       "que",
-      "lo que",
-      "quien"
+      "quien",
+      "la que",
+      "lo que"
      ],
-     "a": 0,
-     "e": "介词 + artículo + que。"
+     "a": 2,
+     "e": "介词 + artículo + que。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Las fans con ___ hablé en la cola venían de Valencia.",
      "o": [
-      "las que",
-      "que",
       "quienes que",
-      "lo que"
+      "que",
+      "lo que",
+      "las que"
      ],
-     "a": 0,
-     "e": "con + las que / quienes。"
+     "a": 3,
+     "e": "con + las que / quienes。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "___ quiera entradas tendrá que darse prisa.",
      "o": [
-      "Quien",
       "Que",
-      "Cual",
-      "Cuyo"
+      "Cuyo",
+      "Quien",
+      "Cual"
      ],
-     "a": 0,
-     "e": "无先行词：Quien + 虚拟式 = 谁想……"
+     "a": 2,
+     "e": "无先行词：Quien + 虚拟式 = 谁想……",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Esa es la razón por ___ empecé a estudiar japonés.",
      "o": [
-      "la cual",
+      "cual",
       "el cual",
-      "lo cual",
-      "cual"
+      "la cual",
+      "lo cual"
      ],
-     "a": 0,
-     "e": "la razón → la cual。"
+     "a": 2,
+     "e": "la razón → la cual。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "El concierto, ___ entradas se agotaron en minutos, fue un éxito.",
      "o": [
-      "cuyas",
       "cuyos",
       "que sus",
-      "las cuales"
+      "las cuales",
+      "cuyas"
      ],
-     "a": 0,
-     "e": "cuyas entradas。"
+     "a": 3,
+     "e": "cuyas entradas。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "No entiendo ___ quieres decir.",
      "o": [
       "lo que",
-      "el que",
+      "cual",
       "que",
-      "cual"
+      "el que"
      ],
      "a": 0,
-     "e": "lo que = 所……的事情。"
+     "e": "lo que = 所……的事情。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Seúl es la ciudad ___ nacieron dos de las integrantes.",
      "o": [
-      "donde",
       "que",
       "cuya",
-      "la cual"
+      "la cual",
+      "donde"
      ],
-     "a": 0,
-     "e": "地点：donde = en la que。"
+     "a": 3,
+     "e": "地点：donde = en la que。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Las chicas, ___ estaban agotadas, siguieron sonriendo.",
      "o": [
-      "quienes",
       "cuyas",
-      "lo cual",
-      "las que que"
+      "las que que",
+      "quienes",
+      "lo cual"
      ],
-     "a": 0,
-     "e": "非限定从句中指人：quienes / las cuales。"
+     "a": 2,
+     "e": "非限定从句中指人：quienes / las cuales。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Fue mi prima ___ me descubrió al grupo.",
@@ -148,40 +214,64 @@
       "lo que"
      ],
      "a": 0,
-     "e": "强调句：Fue + 人 + quien / la que。"
+     "e": "强调句：Fue + 人 + quien / la que。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "El año ___ debutaron, ganaron varios premios de novatas.",
      "o": [
-      "en que",
-      "cuyo",
+      "quien",
       "lo que",
-      "quien"
+      "cuyo",
+      "en que"
      ],
-     "a": 0,
-     "e": "时间：en (el) que。"
+     "a": 3,
+     "e": "时间：en (el) que。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Tengo una amiga ___ hermana trabaja en una agencia de Seúl.",
      "o": [
-      "cuya",
       "cuyo",
-      "que su",
-      "la cual"
+      "la cual",
+      "cuya",
+      "que su"
      ],
-     "a": 0,
-     "e": "cuya hermana。"
+     "a": 2,
+     "e": "cuya hermana。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Busco una canción ___ me ayude a concentrarme.",
      "o": [
       "que",
+      "donde",
       "cuya",
-      "lo cual",
-      "donde"
+      "lo cual"
      ],
      "a": 0,
-     "e": "先行词不确定：que + 虚拟式。"
+     "e": "先行词不确定：que + 虚拟式。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -199,103 +289,163 @@
    "items": [
     {
      "o": [
-      "cuyo",
+      "que",
+      "el cual",
+      "cuya",
+      "cuyo"
+     ],
+     "a": 3,
+     "e": "cuyo debut（阳性单数）。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "donde",
+      "que",
+      "cuya",
+      "lo cual"
+     ],
+     "a": 1,
+     "e": "非限定关系从句指 «Magnetic»：que。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "las que",
       "cuya",
       "que",
+      "cuyo"
+     ],
+     "a": 3,
+     "e": "cuyo pegadizo estribillo（阳性）。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "que",
+      "el que",
+      "cuyo",
+      "lo que"
+     ],
+     "a": 1,
+     "e": "país en el que。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "lo cual",
+      "cuyo",
+      "la cual",
       "el cual"
      ],
      "a": 0,
-     "e": "cuyo debut（阳性单数）。"
-    },
-    {
-     "o": [
-      "que",
-      "cuya",
-      "lo cual",
-      "donde"
-     ],
-     "a": 0,
-     "e": "非限定关系从句指 «Magnetic»：que。"
-    },
-    {
-     "o": [
-      "cuyo",
-      "cuya",
-      "que",
-      "las que"
-     ],
-     "a": 0,
-     "e": "cuyo pegadizo estribillo（阳性）。"
+     "e": "lo cual 指代前面整句。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
       "el que",
       "que",
-      "lo que",
-      "cuyo"
+      "cuyo",
+      "lo que"
      ],
      "a": 0,
-     "e": "país en el que。"
+     "e": "un álbum con el que。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "lo cual",
-      "el cual",
-      "la cual",
-      "cuyo"
-     ],
-     "a": 0,
-     "e": "lo cual 指代前面整句。"
-    },
-    {
-     "o": [
-      "el que",
-      "lo que",
-      "que",
-      "cuyo"
-     ],
-     "a": 0,
-     "e": "un álbum con el que。"
-    },
-    {
-     "o": [
+      "donde",
       "que",
       "cuyo",
-      "lo cual",
-      "donde"
+      "lo cual"
      ],
-     "a": 0,
-     "e": "el séptimo grupo que + 陈述式。"
+     "a": 1,
+     "e": "el séptimo grupo que + 陈述式。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "que",
-      "cuya",
       "lo que",
-      "cual"
+      "cual",
+      "cuya"
      ],
      "a": 0,
-     "e": "非限定从句：que / quien。"
+     "e": "非限定从句：que / quien。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
+      "quien",
       "que",
       "cual",
-      "quien",
       "cuyo"
      ],
-     "a": 0,
-     "e": "lo que = 所……的事。"
+     "a": 1,
+     "e": "lo que = 所……的事。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
+      "lo cual",
       "las cuales",
       "cuyas",
-      "lo cual",
       "cual"
      ],
-     "a": 0,
-     "e": "非限定从句指 familias：las cuales / que。"
+     "a": 1,
+     "e": "非限定从句指 familias：las cuales / que。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     }
    ]
   },
@@ -318,50 +468,74 @@
       {
        "s": "¿Con qué canción debutó ILLIT?",
        "o": [
-        "«It's Me».",
-        "«Magnetic».",
         "«BREAK EVEN».",
-        "No se dice."
+        "No se dice.",
+        "«Magnetic».",
+        "«It's Me»."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "ILLIT debutó en marzo de 2024 con «Magnetic»"
+       "ev": "ILLIT debutó en marzo de 2024 con «Magnetic»",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué logró «It's Me» en Japón?",
        "o": [
         "Ganar un Grammy.",
-        "Superar los cien millones de reproducciones.",
         "Ser la canción del año en EE. UU.",
+        "Superar los cien millones de reproducciones.",
         "Nada especial."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "superó los cien millones de reproducciones"
+       "ev": "superó los cien millones de reproducciones",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué puesto alcanzó «BREAK EVEN» en el Billboard 200?",
        "o": [
-        "El 1.",
-        "El 6.",
         "El 7.",
+        "El 6.",
+        "El 1.",
         "El 10."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "alcanzó el puesto número 6 del Billboard 200"
+       "ev": "alcanzó el puesto número 6 del Billboard 200",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿A qué se refiere «lo cual» en el segundo párrafo?",
        "o": [
         "Al álbum.",
-        "Al hecho de entrar en el top 10.",
+        "A la gira.",
         "A Japón.",
-        "A la gira."
+        "Al hecho de entrar en el top 10."
        ],
-       "a": 1,
+       "a": 3,
        "e": "lo cual 指代前面整件事。",
-       "ev": "lo cual confirmó su crecimiento internacional"
+       "ev": "lo cual confirmó su crecimiento internacional",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       }
      ]
     },
@@ -378,50 +552,74 @@
       {
        "s": "¿Cómo llaman los científicos al fenómeno descrito?",
        "o": [
-        "Eco musical.",
-        "Gusano musical.",
         "Ruido mental.",
-        "Memoria auditiva."
+        "Gusano musical.",
+        "Memoria auditiva.",
+        "Eco musical."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "Los científicos llaman a este fenómeno «gusano musical»"
+       "ev": "Los científicos llaman a este fenómeno «gusano musical»",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué características suelen tener esas canciones?",
        "o": [
         "Ritmo lento y letra larga.",
         "Ritmo rápido, melodía sencilla y algún intervalo inesperado.",
-        "Solo instrumentos.",
-        "Mucha percusión."
+        "Mucha percusión.",
+        "Solo instrumentos."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "un ritmo rápido, una melodía sencilla y algún intervalo inesperado"
+       "ev": "un ritmo rápido, una melodía sencilla y algún intervalo inesperado",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Quiénes son más propensos a sufrirlo?",
        "o": [
-        "Los niños pequeños.",
-        "Las personas que escuchan mucha música.",
         "Los que no escuchan música.",
-        "Los músicos profesionales únicamente."
+        "Los músicos profesionales únicamente.",
+        "Los niños pequeños.",
+        "Las personas que escuchan mucha música."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "Las personas que escuchan mucha música"
+       "ev": "Las personas que escuchan mucha música",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué recomiendan los investigadores?",
        "o": [
-        "Escuchar la canción entera.",
         "Masticar chicle.",
         "Dormir.",
-        "Cantar en voz alta."
+        "Cantar en voz alta.",
+        "Escuchar la canción entera."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "masticar chicle"
+       "ev": "masticar chicle",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       }
      ]
     },
@@ -438,50 +636,74 @@
       {
        "s": "¿Qué lugar ocupa Japón entre los mercados musicales del mundo?",
        "o": [
-        "El primero.",
         "El segundo.",
-        "El tercero.",
-        "El quinto."
+        "El primero.",
+        "El quinto.",
+        "El tercero."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "Japón es el segundo mercado musical del mundo"
+       "ev": "Japón es el segundo mercado musical del mundo",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Por qué los grupos coreanos lanzan canciones en japonés?",
        "o": [
-        "Para conectar con el público local.",
-        "Porque es obligatorio.",
         "Porque es más barato.",
-        "Porque no hablan coreano."
+        "Porque no hablan coreano.",
+        "Para conectar con el público local.",
+        "Porque es obligatorio."
        ],
-       "a": 0,
+       "a": 2,
        "e": "第一段。",
-       "ev": "consiguen conectar con un público local muy fiel"
+       "ev": "consiguen conectar con un público local muy fiel",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué diferencia a Japón de otros países?",
        "o": [
-        "No escucha música.",
+        "Prohíbe el streaming.",
         "Todavía se venden muchos CD físicos.",
-        "Solo usa la radio.",
-        "Prohíbe el streaming."
+        "No escucha música.",
+        "Solo usa la radio."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "en Japón todavía se venden muchos CD físicos"
+       "ev": "en Japón todavía se venden muchos CD físicos",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Por qué son famosos los fans japoneses?",
        "o": [
-        "Por su ruido.",
         "Por su disciplina en los conciertos.",
         "Por llegar tarde.",
+        "Por su ruido.",
         "Por no comprar álbumes."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "cuya disciplina en los conciertos es famosa"
+       "ev": "cuya disciplina en los conciertos es famosa",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       }
      ]
     }
@@ -500,17 +722,17 @@
     "Te mando un abrazo enorme. {4} Tu prima, Laura."
    ],
    "options": [
-    "Cuéntame todo: lo que cantaron, lo que dijeron, lo que llevaban puesto…",
+    "El concierto en el que estuviste fue cancelado.",
     "Es justo lo que me imagino de Japón: un público que se lo sabe todo.",
     "Si es así, salúdala de mi parte, que parece muy simpática.",
-    "Quien consiga entradas, si es que vienen, será la persona más afortunada del país.",
-    "Y cuando vuelvas en verano, tráeme la pulsera de la que me hablaste, ¿vale?",
     "No me interesa nada lo que hagas en Japón.",
-    "El concierto en el que estuviste fue cancelado."
+    "Cuéntame todo: lo que cantaron, lo que dijeron, lo que llevaban puesto…",
+    "Quien consiga entradas, si es que vienen, será la persona más afortunada del país.",
+    "Y cuando vuelvas en verano, tráeme la pulsera de la que me hablaste, ¿vale?"
    ],
    "items": [
     {
-     "a": 0,
+     "a": 4,
      "e": "与“羡慕你去了”呼应。"
     },
     {
@@ -522,13 +744,22 @@
      "e": "与“同去的女生”呼应。"
     },
     {
-     "a": 3,
+     "a": 5,
      "e": "与“会不会来欧洲”呼应。"
     },
     {
-     "a": 4,
+     "a": 6,
      "e": "信的结尾，提出一个小请求。"
     }
+   ],
+   "p": [
+    6,
+    1,
+    2,
+    5,
+    0,
+    3,
+    4
    ]
   },
   {
@@ -746,5 +977,6 @@
    "n.m.",
    "社区活动中心"
   ]
- ]
+ ],
+ "ver": 2
 }

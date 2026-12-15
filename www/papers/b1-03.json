@@ -21,167 +21,257 @@
     {
      "s": "Ojalá IVE ___ a España en su próxima gira.",
      "o": [
-      "venga",
+      "vino",
       "viene",
       "vendrá",
-      "vino"
+      "venga"
      ],
-     "a": 0,
-     "e": "Ojalá + 虚拟式现在时：venga。"
+     "a": 3,
+     "e": "Ojalá + 虚拟式现在时：venga。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Espero que te ___ el nuevo álbum.",
      "o": [
-      "guste",
-      "gusta",
       "gustará",
-      "gustó"
+      "gustó",
+      "gusta",
+      "guste"
      ],
-     "a": 0,
-     "e": "esperar que + 虚拟式。"
+     "a": 3,
+     "e": "esperar que + 虚拟式。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Me alegra que las chicas ___ tan unidas.",
      "o": [
+      "estarán",
       "estén",
       "están",
-      "estarán",
       "estuvieron"
      ],
-     "a": 0,
-     "e": "情感动词 + que + 虚拟式。"
+     "a": 1,
+     "e": "情感动词 + que + 虚拟式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Quiero ___ el concierto en primera fila.",
      "o": [
-      "ver",
-      "vea",
       "veo",
-      "veré"
+      "ver",
+      "veré",
+      "vea"
      ],
-     "a": 0,
-     "e": "主语相同（我想我看）用原形。"
+     "a": 1,
+     "e": "主语相同（我想我看）用原形。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Quiero que tú ___ el concierto conmigo.",
      "o": [
-      "veas",
-      "ves",
       "ver",
+      "ves",
+      "veas",
       "verás"
      ],
-     "a": 0,
-     "e": "主语不同用 que + 虚拟式。"
+     "a": 2,
+     "e": "主语不同用 que + 虚拟式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "A los fans les molesta que la gente ___ las entradas a precios altísimos.",
      "o": [
-      "revenda",
-      "revende",
       "revenderá",
-      "revendió"
+      "revenda",
+      "revendió",
+      "revende"
      ],
-     "a": 0,
-     "e": "情感（molestar）+ que + 虚拟式。"
+     "a": 1,
+     "e": "情感（molestar）+ que + 虚拟式。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "¡Que ___ un buen viaje, chicas!",
      "o": [
       "tengáis",
       "tenéis",
-      "tendréis",
-      "tened"
+      "tened",
+      "tendréis"
      ],
      "a": 0,
-     "e": "祝愿：¡Que + 虚拟式!"
+     "e": "祝愿：¡Que + 虚拟式!",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "Siento que no ___ (tú) venir a la fiesta.",
      "o": [
-      "puedas",
-      "puedes",
+      "podías",
       "podrás",
-      "podías"
+      "puedes",
+      "puedas"
      ],
-     "a": 0,
-     "e": "sentir que（遗憾）+ 虚拟式。"
+     "a": 3,
+     "e": "sentir que（遗憾）+ 虚拟式。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Tengo miedo de que se ___ las entradas en un minuto.",
      "o": [
-      "agoten",
       "agotan",
-      "agotarán",
-      "agotaron"
+      "agotaron",
+      "agoten",
+      "agotarán"
      ],
-     "a": 0,
-     "e": "tener miedo de que + 虚拟式。"
+     "a": 2,
+     "e": "tener miedo de que + 虚拟式。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Me encanta que Wonyoung ___ tan positiva siempre.",
      "o": [
       "sea",
-      "es",
+      "fue",
       "será",
-      "fue"
+      "es"
      ],
      "a": 0,
-     "e": "ser 的虚拟式：sea。"
+     "e": "ser 的虚拟式：sea。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Esperamos que el grupo ___ muchos premios este año.",
      "o": [
-      "gane",
-      "gana",
       "ganará",
+      "gana",
+      "gane",
       "ganó"
      ],
-     "a": 0,
-     "e": "esperar que + 虚拟式。"
+     "a": 2,
+     "e": "esperar que + 虚拟式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Ojalá ___ (yo) conseguir una foto firmada.",
      "o": [
-      "pueda",
       "puedo",
+      "pueda",
       "podré",
       "pude"
      ],
-     "a": 0,
-     "e": "poder 虚拟式：pueda（o→ue）。"
+     "a": 1,
+     "e": "poder 虚拟式：pueda（o→ue）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Es una pena que el concierto ___ tan corto.",
      "o": [
-      "sea",
       "es",
       "será",
-      "fue"
+      "fue",
+      "sea"
      ],
-     "a": 0,
-     "e": "Es una pena que + 虚拟式。"
+     "a": 3,
+     "e": "Es una pena que + 虚拟式。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Estoy contenta de ___ en el club de fans.",
      "o": [
-      "estar",
-      "esté",
+      "estaré",
       "estoy",
-      "estaré"
+      "esté",
+      "estar"
      ],
-     "a": 0,
-     "e": "主语相同用原形：estoy contenta de estar。"
+     "a": 3,
+     "e": "主语相同用原形：estoy contenta de estar。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "No soporto que me ___ spoilers.",
      "o": [
       "hagan",
-      "hacen",
       "harán",
-      "hicieron"
+      "hicieron",
+      "hacen"
      ],
      "a": 0,
-     "e": "no soportar que + 虚拟式；hacer → hagan。"
+     "e": "no soportar que + 虚拟式；hacer → hagan。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -200,63 +290,99 @@
    "items": [
     {
      "o": [
-      "hacía ilusión",
-      "hace ilusión",
       "haga ilusión",
-      "hará ilusión"
+      "hará ilusión",
+      "hace ilusión",
+      "hacía ilusión"
      ],
-     "a": 0,
-     "e": "转述过去的感受：le hacía ilusión。"
+     "a": 3,
+     "e": "转述过去的感受：le hacía ilusión。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "disfrutaran",
       "disfrutan",
+      "disfrutaran",
       "disfrutarán",
       "disfrutaron"
      ],
-     "a": 0,
-     "e": "主句过去时 esperaban → que + 虚拟式过去时（B1 了解）。"
+     "a": 1,
+     "e": "主句过去时 esperaban → que + 虚拟式过去时（B1 了解）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "viajaron",
       "viajan",
       "viajarán",
+      "viajaron",
       "viajen"
      ],
-     "a": 0,
-     "e": "叙述过去：简单过去时。"
+     "a": 2,
+     "e": "叙述过去：简单过去时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "creo",
-      "creí",
       "crea",
+      "creí",
+      "creo",
       "creeré"
      ],
-     "a": 0,
-     "e": "¡No me lo creo! 这里口语“我不敢相信”：no me creo que + 虚拟式。"
+     "a": 2,
+     "e": "¡No me lo creo! 这里口语“我不敢相信”：no me creo que + 虚拟式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "o": [
       "canten",
-      "cantan",
+      "cantaron",
       "cantarán",
-      "cantaron"
+      "cantan"
      ],
      "a": 0,
-     "e": "Ojalá + 虚拟式。"
+     "e": "Ojalá + 虚拟式。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "pases",
-      "pasas",
       "pasarás",
-      "pasaste"
+      "pasaste",
+      "pases",
+      "pasas"
      ],
-     "a": 0,
-     "e": "esperar que + 虚拟式：pasarlo genial。"
+     "a": 2,
+     "e": "esperar que + 虚拟式：pasarlo genial。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
@@ -266,37 +392,61 @@
       "mandaste"
      ],
      "a": 0,
-     "e": "与上一空并列：que me mandes。"
+     "e": "与上一空并列：que me mandes。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "vayamos",
       "vamos",
       "iremos",
-      "fuimos"
+      "fuimos",
+      "vayamos"
      ],
-     "a": 0,
-     "e": "Ojalá + 虚拟式：ir → vayamos。"
+     "a": 3,
+     "e": "Ojalá + 虚拟式：ir → vayamos。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "venga",
-      "viene",
+      "vino",
       "vendrá",
-      "vino"
+      "viene",
+      "venga"
      ],
-     "a": 0,
-     "e": "esperar que + 虚拟式。"
+     "a": 3,
+     "e": "esperar que + 虚拟式。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "tarden",
-      "tardan",
       "tardarán",
+      "tardan",
       "tardaron"
      ],
      "a": 0,
-     "e": "Ojalá + 虚拟式。"
+     "e": "Ojalá + 虚拟式。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿Qué consiguió «REVIVE+»?",
        "o": [
-        "Ser número uno en varias listas.",
         "Ganar un Grammy.",
-        "Vender diez copias.",
-        "Nada especial."
+        "Nada especial.",
+        "Ser número uno en varias listas.",
+        "Vender diez copias."
        ],
-       "a": 0,
+       "a": 2,
        "e": "第一段。",
-       "ev": "llegó al número uno en listas de Corea y de otros países"
+       "ev": "llegó al número uno en listas de Corea y de otros países",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Cuál fue su álbum completo anterior?",
        "o": [
         "«IVE SECRET».",
-        "«I've IVE».",
         "«IVE EMPATHY».",
+        "«I've IVE».",
         "«REBEL HEART»."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "su primer álbum completo desde «I've IVE», de 2023"
+       "ev": "su primer álbum completo desde «I've IVE», de 2023",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Cuántos premios ganaron en los Golden Disc Awards?",
        "o": [
-        "Uno.",
         "Dos.",
         "Tres.",
-        "Cuatro."
+        "Cuatro.",
+        "Uno."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "había ganado dos premios importantes"
+       "ev": "había ganado dos premios importantes",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué opinan muchos críticos?",
        "o": [
         "Que el grupo es muy sólido.",
-        "Que el grupo va a separarse.",
+        "Que venden poco.",
         "Que sus canciones son tristes.",
-        "Que venden poco."
+        "Que el grupo va a separarse."
        ],
        "a": 0,
        "e": "最后一句。",
-       "ev": "IVE es uno de los grupos más sólidos de su generación"
+       "ev": "IVE es uno de los grupos más sólidos de su generación",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       }
      ]
     },
@@ -380,14 +554,20 @@
       {
        "s": "¿Qué era el «muro de deseos»?",
        "o": [
-        "Un muro para pintar.",
-        "Un lugar para dejar mensajes.",
+        "Una tienda.",
         "Una pantalla gigante.",
-        "Una tienda."
+        "Un lugar para dejar mensajes.",
+        "Un muro para pintar."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "donde los fans podían dejar mensajes"
+       "ev": "donde los fans podían dejar mensajes",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué desea Liam?",
@@ -399,31 +579,49 @@
        ],
        "a": 1,
        "e": "Liam 的留言。",
-       "ev": "Espero que las chicas descansen bien después de la gira"
+       "ev": "Espero que las chicas descansen bien después de la gira",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Por qué es especial el día para la madre de Sofía?",
        "o": [
-        "Es su cumpleaños.",
-        "Es su primer concierto.",
         "Conoce al grupo.",
+        "Es su primer concierto.",
+        "Es su cumpleaños.",
         "Trabaja en el concierto."
        ],
        "a": 1,
        "e": "Sofía 的留言。",
-       "ev": "¡Hoy es su primer concierto!"
+       "ev": "¡Hoy es su primer concierto!",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Por qué está contento Tom?",
        "o": [
-        "Porque ganó un premio.",
-        "Porque la música le ha dado muchos amigos.",
         "Porque es su cumpleaños.",
-        "Porque tiene entradas VIP."
+        "Porque tiene entradas VIP.",
+        "Porque ganó un premio.",
+        "Porque la música le ha dado muchos amigos."
        ],
-       "a": 1,
+       "a": 3,
        "e": "Tom 的留言。",
-       "ev": "Me alegra que la música me haya hecho tantos amigos"
+       "ev": "Me alegra que la música me haya hecho tantos amigos",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       }
      ]
     },
@@ -440,38 +638,56 @@
       {
        "s": "¿Qué quería ser Jang Wonyoung de niña?",
        "o": [
-        "Médica.",
         "Presentadora de noticias.",
         "Profesora.",
-        "Bailarina de ballet."
+        "Bailarina de ballet.",
+        "Médica."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "de niña quería ser presentadora"
+       "ev": "de niña quería ser presentadora",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "Según los psicólogos, ¿qué pasa con los sueños de la infancia?",
        "o": [
-        "Desaparecen.",
-        "Se transforman.",
         "Se cumplen siempre.",
+        "Se transforman.",
+        "Desaparecen.",
         "Se olvidan."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "a menudo se transforman"
+       "ev": "a menudo se transforman",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "Según la psicóloga, ¿qué es lo importante?",
        "o": [
-        "Cumplir el sueño exacto.",
         "Mantener la ilusión.",
         "Ganar dinero.",
-        "Ser famoso."
+        "Ser famoso.",
+        "Cumplir el sueño exacto."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段引语。",
-       "ev": "sino que mantengamos la ilusión"
+       "ev": "sino que mantengamos la ilusión",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué aconseja a los jóvenes?",
@@ -483,7 +699,13 @@
        ],
        "a": 1,
        "e": "最后一句。",
-       "ev": "probar cosas diferentes sin miedo a equivocarse"
+       "ev": "probar cosas diferentes sin miedo a equivocarse",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     }
@@ -502,25 +724,25 @@
     "Esta noche cantaré todas las canciones contigo. {4} ¡Te quiero mucho! Emma."
    ],
    "options": [
-    "Llevo tres días escribiéndola.",
-    "Me encanta que siempre cantes con tanta emoción.",
-    "Sé que las giras son muy cansadas.",
-    "Se nota que os queréis de verdad.",
+    "Mi canción favorita es de otro grupo.",
     "Espero que me oigas desde el escenario.",
-    "Las entradas eran carísimas.",
-    "Mi canción favorita es de otro grupo."
+    "Me encanta que siempre cantes con tanta emoción.",
+    "Se nota que os queréis de verdad.",
+    "Llevo tres días escribiéndola.",
+    "Sé que las giras son muy cansadas.",
+    "Las entradas eran carísimas."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 4,
      "e": "与“写这封信”呼应。"
     },
     {
-     "a": 1,
+     "a": 2,
      "e": "“谢谢你的声音”→ 喜欢你唱歌。"
     },
     {
-     "a": 2,
+     "a": 5,
      "e": "解释为什么担心健康。"
     },
     {
@@ -528,9 +750,18 @@
      "e": "与“团结”呼应。"
     },
     {
-     "a": 4,
+     "a": 1,
      "e": "与“今晚我会和你一起唱”呼应。"
     }
+   ],
+   "p": [
+    6,
+    4,
+    1,
+    3,
+    0,
+    2,
+    5
    ]
   },
   {
@@ -753,5 +984,6 @@
    "忍受",
    "No soporto los spoilers."
   ]
- ]
+ ],
+ "ver": 2
 }

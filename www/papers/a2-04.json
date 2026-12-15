@@ -22,24 +22,36 @@
     {
      "s": "BTS ___ en junio de 2013.",
      "o": [
-      "debutó",
-      "debutaba",
+      "debuta",
       "ha debutado",
-      "debuta"
+      "debutaba",
+      "debutó"
      ],
-     "a": 0,
-     "e": "具体日期，简单过去时。"
+     "a": 3,
+     "e": "具体日期，简单过去时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "El año pasado los miembros ___ el servicio militar.",
      "o": [
-      "terminaron",
       "terminaban",
-      "han terminado",
-      "terminan"
+      "terminaron",
+      "terminan",
+      "han terminado"
      ],
-     "a": 0,
-     "e": "el año pasado，简单过去时。"
+     "a": 1,
+     "e": "el año pasado，简单过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Ayer no ___ ver el directo porque tenía clase.",
@@ -50,62 +62,98 @@
       "he podido"
      ],
      "a": 0,
-     "e": "poder 的不规则简单过去时 pude。"
+     "e": "poder 的不规则简单过去时 pude。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Compré las entradas ___ internet.",
      "o": [
       "por",
+      "hasta",
       "para",
-      "de",
-      "hasta"
+      "de"
      ],
      "a": 0,
-     "e": "途径用 por。"
+     "e": "途径用 por。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Este regalo es ___ mi hermano, que es ARMY.",
      "o": [
-      "por",
       "para",
       "a",
+      "por",
       "desde"
      ],
-     "a": 1,
-     "e": "对象用 para。"
+     "a": 0,
+     "e": "对象用 para。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "¿Qué ___ (tú) cuando escuchaste la noticia?",
      "o": [
       "hiciste",
+      "hacéis",
       "hacías",
-      "has hecho",
-      "hacéis"
+      "has hecho"
      ],
      "a": 0,
-     "e": "hacer 不规则简单过去时 hiciste。"
+     "e": "hacer 不规则简单过去时 hiciste。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Los fans ___ horas esperando delante del estadio.",
      "o": [
-      "estuvieron",
-      "estaban",
+      "estuvo",
       "están",
-      "estuvo"
+      "estaban",
+      "estuvieron"
      ],
-     "a": 0,
-     "e": "estar 的不规则简单过去时 estuvieron。"
+     "a": 3,
+     "e": "estar 的不规则简单过去时 estuvieron。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Gracias ___ esperarnos tanto tiempo.",
      "o": [
-      "por",
-      "para",
       "de",
-      "a"
+      "por",
+      "a",
+      "para"
      ],
-     "a": 0,
-     "e": "gracias por + 原因。"
+     "a": 1,
+     "e": "gracias por + 原因。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -123,83 +171,131 @@
    "items": [
     {
      "o": [
-      "debutaron",
-      "debutaban",
       "debutan",
-      "han debutado"
+      "debutaban",
+      "han debutado",
+      "debutaron"
      ],
-     "a": 0,
-     "e": "en 2013，简单过去时复数。"
+     "a": 3,
+     "e": "en 2013，简单过去时复数。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "hicieron",
-      "hacían",
+      "harán",
       "hacen",
-      "harán"
+      "hacían",
+      "hicieron"
      ],
-     "a": 0,
-     "e": "hacer el servicio militar；已结束的时段看作整体。"
+     "a": 3,
+     "e": "hacer el servicio militar；已结束的时段看作整体。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "esperaron",
+      "esperarán",
       "esperaban",
-      "esperan",
-      "esperarán"
+      "esperaron",
+      "esperan"
      ],
-     "a": 0,
-     "e": "durante esos años 整体完成，与后面的 escucharon 平行。"
+     "a": 2,
+     "e": "durante esos años 整体完成，与后面的 escucharon 平行。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "dio",
+      "dé",
       "daba",
       "dará",
-      "dé"
+      "dio"
      ],
-     "a": 0,
-     "e": "dar la noticia；dar 的简单过去时 dio。"
+     "a": 3,
+     "e": "dar la noticia；dar 的简单过去时 dio。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
       "lloraron",
+      "llorarán",
       "lloraban",
-      "lloran",
-      "llorarán"
+      "lloran"
      ],
      "a": 0,
-     "e": "读到公告时的一次性反应。"
+     "e": "读到公告时的一次性反应。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "salió",
       "salía",
-      "sale",
-      "ha salido"
+      "ha salido",
+      "sale"
      ],
      "a": 0,
-     "e": "具体日期发行，简单过去时。"
+     "e": "具体日期发行，简单过去时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "le escribí",
       "la escribí",
+      "le escribí",
       "le escribía",
       "escribí le"
      ],
-     "a": 0,
-     "e": "间接宾语“给她”用 le；一次性动作用简单过去时。"
+     "a": 1,
+     "e": "间接宾语“给她”用 le；一次性动作用简单过去时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "para",
-      "por",
+      "a",
       "de",
-      "a"
+      "para",
+      "por"
      ],
-     "a": 0,
-     "e": "目的用 para + 原形。"
+     "a": 2,
+     "e": "目的用 para + 原形。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     }
    ]
   },
@@ -223,50 +319,74 @@
       {
        "s": "¿Desde cuándo es ARMY Sofía?",
        "o": [
-        "Desde 2013.",
+        "Desde 2026.",
         "Desde 2018.",
-        "Desde 2022.",
-        "Desde 2026."
+        "Desde 2013.",
+        "Desde 2022."
        ],
        "a": 1,
        "e": "soy ARMY desde 2018。",
-       "ev": "soy ARMY desde 2018"
+       "ev": "soy ARMY desde 2018",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué le aconsejó su hermana?",
        "o": [
         "Olvidar al grupo.",
-        "Aprender coreano.",
         "Viajar a Corea.",
+        "Aprender coreano.",
         "Escuchar otros grupos."
        ],
-       "a": 1,
+       "a": 2,
        "e": "es el momento de aprender coreano。",
-       "ev": "aprender coreano para entenderlos mejor"
+       "ev": "aprender coreano para entenderlos mejor",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Cómo pagaron el viaje?",
        "o": [
-        "Con ayuda de sus padres.",
+        "Vendiendo álbumes.",
         "Trabajando todo el verano.",
         "Con una beca.",
-        "Vendiendo álbumes."
+        "Con ayuda de sus padres."
        ],
        "a": 1,
        "e": "trabajamos todo el verano para pagar el viaje。",
-       "ev": "trabajamos todo el verano para pagar el viaje"
+       "ev": "trabajamos todo el verano para pagar el viaje",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué le pasó a Sofía cuando salieron al escenario?",
        "o": [
+        "Perdió su entrada.",
         "Se durmió.",
-        "Se fue a casa.",
         "No pudo dejar de llorar.",
-        "Perdió su entrada."
+        "Se fue a casa."
        ],
        "a": 2,
        "e": "no pude dejar de llorar。",
-       "ev": "no pude dejar de llorar"
+       "ev": "no pude dejar de llorar",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       }
      ]
     },
@@ -285,36 +405,54 @@
        "o": [
         "El primero.",
         "El tercero.",
-        "El quinto.",
-        "El séptimo."
+        "El séptimo.",
+        "El quinto."
        ],
-       "a": 2,
+       "a": 3,
        "e": "el quinto álbum de estudio。",
-       "ev": "el quinto álbum de estudio"
+       "ev": "el quinto álbum de estudio",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿De qué habla la canción tradicional «Arirang»?",
        "o": [
-        "De comida y fiestas.",
+        "Del mar.",
         "De separación, distancia y reencuentro.",
-        "De deportes.",
-        "Del mar."
+        "De comida y fiestas.",
+        "De deportes."
        ],
        "a": 1,
        "e": "habla de separación, distancia y reencuentro。",
-       "ev": "habla de separación (分离), distancia y reencuentro"
+       "ev": "habla de separación (分离), distancia y reencuentro",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Dónde empezó la gira?",
        "o": [
+        "En Los Ángeles.",
         "En Seúl.",
         "En Goyang.",
-        "En Tokio.",
-        "En Los Ángeles."
+        "En Tokio."
        ],
-       "a": 1,
+       "a": 2,
        "e": "en el estadio de Goyang。",
-       "ev": "en el estadio de Goyang"
+       "ev": "en el estadio de Goyang",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué frase es VERDADERA?",
@@ -326,7 +464,13 @@
        ],
        "a": 2,
        "e": "原文第一段最后一句。",
-       "ev": "es el primer álbum del grupo completo"
+       "ev": "es el primer álbum del grupo completo",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     }
@@ -467,5 +611,6 @@
    "耐心地",
    "Esperaron pacientemente."
   ]
- ]
+ ],
+ "ver": 2
 }

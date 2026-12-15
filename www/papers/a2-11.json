@@ -22,13 +22,19 @@
     {
      "s": "LE SSERAFIM ___ su primer mini álbum en mayo de 2022.",
      "o": [
-      "sacó",
       "sacaba",
-      "ha sacado",
-      "saca"
+      "sacó",
+      "saca",
+      "ha sacado"
      ],
-     "a": 0,
-     "e": "具体时间，简单过去时。"
+     "a": 1,
+     "e": "具体时间，简单过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Kazuha ___ bailarina de ballet antes de entrar en el grupo.",
@@ -39,73 +45,115 @@
       "es"
      ],
      "a": 0,
-     "e": "过去的身份（一段已结束的经历）：fue。"
+     "e": "过去的身份（一段已结束的经历）：fue。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "El año pasado mis amigas y yo ___ a su concierto en París.",
      "o": [
+      "vamos",
       "fuimos",
-      "íbamos",
       "estuvimos a",
-      "vamos"
+      "íbamos"
      ],
-     "a": 0,
-     "e": "ir 的简单过去时 fuimos。"
+     "a": 1,
+     "e": "ir 的简单过去时 fuimos。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Cuando ___ (yo) la noticia de su gira, grité de alegría.",
      "o": [
       "supe",
-      "sabía",
       "sé",
-      "he sabido"
+      "he sabido",
+      "sabía"
      ],
      "a": 0,
-     "e": "saber 的简单过去时 supe = 得知。"
+     "e": "saber 的简单过去时 supe = 得知。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Huh Yunjin ___ en Estados Unidos durante su infancia.",
      "o": [
+      "vivirá",
       "vivió",
       "vive",
-      "ha vivido",
-      "vivirá"
+      "ha vivido"
      ],
-     "a": 0,
-     "e": "有明确时段（durante su infancia）的过去，简单过去时。"
+     "a": 1,
+     "e": "有明确时段（durante su infancia）的过去，简单过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "El concierto de anoche ___ increíble.",
      "o": [
-      "fue",
+      "ha sido ayer",
       "estuvo a",
       "era siendo",
-      "ha sido ayer"
+      "fue"
      ],
-     "a": 0,
-     "e": "ser 的简单过去时 fue。"
+     "a": 3,
+     "e": "ser 的简单过去时 fue。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Las chicas ___ muy cansadas después de la gira.",
      "o": [
-      "estaban",
+      "son",
       "eran",
-      "fueron",
-      "son"
+      "estaban",
+      "fueron"
      ],
-     "a": 0,
-     "e": "暂时的状态用 estar。"
+     "a": 2,
+     "e": "暂时的状态用 estar。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Sakura es la ___ del grupo.",
      "o": [
       "mayor",
+      "tan mayor",
       "más mayor",
-      "mejor mayor",
-      "tan mayor"
+      "mejor mayor"
      ],
      "a": 0,
-     "e": "“年纪最大的”：la mayor（不说 más mayor）。"
+     "e": "“年纪最大的”：la mayor（不说 más mayor）。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -123,83 +171,131 @@
    "items": [
     {
      "o": [
-      "debutó",
       "debutaba",
+      "ha debutado",
       "debuta",
-      "ha debutado"
+      "debutó"
      ],
-     "a": 0,
-     "e": "具体日期，简单过去时。"
+     "a": 3,
+     "e": "具体日期，简单过去时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "es",
-      "está",
+      "era siendo",
       "hay",
-      "era siendo"
+      "está",
+      "es"
      ],
-     "a": 0,
-     "e": "身份：es la líder。"
+     "a": 3,
+     "e": "身份：es la líder。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "estudió",
       "estudiaba ya",
+      "estudió",
       "estudia",
       "ha estudiado"
      ],
-     "a": 0,
-     "e": "durante muchos años（已结束的时段），简单过去时。"
+     "a": 1,
+     "e": "durante muchos años（已结束的时段），简单过去时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
+      "vio",
       "vi",
-      "veía",
       "he visto",
-      "vio"
+      "veía"
      ],
-     "a": 0,
-     "e": "por primera vez 一次性，ver 的 yo 形式 vi。"
+     "a": 1,
+     "e": "por primera vez 一次性，ver 的 yo 形式 vi。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "me sabía",
-      "supe me",
       "me supe",
-      "sé me"
+      "sé me",
+      "me sabía",
+      "supe me"
      ],
-     "a": 0,
-     "e": "saberse algo de memoria = 背会了（状态）。"
+     "a": 2,
+     "e": "saberse algo de memoria = 背会了（状态）。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
       "estaban",
-      "eran",
       "estuvieron a",
+      "eran",
       "son"
      ],
      "a": 0,
-     "e": "惊讶是暂时状态 + 背景，用 estaban。"
+     "e": "惊讶是暂时状态 + 背景，用 estaban。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
       "fui",
-      "iba",
+      "voy",
       "he ido",
-      "voy"
+      "iba"
      ],
      "a": 0,
-     "e": "el año pasado 的一次性事件。"
+     "e": "el año pasado 的一次性事件。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "estaba",
       "era",
       "estuve a",
-      "soy"
+      "soy",
+      "estaba"
      ],
-     "a": 0,
-     "e": "开始前的心情是背景，用 estaba。"
+     "a": 3,
+     "e": "开始前的心情是背景，用 estaba。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     }
    ]
   },
@@ -223,49 +319,73 @@
        "s": "¿Cómo se llaman los fans del grupo?",
        "o": [
         "BLINK.",
-        "MIDZY.",
+        "ARMY.",
         "FEARNOT.",
-        "ARMY."
+        "MIDZY."
        ],
        "a": 2,
        "e": "Sus fans se llaman FEARNOT。",
-       "ev": "Sus fans se llaman FEARNOT"
+       "ev": "Sus fans se llaman FEARNOT",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Cuál es el mensaje del grupo?",
        "o": [
         "Estudiar mucho.",
+        "Comer sano.",
         "No tener miedo a lo que piensan los demás.",
-        "Viajar por el mundo.",
-        "Comer sano."
+        "Viajar por el mundo."
        ],
-       "a": 1,
+       "a": 2,
        "e": "no tener miedo a lo que piensan los demás。",
-       "ev": "no tener miedo a lo que piensan los demás"
+       "ev": "no tener miedo a lo que piensan los demás",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Quién creció en Estados Unidos?",
        "o": [
-        "Sakura.",
         "Kazuha.",
-        "Huh Yunjin.",
-        "Hong Eunchae."
+        "Sakura.",
+        "Hong Eunchae.",
+        "Huh Yunjin."
        ],
-       "a": 2,
+       "a": 3,
        "e": "Huh Yunjin creció en Estados Unidos。",
-       "ev": "Huh Yunjin creció en Estados Unidos"
+       "ev": "Huh Yunjin creció en Estados Unidos",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Dónde estudió ballet Kazuha?",
        "o": [
-        "En Japón.",
         "En Corea.",
         "En los Países Bajos.",
-        "En Francia."
+        "En Francia.",
+        "En Japón."
        ],
-       "a": 2,
+       "a": 1,
        "e": "estudió ballet en los Países Bajos。",
-       "ev": "estudió ballet en los Países Bajos"
+       "ev": "estudió ballet en los Países Bajos",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       }
      ]
     },
@@ -284,49 +404,73 @@
        "s": "¿Cómo viajaron a París?",
        "o": [
         "En avión.",
-        "En tren.",
+        "En autobús.",
         "En coche.",
-        "En autobús."
+        "En tren."
        ],
-       "a": 1,
+       "a": 3,
        "e": "Cogimos el tren。",
-       "ev": "Cogimos el tren"
+       "ev": "Cogimos el tren",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Qué tiempo hacía por la tarde?",
        "o": [
-        "Llovía.",
-        "Hacía frío.",
         "Hacía mucho calor.",
+        "Hacía frío.",
+        "Llovía.",
         "Nevaba."
        ],
-       "a": 2,
+       "a": 0,
        "e": "Hacía mucho calor。",
-       "ev": "Hacía mucho calor"
+       "ev": "Hacía mucho calor",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué hicieron en la cola?",
        "o": [
-        "Durmieron.",
-        "Cambiaron pulseras y fotos.",
+        "Compraron entradas.",
         "Comieron.",
-        "Compraron entradas."
+        "Cambiaron pulseras y fotos.",
+        "Durmieron."
        ],
-       "a": 1,
+       "a": 2,
        "e": "cambiamos pulseras y fotos。",
-       "ev": "cambiamos pulseras y fotos"
+       "ev": "cambiamos pulseras y fotos",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Cómo estaban al volver al hotel?",
        "o": [
         "Tristes.",
-        "Enfadadas.",
+        "Enfermas.",
         "Agotadas pero muy felices.",
-        "Enfermas."
+        "Enfadadas."
        ],
        "a": 2,
        "e": "Estábamos agotadas, pero muy felices。",
-       "ev": "Estábamos agotadas, pero muy felices"
+       "ev": "Estábamos agotadas, pero muy felices",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       }
      ]
     }
@@ -459,5 +603,6 @@
    "忘记",
    "Se me olvidó todo."
   ]
- ]
+ ],
+ "ver": 2
 }

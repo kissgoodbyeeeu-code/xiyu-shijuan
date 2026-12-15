@@ -21,112 +21,172 @@
     {
      "s": "Me ___ la canción «APT.».",
      "o": [
-      "gusta",
+      "gustas",
       "gustan",
       "gusto",
-      "gustas"
+      "gusta"
      ],
-     "a": 0,
-     "e": "la canción 单数 → gusta。"
+     "a": 3,
+     "e": "la canción 单数 → gusta。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "A mi hermano le ___ los videojuegos.",
      "o": [
       "gusta",
+      "gustas",
       "gustan",
-      "gustamos",
-      "gustas"
+      "gustamos"
      ],
-     "a": 1,
-     "e": "los videojuegos 复数 → gustan。"
+     "a": 2,
+     "e": "los videojuegos 复数 → gustan。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "¿Te ___ bailar?",
      "o": [
+      "gusto",
       "gusta",
-      "gustan",
       "gustas",
-      "gusto"
+      "gustan"
      ],
-     "a": 0,
-     "e": "动词原形当主语 → gusta。"
+     "a": 1,
+     "e": "动词原形当主语 → gusta。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "A nosotros ___ encanta el K-pop.",
      "o": [
       "nos",
-      "les",
+      "os",
       "me",
-      "os"
+      "les"
      ],
      "a": 0,
-     "e": "a nosotros → nos。"
+     "e": "a nosotros → nos。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "A Rosé le ___ la guitarra.",
      "o": [
-      "encanta",
-      "encantan",
       "encanto",
+      "encantan",
+      "encanta",
       "encantas"
      ],
-     "a": 0,
-     "e": "la guitarra 单数。"
+     "a": 2,
+     "e": "la guitarra 单数。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "—Me gusta mucho Rosé. —A mí ___.",
      "o": [
-      "también",
-      "tampoco",
       "sí también",
-      "yo también"
+      "también",
+      "yo también",
+      "tampoco"
      ],
-     "a": 0,
-     "e": "gustar 句型里回答“我也是”：a mí también。"
+     "a": 1,
+     "e": "gustar 句型里回答“我也是”：a mí también。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "A mis amigas ___ gustan las canciones lentas.",
      "o": [
       "les",
-      "le",
       "nos",
+      "le",
       "me"
      ],
      "a": 0,
-     "e": "a mis amigas → les。"
+     "e": "a mis amigas → les。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "—No me gusta el café. —A mí ___.",
      "o": [
-      "también",
-      "tampoco",
+      "no también",
       "sí",
-      "no también"
+      "tampoco",
+      "también"
      ],
-     "a": 1,
-     "e": "否定的“我也不”：a mí tampoco。"
+     "a": 2,
+     "e": "否定的“我也不”：a mí tampoco。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Rosé ___ en inglés y en coreano.",
      "o": [
       "canta",
-      "cantan",
       "canto",
+      "cantan",
       "cantas"
      ],
      "a": 0,
-     "e": "ella → canta。"
+     "e": "ella → canta。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "¿A ti ___ interesan los idiomas?",
      "o": [
+      "nos",
       "te",
       "le",
-      "me",
-      "nos"
+      "me"
      ],
-     "a": 0,
-     "e": "a ti → te。"
+     "a": 1,
+     "e": "a ti → te。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -143,83 +203,131 @@
    "items": [
     {
      "o": [
-      "Nace",
       "Nacen",
+      "Naces",
       "Nazco",
-      "Naces"
+      "Nace"
      ],
-     "a": 0,
-     "e": "nacer 第三人称单数 nace（历史现在时）。"
+     "a": 3,
+     "e": "nacer 第三人称单数 nace（历史现在时）。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
       "gusta",
       "gustan",
-      "gusto",
-      "gustas"
+      "gustas",
+      "gusto"
      ],
      "a": 0,
-     "e": "la música 单数。"
+     "e": "la música 单数。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "encantan",
       "encanta",
       "encanto",
-      "encantamos"
-     ],
-     "a": 0,
-     "e": "el ritmo y el baile 两样东西 → encantan。"
-    },
-    {
-     "o": [
-      "encanta",
-      "encantan",
-      "encanto",
-      "encantas"
-     ],
-     "a": 0,
-     "e": "«APT.» 单数。"
-    },
-    {
-     "o": [
-      "gusta",
-      "gustan",
-      "gusto",
-      "gustas"
-     ],
-     "a": 0,
-     "e": "el K-pop 单数。"
-    },
-    {
-     "o": [
-      "encanta",
-      "encantan",
       "encantamos",
-      "encantas"
+      "encantan"
      ],
-     "a": 0,
-     "e": "el baile 单数。"
+     "a": 3,
+     "e": "el ritmo y el baile 两样东西 → encantan。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
+      "encantas",
+      "encanta",
+      "encanto",
+      "encantan"
+     ],
+     "a": 1,
+     "e": "«APT.» 单数。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "gustas",
+      "gusto",
+      "gustan",
+      "gusta"
+     ],
+     "a": 3,
+     "e": "el K-pop 单数。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "encantan",
+      "encantas",
+      "encantamos",
+      "encanta"
+     ],
+     "a": 3,
+     "e": "el baile 单数。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "sí",
       "tampoco",
       "también",
-      "sí",
       "nunca"
      ],
-     "a": 0,
-     "e": "回应否定句“我也不喜欢”。"
+     "a": 1,
+     "e": "回应否定句“我也不喜欢”。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "juntos",
+      "junta",
       "junto",
-      "juntas",
-      "junta"
+      "juntos",
+      "juntas"
      ],
-     "a": 0,
-     "e": "los cuatro（有男有女）→ juntos。"
+     "a": 2,
+     "e": "los cuatro（有男有女）→ juntos。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     }
    ]
   },
@@ -242,50 +350,74 @@
       {
        "s": "¿Dónde nace Rosé?",
        "o": [
-        "En Corea.",
-        "En Australia.",
         "En Nueva Zelanda.",
-        "En Estados Unidos."
+        "En Australia.",
+        "En Estados Unidos.",
+        "En Corea."
        ],
-       "a": 2,
+       "a": 0,
        "e": "Nace en Nueva Zelanda。",
-       "ev": "Nace en Nueva Zelanda"
+       "ev": "Nace en Nueva Zelanda",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué idiomas habla?",
        "o": [
-        "Coreano e inglés.",
         "Chino y coreano.",
         "Español e inglés.",
+        "Coreano e inglés.",
         "Japonés."
        ],
-       "a": 0,
+       "a": 2,
        "e": "Habla coreano e inglés。",
-       "ev": "Habla coreano e inglés"
+       "ev": "Habla coreano e inglés",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Con quién canta «APT.»?",
        "o": [
-        "Con Jennie.",
-        "Con Bruno Mars.",
+        "Sola.",
         "Con Lisa.",
-        "Sola."
+        "Con Bruno Mars.",
+        "Con Jennie."
        ],
-       "a": 1,
+       "a": 2,
        "e": "con Bruno Mars。",
-       "ev": "con Bruno Mars"
+       "ev": "con Bruno Mars",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué instrumento le gusta a Rosé?",
        "o": [
         "El piano.",
-        "La guitarra.",
+        "La batería.",
         "El violín.",
-        "La batería."
+        "La guitarra."
        ],
-       "a": 1,
+       "a": 3,
        "e": "le gusta mucho la guitarra。",
-       "ev": "le gusta mucho la guitarra"
+       "ev": "le gusta mucho la guitarra",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       }
      ]
     },
@@ -302,50 +434,74 @@
       {
        "s": "¿Qué es lo que más les gusta a los estudiantes?",
        "o": [
-        "Hacer deporte.",
-        "Escuchar música.",
         "Leer.",
+        "Escuchar música.",
+        "Hacer deporte.",
         "Los videojuegos."
        ],
        "a": 1,
        "e": "A doce estudiantes les gusta escuchar música。",
-       "ev": "A doce estudiantes les gusta escuchar música"
+       "ev": "A doce estudiantes les gusta escuchar música",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿A cuántos estudiantes les gustan los videojuegos?",
        "o": [
-        "Tres.",
         "Cinco.",
         "Ocho.",
+        "Tres.",
         "Doce."
        ],
-       "a": 1,
+       "a": 0,
        "e": "A cinco les gustan los videojuegos。",
-       "ev": "A cinco les gustan los videojuegos"
+       "ev": "A cinco les gustan los videojuegos",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Cuál es la canción favorita de la clase?",
        "o": [
-        "«Golden».",
         "«APT.».",
         "«MEOW».",
+        "«Golden».",
         "«Dynamite»."
        ],
-       "a": 1,
+       "a": 0,
        "e": "Su canción favorita es «APT.»。",
-       "ev": "Su canción favorita es «APT.»"
+       "ev": "Su canción favorita es «APT.»",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿A cuántos estudiantes no les gusta la música coreana?",
        "o": [
-        "A dos.",
-        "A tres.",
         "A cinco.",
-        "A ninguno."
+        "A dos.",
+        "A ninguno.",
+        "A tres."
        ],
-       "a": 0,
+       "a": 1,
        "e": "Solo a dos estudiantes no les gusta。",
-       "ev": "Solo a dos estudiantes no les gusta"
+       "ev": "Solo a dos estudiantes no les gusta",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       }
      ]
     }
@@ -474,5 +630,6 @@
    "几乎",
    "A casi todos les gusta."
   ]
- ]
+ ],
+ "ver": 2
 }

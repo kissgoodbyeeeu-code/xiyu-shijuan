@@ -21,167 +21,257 @@
     {
      "s": "Martin dice: «Estamos muy contentos». → Martin dice que ___ muy contentos.",
      "o": [
+      "estén",
       "están",
-      "estamos",
       "estaban",
-      "estén"
+      "estamos"
      ],
-     "a": 0,
-     "e": "现在时转述：人称变化 estamos → están。"
+     "a": 1,
+     "e": "现在时转述：人称变化 estamos → están。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "James dijo: «Escribimos las canciones juntos». → James dijo que ___ las canciones juntos.",
      "o": [
-      "escribían",
       "escribimos",
+      "escribirán",
       "escriban",
-      "escribirán"
+      "escribían"
      ],
-     "a": 0,
-     "e": "过去时转述：现在时 → 未完成过去时。"
+     "a": 3,
+     "e": "过去时转述：现在时 → 未完成过去时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Dijeron: «Lanzaremos un álbum en abril». → Dijeron que ___ un álbum en abril.",
      "o": [
       "lanzarían",
-      "lanzarán",
       "lanzaremos",
-      "lanzaran"
+      "lanzaran",
+      "lanzarán"
      ],
      "a": 0,
-     "e": "过去转述：将来时 → 条件式。"
+     "e": "过去转述：将来时 → 条件式。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "El presentador me preguntó: «¿Eres fan de CORTIS?» → Me preguntó ___ fan de CORTIS.",
      "o": [
-      "si era",
-      "que era",
       "si soy",
+      "que era",
+      "si era",
       "qué era"
      ],
-     "a": 0,
-     "e": "一般疑问句转述用 si，时态后移：si era。"
+     "a": 2,
+     "e": "一般疑问句转述用 si，时态后移：si era。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Mi amiga me preguntó: «¿Dónde compraste el álbum?» → Me preguntó dónde ___ el álbum.",
      "o": [
-      "había comprado",
-      "compraste",
       "compraba",
+      "compraste",
+      "había comprado",
       "compre"
      ],
-     "a": 0,
-     "e": "简单过去时 → 过去完成时（也可保留简单过去时，这里选规范答案）。"
+     "a": 2,
+     "e": "简单过去时 → 过去完成时（也可保留简单过去时，这里选规范答案）。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Mi madre me dijo: «Haz los deberes». → Mi madre me dijo que ___ los deberes.",
      "o": [
-      "hiciera",
-      "hago",
+      "haré",
       "haz",
-      "haré"
+      "hago",
+      "hiciera"
      ],
-     "a": 0,
-     "e": "命令式转述：que + 虚拟式（过去转述用虚拟式过去时）。"
+     "a": 3,
+     "e": "命令式转述：que + 虚拟式（过去转述用虚拟式过去时）。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Keonho dice: «Me gusta bailar». → Keonho dice que le ___ bailar.",
      "o": [
-      "gusta",
-      "gustaba",
       "guste",
-      "gustaría"
+      "gustaba",
+      "gustaría",
+      "gusta"
      ],
-     "a": 0,
-     "e": "现在时转述，时态不变，代词 me → le。"
+     "a": 3,
+     "e": "现在时转述，时态不变，代词 me → le。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Dijo: «Ayer actuamos en Los Ángeles». → Dijo que el día anterior ___ en Los Ángeles.",
      "o": [
-      "habían actuado",
+      "actuarán",
       "actuamos",
-      "actúan",
-      "actuarán"
+      "habían actuado",
+      "actúan"
      ],
-     "a": 0,
-     "e": "ayer → el día anterior；简单过去时 → 过去完成时。"
+     "a": 2,
+     "e": "ayer → el día anterior；简单过去时 → 过去完成时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "«Aquí hay mucha gente», dijo. → Dijo que ___ había mucha gente.",
      "o": [
-      "allí",
-      "aquí",
+      "ahí mismo",
       "acá",
-      "ahí mismo"
+      "aquí",
+      "allí"
      ],
-     "a": 0,
-     "e": "地点状语变化：aquí → allí。"
+     "a": 3,
+     "e": "地点状语变化：aquí → allí。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "«Mañana grabamos el vídeo», dijeron. → Dijeron que ___ grababan el vídeo.",
      "o": [
       "al día siguiente",
-      "mañana",
       "ayer",
-      "hoy"
+      "hoy",
+      "mañana"
      ],
      "a": 0,
-     "e": "mañana → al día siguiente。"
+     "e": "mañana → al día siguiente。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Seonghyeon me pidió: «Ven al concierto». → Me pidió que ___ al concierto.",
      "o": [
+      "ven",
       "fuera",
       "iba",
-      "ven",
       "iré"
      ],
-     "a": 0,
-     "e": "请求转述：que + 虚拟式过去时；venir 在转述中常变为 ir。"
+     "a": 1,
+     "e": "请求转述：que + 虚拟式过去时；venir 在转述中常变为 ir。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Le pregunté: «¿Cuándo empieza la gira?» → Le pregunté cuándo ___ la gira.",
      "o": [
-      "empezaba",
+      "empezará",
       "empieza ya",
-      "empiece",
-      "empezará"
+      "empezaba",
+      "empiece"
      ],
-     "a": 0,
-     "e": "特殊疑问句转述：疑问词保留，时态后移。"
+     "a": 2,
+     "e": "特殊疑问句转述：疑问词保留，时态后移。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "«Este premio es para vosotros», dijeron a los fans. → Dijeron que ___ premio era para ellos.",
      "o": [
+      "esto",
       "ese",
       "este",
-      "esto",
       "aquel mismo"
      ],
-     "a": 0,
-     "e": "指示词变化：este → ese / aquel。"
+     "a": 1,
+     "e": "指示词变化：este → ese / aquel。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Juhoon comentó que ___ un año muy intenso.",
      "o": [
-      "había sido",
-      "ha sido ya",
       "sea",
-      "será"
+      "había sido",
+      "será",
+      "ha sido ya"
      ],
-     "a": 0,
-     "e": "过去转述：现在完成时 → 过去完成时。"
+     "a": 1,
+     "e": "过去转述：现在完成时 → 过去完成时。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Nos aseguraron que nunca ___ ese momento.",
      "o": [
-      "olvidarían",
-      "olvidarán",
       "olvidan",
-      "olviden"
+      "olviden",
+      "olvidarían",
+      "olvidarán"
      ],
-     "a": 0,
-     "e": "过去转述：将来时 → 条件式。"
+     "a": 2,
+     "e": "过去转述：将来时 → 条件式。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     }
    ]
   },
@@ -201,102 +291,162 @@
     {
      "o": [
       "estaban",
-      "están",
+      "estuvieran",
       "estamos",
-      "estuvieran"
+      "están"
      ],
      "a": 0,
-     "e": "dijeron que + 未完成过去时：estaban（原话 estamos）。"
+     "e": "dijeron que + 未完成过去时：estaban（原话 estamos）。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
       "olvidarían",
       "olvidarán",
-      "olvidan",
-      "olvidaran"
+      "olvidaran",
+      "olvidan"
      ],
      "a": 0,
-     "e": "原话将来时 → 条件式。"
+     "e": "原话将来时 → 条件式。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "querían",
+      "quisieran",
       "quieren",
-      "queremos",
-      "quisieran"
+      "queremos"
      ],
      "a": 0,
-     "e": "原话 queremos → querían。"
+     "e": "原话 queremos → querían。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "lanzaron",
+      "lanzaran",
       "lanzaban",
-      "lanzarían",
-      "lanzaran"
+      "lanzaron",
+      "lanzarían"
      ],
-     "a": 0,
-     "e": "叙述过去事件：简单过去时。"
+     "a": 2,
+     "e": "叙述过去事件：简单过去时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "había pasado",
       "ha pasado",
+      "pase",
       "pasó",
-      "pase"
+      "había pasado"
      ],
-     "a": 0,
-     "e": "原话 no ha pasado → 过去完成时 no había pasado。"
+     "a": 3,
+     "e": "原话 no ha pasado → 过去完成时 no había pasado。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
       "era",
+      "será",
       "es",
-      "sea",
-      "será"
+      "sea"
      ],
      "a": 0,
-     "e": "原话 es → era。"
+     "e": "原话 es → era。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "seguirían",
-      "seguirán",
       "siguen",
-      "sigan"
+      "seguirán",
+      "sigan",
+      "seguirían"
      ],
-     "a": 0,
-     "e": "承诺：将来时 → 条件式。"
+     "a": 3,
+     "e": "承诺：将来时 → 条件式。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "había visto",
       "ha visto",
+      "había visto",
       "veía",
       "vea"
      ],
-     "a": 0,
-     "e": "原话 vi → había visto。"
+     "a": 1,
+     "e": "原话 vi → había visto。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
       "había",
-      "ha",
       "haya",
-      "hubo"
+      "hubo",
+      "ha"
      ],
      "a": 0,
-     "e": "原话 he llorado → había llorado。"
+     "e": "原话 he llorado → había llorado。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
+      "escuchaba",
       "escuchara",
       "escucho",
-      "escucharé",
-      "escuchaba"
+      "escucharé"
      ],
-     "a": 0,
-     "e": "请求转述：que + 虚拟式过去时。"
+     "a": 1,
+     "e": "请求转述：que + 虚拟式过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿Cómo llamaban los medios a CORTIS en 2025?",
        "o": [
-        "«Leyendas».",
-        "«Súper novatos».",
+        "«Grupo virtual».",
         "«Reyes del pop».",
-        "«Grupo virtual»."
+        "«Leyendas».",
+        "«Súper novatos»."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "los medios empezaron a llamarlos «súper novatos»"
+       "ev": "los medios empezaron a llamarlos «súper novatos»",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué canción acompañaba a «GREENGREEN»?",
        "o": [
-        "«REDRED».",
+        "«APT.».",
         "«Bang Bang».",
         "«Whiplash».",
-        "«APT.»."
+        "«REDRED»."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第二段。",
-       "ev": "con la canción «REDRED»"
+       "ev": "con la canción «REDRED»",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Cuántos grandes premios habían ganado a finales de noviembre?",
        "o": [
+        "Cuatro.",
         "Uno.",
         "Dos.",
-        "Cuatro.",
         "Diez."
        ],
-       "a": 2,
+       "a": 0,
        "e": "第二段。",
-       "ev": "ya habían ganado cuatro grandes premios"
+       "ev": "ya habían ganado cuatro grandes premios",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Por qué los premios eran especiales para ellos?",
        "o": [
         "Porque eran de oro.",
-        "Porque habían escrito las canciones ellos mismos.",
         "Porque eran los primeros de BigHit.",
-        "Porque los votaron sus padres."
+        "Porque los votaron sus padres.",
+        "Porque habían escrito las canciones ellos mismos."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "porque habían escrito las canciones ellos mismos"
+       "ev": "porque habían escrito las canciones ellos mismos",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -387,43 +561,67 @@
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "presidenta del club de fans de CORTIS en Sevilla"
+       "ev": "presidenta del club de fans de CORTIS en Sevilla",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Por qué se quedó impresionada?",
        "o": [
+        "Porque eran muy jóvenes.",
         "Porque cantaban en español.",
         "Porque creaban sus propias coreografías.",
-        "Porque eran muy jóvenes.",
         "Porque vivían en Sevilla."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "porque los chicos creaban sus propias coreografías"
+       "ev": "porque los chicos creaban sus propias coreografías",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué hace el club?",
        "o": [
-        "Vende álbumes.",
         "Organiza concursos y traduce entrevistas.",
-        "Viaja a Corea cada mes.",
-        "Graba canciones."
+        "Graba canciones.",
+        "Vende álbumes.",
+        "Viaja a Corea cada mes."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "organizaban concursos de baile y que traducían al español las entrevistas"
+       "ev": "organizaban concursos de baile y que traducían al español las entrevistas",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué pidió Lucía al final?",
        "o": [
-        "Una foto.",
         "Que escribieran sobre el club.",
+        "Entradas.",
         "Dinero.",
-        "Entradas."
+        "Una foto."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "nos pidió que escribiéramos sobre el club"
+       "ev": "nos pidió que escribiéramos sobre el club",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
       }
      ]
     },
@@ -440,50 +638,74 @@
       {
        "s": "¿Cómo se juega al «teléfono roto»?",
        "o": [
-        "Se llama por teléfono.",
-        "Se pasa una frase al oído de persona en persona.",
         "Se escribe una carta.",
-        "Se canta una canción."
+        "Se pasa una frase al oído de persona en persona.",
+        "Se canta una canción.",
+        "Se llama por teléfono."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "La primera le dice una frase al oído a la segunda"
+       "ev": "La primera le dice una frase al oído a la segunda",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué pasa casi siempre al final?",
        "o": [
         "La frase es igual.",
         "La frase es muy diferente.",
-        "Nadie habla.",
-        "Gana la primera persona."
+        "Gana la primera persona.",
+        "Nadie habla."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "la frase final es muy diferente de la original"
+       "ev": "la frase final es muy diferente de la original",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "Según los lingüistas, ¿qué demuestra el juego?",
        "o": [
-        "Que mentimos a propósito.",
-        "Que cambiamos detalles sin darnos cuenta.",
         "Que oímos mal siempre.",
-        "Que el juego es aburrido."
+        "Que el juego es aburrido.",
+        "Que cambiamos detalles sin darnos cuenta.",
+        "Que mentimos a propósito."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "cambiamos detalles sin darnos cuenta"
+       "ev": "cambiamos detalles sin darnos cuenta",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Cuál es la «regla de oro» de los periodistas?",
        "o": [
         "Escribir rápido.",
+        "Publicar en redes.",
         "Comprobar siempre la fuente original.",
-        "Usar muchas fotos.",
-        "Publicar en redes."
+        "Usar muchas fotos."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "comprobar siempre la fuente original"
+       "ev": "comprobar siempre la fuente original",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       }
      ]
     }
@@ -505,10 +727,10 @@
     "Nunca pensé que fuera a aprender tantas cosas en una hora.",
     "Me respondió que le encantaban los grupos de pop de los años setenta.",
     "Me dijo que sí, que había visto a su cantante favorito en 1978.",
+    "Le dije que no me gustaba la música.",
     "Se rio y me dijo que lo había descubierto gracias a mí.",
-    "Al día siguiente me dijo que se había aprendido el estribillo.",
     "Mi abuela nunca ha salido de su pueblo.",
-    "Le dije que no me gustaba la música."
+    "Al día siguiente me dijo que se había aprendido el estribillo."
    ],
    "items": [
     {
@@ -524,13 +746,22 @@
      "e": "回答“是否看过演唱会”。"
     },
     {
-     "a": 3,
+     "a": 4,
      "e": "回答“怎么看 K-pop”。"
     },
     {
-     "a": 4,
+     "a": 6,
      "e": "与“教她一首歌”呼应。"
     }
+   ],
+   "p": [
+    0,
+    1,
+    2,
+    6,
+    3,
+    5,
+    4
    ]
   },
   {
@@ -755,5 +986,6 @@
    "副歌",
    "Se aprendió el estribillo."
   ]
- ]
+ ],
+ "ver": 2
 }

@@ -21,68 +21,104 @@
     {
      "s": "El grupo ___ por SM Entertainment en 2020.",
      "o": [
-      "fue creado",
-      "fue creada",
       "se creó por",
-      "estaba creado"
+      "fue creado",
+      "estaba creado",
+      "fue creada"
      ],
-     "a": 0,
-     "e": "ser + 过去分词，与主语（el grupo）性数一致：fue creado。"
+     "a": 1,
+     "e": "ser + 过去分词，与主语（el grupo）性数一致：fue creado。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Las entradas ___ en menos de una hora.",
      "o": [
-      "fueron vendidas",
       "fue vendida",
       "fueron vendido",
+      "fueron vendidas",
       "estaban vendiendo"
      ],
-     "a": 0,
-     "e": "被动语态：分词与 las entradas 一致。"
+     "a": 2,
+     "e": "被动语态：分词与 las entradas 一致。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "En Corea ___ muchos álbumes físicos cada año.",
      "o": [
+      "venden se",
       "se venden",
-      "se vende",
       "son vendido",
-      "venden se"
+      "se vende"
      ],
-     "a": 0,
-     "e": "被动 se + 复数主语。"
+     "a": 1,
+     "e": "被动 se + 复数主语。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Cuando llegamos, el escenario ya ___ montado.",
      "o": [
       "estaba",
-      "era",
       "fue",
+      "era",
       "había"
      ],
      "a": 0,
-     "e": "estar + 过去分词：表示结果状态。"
+     "e": "estar + 过去分词：表示结果状态。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "La gira ___ anunciada oficialmente en abril.",
      "o": [
-      "fue",
+      "era",
       "estuvo",
       "se",
-      "era"
+      "fue"
      ],
-     "a": 0,
-     "e": "强调动作：ser + 过去分词。"
+     "a": 3,
+     "e": "强调动作：ser + 过去分词。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Los avatares ___ diseñados por un equipo de artistas digitales.",
      "o": [
-      "fueron",
-      "estuvieron",
       "se fueron",
-      "habían"
+      "habían",
+      "fueron",
+      "estuvieron"
      ],
-     "a": 0,
-     "e": "被动语态 + por 引出施事者。"
+     "a": 2,
+     "e": "被动语态 + por 引出施事者。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "El concierto ___ por millones de personas en todo el mundo.",
@@ -93,18 +129,30 @@
       "fue vista"
      ],
      "a": 0,
-     "e": "有施事者时多用 ser + 过去分词；se 被动一般不接 por。"
+     "e": "有施事者时多用 ser + 过去分词；se 被动一般不接 por。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "La puerta del recinto ___ cerrada cuando llegamos.",
      "o": [
-      "ya estaba",
-      "ya era",
       "ya fue",
-      "ya se"
+      "ya se",
+      "ya era",
+      "ya estaba"
      ],
-     "a": 0,
-     "e": "状态：estaba cerrada。"
+     "a": 3,
+     "e": "状态：estaba cerrada。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "___ que el nuevo álbum tendrá diez canciones.",
@@ -115,73 +163,115 @@
       "Se rumorean"
      ],
      "a": 0,
-     "e": "无人称 se：Se rumorea que…"
+     "e": "无人称 se：Se rumorea que…",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Las letras ___ escritas en coreano e inglés.",
      "o": [
-      "están",
       "son estado",
-      "se están",
-      "han siendo"
+      "están",
+      "han siendo",
+      "se están"
      ],
-     "a": 0,
-     "e": "描述结果状态：están escritas。"
+     "a": 1,
+     "e": "描述结果状态：están escritas。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "El récord ___ superado el año pasado.",
      "o": [
+      "se fue",
       "fue",
       "era",
-      "estuvo",
-      "se fue"
+      "estuvo"
      ],
-     "a": 0,
-     "e": "具体时间的动作：fue superado。"
+     "a": 1,
+     "e": "具体时间的动作：fue superado。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "Los premios ___ entregados el próximo sábado.",
      "o": [
-      "serán",
       "estarán",
       "fueron",
-      "son sido"
+      "son sido",
+      "serán"
      ],
-     "a": 0,
-     "e": "将来的被动：serán + 过去分词。"
+     "a": 3,
+     "e": "将来的被动：serán + 过去分词。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Se ___ a las fans más jóvenes que vinieran acompañadas.",
      "o": [
+      "pedido",
       "pidió",
-      "pidieron",
       "pedía a",
-      "pedido"
+      "pidieron"
      ],
-     "a": 0,
-     "e": "无人称 se + 第三人称单数，宾语是人（a las fans）。"
+     "a": 1,
+     "e": "无人称 se + 第三人称单数，宾语是人（a las fans）。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Este tipo de contenido ___ ser consumido con moderación.",
      "o": [
-      "debe",
       "deben",
       "debido",
+      "debe",
       "es debido"
      ],
-     "a": 0,
-     "e": "情态动词 + ser + 过去分词：debe ser consumido。"
+     "a": 2,
+     "e": "情态动词 + ser + 过去分词：debe ser consumido。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "El vídeo ha ___ visto más de cien millones de veces.",
      "o": [
-      "sido",
       "estado",
+      "ser",
       "siendo",
-      "ser"
+      "sido"
      ],
-     "a": 0,
-     "e": "现在完成时被动：ha sido visto。"
+     "a": 3,
+     "e": "现在完成时被动：ha sido visto。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     }
    ]
   },
@@ -199,83 +289,131 @@
    "items": [
     {
      "o": [
-      "fue creado",
       "fue creada",
+      "fue creado",
       "se creó",
       "estaba creado"
      ],
-     "a": 0,
-     "e": "ser + 过去分词，与 aespa（grupo，阳性）一致。"
+     "a": 1,
+     "e": "ser + 过去分词，与 aespa（grupo，阳性）一致。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "fue recibida",
-      "fue recibido",
+      "se recibieron",
       "estaba recibida",
-      "se recibieron"
+      "fue recibido",
+      "fue recibida"
      ],
-     "a": 0,
-     "e": "与 la idea 一致：fue recibida。"
+     "a": 3,
+     "e": "与 la idea 一致：fue recibida。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "estaba",
       "era",
       "fue",
+      "estaba",
       "se"
      ],
-     "a": 0,
-     "e": "estar por encima de = 高于（状态）。"
+     "a": 2,
+     "e": "estar por encima de = 高于（状态）。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "han sido reproducidas",
-      "han sido reproducido",
+      "se ha reproducido",
       "han estado reproducidas",
-      "se ha reproducido"
+      "han sido reproducido",
+      "han sido reproducidas"
      ],
-     "a": 0,
-     "e": "现在完成时被动，分词与 canciones 一致。"
+     "a": 3,
+     "e": "现在完成时被动，分词与 canciones 一致。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "fue elegido",
-      "fue elegida",
       "estuvo elegido",
-      "se eligieron"
+      "se eligieron",
+      "fue elegida"
      ],
      "a": 0,
-     "e": "与 el grupo 一致：fue elegido。"
+     "e": "与 el grupo 一致：fue elegido。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "se publicó",
-      "se publicaron",
+      "estaba publicado",
       "fue publicada",
-      "estaba publicado"
+      "se publicaron",
+      "se publicó"
      ],
-     "a": 0,
-     "e": "被动 se + 单数主语（su segundo álbum）。"
+     "a": 3,
+     "e": "被动 se + 单数主语（su segundo álbum）。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "se anunciaron",
       "se anunció",
-      "fue anunciado",
-      "estaban anunciado"
+      "se anunciaron",
+      "estaban anunciado",
+      "fue anunciado"
      ],
-     "a": 0,
-     "e": "被动 se + 复数主语（los detalles）。"
+     "a": 1,
+     "e": "被动 se + 复数主语（los detalles）。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "está",
-      "es",
+      "se",
       "fue",
-      "se"
+      "es"
      ],
      "a": 0,
-     "e": "estar pensado para = 旨在……（状态）。"
+     "e": "estar pensado para = 旨在……（状态）。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
@@ -285,17 +423,29 @@
       "está extendiendo"
      ],
      "a": 0,
-     "e": "extenderse（自复动词）：el uso se extiende。"
+     "e": "extenderse（自复动词）：el uso se extiende。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
       "ser utilizada",
-      "ser utilizado",
       "estar utilizada",
+      "ser utilizado",
       "utilizarse ya"
      ],
      "a": 0,
-     "e": "debe + ser + 过去分词，与 esta tecnología 一致。"
+     "e": "debe + ser + 过去分词，与 esta tecnología 一致。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     }
    ]
   },
@@ -319,49 +469,73 @@
        "s": "¿Qué caracteriza el concepto de aespa?",
        "o": [
         "Cantar solo en inglés.",
+        "Tener diez miembros.",
         "Existir en un mundo real y otro virtual.",
-        "No tener coreografías.",
-        "Tener diez miembros."
+        "No tener coreografías."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "un grupo que existe en dos mundos"
+       "ev": "un grupo que existe en dos mundos",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cómo fue recibido el concepto al principio?",
        "o": [
         "Con entusiasmo total.",
-        "Con cierta confusión.",
         "Con indiferencia.",
-        "Con prohibiciones."
+        "Con prohibiciones.",
+        "Con cierta confusión."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "fue recibido con cierta confusión"
+       "ev": "fue recibido con cierta confusión",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Cómo ha sido valorado con los años?",
        "o": [
-        "Como un error.",
+        "Como una copia.",
         "Como una de las propuestas más originales.",
-        "Como algo aburrido.",
-        "Como una copia."
+        "Como un error.",
+        "Como algo aburrido."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "ha sido valorado como una de las propuestas más originales"
+       "ev": "ha sido valorado como una de las propuestas más originales",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Hasta cuándo se prolongará la gira?",
        "o": [
-        "Hasta diciembre de 2026.",
-        "Hasta febrero de 2027.",
         "Hasta mayo de 2026.",
-        "No se dice."
+        "No se dice.",
+        "Hasta febrero de 2027.",
+        "Hasta diciembre de 2026."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "se prolongará hasta febrero de 2027"
+       "ev": "se prolongará hasta febrero de 2027",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       }
      ]
     },
@@ -378,50 +552,74 @@
       {
        "s": "¿Qué ha cambiado en el mundo de los cantantes virtuales?",
        "o": [
+        "Los precios.",
         "El público.",
         "La tecnología.",
-        "Los precios.",
         "Los países."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "Lo que ha cambiado es la tecnología"
+       "ev": "Lo que ha cambiado es la tecnología",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Quién diseña estas figuras?",
        "o": [
+        "Nadie.",
         "Los fans.",
-        "Equipos de ilustradores, programadores y músicos.",
         "Los cantantes reales.",
-        "Nadie."
+        "Equipos de ilustradores, programadores y músicos."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "son diseñadas por equipos de ilustradores, programadores y músicos"
+       "ev": "son diseñadas por equipos de ilustradores, programadores y músicos",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Qué ventaja tienen para las empresas?",
        "o": [
-        "Son más baratas de vestir.",
         "No se cansan, no envejecen y no protagonizan escándalos.",
-        "Hablan todos los idiomas.",
-        "No necesitan música."
+        "Son más baratas de vestir.",
+        "No necesitan música.",
+        "Hablan todos los idiomas."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "no se cansan, no envejecen y no protagonizan escándalos"
+       "ev": "no se cansan, no envejecen y no protagonizan escándalos",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué buscan muchos fans en un artista?",
        "o": [
-        "La perfección.",
         "Su humanidad.",
         "Su dinero.",
+        "La perfección.",
         "Su tecnología."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "lo que se busca en un artista es precisamente su humanidad"
+       "ev": "lo que se busca en un artista es precisamente su humanidad",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -439,49 +637,73 @@
        "s": "¿Qué son los «deepfakes»?",
        "o": [
         "Videojuegos.",
-        "Vídeos falsos en los que alguien parece decir o hacer cosas que no ha hecho.",
         "Canciones antiguas.",
+        "Vídeos falsos en los que alguien parece decir o hacer cosas que no ha hecho.",
         "Fotos de conciertos."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "vídeos en los que una persona parece decir o hacer cosas que nunca ha dicho ni hecho"
+       "ev": "vídeos en los que una persona parece decir o hacer cosas que nunca ha dicho ni hecho",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Para qué han sido utilizados en ocasiones?",
        "o": [
-        "Para enseñar idiomas.",
-        "Para difundir noticias falsas o dañar la imagen de famosos.",
         "Para vender entradas.",
+        "Para difundir noticias falsas o dañar la imagen de famosos.",
+        "Para enseñar idiomas.",
         "Para ayudar a los artistas."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "para difundir noticias falsas o para dañar la imagen de famosos"
+       "ev": "para difundir noticias falsas o para dañar la imagen de famosos",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué obligan algunas leyes?",
        "o": [
+        "A borrar todas las redes.",
         "A prohibir la IA.",
         "A indicar cuándo un contenido ha sido generado por IA.",
-        "A pagar más impuestos.",
-        "A borrar todas las redes."
+        "A pagar más impuestos."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "indicar claramente cuándo un contenido ha sido generado por inteligencia artificial"
+       "ev": "indicar claramente cuándo un contenido ha sido generado por inteligencia artificial",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué recomiendan los expertos?",
        "o": [
-        "Compartir todo rápidamente.",
         "Comprobar el origen antes de compartir.",
-        "No usar internet.",
-        "Creer en todo lo que se ve."
+        "Creer en todo lo que se ve.",
+        "Compartir todo rápidamente.",
+        "No usar internet."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "comprobar siempre su origen antes de compartirlos"
+       "ev": "comprobar siempre su origen antes de compartirlos",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       }
      ]
     }
@@ -500,35 +722,44 @@
     "Finalmente, el vídeo es revisado por la agencia antes de ser publicado. {4}"
    ],
    "options": [
-    "Muchas personas desconocen cuántos profesionales participan en él.",
-    "Así, el equipo sabe exactamente qué planos se necesitarán cada día.",
-    "Por eso una sola escena puede llevar una jornada completa de trabajo.",
-    "Es en esta fase cuando se añaden los efectos digitales y se corrige el color.",
     "Solo entonces se fija la fecha de estreno y se anuncia a los fans.",
+    "Muchas personas desconocen cuántos profesionales participan en él.",
+    "Es en esta fase cuando se añaden los efectos digitales y se corrige el color.",
+    "Por eso una sola escena puede llevar una jornada completa de trabajo.",
     "Los vídeos musicales siempre se graban en un solo día.",
+    "Así, el equipo sabe exactamente qué planos se necesitarán cada día.",
     "Los fans no pueden ver los vídeos en internet."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 1,
      "e": "总起：很多人不知道有多少专业人员参与。"
     },
     {
-     "a": 1,
+     "a": 5,
      "e": "解释分镜的作用。"
     },
     {
-     "a": 2,
+     "a": 3,
      "e": "解释为什么一个场景要拍一整天。"
     },
     {
-     "a": 3,
+     "a": 2,
      "e": "后期制作的内容。"
     },
     {
-     "a": 4,
+     "a": 0,
      "e": "审核之后才确定上线日期。"
     }
+   ],
+   "p": [
+    4,
+    0,
+    3,
+    2,
+    5,
+    1,
+    6
    ]
   },
   {
@@ -740,5 +971,6 @@
    "n.f.",
    "后期制作"
   ]
- ]
+ ],
+ "ver": 2
 }

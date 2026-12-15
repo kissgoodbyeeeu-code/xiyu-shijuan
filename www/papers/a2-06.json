@@ -28,7 +28,13 @@
       "son"
      ],
      "a": 0,
-     "e": "身份用 ser。"
+     "e": "身份用 ser。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "El fanmeeting ___ en un teatro de Madrid.",
@@ -39,73 +45,115 @@
       "son"
      ],
      "a": 0,
-     "e": "活动地点用 ser。"
+     "e": "活动地点用 ser。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Las entradas ya ___ agotadas.",
      "o": [
-      "son",
+      "es",
       "están",
-      "hay",
-      "es"
+      "son",
+      "hay"
      ],
      "a": 1,
-     "e": "结果状态用 estar。"
+     "e": "结果状态用 estar。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Rei es de Japón, pero ahora ___ en Corea.",
      "o": [
       "vive",
-      "es",
       "hay",
-      "está a"
+      "está a",
+      "es"
      ],
      "a": 0,
-     "e": "居住地：vive en…"
+     "e": "居住地：vive en…",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Cuando era pequeña, Wonyoung ya ___ muy alta.",
      "o": [
-      "era",
-      "estaba",
       "fue",
-      "es"
+      "es",
+      "era",
+      "estaba"
      ],
-     "a": 0,
-     "e": "外貌特征用 ser，过去背景用未完成过去时。"
+     "a": 2,
+     "e": "外貌特征用 ser，过去背景用未完成过去时。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Mi hermana ___ de Yujin cuando la vio en un programa.",
      "o": [
       "se enamoró",
+      "enamoraba",
       "enamoró",
-      "se enamoraba",
-      "enamoraba"
+      "se enamoraba"
      ],
      "a": 0,
-     "e": "enamorarse de 代词式，一次性事件。"
+     "e": "enamorarse de 代词式，一次性事件。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Después del concierto, nosotras ___ en el hotel.",
      "o": [
-      "nos quedamos",
-      "quedamos",
       "se quedaron",
-      "quedaron"
+      "quedaron",
+      "nos quedamos",
+      "quedamos"
      ],
-     "a": 0,
-     "e": "quedarse = 留下，nos 随主语。"
+     "a": 2,
+     "e": "quedarse = 留下，nos 随主语。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "¡Qué rica ___ esta tarta! (今天吃的)",
      "o": [
       "es",
-      "está",
+      "son",
       "hay",
-      "son"
+      "está"
      ],
-     "a": 1,
-     "e": "estar rico = 好吃。"
+     "a": 3,
+     "e": "estar rico = 好吃。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     }
    ]
   },
@@ -122,83 +170,131 @@
    "items": [
     {
      "o": [
-      "debutó",
-      "debutaba",
+      "debuta",
       "ha debutado",
-      "debuta"
+      "debutó",
+      "debutaba"
      ],
-     "a": 0,
-     "e": "具体日期，简单过去时。"
+     "a": 2,
+     "e": "具体日期，简单过去时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "es",
-      "está",
+      "son",
       "hay",
-      "son"
+      "es",
+      "está"
      ],
-     "a": 0,
-     "e": "身份：es la líder。"
+     "a": 2,
+     "e": "身份：es la líder。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "parecen",
       "son parecen",
       "están parecido",
-      "parece"
+      "parece",
+      "parecen"
      ],
-     "a": 0,
-     "e": "parecer = 看起来，主语复数 parecen。"
+     "a": 3,
+     "e": "parecer = 看起来，主语复数 parecen。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "estuve",
+      "era",
+      "fui",
+      "estaba"
+     ],
+     "a": 3,
+     "e": "过去暂时的心情，背景用 estaba。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "íbamos",
+      "hemos ido",
+      "vamos",
+      "fuimos"
+     ],
+     "a": 3,
+     "e": "el año pasado 的一次性事件。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
       "estaba",
-      "era",
-      "estuve",
-      "fui"
-     ],
-     "a": 0,
-     "e": "过去暂时的心情，背景用 estaba。"
-    },
-    {
-     "o": [
-      "fuimos",
-      "íbamos",
-      "hemos ido",
-      "vamos"
-     ],
-     "a": 0,
-     "e": "el año pasado 的一次性事件。"
-    },
-    {
-     "o": [
       "fue",
       "estuvo",
-      "era",
-      "estaba"
+      "era"
      ],
-     "a": 0,
-     "e": "活动在哪里举行用 ser，简单过去时 fue。"
+     "a": 1,
+     "e": "活动在哪里举行用 ser，简单过去时 fue。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "Estuvimos",
-      "Fuimos",
       "Éramos",
-      "Hemos"
+      "Estuvimos",
+      "Hemos",
+      "Fuimos"
      ],
-     "a": 0,
-     "e": "在某地待了多久：estuvimos（estar 不规则简单过去时）。"
+     "a": 1,
+     "e": "在某地待了多久：estuvimos（estar 不规则简单过去时）。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "o": [
       "se quedó",
+      "quedaba",
       "quedó",
-      "se quedaba",
-      "quedaba"
+      "se quedaba"
      ],
      "a": 0,
-     "e": "quedarse en la cama = 待在床上。"
+     "e": "quedarse en la cama = 待在床上。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -228,43 +324,67 @@
        ],
        "a": 1,
        "e": "Debutó en 2021 con «Eleven»。",
-       "ev": "Debutó en 2021 con «Eleven»"
+       "ev": "Debutó en 2021 con «Eleven»",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cuál fue su gran éxito un año después?",
        "o": [
+        "«Next Level».",
         "«Eleven».",
         "«Love Dive».",
-        "«Next Level».",
         "«Supernova»."
        ],
-       "a": 1,
+       "a": 2,
        "e": "un año después tuvo un gran éxito con «Love Dive»。",
-       "ev": "tuvo un gran éxito con «Love Dive»"
+       "ev": "tuvo un gran éxito con «Love Dive»",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "Según el texto, IVE da a muchas jóvenes ___.",
        "o": [
-        "miedo",
         "confianza",
         "trabajo",
-        "dinero"
+        "dinero",
+        "miedo"
        ],
-       "a": 1,
+       "a": 0,
        "e": "IVE les da confianza。",
-       "ev": "IVE les da confianza"
+       "ev": "IVE les da confianza",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Por qué es conocida Liz?",
        "o": [
+        "Por ser la más joven.",
         "Por su baile.",
-        "Por su voz dulce.",
         "Por ser la líder.",
-        "Por ser la más joven."
+        "Por su voz dulce."
        ],
-       "a": 1,
+       "a": 3,
        "e": "Liz es conocida por su voz dulce。",
-       "ev": "Liz es conocida por su voz dulce"
+       "ev": "Liz es conocida por su voz dulce",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       }
      ]
     },
@@ -282,50 +402,74 @@
       {
        "s": "¿Cómo estaba Noa aquel día?",
        "o": [
-        "Cansada.",
-        "Muy emocionada.",
         "Enfadada.",
-        "Enferma."
+        "Muy emocionada.",
+        "Enferma.",
+        "Cansada."
        ],
        "a": 1,
        "e": "yo estaba tan emocionada。",
-       "ev": "yo estaba tan emocionada"
+       "ev": "yo estaba tan emocionada",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Cómo era el teatro?",
        "o": [
-        "Grande y moderno.",
+        "Al aire libre.",
         "Pequeño y muy bonito.",
         "Sucio.",
-        "Al aire libre."
+        "Grande y moderno."
        ],
        "a": 1,
        "e": "el teatro era pequeño y muy bonito。",
-       "ev": "el teatro era pequeño y muy bonito"
+       "ev": "el teatro era pequeño y muy bonito",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué hizo el público cuando Rei habló en español?",
        "o": [
-        "Se fue.",
-        "Gritó.",
         "Lloró en silencio.",
-        "Se sentó."
+        "Se fue.",
+        "Se sentó.",
+        "Gritó."
        ],
-       "a": 1,
+       "a": 3,
        "e": "todo el público gritó。",
-       "ev": "todo el público gritó"
+       "ev": "todo el público gritó",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Qué pasó después del fanmeeting?",
        "o": [
+        "Noa volvió a entrar.",
         "Noa se perdió.",
         "Noa hizo nuevas amigas.",
-        "Noa conoció a Rei.",
-        "Noa volvió a entrar."
+        "Noa conoció a Rei."
        ],
-       "a": 1,
+       "a": 2,
        "e": "Desde entonces somos amigas。",
-       "ev": "Desde entonces somos amigas"
+       "ev": "Desde entonces somos amigas",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       }
      ]
     }
@@ -463,5 +607,6 @@
    "剧院",
    "El teatro era pequeño."
   ]
- ]
+ ],
+ "ver": 2
 }

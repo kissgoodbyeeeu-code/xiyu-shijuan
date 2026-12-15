@@ -21,57 +21,87 @@
     {
      "s": "MEOVV debutó en 2024 con una canción que se ___ «MEOW».",
      "o": [
-      "llamaba",
-      "llame",
       "llamara",
-      "llamará"
+      "llamará",
+      "llamaba",
+      "llame"
      ],
-     "a": 0,
-     "e": "过去的描写：未完成过去时。"
+     "a": 2,
+     "e": "过去的描写：未完成过去时。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Espero que MEOVV ___ pronto una gira mundial.",
      "o": [
-      "haga",
       "hace",
+      "hizo",
       "hará",
-      "hizo"
+      "haga"
      ],
-     "a": 0,
-     "e": "esperar que + 虚拟式。"
+     "a": 3,
+     "e": "esperar que + 虚拟式。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Si ___ entradas, iría a verlas a Seúl.",
      "o": [
-      "tuviera",
-      "tengo",
       "tendría",
-      "tenga"
+      "tuviera",
+      "tenga",
+      "tengo"
      ],
-     "a": 0,
-     "e": "与现实相反：si + 虚拟式过去时。"
+     "a": 1,
+     "e": "与现实相反：si + 虚拟式过去时。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Gawon dijo que ___ que el grupo fuera conocido como «Meovvchelin».",
      "o": [
-      "quería",
-      "quiere",
       "querrá",
-      "quiera"
+      "quería",
+      "quiera",
+      "quiere"
      ],
-     "a": 0,
-     "e": "过去转述：querer → quería。"
+     "a": 1,
+     "e": "过去转述：querer → quería。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Cuando ___ su próximo álbum, lo compraré.",
      "o": [
       "saquen",
-      "sacan",
       "sacarán",
-      "sacaron"
+      "sacaron",
+      "sacan"
      ],
      "a": 0,
-     "e": "cuando 指将来 + 虚拟式。"
+     "e": "cuando 指将来 + 虚拟式。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Antes de debutar, las chicas ya ___ durante años.",
@@ -82,106 +112,166 @@
       "entrenarán"
      ],
      "a": 0,
-     "e": "过去的过去：过去完成时。"
+     "e": "过去的过去：过去完成时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "No creo que el grupo ___ de estilo pronto.",
      "o": [
-      "cambie",
       "cambia",
+      "cambie",
       "cambiará",
       "cambió"
      ],
-     "a": 0,
-     "e": "no creer que + 虚拟式。"
+     "a": 1,
+     "e": "no creer que + 虚拟式。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Es increíble que ___ (ellas) tan jóvenes y tan profesionales.",
      "o": [
       "sean",
-      "son",
       "serán",
+      "son",
       "fueron"
      ],
      "a": 0,
-     "e": "评价 + 虚拟式。"
+     "e": "评价 + 虚拟式。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "El productor ___ trabaja con MEOVV es Teddy.",
      "o": [
-      "que",
       "cuyo",
       "lo que",
+      "que",
       "donde"
      ],
-     "a": 0,
-     "e": "关系代词 que。"
+     "a": 2,
+     "e": "关系代词 que。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "___ más me gusta del grupo es su seguridad.",
      "o": [
-      "Lo que",
-      "El que",
+      "Cuyo",
       "Que",
-      "Cuyo"
+      "Lo que",
+      "El que"
      ],
-     "a": 0,
-     "e": "中性 lo que。"
+     "a": 2,
+     "e": "中性 lo que。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Me pidió que le ___ el nuevo EP.",
      "o": [
       "regalara",
-      "regalo",
       "regalaré",
+      "regalo",
       "regale ya"
      ],
      "a": 0,
-     "e": "过去转述的请求：que + 虚拟式过去时。"
+     "e": "过去转述的请求：que + 虚拟式过去时。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "En esta tienda ___ álbumes de todos los grupos.",
      "o": [
+      "venden se",
       "se venden",
       "se vende",
-      "venden se",
       "se vendemos"
      ],
-     "a": 0,
-     "e": "被动 se + 复数主语。"
+     "a": 1,
+     "e": "被动 se + 复数主语。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Aunque ___ cansada, seguiré ensayando.",
      "o": [
+      "estuve",
       "esté",
-      "estoy ya",
       "estaré",
-      "estuve"
+      "estoy ya"
      ],
-     "a": 0,
-     "e": "假设性让步：aunque + 虚拟式。"
+     "a": 1,
+     "e": "假设性让步：aunque + 虚拟式。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "No ___ (tú) el final del vídeo, ¡quiero verlo yo!",
      "o": [
-      "me cuentes",
-      "me cuentas",
       "cuéntame",
+      "me cuentas",
+      "me cuentes",
       "me contarás"
      ],
-     "a": 0,
-     "e": "否定命令：no me cuentes。"
+     "a": 2,
+     "e": "否定命令：no me cuentes。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "¿Qué ___ tú si fueras miembro de un grupo de K-pop?",
      "o": [
-      "harías",
       "harás",
-      "haces",
-      "hicieras"
+      "hicieras",
+      "harías",
+      "haces"
      ],
-     "a": 0,
-     "e": "假设提问：条件式。"
+     "a": 2,
+     "e": "假设提问：条件式。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     }
    ]
   },
@@ -199,103 +289,163 @@
    "items": [
     {
      "o": [
-      "Debutaron",
-      "Debutaban",
       "Habían debutado",
-      "Debuten"
+      "Debuten",
+      "Debutaban",
+      "Debutaron"
      ],
-     "a": 0,
-     "e": "过去具体事件：简单过去时。"
+     "a": 3,
+     "e": "过去具体事件：简单过去时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "había",
-      "ha",
       "haya",
+      "ha",
       "habría"
      ],
      "a": 0,
-     "e": "转述：已完成的变化 → 过去完成时。"
+     "e": "转述：已完成的变化 → 过去完成时。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "querían",
-      "quieren",
       "quisieran",
-      "querrán"
+      "quieren",
+      "querrán",
+      "querían"
      ],
-     "a": 0,
-     "e": "转述：quieren → querían。"
+     "a": 3,
+     "e": "转述：quieren → querían。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "gustaría",
-      "gusta",
+      "gustará",
       "guste",
-      "gustará"
+      "gustaría",
+      "gusta"
      ],
-     "a": 0,
-     "e": "委婉愿望：le gustaría。"
+     "a": 2,
+     "e": "委婉愿望：le gustaría。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "llamaran",
       "llaman",
       "llamarán",
-      "llamen ya"
+      "llamen ya",
+      "llamaran"
      ],
-     "a": 0,
-     "e": "gustaría que + 虚拟式过去时。"
+     "a": 3,
+     "e": "gustaría que + 虚拟式过去时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "habían preparado",
-      "prepararon ya",
       "preparan",
-      "preparen"
+      "preparen",
+      "prepararon ya",
+      "habían preparado"
      ],
-     "a": 0,
-     "e": "过去的过去：过去完成时。"
+     "a": 3,
+     "e": "过去的过去：过去完成时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "sigue",
       "siga",
-      "siguiera",
-      "seguirá"
+      "sigue",
+      "seguirá",
+      "siguiera"
      ],
-     "a": 0,
-     "e": "真实条件：si + 陈述式现在时。"
+     "a": 1,
+     "e": "真实条件：si + 陈述式现在时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "hará",
       "haga",
+      "hacía",
       "hiciera",
-      "hacía"
+      "hará"
      ],
-     "a": 0,
-     "e": "主句将来时。"
+     "a": 3,
+     "e": "主句将来时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "tenga",
       "tiene",
       "tendrá",
+      "tenga",
       "tuvo"
      ],
-     "a": 0,
-     "e": "esperar que + 虚拟式。"
+     "a": 2,
+     "e": "esperar que + 虚拟式。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "anuncien",
-      "anuncian",
+      "anunciaron",
       "anunciarán",
-      "anunciaron"
+      "anuncien",
+      "anuncian"
      ],
-     "a": 0,
-     "e": "cuando 指将来 + 虚拟式。"
+     "a": 2,
+     "e": "cuando 指将来 + 虚拟式。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     }
    ]
   },
@@ -318,26 +468,38 @@
       {
        "s": "¿Cuándo debutó MEOVV?",
        "o": [
-        "En septiembre de 2024.",
-        "En mayo de 2025.",
+        "En octubre de 2026.",
         "En junio de 2026.",
-        "En octubre de 2026."
+        "En mayo de 2025.",
+        "En septiembre de 2024."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第一段。",
-       "ev": "debutó el 4 de septiembre de 2024"
+       "ev": "debutó el 4 de septiembre de 2024",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Quién fundó The Black Label?",
        "o": [
-        "Jennie.",
+        "Bang Si-hyuk.",
         "Teddy.",
         "Rosé.",
-        "Bang Si-hyuk."
+        "Jennie."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "la agencia fundada por Teddy"
+       "ev": "la agencia fundada por Teddy",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Cuál es la canción principal de «BITE NOW»?",
@@ -349,19 +511,31 @@
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "La canción principal es «DDI RO RI»"
+       "ev": "La canción principal es «DDI RO RI»",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué refleja el título «BITE NOW», según el grupo?",
        "o": [
-        "Su amor por la comida.",
         "Su deseo de «morder» todas las posibilidades musicales.",
         "Su miedo a los gatos.",
-        "Su cansancio."
+        "Su cansancio.",
+        "Su amor por la comida."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "refleja su deseo de «morder» todas las posibilidades musicales"
+       "ev": "refleja su deseo de «morder» todas las posibilidades musicales",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       }
      ]
     },
@@ -378,50 +552,74 @@
       {
        "s": "¿Qué hacen los productores?",
        "o": [
-        "Venden entradas.",
         "Eligen canciones, dirigen grabaciones y deciden el sonido.",
         "Diseñan la ropa.",
+        "Venden entradas.",
         "Conducen el autobús del grupo."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "eligen las canciones, dirigen las grabaciones y deciden qué sonido tendrá cada grupo"
+       "ev": "eligen las canciones, dirigen las grabaciones y deciden qué sonido tendrá cada grupo",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué esperan los fans de un productor conocido?",
        "o": [
-        "Un estilo determinado.",
+        "Nada.",
         "Conciertos gratis.",
         "Un grupo masculino.",
-        "Nada."
+        "Un estilo determinado."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第二段。",
-       "ev": "los fans ya esperan un estilo determinado"
+       "ev": "los fans ya esperan un estilo determinado",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Por qué puede ser una presión?",
        "o": [
-        "Porque el público compara el nuevo grupo con los anteriores.",
+        "Porque se trabaja de noche.",
         "Porque cuesta dinero.",
-        "Porque no hay fans.",
-        "Porque se trabaja de noche."
+        "Porque el público compara el nuevo grupo con los anteriores.",
+        "Porque no hay fans."
        ],
-       "a": 0,
+       "a": 2,
        "e": "第二段。",
-       "ev": "el público compara siempre el nuevo grupo con los anteriores"
+       "ev": "el público compara siempre el nuevo grupo con los anteriores",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué intentan demostrar los grupos jóvenes?",
        "o": [
-        "Que son copias.",
         "Que tienen una identidad propia.",
-        "Que son mayores.",
-        "Que no les gusta la música."
+        "Que son copias.",
+        "Que no les gusta la música.",
+        "Que son mayores."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "tienen una identidad propia"
+       "ev": "tienen una identidad propia",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿Qué les pidió la profesora?",
        "o": [
-        "Un examen.",
         "Una carta a su «yo» de septiembre.",
+        "Un examen.",
         "Una canción.",
         "Un vídeo."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "nos pidió que escribiéramos una carta a nuestro «yo» de septiembre"
+       "ev": "nos pidió que escribiéramos una carta a nuestro «yo» de septiembre",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cómo estaba la autora en septiembre?",
        "o": [
+        "Aburrida.",
         "Muy segura.",
-        "No se atrevía a hablar en clase.",
         "Enfadada.",
-        "Aburrida."
+        "No se atrevía a hablar en clase."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "En septiembre no me atrevía a hablar en clase"
+       "ev": "En septiembre no me atrevía a hablar en clase",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Qué le sorprendió?",
        "o": [
-        "Que la profesora fuera de Corea.",
         "Que sus compañeros también vieran dramas.",
         "Que no hubiera exámenes.",
-        "Que la clase fuera en inglés."
+        "Que la clase fuera en inglés.",
+        "Que la profesora fuera de Corea."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "Me sorprendió que mis compañeros también vieran dramas chinos y coreanos"
+       "ev": "Me sorprendió que mis compañeros también vieran dramas chinos y coreanos",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué espera para el año que viene?",
        "o": [
-        "Dejar el español.",
-        "Que su nivel siga mejorando.",
         "Cambiar de instituto.",
+        "Que su nivel siga mejorando.",
+        "Dejar el español.",
         "Ir a Corea."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "Espero que el año que viene mi nivel siga mejorando"
+       "ev": "Espero que el año que viene mi nivel siga mejorando",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       }
      ]
     }
@@ -501,35 +723,44 @@
     "Para el año que viene, mi objetivo es leer un libro entero en español. {4}"
    ],
    "options": [
-    "Este año he aprendido más de lo que pensaba.",
-    "No entendía por qué había que usarlo después de algunas palabras.",
-    "Al ver los episodios con subtítulos en español, aprendía expresiones sin darme cuenta.",
-    "Antes me daba vergüenza equivocarme; ahora sé que es parte del proceso.",
-    "Quizá empiece con una novela corta, para no desanimarme.",
     "El español no tiene verbos irregulares.",
-    "Nunca he visto una serie en mi vida."
+    "Quizá empiece con una novela corta, para no desanimarme.",
+    "Este año he aprendido más de lo que pensaba.",
+    "Nunca he visto una serie en mi vida.",
+    "Antes me daba vergüenza equivocarme; ahora sé que es parte del proceso.",
+    "Al ver los episodios con subtítulos en español, aprendía expresiones sin darme cuenta.",
+    "No entendía por qué había que usarlo después de algunas palabras."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 2,
      "e": "总起：今年学到了很多。"
     },
     {
-     "a": 1,
+     "a": 6,
      "e": "与“一开始虚拟式很难”呼应。"
     },
     {
-     "a": 2,
+     "a": 5,
      "e": "解释剧集为什么有帮助。"
     },
     {
-     "a": 3,
+     "a": 4,
      "e": "与“从错误中学习”呼应。"
     },
     {
-     "a": 4,
+     "a": 1,
      "e": "与“读完一本书”的目标呼应。"
     }
+   ],
+   "p": [
+    5,
+    4,
+    0,
+    6,
+    3,
+    2,
+    1
    ]
   },
   {
@@ -753,5 +984,6 @@
    "泄气",
    "Para no desanimarme."
   ]
- ]
+ ],
+ "ver": 2
 }

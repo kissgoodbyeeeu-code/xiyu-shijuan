@@ -21,167 +21,257 @@
     {
      "s": "Si ITZY ___ a España el año que viene, iré a verlas.",
      "o": [
-      "viene",
-      "viniera",
       "vendrá",
-      "hubiera venido"
+      "viniera",
+      "hubiera venido",
+      "viene"
      ],
-     "a": 0,
-     "e": "真实可能的条件：si + 陈述式现在时（不用将来时）。"
+     "a": 3,
+     "e": "真实可能的条件：si + 陈述式现在时（不用将来时）。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Si ___ más tiempo libre, aprendería sus coreografías.",
      "o": [
-      "tuviera",
-      "tengo",
+      "hubiera tenido",
       "tendría",
-      "hubiera tenido"
+      "tuviera",
+      "tengo"
      ],
-     "a": 0,
-     "e": "现在不太可能的条件：si + 虚拟式过去时，主句条件式。"
+     "a": 2,
+     "e": "现在不太可能的条件：si + 虚拟式过去时，主句条件式。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Si no hubieran ensayado tanto, el concierto no ___ tan perfecto.",
      "o": [
-      "habría salido",
-      "saldría",
       "sale",
-      "salió"
+      "saldría",
+      "salió",
+      "habría salido"
      ],
-     "a": 0,
-     "e": "与过去事实相反：si + 虚拟式过去完成时，主句条件完成时。"
+     "a": 3,
+     "e": "与过去事实相反：si + 虚拟式过去完成时，主句条件完成时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Si hubiera comprado las entradas ayer, ahora ___ en primera fila.",
      "o": [
-      "estaría",
       "habría estado",
       "estoy",
-      "estaré"
+      "estaré",
+      "estaría"
      ],
-     "a": 0,
-     "e": "混合条件句：过去的条件，现在的结果 → 条件式。"
+     "a": 3,
+     "e": "混合条件句：过去的条件，现在的结果 → 条件式。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Si fuera más valiente, ___ al casting el mes pasado.",
      "o": [
-      "me habría presentado",
-      "me presentaría",
       "me presento",
-      "me presenté"
+      "me presenté",
+      "me presentaría",
+      "me habría presentado"
      ],
-     "a": 0,
-     "e": "混合条件句：现在的特征，过去的结果 → 条件完成时。"
+     "a": 3,
+     "e": "混合条件句：现在的特征，过去的结果 → 条件完成时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "___ estudies, no aprobarás.",
      "o": [
-      "Como no",
-      "Si no",
       "Siempre que",
-      "En caso de"
+      "Si no",
+      "En caso de",
+      "Como no"
      ],
-     "a": 0,
-     "e": "como + 虚拟式表示条件（警告）：如果不……"
+     "a": 3,
+     "e": "como + 虚拟式表示条件（警告）：如果不……",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Te presto mis apuntes ___ me los devuelvas mañana.",
      "o": [
       "siempre que",
       "si",
-      "aunque",
-      "porque"
+      "porque",
+      "aunque"
      ],
      "a": 0,
-     "e": "siempre que + 虚拟式 = 只要。"
+     "e": "siempre que + 虚拟式 = 只要。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "___ de que llueva, el festival se celebrará en el pabellón.",
      "o": [
       "En caso",
-      "Si",
       "Como",
+      "Si",
       "Siempre"
      ],
      "a": 0,
-     "e": "en caso de que + 虚拟式 = 万一。"
+     "e": "en caso de que + 虚拟式 = 万一。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Iremos al concierto ___ consigamos entradas.",
      "o": [
-      "con tal de que",
-      "si",
       "aunque",
-      "porque"
+      "porque",
+      "si",
+      "con tal de que"
      ],
-     "a": 0,
-     "e": "con tal de que + 虚拟式 = 只要。"
+     "a": 3,
+     "e": "con tal de que + 虚拟式 = 只要。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "No iré ___ me paguen el viaje.",
      "o": [
       "a menos que",
-      "si",
+      "aunque no",
       "como",
-      "aunque no"
+      "si"
      ],
      "a": 0,
-     "e": "a menos que + 虚拟式 = 除非。"
+     "e": "a menos que + 虚拟式 = 除非。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "De ___ sabido que venían, habría ido al aeropuerto.",
      "o": [
-      "haber",
       "hubiera",
+      "he",
       "habiendo",
-      "he"
+      "haber"
      ],
-     "a": 0,
-     "e": "de + haber + 过去分词 = si hubiera…"
+     "a": 3,
+     "e": "de + haber + 过去分词 = si hubiera…",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Si me ___ invitado, habría ido a la fiesta.",
      "o": [
       "hubieras",
-      "habrías",
       "habías",
-      "has"
+      "has",
+      "habrías"
      ],
      "a": 0,
-     "e": "si + 虚拟式过去完成时。"
+     "e": "si + 虚拟式过去完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Si mañana ___ sol, iremos a la playa.",
      "o": [
+      "hará",
       "hace",
-      "haga",
       "hiciera",
-      "hará"
+      "haga"
      ],
-     "a": 0,
-     "e": "真实条件：陈述式现在时。"
+     "a": 1,
+     "e": "真实条件：陈述式现在时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Si yo ___ tú, no le diría nada.",
      "o": [
-      "fuera",
+      "soy",
       "era",
       "sería",
-      "soy"
+      "fuera"
      ],
-     "a": 0,
-     "e": "固定表达：si yo fuera tú。"
+     "a": 3,
+     "e": "固定表达：si yo fuera tú。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Excepto si ___, el partido se jugará a las ocho.",
      "o": [
+      "lloviera",
       "llueve",
       "llueva",
-      "lloviera",
       "lloverá"
      ],
-     "a": 0,
-     "e": "excepto si + 陈述式。"
+     "a": 1,
+     "e": "excepto si + 陈述式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     }
    ]
   },
@@ -200,92 +290,146 @@
     {
      "o": [
       "hubiera",
+      "haya",
       "habría",
-      "había",
-      "haya"
+      "había"
      ],
      "a": 0,
-     "e": "与过去事实相反：si no hubiera apostado。"
+     "e": "与过去事实相反：si no hubiera apostado。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "hubiera elegido",
-      "eligiera ya",
+      "elige",
       "habría elegido",
-      "elige"
+      "eligiera ya"
      ],
      "a": 0,
-     "e": "过去的条件：si + 虚拟式过去完成时。"
+     "e": "过去的条件：si + 虚拟式过去完成时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "tendría",
-      "habría tenido",
       "tiene",
+      "habría tenido",
+      "tendría",
       "tendrá"
      ],
-     "a": 0,
-     "e": "混合条件句：过去条件 → 现在结果（hoy）：条件式。"
+     "a": 2,
+     "e": "混合条件句：过去条件 → 现在结果（hoy）：条件式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "o": [
+      "tiene",
       "tendría",
       "tuviera",
-      "tiene",
       "tenga"
      ],
-     "a": 0,
-     "e": "与上一空并列：条件式。"
+     "a": 1,
+     "e": "与上一空并列：条件式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "hubiera",
       "habría",
       "había",
+      "hubiera",
       "haya"
      ],
-     "a": 0,
-     "e": "si + 虚拟式过去完成时。"
+     "a": 2,
+     "e": "si + 虚拟式过去完成时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
+      "habrá",
       "habría",
       "hubiera",
-      "había",
-      "habrá"
+      "había"
      ],
-     "a": 0,
-     "e": "主句：条件完成时。"
+     "a": 1,
+     "e": "主句：条件完成时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
+      "hubiera tenido",
       "tuviera",
       "tengo",
-      "tendría",
-      "hubiera tenido"
+      "tendría"
      ],
-     "a": 0,
-     "e": "现在的假设：si + 虚拟式过去时。"
+     "a": 1,
+     "e": "现在的假设：si + 虚拟式过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "hubiera",
       "habría",
-      "había",
-      "haya"
+      "haya",
+      "había"
      ],
      "a": 0,
-     "e": "si + 虚拟式过去完成时。"
+     "e": "si + 虚拟式过去完成时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "habrían",
       "hubieran",
+      "habrían",
       "habían",
       "han"
      ],
-     "a": 0,
-     "e": "主句：条件完成时。"
+     "a": 1,
+     "e": "主句：条件完成时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
@@ -295,7 +439,13 @@
       "a menos que"
      ],
      "a": 0,
-     "e": "时间：en cuanto + 虚拟式（一旦……）。"
+     "e": "时间：en cuanto + 虚拟式（一旦……）。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -319,49 +469,73 @@
        "s": "¿Por qué cantar en directo es un reto para ITZY?",
        "o": [
         "Porque no ensayan.",
-        "Porque sus coreografías son muy intensas.",
         "Porque cantan en muchos idiomas.",
+        "Porque sus coreografías son muy intensas.",
         "Porque no tienen micrófono."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "cantar en directo mientras bailan supone un reto enorme"
+       "ev": "cantar en directo mientras bailan supone un reto enorme",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Dónde terminó la gira «TUNNEL VISION»?",
        "o": [
         "En Seúl.",
-        "En Londres.",
         "En Singapur.",
+        "En Londres.",
         "En Marruecos."
        ],
-       "a": 2,
+       "a": 1,
        "e": "第二段。",
-       "ev": "terminó en Singapur en octubre"
+       "ev": "terminó en Singapur en octubre",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué hizo el grupo en junio de 2026?",
        "o": [
         "Se separó.",
-        "Fue cabeza de cartel en un festival en Marruecos.",
         "Grabó una película.",
+        "Fue cabeza de cartel en un festival en Marruecos.",
         "Cambió de agencia."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "fue uno de los cabezas de cartel del festival Mawazine"
+       "ev": "fue uno de los cabezas de cartel del festival Mawazine",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "Según los coreógrafos, ¿qué permite al grupo sostener su nivel?",
        "o": [
-        "Un entrenamiento físico riguroso durante años.",
         "La suerte.",
         "Los efectos especiales.",
-        "Cantar en playback."
+        "Cantar en playback.",
+        "Un entrenamiento físico riguroso durante años."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第三段。",
-       "ev": "si el grupo no hubiera mantenido un entrenamiento físico tan riguroso"
+       "ev": "si el grupo no hubiera mantenido un entrenamiento físico tan riguroso",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       }
      ]
     },
@@ -379,49 +553,73 @@
        "s": "¿Cómo llaman los psicólogos a la pregunta «¿qué habría pasado si…?»?",
        "o": [
         "Pensamiento positivo.",
-        "Pensamiento contrafactual.",
         "Pensamiento mágico.",
+        "Pensamiento contrafactual.",
         "Pensamiento lógico."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "la llaman «pensamiento contrafactual»"
+       "ev": "la llaman «pensamiento contrafactual»",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Por qué puede ser útil este pensamiento?",
        "o": [
-        "Porque nos ayuda a aprender de los errores.",
         "Porque nos hace olvidar.",
-        "Porque es divertido.",
-        "Porque cambia el pasado."
+        "Porque cambia el pasado.",
+        "Porque nos ayuda a aprender de los errores.",
+        "Porque es divertido."
        ],
-       "a": 0,
+       "a": 2,
        "e": "第二段。",
-       "ev": "nos ayuda a aprender de los errores"
+       "ev": "nos ayuda a aprender de los errores",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué ocurre si se convierte en una obsesión?",
        "o": [
-        "Mejora la memoria.",
         "Puede generar arrepentimiento y ansiedad.",
-        "Desaparece.",
-        "Nos hace más felices."
+        "Mejora la memoria.",
+        "Nos hace más felices.",
+        "Desaparece."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "puede generar arrepentimiento y ansiedad"
+       "ev": "puede generar arrepentimiento y ansiedad",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué recomiendan los expertos?",
        "o": [
         "No pensar nunca en el pasado.",
-        "Usar el «¿y si…?» para planificar el futuro.",
         "Castigarse por los errores.",
+        "Usar el «¿y si…?» para planificar el futuro.",
         "Repetir los errores."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "usar el «¿y si…?» para planificar el futuro"
+       "ev": "usar el «¿y si…?» para planificar el futuro",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       }
      ]
     },
@@ -439,38 +637,56 @@
       {
        "s": "¿Con qué se compara organizar una gira mundial?",
        "o": [
+        "Con una carrera.",
         "Con un viaje de vacaciones.",
         "Con resolver un rompecabezas gigante.",
-        "Con una carrera.",
         "Con un examen."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "es como resolver un rompecabezas gigante"
+       "ev": "es como resolver un rompecabezas gigante",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Por qué las agencias dejan días libres entre conciertos?",
        "o": [
-        "Para que los artistas hagan turismo.",
         "Por si un vuelo se retrasa.",
         "Porque es obligatorio.",
+        "Para que los artistas hagan turismo.",
         "Para vender más entradas."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "En caso de que un vuelo se retrase"
+       "ev": "En caso de que un vuelo se retrase",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué pasa si un artista se lesiona?",
        "o": [
-        "Se cancela la gira.",
-        "Se adapta la coreografía.",
         "Se cambia de artista.",
+        "Se adapta la coreografía.",
+        "Se cancela la gira.",
         "No pasa nada."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "la coreografía se adapta"
+       "ev": "la coreografía se adapta",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué significa «con tal de que» en la cita final?",
@@ -482,7 +698,13 @@
        ],
        "a": 1,
        "e": "con tal de que = 只要。",
-       "ev": "Con tal de que el público disfrute"
+       "ev": "Con tal de que el público disfrute",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     }
@@ -501,35 +723,44 @@
     "Y si algún día consigo verlas, te prometo que te llevaré conmigo. {4} Un abrazo enorme, Lucía."
    ],
    "options": [
-    "Si hubiera estado allí, creo que habría llorado de emoción.",
     "Mis padres me lo habían prometido, pero, como suspendí, no me dejaron.",
-    "¡Menos mal que madrugaste tanto!",
-    "Esta vez no pienso perder la oportunidad, cueste lo que cueste.",
     "Así podremos vivirlo juntas, como siempre habíamos soñado.",
+    "Esta vez no pienso perder la oportunidad, cueste lo que cueste.",
+    "Si hubiera estado allí, creo que habría llorado de emoción.",
     "No me gusta nada la música coreana.",
-    "Si quieres, te vendo mi entrada."
+    "Si quieres, te vendo mi entrada.",
+    "¡Menos mal que madrugaste tanto!"
    ],
    "items": [
     {
-     "a": 0,
+     "a": 3,
      "e": "与“不敢相信你去了”呼应。"
     },
     {
-     "a": 1,
+     "a": 0,
      "e": "解释为什么没能去。"
     },
     {
-     "a": 2,
+     "a": 6,
      "e": "与“晚一小时就进不去”呼应。"
     },
     {
-     "a": 3,
+     "a": 2,
      "e": "与“出票第一时间告诉我”呼应。"
     },
     {
-     "a": 4,
+     "a": 1,
      "e": "与“我会带你一起去”呼应。"
     }
+   ],
+   "p": [
+    1,
+    4,
+    3,
+    0,
+    5,
+    6,
+    2
    ]
   },
   {
@@ -742,5 +973,6 @@
    "v.",
    "懊悔，抱怨"
   ]
- ]
+ ],
+ "ver": 2
 }

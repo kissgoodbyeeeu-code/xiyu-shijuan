@@ -22,111 +22,171 @@
      "s": "La clase de baile es ___ martes.",
      "o": [
       "los",
-      "el",
+      "en",
       "las",
-      "en"
+      "el"
      ],
      "a": 0,
-     "e": "每周二：los martes。"
+     "e": "每周二：los martes。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "—¿Qué hora es? —Son ___ cinco y media.",
      "o": [
-      "las",
-      "los",
       "la",
-      "el"
+      "las",
+      "el",
+      "los"
      ],
-     "a": 0,
-     "e": "钟点用 las：son las cinco y media。"
+     "a": 1,
+     "e": "钟点用 las：son las cinco y media。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "—¿Qué hora es? —Es ___ una.",
      "o": [
-      "la",
-      "las",
       "el",
-      "una"
+      "una",
+      "la",
+      "las"
      ],
-     "a": 0,
-     "e": "一点用单数：es la una。"
+     "a": 2,
+     "e": "一点用单数：es la una。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "En la clase hay quince ___.",
      "o": [
-      "estudiantes",
+      "estudiantos",
       "estudiante",
       "estudiantas",
-      "estudiantos"
+      "estudiantes"
      ],
-     "a": 0,
-     "e": "复数：estudiantes。"
+     "a": 3,
+     "e": "复数：estudiantes。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "La clase cuesta veinte ___.",
      "o": [
-      "euros",
-      "euro",
       "euroes",
+      "euro",
+      "euros",
       "euras"
      ],
-     "a": 0,
-     "e": "复数 euros。"
+     "a": 2,
+     "e": "复数 euros。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Bailamos ___ canciones de ITZY y IVE.",
      "o": [
-      "las",
-      "los",
       "el",
-      "la"
+      "la",
+      "los",
+      "las"
      ],
-     "a": 0,
-     "e": "canciones 阴性复数。"
+     "a": 3,
+     "e": "canciones 阴性复数。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Mi cumpleaños es el ___ de mayo.",
      "o": [
-      "quince",
       "quinceavo",
       "quinto",
+      "quince",
       "quincena"
      ],
-     "a": 0,
-     "e": "日期用基数词：el quince de mayo。"
+     "a": 2,
+     "e": "日期用基数词：el quince de mayo。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Treinta y cinco más diez son ___.",
      "o": [
-      "cuarenta y cinco",
-      "cincuenta",
       "cuarenta",
-      "treinta y quince"
+      "treinta y quince",
+      "cuarenta y cinco",
+      "cincuenta"
      ],
-     "a": 0,
-     "e": "35 + 10 = 45。"
+     "a": 2,
+     "e": "35 + 10 = 45。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "La profesora ___ muy bien.",
      "o": [
-      "baila",
+      "bailas",
       "bailan",
       "bailo",
-      "bailas"
+      "baila"
      ],
-     "a": 0,
-     "e": "ella → baila。"
+     "a": 3,
+     "e": "ella → baila。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Necesito unos ___ nuevos para bailar.",
      "o": [
-      "zapatos",
       "zapatas",
+      "zapatoes",
       "zapato",
-      "zapatoes"
+      "zapatos"
      ],
-     "a": 0,
-     "e": "zapatos 阳性复数。"
+     "a": 3,
+     "e": "zapatos 阳性复数。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     }
    ]
   },
@@ -143,83 +203,131 @@
    "items": [
     {
      "o": [
-      "empieza",
       "empiezan",
+      "empieza",
       "empezo",
       "empezamos"
      ],
-     "a": 0,
-     "e": "la clase → empieza。"
+     "a": 1,
+     "e": "la clase → empieza。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
       "las",
       "la",
-      "los",
-      "el"
+      "el",
+      "los"
      ],
      "a": 0,
-     "e": "a las siete y media。"
+     "e": "a las siete y media。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "chicos",
       "chico",
-      "chicas",
-      "chicoes"
+      "chicoes",
+      "chicas"
      ],
      "a": 0,
-     "e": "tres + 复数 chicos。"
+     "e": "tres + 复数 chicos。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "una",
-      "un",
+      "unas",
       "la",
-      "unas"
+      "un",
+      "una"
      ],
-     "a": 0,
-     "e": "coreografía 阴性单数。"
+     "a": 3,
+     "e": "coreografía 阴性单数。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
+      "practicas",
       "practicamos",
       "practican",
-      "practico",
-      "practicas"
+      "practico"
      ],
-     "a": 0,
-     "e": "mis amigas y yo = nosotras。"
+     "a": 1,
+     "e": "mis amigas y yo = nosotras。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "euros",
+      "euroes",
       "euro",
-      "euras",
-      "euroes"
+      "euras"
      ],
      "a": 0,
-     "e": "复数 euros。"
+     "e": "复数 euros。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "día",
       "mes",
-      "año",
-      "hora"
+      "hora",
+      "día",
+      "año"
      ],
-     "a": 0,
-     "e": "el día 20 de junio。"
+     "a": 2,
+     "e": "el día 20 de junio。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
+      "emociona",
       "emocionada",
       "emocionado",
-      "emocionadas",
-      "emociona"
+      "emocionadas"
      ],
-     "a": 0,
-     "e": "Irene 是女生 → emocionada。"
+     "a": 1,
+     "e": "Irene 是女生 → emocionada。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -242,14 +350,20 @@
       {
        "s": "¿Para quién son las clases?",
        "o": [
-        "Para niños de 6 años.",
         "Para jóvenes de 12 a 18 años.",
+        "Para niños de 6 años.",
         "Para adultos.",
         "Para profesores."
        ],
-       "a": 1,
+       "a": 0,
        "e": "para jóvenes de 12 a 18 años。",
-       "ev": "para jóvenes de 12 a 18 años"
+       "ev": "para jóvenes de 12 a 18 años",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cuándo es el nivel medio?",
@@ -261,31 +375,49 @@
        ],
        "a": 1,
        "e": "Nivel medio: martes y jueves。",
-       "ev": "Nivel medio: martes y jueves"
+       "ev": "Nivel medio: martes y jueves",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cuántas horas dura la clase de nivel avanzado?",
        "o": [
-        "Una hora.",
+        "Tres horas.",
         "Hora y media.",
-        "Dos horas.",
-        "Tres horas."
+        "Una hora.",
+        "Dos horas."
        ],
-       "a": 3,
+       "a": 0,
        "e": "17:00 a 20:00 = 3 小时。",
-       "ev": "de 17:00 a 20:00"
+       "ev": "de 17:00 a 20:00",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Cuánto cuesta ir dos días a la semana?",
        "o": [
+        "20 euros.",
         "30 euros al mes.",
-        "50 euros al mes.",
         "Es gratis.",
-        "20 euros."
+        "50 euros al mes."
        ],
-       "a": 1,
+       "a": 3,
        "e": "50 euros al mes (dos días)。",
-       "ev": "50 euros al mes (dos días)"
+       "ev": "50 euros al mes (dos días)",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       }
      ]
     },
@@ -303,50 +435,74 @@
       {
        "s": "¿Cuántas camisetas necesita?",
        "o": [
-        "Una.",
-        "Dos.",
         "Tres.",
+        "Dos.",
+        "Una.",
         "Cuatro."
        ],
        "a": 1,
        "e": "Dos camisetas negras。",
-       "ev": "Dos camisetas negras"
+       "ev": "Dos camisetas negras",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿De qué color es el pantalón?",
        "o": [
-        "Negro.",
         "Blanco.",
+        "Negro.",
         "Rojo.",
         "Azul."
        ],
-       "a": 1,
+       "a": 0,
        "e": "Un pantalón blanco。",
-       "ev": "Un pantalón blanco"
+       "ev": "Un pantalón blanco",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cuánto cuestan las dos camisetas?",
        "o": [
-        "12 euros.",
         "20 euros.",
         "24 euros.",
-        "35 euros."
+        "35 euros.",
+        "12 euros."
        ],
-       "a": 2,
+       "a": 1,
        "e": "12 × 2 = 24。",
-       "ev": "12 euros cada una"
+       "ev": "12 euros cada una",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué paga la madre?",
        "o": [
-        "La gorra.",
+        "Todo.",
         "Las camisetas.",
         "Los zapatos.",
-        "Todo."
+        "La gorra."
        ],
        "a": 2,
        "e": "Mi madre paga los zapatos。",
-       "ev": "Mi madre paga los zapatos"
+       "ev": "Mi madre paga los zapatos",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       }
      ]
     }
@@ -479,5 +635,6 @@
    "结束",
    "Termina a las siete y media."
   ]
- ]
+ ],
+ "ver": 2
 }

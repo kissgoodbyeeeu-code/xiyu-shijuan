@@ -21,167 +21,257 @@
     {
      "s": "ITZY es un grupo ___ actuaciones son famosas en todo el mundo.",
      "o": [
-      "cuyas",
-      "cuyos",
       "que sus",
-      "quien"
+      "quien",
+      "cuyos",
+      "cuyas"
      ],
-     "a": 0,
-     "e": "cuyo 与后面的名词（actuaciones）性数一致：cuyas。"
+     "a": 3,
+     "e": "cuyo 与后面的名词（actuaciones）性数一致：cuyas。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "El estadio ___ empezó la gira está en Seúl.",
      "o": [
-      "donde",
-      "que",
       "quien",
+      "que",
+      "donde",
       "cuyo"
      ],
-     "a": 0,
-     "e": "地点：donde = en el que。"
+     "a": 2,
+     "e": "地点：donde = en el que。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "___ más me gusta de ITZY es su energía.",
      "o": [
       "Lo que",
-      "El que",
+      "Cual",
       "Que",
-      "Cual"
+      "El que"
      ],
      "a": 0,
-     "e": "中性 lo que 作主语。"
+     "e": "中性 lo que 作主语。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Yeji es la miembro ___ más admiro.",
      "o": [
-      "a la que",
-      "que la",
       "cuya",
-      "donde"
+      "a la que",
+      "donde",
+      "que la"
      ],
-     "a": 0,
-     "e": "admirar a alguien：a la que / a quien。"
+     "a": 1,
+     "e": "admirar a alguien：a la que / a quien。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Los países ___ visitaron son muchísimos.",
      "o": [
-      "que",
-      "quienes",
       "cuyos",
-      "donde"
+      "que",
+      "donde",
+      "quienes"
      ],
-     "a": 0,
-     "e": "指物 que（visitar 的宾语）。"
+     "a": 1,
+     "e": "指物 que（visitar 的宾语）。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Esa es la canción con ___ ganaron su primer premio.",
      "o": [
-      "la que",
       "que",
-      "lo que",
-      "cuya"
+      "cuya",
+      "la que",
+      "lo que"
      ],
-     "a": 0,
-     "e": "介词 + la que。"
+     "a": 2,
+     "e": "介词 + la que。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Tengo una amiga ___ hermano trabaja en JYP.",
      "o": [
-      "cuyo",
-      "cuya",
       "que su",
+      "cuya",
+      "cuyo",
       "quien"
      ],
-     "a": 0,
-     "e": "cuyo + hermano（阳性单数）。"
+     "a": 2,
+     "e": "cuyo + hermano（阳性单数）。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "No entiendo ___ quieres decir.",
      "o": [
       "lo que",
       "que",
-      "el que",
-      "cual"
+      "cual",
+      "el que"
      ],
      "a": 0,
-     "e": "“你想说的”：lo que。"
+     "e": "“你想说的”：lo que。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "El día ___ las conocí fue el más feliz de mi vida.",
      "o": [
       "en que",
+      "quien",
       "donde",
-      "cuyo",
-      "quien"
+      "cuyo"
      ],
      "a": 0,
-     "e": "时间：en que / que。"
+     "e": "时间：en que / que。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Las fans, ___ llevaban horas esperando, gritaron al verlas.",
      "o": [
-      "que",
       "cuyas",
-      "lo que",
-      "donde"
+      "que",
+      "donde",
+      "lo que"
      ],
-     "a": 0,
-     "e": "非限定从句指人：que / quienes。"
+     "a": 1,
+     "e": "非限定从句指人：que / quienes。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Ellas cantaron en Londres, ___ fue un sueño para muchos fans europeos.",
      "o": [
       "lo que",
       "que",
-      "la que",
-      "cual"
+      "cual",
+      "la que"
      ],
      "a": 0,
-     "e": "指代前面整件事：lo que。"
+     "e": "指代前面整件事：lo que。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "El escenario sobre ___ bailaron era enorme.",
      "o": [
-      "el que",
+      "quien",
       "que",
       "lo que",
-      "quien"
+      "el que"
      ],
-     "a": 0,
-     "e": "介词 sobre + el que。"
+     "a": 3,
+     "e": "介词 sobre + el que。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Chaeryeong, ___ debut en solitario fue en noviembre, es muy talentosa.",
      "o": [
-      "cuyo",
-      "cuya",
       "que su",
-      "la que"
+      "cuyo",
+      "la que",
+      "cuya"
      ],
-     "a": 0,
-     "e": "cuyo + debut（阳性）。"
+     "a": 1,
+     "e": "cuyo + debut（阳性）。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Todo ___ necesitas para el concierto está en esta lista.",
      "o": [
-      "lo que",
       "que",
       "el que",
-      "cuanto que"
+      "cuanto que",
+      "lo que"
      ],
-     "a": 0,
-     "e": "todo lo que。"
+     "a": 3,
+     "e": "todo lo que。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "___ quiera comprar entradas debe registrarse antes.",
      "o": [
-      "Quien",
+      "Cuyo",
       "Que",
-      "Lo que",
-      "Cuyo"
+      "Quien",
+      "Lo que"
      ],
-     "a": 0,
-     "e": "泛指的人：Quien。"
+     "a": 2,
+     "e": "泛指的人：Quien。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     }
    ]
   },
@@ -200,103 +290,163 @@
    "items": [
     {
      "o": [
-      "cuyos",
-      "cuyas",
       "que sus",
+      "cuyas",
+      "cuyos",
       "los que"
      ],
-     "a": 0,
-     "e": "cuyo + miembros（阳性复数）。"
+     "a": 2,
+     "e": "cuyo + miembros（阳性复数）。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "que",
       "cual",
+      "lo que",
       "quien",
-      "lo que"
+      "que"
      ],
-     "a": 0,
-     "e": "con el que：el 已给出。"
+     "a": 3,
+     "e": "con el que：el 已给出。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
       "donde",
-      "que",
       "cuyo",
-      "quien"
+      "quien",
+      "que"
      ],
      "a": 0,
-     "e": "地点：donde。"
+     "e": "地点：donde。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
       "lo que",
-      "que",
       "la que",
-      "cuyo"
+      "cuyo",
+      "que"
      ],
      "a": 0,
-     "e": "指代“在伦敦演出”这件事：lo que。"
+     "e": "指代“在伦敦演出”这件事：lo que。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
+      "cuyo",
       "lo que",
-      "que",
       "el que",
-      "cuyo"
+      "que"
      ],
-     "a": 0,
-     "e": "指代前面整件事：lo que。"
+     "a": 1,
+     "e": "指代前面整件事：lo que。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "cuya",
       "cuyo",
       "que su",
-      "la que"
-     ],
-     "a": 0,
-     "e": "cuya + habitación（阴性）。"
-    },
-    {
-     "o": [
-      "lo que",
-      "que",
-      "el que",
-      "quien"
-     ],
-     "a": 0,
-     "e": "lo que más le impresionó。"
-    },
-    {
-     "o": [
-      "que",
-      "lo que",
-      "cual",
-      "cuyo"
-     ],
-     "a": 0,
-     "e": "Lo único que…"
-    },
-    {
-     "o": [
-      "que",
-      "lo que",
-      "donde",
+      "la que",
       "cuya"
      ],
+     "a": 3,
+     "e": "cuya + habitación（阴性）。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "lo que",
+      "que",
+      "el que",
+      "quien"
+     ],
      "a": 0,
-     "e": "非限定从句修饰 la cola：que。"
+     "e": "lo que más le impresionó。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "lo que",
+      "cual",
+      "cuyo",
+      "que"
+     ],
+     "a": 3,
+     "e": "Lo único que…",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
       "cuya",
+      "donde",
+      "lo que",
+      "que"
+     ],
+     "a": 3,
+     "e": "非限定从句修饰 la cola：que。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
       "cuyo",
       "que su",
+      "cuya",
       "la que"
      ],
-     "a": 0,
-     "e": "cuya + fecha（阴性）。"
+     "a": 2,
+     "e": "cuya + fecha（阴性）。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿Con qué canción debutó ITZY?",
        "o": [
-        "«DALLA DALLA».",
-        "«TUNNEL VISION».",
         "«Motto».",
-        "«LOVE DIVE»."
+        "«DALLA DALLA».",
+        "«LOVE DIVE».",
+        "«TUNNEL VISION»."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第一段。",
-       "ev": "debutó en 2019 con la canción «DALLA DALLA»"
+       "ev": "debutó en 2019 con la canción «DALLA DALLA»",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Qué destaca la crítica?",
        "o": [
-        "Sus vídeos.",
         "Su forma de actuar en directo.",
+        "Su ropa.",
         "Sus letras.",
-        "Su ropa."
+        "Sus vídeos."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "Lo que más destaca la crítica es su forma de actuar en directo"
+       "ev": "Lo que más destaca la crítica es su forma de actuar en directo",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Dónde terminó la gira «TUNNEL VISION»?",
        "o": [
         "En Seúl.",
+        "En Rabat.",
         "En Londres.",
-        "En Singapur.",
-        "En Rabat."
+        "En Singapur."
        ],
-       "a": 2,
+       "a": 3,
        "e": "第三段。",
-       "ev": "terminó en Singapur en octubre"
+       "ev": "terminó en Singapur en octubre",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué anunció Chaeryeong?",
        "o": [
-        "Que dejaba el grupo.",
+        "Un libro.",
         "Su debut como solista.",
         "Una película.",
-        "Un libro."
+        "Que dejaba el grupo."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "Chaeryeong anunció su debut como solista"
+       "ev": "Chaeryeong anunció su debut como solista",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       }
      ]
     },
@@ -379,50 +553,74 @@
       {
        "s": "¿Dónde se celebra Mawazine?",
        "o": [
-        "En Casablanca.",
-        "En Rabat.",
+        "En El Cairo.",
         "En Madrid.",
-        "En El Cairo."
+        "En Rabat.",
+        "En Casablanca."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "se celebra cada año en Rabat"
+       "ev": "se celebra cada año en Rabat",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué tipo de artistas actúan allí?",
        "o": [
-        "Solo cantantes árabes.",
+        "Solo DJ.",
         "Artistas de todo el mundo.",
         "Solo grupos de K-pop.",
-        "Solo DJ."
+        "Solo cantantes árabes."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "han pasado artistas de todo el mundo"
+       "ev": "han pasado artistas de todo el mundo",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué fue el concierto para muchos espectadores?",
        "o": [
-        "Una decepción.",
         "Una auténtica sorpresa.",
         "Algo normal.",
+        "Una decepción.",
         "Un concierto aburrido."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "fue una auténtica sorpresa"
+       "ev": "fue una auténtica sorpresa",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "Según muchos medios, ¿qué demostró su presencia en el festival?",
        "o": [
-        "Que el K-pop tiene un público importante en el norte de África.",
-        "Que el festival era pequeño.",
+        "Que el K-pop no interesa a nadie.",
         "Que ITZY vive en Marruecos.",
-        "Que el K-pop no interesa a nadie."
+        "Que el festival era pequeño.",
+        "Que el K-pop tiene un público importante en el norte de África."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第三段。",
-       "ev": "el K-pop ya tiene un público importante en el norte de África"
+       "ev": "el K-pop ya tiene un público importante en el norte de África",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿Cuál es el mensaje de muchas canciones de ITZY?",
        "o": [
-        "Ser famoso.",
         "Quererse a uno mismo tal como es.",
         "Ganar dinero.",
-        "Estudiar mucho."
+        "Estudiar mucho.",
+        "Ser famoso."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "quererse a uno mismo tal como es"
+       "ev": "quererse a uno mismo tal como es",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "Según la psicóloga, ¿qué necesitan los jóvenes?",
        "o": [
-        "Escuchar que son perfectos.",
-        "Aprender a aceptar sus defectos.",
         "Más canciones.",
+        "Aprender a aceptar sus defectos.",
+        "Escuchar que son perfectos.",
         "Menos amigos."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "aprender a aceptar sus defectos"
+       "ev": "aprender a aceptar sus defectos",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué es lo que de verdad cambia las cosas?",
        "o": [
+        "Las redes sociales.",
         "Las canciones.",
         "El apoyo de las personas cercanas.",
-        "Los conciertos.",
-        "Las redes sociales."
+        "Los conciertos."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段引语。",
-       "ev": "el apoyo de las personas con las que convives"
+       "ev": "el apoyo de las personas con las que convives",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué recomienda a los padres?",
        "o": [
-        "Prohibir la música.",
-        "Escuchar la música que gusta a sus hijos.",
         "Comprar entradas.",
-        "Aprender a bailar."
+        "Aprender a bailar.",
+        "Escuchar la música que gusta a sus hijos.",
+        "Prohibir la música."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "recomienda a los padres que escuchen la música que gusta a sus hijos"
+       "ev": "recomienda a los padres que escuchen la música que gusta a sus hijos",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       }
      ]
     }
@@ -501,21 +723,21 @@
     "Por último, grábate. {4} ¡Y sobre todo, diviértete!"
    ],
    "options": [
+    "ITZY nunca ha publicado vídeos de práctica.",
     "Lo que necesitas es paciencia, un espejo y un poco de espacio.",
-    "Las canciones lentas son las que mejor funcionan para empezar.",
     "Así podrás copiar los movimientos sin confundir la derecha y la izquierda.",
-    "Lo que parece imposible el primer día será fácil en una semana.",
     "Verte en vídeo es la mejor forma de descubrir lo que tienes que mejorar.",
-    "Las academias de baile cierran en verano.",
-    "ITZY nunca ha publicado vídeos de práctica."
+    "Lo que parece imposible el primer día será fácil en una semana.",
+    "Las canciones lentas son las que mejor funcionan para empezar.",
+    "Las academias de baile cierran en verano."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 1,
      "e": "总起：不需要贵的舞蹈学校，需要的是……"
     },
     {
-     "a": 1,
+     "a": 5,
      "e": "解释为什么选慢节奏的歌。"
     },
     {
@@ -523,13 +745,22 @@
      "e": "镜像视频的好处。"
     },
     {
-     "a": 3,
+     "a": 4,
      "e": "与“分段重复”呼应。"
     },
     {
-     "a": 4,
+     "a": 3,
      "e": "录像的作用。"
     }
+   ],
+   "p": [
+    6,
+    0,
+    2,
+    4,
+    3,
+    1,
+    5
    ]
   },
   {
@@ -752,5 +983,6 @@
    "难以……；花费",
    "Lo que más les costó…"
   ]
- ]
+ ],
+ "ver": 2
 }

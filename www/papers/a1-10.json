@@ -22,111 +22,171 @@
      "s": "Ruan Sixian es una chica muy ___.",
      "o": [
       "valiente",
+      "valiento",
       "valientes",
-      "valienta",
-      "valiento"
+      "valienta"
      ],
      "a": 0,
-     "e": "-e 结尾形容词单数阴阳同形。"
+     "e": "-e 结尾形容词单数阴阳同形。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Los pilotos son muy ___.",
      "o": [
       "trabajadores",
+      "trabajadoras",
       "trabajador",
-      "trabajadora",
-      "trabajadoras"
+      "trabajadora"
      ],
      "a": 0,
-     "e": "los pilotos 阳性复数；-or 结尾加 -es。"
+     "e": "los pilotos 阳性复数；-or 结尾加 -es。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Fu Mingyu es un hombre ___.",
      "o": [
-      "serio",
-      "seria",
       "serios",
-      "serias"
+      "serias",
+      "seria",
+      "serio"
      ],
-     "a": 0,
-     "e": "hombre 阳性单数。"
+     "a": 3,
+     "e": "hombre 阳性单数。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Las azafatas llevan uniformes ___.",
      "o": [
-      "azules",
       "azul",
-      "azula",
-      "azulas"
+      "azulas",
+      "azules",
+      "azula"
      ],
-     "a": 0,
-     "e": "辅音结尾复数 +es；修饰 uniformes。"
+     "a": 2,
+     "e": "辅音结尾复数 +es；修饰 uniformes。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Es una serie ___.",
      "o": [
-      "romántica",
-      "romántico",
       "románticos",
-      "románticas"
+      "románticas",
+      "romántica",
+      "romántico"
      ],
-     "a": 0,
-     "e": "serie 阴性单数。"
+     "a": 2,
+     "e": "serie 阴性单数。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "El avión es muy ___.",
      "o": [
       "grande",
+      "grando",
       "granda",
-      "grandes",
-      "grando"
+      "grandes"
      ],
      "a": 0,
-     "e": "单数 grande。"
+     "e": "单数 grande。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Es un ___ piloto.",
      "o": [
+      "buenos",
       "buen",
       "bueno",
-      "buena",
-      "buenos"
+      "buena"
      ],
-     "a": 0,
-     "e": "bueno 在阳性单数名词前 → buen。"
+     "a": 1,
+     "e": "bueno 在阳性单数名词前 → buen。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "Mis amigas son ___.",
      "o": [
+      "simpática",
       "simpáticas",
       "simpático",
-      "simpáticos",
-      "simpática"
+      "simpáticos"
      ],
-     "a": 0,
-     "e": "阴性复数。"
+     "a": 1,
+     "e": "阴性复数。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "La protagonista es ___.",
      "o": [
+      "inteligento",
       "inteligente",
-      "inteligentes",
       "inteligenta",
-      "inteligento"
+      "inteligentes"
      ],
-     "a": 0,
-     "e": "-e 结尾单数阴阳同形。"
+     "a": 1,
+     "e": "-e 结尾单数阴阳同形。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Los actores son ___.",
      "o": [
-      "chinos",
-      "chinas",
       "china",
-      "chino"
+      "chinos",
+      "chino",
+      "chinas"
      ],
-     "a": 0,
-     "e": "actores 阳性复数。"
+     "a": 1,
+     "e": "actores 阳性复数。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -144,83 +204,131 @@
    "items": [
     {
      "o": [
-      "china",
       "chino",
       "chinas",
+      "china",
       "chinos"
      ],
-     "a": 0,
-     "e": "serie 阴性单数。"
+     "a": 2,
+     "e": "serie 阴性单数。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
       "trabajadora",
       "trabajador",
-      "trabajadoras",
-      "trabajadores"
+      "trabajadores",
+      "trabajadoras"
      ],
      "a": 0,
-     "e": "azafata 阴性单数：-or → -ora。"
+     "e": "azafata 阴性单数：-or → -ora。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "serio",
-      "seria",
       "serios",
-      "serias"
+      "serias",
+      "seria"
      ],
      "a": 0,
-     "e": "hombre 阳性单数。"
+     "e": "hombre 阳性单数。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
+      "difícila",
       "difíciles",
       "difícil",
-      "difícila",
       "difíciles de"
      ],
-     "a": 0,
-     "e": "clases 复数：difícil → difíciles。"
+     "a": 1,
+     "e": "clases 复数：difícil → difíciles。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "mejor",
       "buena",
+      "más buena",
       "bien",
-      "más buena"
+      "mejor"
      ],
-     "a": 0,
-     "e": "“最好的”：la mejor。"
+     "a": 3,
+     "e": "“最好的”：la mejor。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
       "enormes",
-      "enorme",
       "enormas",
-      "enormos"
+      "enormos",
+      "enorme"
      ],
      "a": 0,
-     "e": "aviones 复数。"
+     "e": "aviones 复数。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "preciosas",
+      "preciosos",
       "precioso",
       "preciosa",
-      "preciosos"
+      "preciosas"
      ],
-     "a": 0,
-     "e": "escenas 阴性复数。"
+     "a": 3,
+     "e": "escenas 阴性复数。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "enganchados",
-      "enganchado",
       "enganchada",
-      "enganchadas"
+      "enganchado",
+      "enganchadas",
+      "enganchados"
      ],
-     "a": 0,
-     "e": "mi hermano y yo（一男一女）→ 阳性复数。"
+     "a": 3,
+     "e": "mi hermano y yo（一男一女）→ 阳性复数。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     }
    ]
   },
@@ -243,50 +351,74 @@
       {
        "s": "¿Cuántos episodios tiene la serie?",
        "o": [
-        "12.",
+        "40.",
         "24.",
         "36.",
-        "40."
+        "12."
        ],
        "a": 1,
        "e": "Tiene 24 episodios。",
-       "ev": "Tiene 24 episodios"
+       "ev": "Tiene 24 episodios",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué quiere ser Ruan Sixian?",
        "o": [
+        "Médica.",
         "Azafata.",
         "Piloto.",
-        "Médica.",
         "Profesora."
        ],
-       "a": 1,
+       "a": 2,
        "e": "quiere ser piloto。",
-       "ev": "quiere ser piloto"
+       "ev": "quiere ser piloto",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Cuánto tiempo estudia en la escuela de vuelo?",
        "o": [
         "Un año.",
         "Dos años.",
-        "Tres años.",
-        "Cinco años."
+        "Cinco años.",
+        "Tres años."
        ],
-       "a": 2,
+       "a": 3,
        "e": "Tres años después, termina los estudios。",
-       "ev": "Tres años después"
+       "ev": "Tres años después",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿De qué habla también la serie?",
        "o": [
         "De deportes.",
+        "De historia antigua.",
         "De sueños, trabajo y mujeres fuertes.",
-        "De comida.",
-        "De historia antigua."
+        "De comida."
        ],
-       "a": 1,
+       "a": 2,
        "e": "habla de sueños, de trabajo y de mujeres fuertes。",
-       "ev": "habla de sueños, de trabajo y de mujeres fuertes"
+       "ev": "habla de sueños, de trabajo y de mujeres fuertes",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       }
      ]
     },
@@ -304,50 +436,74 @@
       {
        "s": "¿Qué hace el piloto?",
        "o": [
-        "Ayuda a los pasajeros.",
         "Conduce el avión.",
-        "Trabaja en la torre.",
-        "Vende billetes."
+        "Ayuda a los pasajeros.",
+        "Vende billetes.",
+        "Trabaja en la torre."
        ],
-       "a": 1,
+       "a": 0,
        "e": "conduce el avión。",
-       "ev": "conduce el avión"
+       "ev": "conduce el avión",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Cómo tiene que ser una azafata?",
        "o": [
-        "Amable y paciente.",
+        "Alto y fuerte.",
         "Serio y frío.",
         "Rápido y nervioso.",
-        "Alto y fuerte."
+        "Amable y paciente."
        ],
-       "a": 0,
+       "a": 3,
        "e": "Tiene que ser amable y paciente。",
-       "ev": "Tiene que ser amable y paciente"
+       "ev": "Tiene que ser amable y paciente",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Dónde trabaja el controlador aéreo?",
        "o": [
-        "En el avión.",
-        "En la torre de control.",
         "En la tienda.",
-        "En el hotel."
+        "En el hotel.",
+        "En la torre de control.",
+        "En el avión."
        ],
-       "a": 1,
+       "a": 2,
        "e": "trabaja en la torre de control。",
-       "ev": "trabaja en la torre de control"
+       "ev": "trabaja en la torre de control",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Cómo habla el controlador con los pilotos?",
        "o": [
-        "Por radio.",
         "Por carta.",
-        "Por correo.",
-        "En persona."
+        "Por radio.",
+        "En persona.",
+        "Por correo."
        ],
-       "a": 0,
+       "a": 1,
        "e": "Habla con los pilotos por radio。",
-       "ev": "por radio"
+       "ev": "por radio",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       }
      ]
     }
@@ -476,5 +632,6 @@
    "天空",
    "Escenas en el cielo."
   ]
- ]
+ ],
+ "ver": 2
 }

@@ -22,90 +22,138 @@
     {
      "s": "En este momento NMIXX ___ un concierto en Seúl.",
      "o": [
-      "está dando",
+      "estaba dar",
       "está dado",
       "es dando",
-      "estaba dar"
+      "está dando"
      ],
-     "a": 0,
-     "e": "此刻正在进行：estar + 副动词。"
+     "a": 3,
+     "e": "此刻正在进行：estar + 副动词。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Cuando la llamé, Haewon ___ en el estudio.",
      "o": [
-      "estaba ensayando",
-      "está ensayando",
       "ensayó",
-      "ha ensayado"
+      "estaba ensayando",
+      "ha ensayado",
+      "está ensayando"
      ],
-     "a": 0,
-     "e": "过去某时正在进行：estaba + 副动词。"
+     "a": 1,
+     "e": "过去某时正在进行：estaba + 副动词。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "NMIXX debutó ___ JYP Entertainment en 2022.",
      "o": [
-      "con",
       "por",
-      "para",
-      "desde"
+      "desde",
+      "con",
+      "para"
      ],
-     "a": 0,
-     "e": "debutar con + 公司。"
+     "a": 2,
+     "e": "debutar con + 公司。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Este peluche es ___ mi hermana pequeña.",
      "o": [
-      "para",
+      "hasta",
       "por",
-      "de para",
-      "hasta"
+      "para",
+      "de para"
      ],
-     "a": 0,
-     "e": "对象：para。"
+     "a": 2,
+     "e": "对象：para。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Las chicas se hicieron famosas ___ su forma de mezclar estilos.",
      "o": [
+      "desde",
       "por",
       "para",
-      "con para",
-      "desde"
+      "con para"
      ],
-     "a": 0,
-     "e": "原因：por。"
+     "a": 1,
+     "e": "原因：por。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "—¿Qué estás haciendo? —Estoy ___ la letra en español.",
      "o": [
-      "traduciendo",
-      "traducido",
       "traduciendo a",
-      "traducir"
+      "traducido",
+      "traducir",
+      "traduciendo"
      ],
-     "a": 0,
-     "e": "traducir → traduciendo。"
+     "a": 3,
+     "e": "traducir → traduciendo。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Mi tía nació en Australia y ___ allí hasta los quince años.",
      "o": [
       "vivió",
-      "vivía ya",
       "vive",
-      "ha vivido"
+      "ha vivido",
+      "vivía ya"
      ],
      "a": 0,
-     "e": "有明确终点的时段，简单过去时。"
+     "e": "有明确终点的时段，简单过去时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "—¿Me prestas tus auriculares? —Sí, ___ los presto.",
      "o": [
-      "te",
       "se",
-      "le",
-      "me"
+      "te",
+      "me",
+      "le"
      ],
-     "a": 0,
-     "e": "借给你：te los presto。"
+     "a": 1,
+     "e": "借给你：te los presto。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     }
    ]
   },
@@ -124,82 +172,130 @@
     {
      "o": [
       "mezcla",
-      "mezclaba",
       "mezcló",
+      "mezclaba",
       "mezclar"
      ],
      "a": 0,
-     "e": "现在的特点，现在时单数（主语 su estilo）。"
+     "e": "现在的特点，现在时单数（主语 su estilo）。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
       "creció",
+      "crecido",
       "crecía",
-      "crece",
-      "crecido"
+      "crece"
      ],
      "a": 0,
-     "e": "成长经历（已结束），简单过去时。"
+     "e": "成长经历（已结束），简单过去时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "estoy escuchando",
-      "estaba escuchando",
       "escuché",
+      "estaba escuchando",
       "he escuchado"
      ],
      "a": 0,
-     "e": "ahora mismo + 进行时。"
+     "e": "ahora mismo + 进行时。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "gritando",
       "gritado",
+      "gritando",
       "gritar",
       "grita"
      ],
-     "a": 0,
-     "e": "está + gritando。"
+     "a": 1,
+     "e": "está + gritando。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "para",
       "por",
-      "de",
-      "hasta"
-     ],
-     "a": 0,
-     "e": "目的：para + 原形。"
-    },
-    {
-     "o": [
-      "con",
-      "por",
+      "hasta",
       "para",
       "de"
      ],
-     "a": 0,
-     "e": "用卡付款：pagar con tarjeta。"
+     "a": 2,
+     "e": "目的：para + 原形。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "ensayando",
-      "ensayado",
-      "ensayar",
-      "ensaya"
+      "de",
+      "con",
+      "para",
+      "por"
      ],
-     "a": 0,
-     "e": "estamos + ensayando。"
+     "a": 1,
+     "e": "用卡付款：pagar con tarjeta。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "ensayado",
+      "ensaya",
+      "ensayar",
+      "ensayando"
+     ],
+     "a": 3,
+     "e": "estamos + ensayando。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
       "para",
       "por",
-      "desde",
-      "hasta"
+      "hasta",
+      "desde"
      ],
      "a": 0,
-     "e": "为了比赛（目的、期限）：para el concurso。"
+     "e": "为了比赛（目的、期限）：para el concurso。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     }
    ]
   },
@@ -222,50 +318,74 @@
       {
        "s": "¿Por qué es conocido NMIXX?",
        "o": [
+        "Por sus fotos.",
         "Por sus películas.",
         "Por sus voces fuertes.",
-        "Por sus programas de cocina.",
-        "Por sus fotos."
+        "Por sus programas de cocina."
        ],
-       "a": 1,
+       "a": 2,
        "e": "un grupo de «voces fuertes»。",
-       "ev": "un grupo de «voces fuertes»"
+       "ev": "un grupo de «voces fuertes»",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué significa «MIX» en el nombre?",
        "o": [
-        "Nuevo.",
+        "Mujer.",
         "Mezcla.",
         "Música.",
-        "Mujer."
+        "Nuevo."
        ],
        "a": 1,
        "e": "«MIX» (mezcla)。",
-       "ev": "«MIX» (mezcla)"
+       "ev": "«MIX» (mezcla)",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué dicen algunas personas de sus canciones?",
        "o": [
-        "Son aburridas.",
         "Al principio son difíciles, pero después enganchan.",
         "Son muy cortas.",
+        "Son aburridas.",
         "Son todas iguales."
        ],
-       "a": 1,
+       "a": 0,
        "e": "al principio sus canciones son difíciles … después «enganchan»。",
-       "ev": "después «enganchan»"
+       "ev": "después «enganchan»",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Por qué los fans se llaman NSWER?",
        "o": [
-        "Porque son la «respuesta» para el grupo.",
-        "Porque es una palabra coreana.",
+        "Porque bailan.",
         "Porque son nuevos.",
-        "Porque bailan."
+        "Porque es una palabra coreana.",
+        "Porque son la «respuesta» para el grupo."
        ],
-       "a": 0,
+       "a": 3,
        "e": "los fans son la «respuesta»。",
-       "ev": "los fans son la «respuesta»"
+       "ev": "los fans son la «respuesta»",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       }
      ]
     },
@@ -283,49 +403,73 @@
        "s": "¿Qué está buscando el club?",
        "o": [
         "Un profesor.",
-        "Nuevos miembros.",
+        "Un gimnasio.",
         "Dinero.",
-        "Un gimnasio."
+        "Nuevos miembros."
        ],
-       "a": 1,
+       "a": 3,
        "e": "el club de K-pop está buscando nuevos miembros。",
-       "ev": "está buscando nuevos miembros"
+       "ev": "está buscando nuevos miembros",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Cuándo se reúnen?",
        "o": [
         "Lunes y miércoles.",
+        "Los sábados.",
         "Martes y jueves.",
-        "Todos los días.",
-        "Los sábados."
+        "Todos los días."
        ],
-       "a": 1,
+       "a": 2,
        "e": "los martes y los jueves。",
-       "ev": "los martes y los jueves"
+       "ev": "los martes y los jueves",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué están preparando ahora?",
        "o": [
-        "Un viaje.",
-        "Una actuación para la fiesta de fin de curso.",
+        "Un vídeo musical.",
         "Un examen.",
-        "Un vídeo musical."
+        "Un viaje.",
+        "Una actuación para la fiesta de fin de curso."
        ],
-       "a": 1,
+       "a": 3,
        "e": "estamos preparando una actuación para la fiesta de fin de curso。",
-       "ev": "estamos preparando una actuación"
+       "ev": "estamos preparando una actuación",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Cómo puedes apuntarte?",
        "o": [
+        "Pagando 10 euros.",
         "Por teléfono.",
         "Hablando con la profesora Ruiz o por la web.",
-        "Pagando 10 euros.",
         "Haciendo un examen."
        ],
-       "a": 1,
+       "a": 2,
        "e": "habla con la profesora Ruiz o escríbenos un mensaje por la web。",
-       "ev": "habla con la profesora Ruiz"
+       "ev": "habla con la profesora Ruiz",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       }
      ]
     }
@@ -460,5 +604,6 @@
    "鼓励",
    "Gracias por animarme."
   ]
- ]
+ ],
+ "ver": 2
 }

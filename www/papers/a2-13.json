@@ -28,84 +28,132 @@
       "las"
      ],
      "a": 0,
-     "e": "la canción → la。"
+     "e": "la canción → la。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "¡Escucha esta canción y ___ (decirme) qué piensas!",
      "o": [
       "dime",
-      "dímelo",
+      "di me",
       "me dices",
-      "di me"
+      "dímelo"
      ],
      "a": 0,
-     "e": "decir 的 tú 命令式 di + me。"
+     "e": "decir 的 tú 命令式 di + me。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "—¿Le has enseñado el vídeo a tu madre? —Sí, ___ he enseñado.",
      "o": [
-      "se lo",
-      "le lo",
+      "se le",
       "lo le",
-      "se le"
+      "se lo",
+      "le lo"
      ],
-     "a": 0,
-     "e": "le + lo → se lo。"
+     "a": 2,
+     "e": "le + lo → se lo。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "¡___ (ponerse) los auriculares y baila conmigo!",
      "o": [
-      "Ponte",
-      "Pon te",
+      "Ponse",
       "Te pones",
-      "Ponse"
+      "Ponte",
+      "Pon te"
      ],
-     "a": 0,
-     "e": "poner → pon + te = ponte。"
+     "a": 2,
+     "e": "poner → pon + te = ponte。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Las chicas ganaron el concurso y los fans ___ felicitaron.",
      "o": [
       "las",
-      "les",
+      "la",
       "los",
-      "la"
+      "les"
      ],
      "a": 0,
-     "e": "直接宾语指 las chicas：las felicitaron。"
+     "e": "直接宾语指 las chicas：las felicitaron。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Si ves a Moka, ___ que soy su fan.",
      "o": [
-      "dile",
-      "le di",
+      "di le",
       "dila",
-      "di le"
+      "dile",
+      "le di"
      ],
-     "a": 0,
-     "e": "di + le（对她说）= dile。"
+     "a": 2,
+     "e": "di + le（对她说）= dile。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "ILLIT ___ en marzo de 2024.",
      "o": [
-      "debutó",
-      "ha debutado ya",
+      "debuta",
       "debutaba",
-      "debuta"
+      "debutó",
+      "ha debutado ya"
      ],
-     "a": 0,
-     "e": "具体时间，简单过去时。"
+     "a": 2,
+     "e": "具体时间，简单过去时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Este es ___ primer álbum que compro.",
      "o": [
       "el",
-      "la",
       "un",
+      "la",
       "lo"
      ],
      "a": 0,
-     "e": "álbum 阳性：el primer álbum。"
+     "e": "álbum 阳性：el primer álbum。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     }
    ]
   },
@@ -123,83 +171,131 @@
    "items": [
     {
      "o": [
-      "se",
       "las",
-      "les",
-      "lo"
+      "se",
+      "lo",
+      "les"
      ],
-     "a": 0,
-     "e": "conocerse = 相识，相互动词带 se。"
+     "a": 1,
+     "e": "conocerse = 相识，相互动词带 se。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "debutó",
-      "debutaba",
       "ha debutado",
-      "debuta"
+      "debuta",
+      "debutó",
+      "debutaba"
      ],
-     "a": 0,
-     "e": "具体日期，简单过去时。"
+     "a": 2,
+     "e": "具体日期，简单过去时。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "bailaron",
-      "bailaba",
       "bailan",
-      "bailar"
+      "bailar",
+      "bailaba",
+      "bailaron"
      ],
-     "a": 0,
-     "e": "指 la canción，过去一次性事件，复数主语。"
+     "a": 3,
+     "e": "指 la canción，过去一次性事件，复数主语。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "Míralo",
-      "Mírala",
       "Lo mira",
-      "Mírale"
+      "Míralo",
+      "Mírale",
+      "Mírala"
      ],
-     "a": 0,
-     "e": "mira + lo（指视频）= míralo，加重音。"
+     "a": 1,
+     "e": "mira + lo（指视频）= míralo，加重音。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "o": [
+      "he bailado",
       "bailo",
       "bailé",
-      "bailaba",
-      "he bailado"
+      "bailaba"
      ],
-     "a": 0,
-     "e": "与 escucho 并列，现在的习惯。"
+     "a": 1,
+     "e": "与 escucho 并列，现在的习惯。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "Se",
-      "Le",
       "La",
+      "Le",
       "Lo"
      ],
      "a": 0,
-     "e": "le + la → se la di。"
+     "e": "le + la → se la di。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "Dame",
       "Da me",
+      "Me das",
       "Dámelo",
-      "Me das"
+      "Dame"
      ],
-     "a": 0,
-     "e": "dar 的 tú 命令式 da + me = dame。"
+     "a": 3,
+     "e": "dar 的 tú 命令式 da + me = dame。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
       "ponte",
-      "pon",
       "está",
+      "pon",
       "estate"
      ],
      "a": 3,
-     "e": "estarse tranquilo = 安静待着：estate tranquila。"
+     "e": "estarse tranquilo = 安静待着：estate tranquila。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     }
    ]
   },
@@ -222,50 +318,74 @@
       {
        "s": "¿Cómo se eligieron las miembros?",
        "o": [
-        "En un concurso de belleza.",
         "En el programa «R U Next?».",
-        "En una escuela de baile.",
-        "Por internet."
+        "Por internet.",
+        "En un concurso de belleza.",
+        "En una escuela de baile."
        ],
-       "a": 1,
+       "a": 0,
        "e": "se eligieron en el programa «R U Next?»。",
-       "ev": "se eligieron en el programa «R U Next?»"
+       "ev": "se eligieron en el programa «R U Next?»",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Con qué canción debutaron?",
        "o": [
-        "«Supernova».",
-        "«Magnetic».",
         "«Easy».",
-        "«Wannabe»."
+        "«Wannabe».",
+        "«Supernova».",
+        "«Magnetic»."
        ],
-       "a": 1,
+       "a": 3,
        "e": "debutó en marzo de 2024 con «Magnetic»。",
-       "ev": "con «Magnetic»"
+       "ev": "con «Magnetic»",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Cómo es su estilo?",
        "o": [
         "Oscuro y triste.",
+        "Clásico.",
         "Dulce, alegre y un poco misterioso.",
-        "Muy agresivo.",
-        "Clásico."
+        "Muy agresivo."
        ],
-       "a": 1,
+       "a": 2,
        "e": "Su estilo es dulce, alegre y un poco misterioso。",
-       "ev": "Su estilo es dulce, alegre y un poco misterioso"
+       "ev": "Su estilo es dulce, alegre y un poco misterioso",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Quién es la más joven?",
        "o": [
-        "Yunah.",
         "Minju.",
+        "Yunah.",
         "Moka.",
         "Iroha."
        ],
        "a": 3,
        "e": "Iroha es la más joven del grupo。",
-       "ev": "Iroha es la más joven del grupo"
+       "ev": "Iroha es la más joven del grupo",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       }
      ]
     },
@@ -283,49 +403,73 @@
        "s": "¿Quién da estos consejos?",
        "o": [
         "Una profesora.",
-        "La prima de la autora.",
+        "Un fotógrafo.",
         "Una idol.",
-        "Un fotógrafo."
+        "La prima de la autora."
        ],
-       "a": 1,
+       "a": 3,
        "e": "consejos de mi prima。",
-       "ev": "consejos de mi prima"
+       "ev": "consejos de mi prima",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "Si grabas de día, ¿dónde debes ponerte?",
        "o": [
-        "Detrás de una puerta.",
-        "Delante de una ventana.",
         "En el baño.",
-        "Debajo de una lámpara."
+        "Delante de una ventana.",
+        "Debajo de una lámpara.",
+        "Detrás de una puerta."
        ],
        "a": 1,
        "e": "ponte delante de una ventana。",
-       "ev": "ponte delante de una ventana"
+       "ev": "ponte delante de una ventana",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué NO debes hacer?",
        "o": [
-        "Usar el zoom.",
         "Grabar varias veces.",
-        "Aprender la coreografía antes.",
-        "Sonreír."
+        "Usar el zoom.",
+        "Sonreír.",
+        "Aprender la coreografía antes."
        ],
-       "a": 0,
+       "a": 1,
        "e": "No uses el zoom。",
-       "ev": "No uses el zoom"
+       "ev": "No uses el zoom",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué es lo más importante según el texto?",
        "o": [
-        "Tener un móvil caro.",
+        "Tener muchos seguidores.",
         "Divertirse.",
         "No equivocarse nunca.",
-        "Tener muchos seguidores."
+        "Tener un móvil caro."
        ],
        "a": 1,
        "e": "lo más importante: diviértete。",
-       "ev": "lo más importante: diviértete"
+       "ev": "lo más importante: diviértete",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       }
      ]
     }
@@ -460,5 +604,6 @@
    "舞步；步",
    "Practica los pasos uno a uno."
   ]
- ]
+ ],
+ "ver": 2
 }

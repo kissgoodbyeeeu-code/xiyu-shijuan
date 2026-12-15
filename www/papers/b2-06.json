@@ -27,161 +27,251 @@
       "Aunque"
      ],
      "a": 0,
-     "e": "原因从句放句首时多用 como。"
+     "e": "原因从句放句首时多用 como。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Ensayan cada día ___ sus actuaciones sean impecables.",
      "o": [
-      "para que",
       "porque",
+      "como",
       "ya que",
-      "como"
+      "para que"
      ],
-     "a": 0,
-     "e": "目的：para que + 虚拟式。"
+     "a": 3,
+     "e": "目的：para que + 虚拟式。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "No pudimos entrar ___ las entradas se habían agotado.",
      "o": [
-      "porque",
-      "para que",
+      "aunque",
       "a fin de que",
-      "aunque"
+      "porque",
+      "para que"
      ],
-     "a": 0,
-     "e": "原因：porque + 陈述式。"
+     "a": 2,
+     "e": "原因：porque + 陈述式。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "___ que no hay más preguntas, terminamos la reunión.",
      "o": [
-      "Dado",
       "Para",
-      "A fin",
-      "Con"
+      "Con",
+      "Dado",
+      "A fin"
      ],
-     "a": 0,
-     "e": "dado que = 既然。"
+     "a": 2,
+     "e": "dado que = 既然。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "La agencia organizó un encuentro con fans ___ fin de agradecerles su apoyo.",
      "o": [
-      "a",
       "con",
       "por",
-      "de"
+      "de",
+      "a"
      ],
-     "a": 0,
-     "e": "a fin de + 原形。"
+     "a": 3,
+     "e": "a fin de + 原形。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Kazuha practicaba ballet desde niña; ___, sus movimientos son muy elegantes.",
      "o": [
-      "de ahí que",
-      "para que",
       "porque",
-      "como"
+      "de ahí que",
+      "como",
+      "para que"
      ],
-     "a": 0,
-     "e": "de ahí que + 虚拟式：因此、所以。"
+     "a": 1,
+     "e": "de ahí que + 虚拟式：因此、所以。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Lo hicieron ___ objetivo de llegar a un público internacional.",
      "o": [
       "con el",
+      "a el",
       "para el",
-      "por el",
-      "a el"
+      "por el"
      ],
      "a": 0,
-     "e": "con el objetivo de + 原形。"
+     "e": "con el objetivo de + 原形。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "___ que eres fan, ¿por qué no vienes al concierto?",
      "o": [
-      "Ya",
       "Para",
+      "Ya",
       "A fin",
       "Así"
      ],
-     "a": 0,
-     "e": "ya que = 既然。"
+     "a": 1,
+     "e": "ya que = 既然。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "No es que no me guste el grupo, ___ que no tengo tiempo.",
      "o": [
-      "sino",
       "pero",
-      "porque",
-      "si no"
+      "si no",
+      "sino",
+      "porque"
      ],
-     "a": 0,
-     "e": "no es que + 虚拟式…, sino que + 陈述式。"
+     "a": 2,
+     "e": "no es que + 虚拟式…, sino que + 陈述式。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "No es que ___ cansadas, sino que querían descansar antes de la gira.",
      "o": [
-      "estuvieran",
-      "estaban",
+      "estén",
       "estarán",
-      "estén"
+      "estaban",
+      "estuvieran"
      ],
-     "a": 0,
-     "e": "no es que（过去）+ 虚拟式过去时。"
+     "a": 3,
+     "e": "no es que（过去）+ 虚拟式过去时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Escribieron la letra en inglés ___ que más gente la entendiera.",
      "o": [
-      "para",
-      "porque",
       "como",
-      "ya"
+      "ya",
+      "para",
+      "porque"
      ],
-     "a": 0,
-     "e": "para que + 虚拟式过去时。"
+     "a": 2,
+     "e": "para que + 虚拟式过去时。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "___ a la lluvia, el festival se retrasó una hora.",
      "o": [
-      "Debido",
-      "Dado",
       "Para",
-      "Como"
+      "Como",
+      "Dado",
+      "Debido"
      ],
-     "a": 0,
-     "e": "debido a + 名词 = 由于。"
+     "a": 3,
+     "e": "debido a + 名词 = 由于。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Te lo cuento ___ estés preparada.",
      "o": [
       "para que",
       "porque",
-      "ya que",
-      "como"
+      "como",
+      "ya que"
      ],
      "a": 0,
-     "e": "目的：para que + 虚拟式。"
+     "e": "目的：para que + 虚拟式。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "___ se canceló el vuelo, llegaron tarde al concierto.",
      "o": [
-      "Como",
-      "Para que",
       "A fin de que",
-      "Sin que"
+      "Para que",
+      "Sin que",
+      "Como"
      ],
-     "a": 0,
-     "e": "原因放句首：como。"
+     "a": 3,
+     "e": "原因放句首：como。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Se esforzaron mucho, ___ que el resultado fuera excelente.",
      "o": [
+      "como",
       "de modo",
-      "para",
       "porque",
-      "como"
+      "para"
      ],
-     "a": 0,
-     "e": "de modo que + 结果；这里表示目的含义时接虚拟式。"
+     "a": 1,
+     "e": "de modo que + 结果；这里表示目的含义时接虚拟式。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     }
    ]
   },
@@ -202,101 +292,161 @@
      "o": [
       "Como",
       "Para que",
-      "A fin de que",
-      "Aunque"
+      "Aunque",
+      "A fin de que"
      ],
      "a": 0,
-     "e": "原因从句放句首：Como。"
+     "e": "原因从句放句首：Como。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "de ahí que",
-      "para que",
+      "ya que",
       "porque",
-      "ya que"
+      "para que",
+      "de ahí que"
      ],
-     "a": 0,
-     "e": "de ahí que + 虚拟式（因此）。"
+     "a": 3,
+     "e": "de ahí que + 虚拟式（因此）。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "con el objetivo de",
-      "porque",
       "para que",
-      "ya que"
+      "ya que",
+      "porque"
      ],
      "a": 0,
-     "e": "con el objetivo de + 原形。"
+     "e": "con el objetivo de + 原形。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "Dado que",
       "Para que",
       "A fin de",
+      "Dado que",
       "Sin que"
      ],
-     "a": 0,
-     "e": "既然：Dado que + 陈述式。"
+     "a": 2,
+     "e": "既然：Dado que + 陈述式。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "tuviera",
       "tenía",
-      "tiene",
-      "tendrá"
+      "tuviera",
+      "tendrá",
+      "tiene"
      ],
-     "a": 0,
-     "e": "no es que + 虚拟式过去时。"
+     "a": 1,
+     "e": "no es que + 虚拟式过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "sino que",
       "sino",
-      "pero",
-      "si no"
+      "si no",
+      "pero"
      ],
      "a": 0,
-     "e": "no es que…, sino que + 变位动词。"
+     "e": "no es que…, sino que + 变位动词。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "para",
-      "para que",
+      "como",
       "porque",
-      "como"
+      "para que"
      ],
      "a": 0,
-     "e": "主语相同：para + 原形。"
+     "e": "主语相同：para + 原形。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "Como",
-      "Para que",
       "A fin de",
-      "Sin"
+      "Sin",
+      "Para que",
+      "Como"
      ],
-     "a": 0,
-     "e": "原因放句首：Como。"
+     "a": 3,
+     "e": "原因放句首：Como。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "para",
-      "para que",
       "porque",
-      "como"
+      "para que",
+      "como",
+      "para"
      ],
-     "a": 0,
-     "e": "主语相同：para + 原形。"
+     "a": 3,
+     "e": "主语相同：para + 原形。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
+      "como",
       "para que",
       "para",
-      "porque",
-      "como"
+      "porque"
      ],
-     "a": 0,
-     "e": "主语不同：para que + 虚拟式。"
+     "a": 1,
+     "e": "主语不同：para que + 虚拟式。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -320,49 +470,73 @@
        "s": "¿Por qué muchos consideran a Sakura una veterana?",
        "o": [
         "Porque es la mayor.",
+        "Porque compone las canciones.",
         "Porque tenía una larga carrera en Japón antes de debutar en Corea.",
-        "Porque es la líder.",
-        "Porque compone las canciones."
+        "Porque es la líder."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "había desarrollado una carrera de muchos años en Japón"
+       "ev": "había desarrollado una carrera de muchos años en Japón",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Dónde se formó Kazuha como bailarina?",
        "o": [
         "En Corea.",
         "En Japón.",
-        "En los Países Bajos.",
-        "En Estados Unidos."
+        "En Estados Unidos.",
+        "En los Países Bajos."
        ],
-       "a": 2,
+       "a": 3,
        "e": "第二段。",
-       "ev": "se formó como bailarina de ballet en los Países Bajos"
+       "ev": "se formó como bailarina de ballet en los Países Bajos",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué le aporta la formación clásica, según los coreógrafos?",
        "o": [
-        "Velocidad.",
         "Precisión y flexibilidad.",
         "Fuerza vocal.",
+        "Velocidad.",
         "Fama."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "le aporta una precisión y una flexibilidad poco habituales"
+       "ev": "le aporta una precisión y una flexibilidad poco habituales",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué es, para muchos analistas, una clave de la identidad del grupo?",
        "o": [
-        "La combinación de trayectorias distintas.",
-        "Su ropa.",
         "Su agencia.",
-        "Sus redes sociales."
+        "La combinación de trayectorias distintas.",
+        "Sus redes sociales.",
+        "Su ropa."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第三段。",
-       "ev": "Esta combinación de trayectorias distintas"
+       "ev": "Esta combinación de trayectorias distintas",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -386,43 +560,67 @@
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "aquello que no solo resiste los golpes, sino que se fortalece gracias a ellos"
+       "ev": "aquello que no solo resiste los golpes, sino que se fortalece gracias a ellos",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "Según los psicólogos, ¿en qué consiste la resiliencia?",
        "o": [
-        "En no sufrir nunca.",
         "En aprender de las dificultades.",
-        "En evitar los problemas.",
-        "En ser siempre feliz."
+        "En ser siempre feliz.",
+        "En no sufrir nunca.",
+        "En evitar los problemas."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "la resiliencia no consiste en no sufrir nunca, sino en aprender de las dificultades"
+       "ev": "la resiliencia no consiste en no sufrir nunca, sino en aprender de las dificultades",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Cuál de estas recomendaciones NO aparece?",
        "o": [
-        "Rodearse de personas de confianza.",
         "Cuidar el descanso.",
+        "Rodearse de personas de confianza.",
         "Trabajar sin parar.",
         "Ver los errores como oportunidades."
        ],
        "a": 2,
        "e": "第二段未提到不停工作。",
-       "ev": "rodearse de personas de confianza, cuidar el descanso y ver los errores como oportunidades"
+       "ev": "rodearse de personas de confianza, cuidar el descanso y ver los errores como oportunidades",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Por qué es importante hablar de la resiliencia en las escuelas?",
        "o": [
-        "Porque es obligatorio.",
-        "Porque la adolescencia es una etapa llena de cambios.",
         "Porque lo piden los artistas.",
+        "Porque la adolescencia es una etapa llena de cambios.",
+        "Porque es obligatorio.",
         "Porque es fácil."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "Puesto que la adolescencia es una etapa llena de cambios"
+       "ev": "Puesto que la adolescencia es una etapa llena de cambios",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿Por qué las críticas a veces se convierten en ataques?",
        "o": [
-        "Porque los artistas lo piden.",
-        "Porque cualquiera puede opinar de forma anónima.",
+        "Porque no hay internet.",
         "Porque es legal.",
-        "Porque no hay internet."
+        "Porque cualquiera puede opinar de forma anónima.",
+        "Porque los artistas lo piden."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "Dado que cualquiera puede opinar de forma anónima"
+       "ev": "Dado que cualquiera puede opinar de forma anónima",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué medidas han tomado algunas agencias?",
        "o": [
-        "Cerrar las redes.",
+        "Pagar a los fans.",
         "Denunciar insultos graves y ofrecer apoyo psicológico.",
-        "Prohibir los conciertos.",
-        "Pagar a los fans."
+        "Cerrar las redes.",
+        "Prohibir los conciertos."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "denuncian los insultos graves y ofrecen apoyo psicológico"
+       "ev": "denuncian los insultos graves y ofrecen apoyo psicológico",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué expresa «a fin de» en el segundo párrafo?",
        "o": [
-        "Causa.",
         "Finalidad.",
+        "Causa.",
         "Concesión.",
         "Tiempo."
        ],
-       "a": 1,
+       "a": 0,
        "e": "a fin de = 为了，表目的。",
-       "ev": "a fin de proteger a sus artistas"
+       "ev": "a fin de proteger a sus artistas",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "Según los expertos, ¿de qué depende también la solución?",
        "o": [
-        "De la educación digital de los usuarios.",
-        "De los precios.",
         "De la música.",
+        "De los precios.",
+        "De la educación digital de los usuarios.",
         "De la policía únicamente."
        ],
-       "a": 0,
+       "a": 2,
        "e": "第三段。",
-       "ev": "depende también de la educación digital de los usuarios"
+       "ev": "depende también de la educación digital de los usuarios",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       }
      ]
     }
@@ -501,35 +723,44 @@
     "Por último, no hay que obsesionarse con los errores. {4}"
    ],
    "options": [
-    "Como es un miedo muy común, existen técnicas sencillas para controlarlo.",
-    "Puesto que la inseguridad nace muchas veces de no dominar el tema, saber de qué hablas te dará tranquilidad.",
-    "De este modo, recibirás comentarios útiles y te acostumbrarás a sentirte observado.",
     "Así se reduce el ritmo cardiaco y la voz suena más firme.",
-    "El público suele olvidarlos enseguida, de ahí que no merezca la pena darles tantas vueltas.",
+    "Lo mejor es no prepararse nunca.",
     "Hablar en público está prohibido en muchos institutos.",
-    "Lo mejor es no prepararse nunca."
+    "De este modo, recibirás comentarios útiles y te acostumbrarás a sentirte observado.",
+    "El público suele olvidarlos enseguida, de ahí que no merezca la pena darles tantas vueltas.",
+    "Como es un miedo muy común, existen técnicas sencillas para controlarlo.",
+    "Puesto que la inseguridad nace muchas veces de no dominar el tema, saber de qué hablas te dará tranquilidad."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 5,
      "e": "总起：常见恐惧，有简单方法。"
     },
     {
-     "a": 1,
+     "a": 6,
      "e": "解释为什么要准备内容。"
     },
     {
-     "a": 2,
+     "a": 3,
      "e": "在信任的人面前排练的好处。"
     },
     {
-     "a": 3,
+     "a": 0,
      "e": "深呼吸的效果。"
     },
     {
      "a": 4,
      "e": "与“不要纠结错误”呼应。"
     }
+   ],
+   "p": [
+    3,
+    6,
+    5,
+    2,
+    4,
+    0,
+    1
    ]
   },
   {
@@ -743,5 +974,6 @@
    "n.m.",
    "心率"
   ]
- ]
+ ],
+ "ver": 2
 }

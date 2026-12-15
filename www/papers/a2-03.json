@@ -22,79 +22,121 @@
     {
      "s": "Para mí, «Supernova» es ___ pegadiza que «Next Level».",
      "o": [
-      "tan",
+      "mejor",
       "más",
       "muy",
-      "mejor"
+      "tan"
      ],
      "a": 1,
-     "e": "más … que 比较级。"
+     "e": "más … que 比较级。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "—¿Has escuchado el nuevo álbum? —Sí, ___ escuché anoche.",
      "o": [
-      "la",
+      "los",
       "lo",
       "le",
-      "los"
+      "la"
      ],
      "a": 1,
-     "e": "el álbum 阳性单数 → lo。"
+     "e": "el álbum 阳性单数 → lo。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Winter canta ___ bien como Karina.",
      "o": [
-      "tan",
-      "tanto",
       "más",
-      "muy"
+      "muy",
+      "tanto",
+      "tan"
      ],
-     "a": 0,
-     "e": "tan + 副词 + como。"
+     "a": 3,
+     "e": "tan + 副词 + como。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Es la canción ___ famosa del grupo.",
      "o": [
-      "más",
-      "muy",
       "tan",
-      "mejor"
+      "muy",
+      "mejor",
+      "más"
      ],
-     "a": 0,
-     "e": "最高级：la canción más famosa de…"
+     "a": 3,
+     "e": "最高级：la canción más famosa de…",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Mi hermana tiene ___ álbumes como yo.",
      "o": [
-      "tan",
       "tantos",
       "tantas",
-      "más"
+      "más",
+      "tan"
      ],
-     "a": 1,
-     "e": "tanto 修饰名词时要性数一致：tantos álbumes。"
+     "a": 0,
+     "e": "tanto 修饰名词时要性数一致：tantos álbumes。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "—¿Le diste el póster a tu amiga? —Sí, ___ di ayer.",
      "o": [
+      "se la",
       "se lo",
-      "le lo",
       "lo le",
-      "se la"
+      "le lo"
      ],
-     "a": 0,
-     "e": "le + lo → se lo（el póster 阳性）。"
+     "a": 1,
+     "e": "le + lo → se lo（el póster 阳性）。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Las coreografías de aespa son ___ difíciles.",
      "o": [
-      "muy",
       "mucho",
-      "muchas",
-      "tan como"
+      "tan como",
+      "muy",
+      "muchas"
      ],
-     "a": 0,
-     "e": "muy + 形容词。"
+     "a": 2,
+     "e": "muy + 形容词。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Ningning es ___ joven del grupo.",
@@ -105,7 +147,13 @@
       "la mejor"
      ],
      "a": 0,
-     "e": "最高级 la más joven；也可以说 la menor。"
+     "e": "最高级 la más joven；也可以说 la menor。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -123,83 +171,131 @@
    "items": [
     {
      "o": [
+      "debuta",
       "debutó",
       "debutaba",
-      "ha debutado",
-      "debuta"
+      "ha debutado"
      ],
-     "a": 0,
-     "e": "en noviembre de 2020 具体时间，简单过去时。"
+     "a": 1,
+     "e": "en noviembre de 2020 具体时间，简单过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "son",
       "están",
       "hay",
-      "es"
+      "es",
+      "son"
      ],
-     "a": 0,
-     "e": "来源用 ser：son de…"
+     "a": 3,
+     "e": "来源用 ser：son de…",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
+      "fama",
       "famosa",
       "famoso",
-      "fama",
       "famosamente"
      ],
-     "a": 0,
-     "e": "canción 阴性，形容词 famosa。"
+     "a": 1,
+     "e": "canción 阴性，形容词 famosa。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "más",
+      "tanto",
       "tan",
-      "muy más",
-      "tanto"
+      "más",
+      "muy más"
      ],
-     "a": 0,
-     "e": "比较两首歌：más pegadiza。"
+     "a": 2,
+     "e": "比较两首歌：más pegadiza。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "escucho",
-      "escuché",
       "escuchaba",
-      "escuchar"
+      "escuchar",
+      "escuché",
+      "escucho"
      ],
-     "a": 0,
-     "e": "现在的习惯（muchas veces al día），用现在时；la 指 la canción。"
+     "a": 3,
+     "e": "现在的习惯（muchas veces al día），用现在时；la 指 la canción。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "las",
       "los",
-      "les",
-      "la"
+      "la",
+      "les"
      ],
      "a": 0,
-     "e": "直接宾语指 las chicas（四个女生），用 las。"
+     "e": "直接宾语指 las chicas（四个女生），用 las。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "tantas",
-      "tantos",
       "tan",
+      "tantos",
+      "tantas",
       "tanta"
      ],
-     "a": 0,
-     "e": "fotos 阴性复数 → tantas。"
+     "a": 2,
+     "e": "fotos 阴性复数 → tantas。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "o": [
       "su",
-      "sus",
       "suyo",
-      "sí"
+      "sí",
+      "sus"
      ],
      "a": 0,
-     "e": "物主形容词 su + 单数名词 concierto。"
+     "e": "物主形容词 su + 单数名词 concierto。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -222,50 +318,74 @@
       {
        "s": "¿Qué es «ae» en el texto?",
        "o": [
+        "El nombre de la agencia.",
         "Una canción.",
         "La versión virtual de cada miembro.",
-        "El nombre de la agencia.",
         "Un concierto."
        ],
-       "a": 1,
+       "a": 2,
        "e": "sus versiones virtuales, llamadas «ae»。",
-       "ev": "sus versiones virtuales, llamadas «ae»"
+       "ev": "sus versiones virtuales, llamadas «ae»",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Quién es la líder del grupo?",
        "o": [
-        "Winter.",
         "Giselle.",
+        "Ningning.",
         "Karina.",
-        "Ningning."
+        "Winter."
        ],
        "a": 2,
        "e": "Karina es la líder。",
-       "ev": "Karina es la líder"
+       "ev": "Karina es la líder",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
       },
       {
        "s": "¿En qué idiomas rapea Giselle?",
        "o": [
-        "Solo en coreano.",
-        "En inglés, coreano y japonés.",
         "En chino y coreano.",
+        "En inglés, coreano y japonés.",
+        "Solo en coreano.",
         "En español."
        ],
        "a": 1,
        "e": "rapea en inglés, coreano y japonés。",
-       "ev": "rapea en inglés, coreano y japonés"
+       "ev": "rapea en inglés, coreano y japonés",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué frase es VERDADERA?",
        "o": [
-        "Ningning es la mayor del grupo.",
-        "Winter es la líder.",
         "Ningning es la más joven.",
-        "aespa es de JYP."
+        "aespa es de JYP.",
+        "Winter es la líder.",
+        "Ningning es la mayor del grupo."
        ],
-       "a": 2,
+       "a": 0,
        "e": "Ningning, la más joven。",
-       "ev": "Ningning, la más joven"
+       "ev": "Ningning, la más joven",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       }
      ]
     },
@@ -284,49 +404,73 @@
        "s": "¿Qué buscaba Diego?",
        "o": [
         "Un álbum para él.",
+        "Una foto de Winter.",
         "Un regalo para su hermana.",
-        "Un lightstick.",
-        "Una foto de Winter."
+        "Un lightstick."
        ],
-       "a": 1,
+       "a": 2,
        "e": "él buscaba un regalo para su hermana。",
-       "ev": "él buscaba un regalo para su hermana"
+       "ev": "él buscaba un regalo para su hermana",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cuánto costaba el lightstick?",
        "o": [
         "25 euros.",
-        "50 euros.",
         "75 euros.",
-        "No se dice."
+        "No se dice.",
+        "50 euros."
        ],
-       "a": 1,
+       "a": 3,
        "e": "el lightstick, 50。",
-       "ev": "el lightstick, 50"
+       "ev": "el lightstick, 50",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "En «Se la dio por la noche», «la» se refiere a ___.",
        "o": [
+        "la hermana",
         "la tienda",
-        "la camiseta",
         "la foto",
-        "la hermana"
+        "la camiseta"
        ],
-       "a": 1,
+       "a": 3,
        "e": "la = la camiseta，se = a su hermana。",
-       "ev": "Se la dio por la noche"
+       "ev": "Se la dio por la noche",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Cómo se sintió Clara al abrir el álbum?",
        "o": [
-        "Triste.",
-        "Enfadada.",
         "Contenta.",
-        "Aburrida."
+        "Aburrida.",
+        "Enfadada.",
+        "Triste."
        ],
-       "a": 2,
+       "a": 0,
        "e": "¡Era la que yo quería! 说明她很开心。",
-       "ev": "¡Era la que yo quería!"
+       "ev": "¡Era la que yo quería!",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       }
      ]
     }
@@ -467,5 +611,6 @@
    "骄傲的",
    "Estaba muy orgullosa."
   ]
- ]
+ ],
+ "ver": 2
 }

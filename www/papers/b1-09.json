@@ -21,13 +21,19 @@
     {
      "s": "Cuando NMIXX ___ a Madrid, iremos a verlas.",
      "o": [
-      "venga",
-      "viene",
       "vendrá",
-      "vino"
+      "vino",
+      "viene",
+      "venga"
      ],
-     "a": 0,
-     "e": "cuando 指将来：cuando + 虚拟式现在时。"
+     "a": 3,
+     "e": "cuando 指将来：cuando + 虚拟式现在时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Cuando NMIXX ___ a Madrid en 2026, fuimos a verlas.",
@@ -38,150 +44,234 @@
       "viniera"
      ],
      "a": 0,
-     "e": "cuando 指过去已发生的事：陈述式。"
+     "e": "cuando 指过去已发生的事：陈述式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Siempre que ___ «Blue Valentine», me pongo a bailar.",
      "o": [
+      "escucharé",
       "escucho",
       "escuche",
-      "escucharé",
       "escuchara"
      ],
-     "a": 0,
-     "e": "习惯性动作：陈述式现在时。"
+     "a": 1,
+     "e": "习惯性动作：陈述式现在时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "En cuanto ___ las entradas, te aviso.",
      "o": [
       "salgan",
       "salen",
-      "saldrán",
-      "salieron"
+      "salieron",
+      "saldrán"
      ],
      "a": 0,
-     "e": "en cuanto 指将来 + 虚拟式。"
+     "e": "en cuanto 指将来 + 虚拟式。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "No me iré hasta que me ___ un autógrafo.",
      "o": [
-      "firmen",
+      "firmaron",
       "firman",
       "firmarán",
-      "firmaron"
+      "firmen"
      ],
-     "a": 0,
-     "e": "hasta que 指将来 + 虚拟式。"
+     "a": 3,
+     "e": "hasta que 指将来 + 虚拟式。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Tenemos que llegar antes de que ___ las puertas.",
      "o": [
-      "abran",
+      "abrieron",
       "abren",
       "abrirán",
-      "abrieron"
+      "abran"
      ],
-     "a": 0,
-     "e": "antes de que 永远 + 虚拟式。"
+     "a": 3,
+     "e": "antes de que 永远 + 虚拟式。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Lávate las manos antes de ___.",
      "o": [
-      "comer",
-      "comas",
       "comes",
+      "comas",
+      "comer",
       "comerás"
      ],
-     "a": 0,
-     "e": "主语相同：antes de + 原形。"
+     "a": 2,
+     "e": "主语相同：antes de + 原形。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Después de que ___ el concierto, cenaremos juntas.",
      "o": [
-      "termine",
-      "termina",
       "terminará",
-      "terminó"
+      "terminó",
+      "termine",
+      "termina"
      ],
-     "a": 0,
-     "e": "después de que 指将来 + 虚拟式。"
+     "a": 2,
+     "e": "después de que 指将来 + 虚拟式。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Mientras ___ (tú) aquí, puedes usar mi cuarto.",
      "o": [
-      "estés",
       "estás",
-      "estarás",
-      "estuviste"
+      "estuviste",
+      "estés",
+      "estarás"
      ],
-     "a": 0,
-     "e": "mientras 指将来的一段时间 + 虚拟式。"
+     "a": 2,
+     "e": "mientras 指将来的一段时间 + 虚拟式。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Cuando ___ mayor, quiero ser bailarina.",
      "o": [
-      "sea",
       "soy",
+      "fuera",
       "seré",
-      "fuera"
+      "sea"
      ],
-     "a": 0,
-     "e": "cuando 指将来 + 虚拟式：cuando sea mayor。"
+     "a": 3,
+     "e": "cuando 指将来 + 虚拟式：cuando sea mayor。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Te llamaré tan pronto como ___ a casa.",
      "o": [
-      "llegue",
-      "llego",
       "llegaré",
+      "llego",
+      "llegue",
       "llegué"
      ],
-     "a": 0,
-     "e": "tan pronto como 指将来 + 虚拟式。"
+     "a": 2,
+     "e": "tan pronto como 指将来 + 虚拟式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Cuando era pequeña, siempre ___ con mis primas.",
      "o": [
-      "bailaba",
       "baile",
       "bailaré",
-      "bailara"
+      "bailara",
+      "bailaba"
      ],
-     "a": 0,
-     "e": "过去习惯：未完成过去时。"
+     "a": 3,
+     "e": "过去习惯：未完成过去时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Esperaremos aquí hasta que ___ (vosotros).",
      "o": [
       "volváis",
-      "volvéis",
+      "volvisteis",
       "volveréis",
-      "volvisteis"
+      "volvéis"
      ],
      "a": 0,
-     "e": "hasta que 指将来 + 虚拟式：volváis。"
+     "e": "hasta que 指将来 + 虚拟式：volváis。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "¿Qué harás cuando ___ el instituto?",
      "o": [
-      "termines",
-      "terminas",
       "terminarás",
-      "terminaste"
+      "termines",
+      "terminaste",
+      "terminas"
      ],
-     "a": 0,
-     "e": "cuando 指将来 + 虚拟式。"
+     "a": 1,
+     "e": "cuando 指将来 + 虚拟式。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Siempre ensayan hasta que ___ perfectas.",
      "o": [
-      "salen",
-      "salgan",
       "saldrán",
-      "salieron"
+      "salen",
+      "salieron",
+      "salgan"
      ],
-     "a": 0,
-     "e": "惯常事实（每次都这样）：陈述式。"
+     "a": 1,
+     "e": "惯常事实（每次都这样）：陈述式。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -201,102 +291,162 @@
     {
      "o": [
       "salieron",
-      "salgan",
       "saldrán",
-      "salen"
+      "salen",
+      "salgan"
      ],
      "a": 0,
-     "e": "过去已发生：en cuanto + 陈述式。"
+     "e": "过去已发生：en cuanto + 陈述式。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
       "abrieran",
+      "abrirán",
       "abrieron",
-      "abren",
-      "abrirán"
+      "abren"
      ],
      "a": 0,
-     "e": "antes de que + 虚拟式（过去语境用虚拟式过去时）。"
+     "e": "antes de que + 虚拟式（过去语境用虚拟式过去时）。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
+      "esperáramos",
       "esperábamos",
       "esperemos",
-      "esperaremos",
-      "esperáramos"
+      "esperaremos"
      ],
-     "a": 0,
-     "e": "过去同时进行的动作：未完成过去时。"
+     "a": 1,
+     "e": "过去同时进行的动作：未完成过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "entramos",
       "entremos",
-      "entraremos",
-      "entráramos"
+      "entráramos",
+      "entraremos"
      ],
      "a": 0,
-     "e": "过去具体动作：陈述式简单过去时。"
+     "e": "过去具体动作：陈述式简单过去时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "vuelvan",
+      "volvieron",
       "vuelven",
-      "volverán",
-      "volvieron"
+      "volverán"
      ],
      "a": 0,
-     "e": "cuando 指将来 + 虚拟式。"
+     "e": "cuando 指将来 + 虚拟式。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "anunciaran",
-      "anuncian",
       "anunciarán",
-      "anunciaron"
+      "anunciaron",
+      "anuncian",
+      "anunciaran"
      ],
-     "a": 0,
-     "e": "过去转述中的将来：en cuanto + 虚拟式过去时。"
+     "a": 3,
+     "e": "过去转述中的将来：en cuanto + 虚拟式过去时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "empezaría",
       "empezaré",
       "empiece",
+      "empezaría",
       "empezaba"
      ],
-     "a": 0,
-     "e": "转述中的将来：条件式。"
+     "a": 2,
+     "e": "转述中的将来：条件式。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "escucho",
       "escuche",
       "escucharé",
+      "escucho",
       "escuchara"
      ],
-     "a": 0,
-     "e": "cada vez que 表示习惯：陈述式。"
+     "a": 2,
+     "e": "cada vez que 表示习惯：陈述式。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "pueda",
-      "puedo",
       "podré",
-      "pude"
+      "puedo",
+      "pude",
+      "pueda"
      ],
-     "a": 0,
-     "e": "hasta que 指将来 + 虚拟式。"
+     "a": 3,
+     "e": "hasta que 指将来 + 虚拟式。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "sea",
+      "fue",
       "es",
       "será",
-      "fue"
+      "sea"
      ],
-     "a": 0,
-     "e": "Ojalá + 虚拟式。"
+     "a": 3,
+     "e": "Ojalá + 虚拟式。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿Dónde empezó la gira?",
        "o": [
-        "En Madrid.",
         "En Incheon.",
         "En París.",
-        "En Tokio."
+        "En Tokio.",
+        "En Madrid."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "en el Inspire Arena de Incheon"
+       "ev": "en el Inspire Arena de Incheon",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué ciudad europea fue la primera?",
        "o": [
-        "París.",
         "Ámsterdam.",
+        "París.",
         "Madrid.",
         "Londres."
        ],
        "a": 2,
        "e": "第二段。",
-       "ev": "comenzó en Madrid el 17 de marzo"
+       "ev": "comenzó en Madrid el 17 de marzo",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cuántas ciudades visitó la gira?",
        "o": [
-        "12.",
-        "17.",
+        "25.",
         "21.",
-        "25."
+        "17.",
+        "12."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段：21 场，17 个城市。",
-       "ev": "21 conciertos en 17 ciudades"
+       "ev": "21 conciertos en 17 ciudades",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué tiene de especial el final de la gira?",
        "o": [
-        "Fue en Madrid.",
+        "Fue en un estadio de fútbol.",
         "Fue en el mismo lugar donde empezó.",
         "Fue gratis.",
-        "Fue en un estadio de fútbol."
+        "Fue en Madrid."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "en el mismo lugar: el Inspire Arena"
+       "ev": "en el mismo lugar: el Inspire Arena",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       }
      ]
     },
@@ -380,50 +554,74 @@
       {
        "s": "¿Qué debes comprobar antes del día del concierto?",
        "o": [
-        "El precio del hotel.",
         "La hora de apertura y cómo llegar.",
         "La ropa de las artistas.",
+        "El precio del hotel.",
         "El tiempo en Corea."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "comprueba bien la hora de apertura de puertas y cómo llegar"
+       "ev": "comprueba bien la hora de apertura de puertas y cómo llegar",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué son los «freebies»?",
        "o": [
         "Entradas gratis.",
-        "Pequeños regalos hechos por fans.",
+        "Fotos firmadas.",
         "Bebidas.",
-        "Fotos firmadas."
+        "Pequeños regalos hechos por fans."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段括号中的解释。",
-       "ev": "pequeños regalos hechos por fans"
+       "ev": "pequeños regalos hechos por fans",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Qué no debes hacer?",
        "o": [
-        "Ser amable.",
         "Aceptar comida de desconocidos.",
         "Guardar el móvil.",
-        "Buscar tu sitio."
+        "Buscar tu sitio.",
+        "Ser amable."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "no aceptes comida de desconocidos"
+       "ev": "no aceptes comida de desconocidos",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué recomienda hacer cuando empiece el concierto?",
        "o": [
         "Grabar todo.",
         "Guardar el móvil un rato y disfrutar.",
-        "Salir a comprar.",
-        "Llamar a tus padres."
+        "Llamar a tus padres.",
+        "Salir a comprar."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "guarda un rato el móvil y disfruta con tus propios ojos"
+       "ev": "guarda un rato el móvil y disfruta con tus propios ojos",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       }
      ]
     },
@@ -447,43 +645,67 @@
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "quedó en primer lugar en la lista … de la revista británica NME"
+       "ev": "quedó en primer lugar en la lista … de la revista británica NME",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué es el «MIXX pop»?",
        "o": [
-        "Canciones solo en inglés.",
+        "Canciones lentas.",
         "Canciones que cambian de género varias veces.",
         "Música clásica.",
-        "Canciones lentas."
+        "Canciones solo en inglés."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "canciones que cambian de género varias veces en pocos minutos"
+       "ev": "canciones que cambian de género varias veces en pocos minutos",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué pensaban algunos oyentes al principio?",
        "o": [
-        "Que era demasiado extraño.",
         "Que era aburrido.",
-        "Que era perfecto.",
-        "Que era antiguo."
+        "Que era antiguo.",
+        "Que era demasiado extraño.",
+        "Que era perfecto."
        ],
-       "a": 0,
+       "a": 2,
        "e": "第二段。",
-       "ev": "algunos oyentes pensaban que era demasiado extraño"
+       "ev": "algunos oyentes pensaban que era demasiado extraño",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué pasó en diciembre de 2026?",
        "o": [
-        "Se separaron.",
+        "Dejaron JYP.",
         "Debutaron oficialmente en Japón.",
-        "Ganaron un Oscar.",
-        "Dejaron JYP."
+        "Se separaron.",
+        "Ganaron un Oscar."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "en diciembre de ese año debutaron oficialmente en Japón"
+       "ev": "en diciembre de ese año debutaron oficialmente en Japón",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       }
      ]
     }
@@ -507,8 +729,8 @@
     "Siempre has soñado con ver a NMIXX en Seúl.",
     "Ella siempre ha creído en nosotras.",
     "Hoy fue un día perfecto y tú también lo recordarás.",
-    "Las cartas de papel ya no existen.",
-    "Odio bailar desde pequeña."
+    "Odio bailar desde pequeña.",
+    "Las cartas de papel ya no existen."
    ],
    "items": [
     {
@@ -531,6 +753,15 @@
      "a": 4,
      "e": "与“记住今天下午”呼应。"
     }
+   ],
+   "p": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    5
    ]
   },
   {
@@ -754,5 +985,6 @@
    "坦白",
    "Me confesó que…"
   ]
- ]
+ ],
+ "ver": 2
 }

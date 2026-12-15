@@ -17,89 +17,137 @@
      "s": "Ayer Jennie ___ una foto nueva en Instagram.",
      "o": [
       "publica",
-      "publicó",
+      "publicará",
       "publicaba",
-      "publicará"
+      "publicó"
      ],
-     "a": 1,
-     "e": "有 ayer，一次性完成的动作，用简单过去时。"
+     "a": 3,
+     "e": "有 ayer，一次性完成的动作，用简单过去时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Cuando ___ pequeña, Rosé vivía en Australia.",
      "o": [
       "fue",
-      "era",
       "es",
+      "era",
       "sería"
      ],
-     "a": 1,
-     "e": "描述过去的背景状态，用未完成过去时 era。"
+     "a": 2,
+     "e": "描述过去的背景状态，用未完成过去时 era。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Lisa es ___ Tailandia.",
      "o": [
-      "de",
       "en",
       "a",
-      "por"
+      "por",
+      "de"
      ],
-     "a": 0,
-     "e": "ser de + 国家，表示来自哪里。"
+     "a": 3,
+     "e": "ser de + 国家，表示来自哪里。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "El primer concierto de la gira ___ en el estadio de Goyang.",
      "o": [
-      "fue",
-      "era",
+      "estaba",
       "estuvo",
-      "estaba"
+      "fue",
+      "era"
      ],
-     "a": 0,
-     "e": "活动在哪里举行用 ser，一次性事件用 fue。"
+     "a": 2,
+     "e": "活动在哪里举行用 ser，一次性事件用 fue。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "A mí me ___ mucho las canciones de BLACKPINK.",
      "o": [
+      "gustas",
       "gusta",
-      "gustan",
       "gusto",
-      "gustas"
+      "gustan"
      ],
-     "a": 1,
-     "e": "gustar 与 las canciones 一致，用复数 gustan。"
+     "a": 3,
+     "e": "gustar 与 las canciones 一致，用复数 gustan。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Las fans esperaron ___ cinco horas en la cola.",
      "o": [
+      "hasta",
       "durante",
-      "desde",
       "hace",
-      "hasta"
+      "desde"
      ],
-     "a": 0,
-     "e": "durante + 一段时间，表示持续。"
+     "a": 1,
+     "e": "durante + 一段时间，表示持续。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "—¿___ vas a ir al concierto? —Con mi hermana.",
      "o": [
-      "Quién",
       "Con quién",
+      "Cuándo",
       "Dónde",
-      "Cuándo"
+      "Quién"
      ],
-     "a": 1,
-     "e": "答句是 Con mi hermana，问句要带介词 con。"
+     "a": 0,
+     "e": "答句是 Con mi hermana，问句要带介词 con。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Mientras el grupo ___, el público cantaba con ellas.",
      "o": [
-      "bailaba",
+      "bailará",
       "bailó",
       "baila",
-      "bailará"
+      "bailaba"
      ],
-     "a": 0,
-     "e": "mientras 连接两个同时进行的过去动作，用未完成过去时。"
+     "a": 3,
+     "e": "mientras 连接两个同时进行的过去动作，用未完成过去时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     }
    ]
   },
@@ -117,82 +165,130 @@
     {
      "o": [
       "es",
-      "está",
       "era",
+      "está",
       "hay"
      ],
      "a": 0,
-     "e": "介绍身份性质用 ser，现在仍是女团，用 es。"
+     "e": "介绍身份性质用 ser，现在仍是女团，用 es。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "debutó",
       "debutaba",
-      "debuta",
-      "debutará"
+      "debutó",
+      "debutará",
+      "debuta"
      ],
-     "a": 0,
-     "e": "具体日期的一次性事件，用简单过去时。"
+     "a": 1,
+     "e": "具体日期的一次性事件，用简单过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "sacó",
-      "sacaba",
+      "sacará",
       "saca",
-      "sacará"
+      "sacaba"
      ],
      "a": 0,
-     "e": "主语是单数 el grupo，完成的动作用 sacó。"
+     "e": "主语是单数 el grupo，完成的动作用 sacó。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "se dedicaron",
+      "se dedicarán",
       "se dedican",
       "dedicaron",
-      "se dedicarán"
+      "se dedicaron"
      ],
-     "a": 0,
-     "e": "dedicarse a 不能丢 se；有明确时段，用简单过去时。"
+     "a": 3,
+     "e": "dedicarse a 不能丢 se；有明确时段，用简单过去时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
+      "están",
       "estaban",
       "eran",
-      "estarán",
-      "están"
+      "estarán"
      ],
-     "a": 0,
-     "e": "暂时的情绪用 estar，背景状态用未完成过去时。"
+     "a": 1,
+     "e": "暂时的情绪用 estar，背景状态用未完成过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "con",
       "de",
-      "en",
-      "por"
+      "por",
+      "con",
+      "en"
      ],
-     "a": 0,
-     "e": "volver con + 作品：带着……回归。"
+     "a": 2,
+     "e": "volver con + 作品：带着……回归。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
       "en",
       "a",
-      "de",
-      "por"
+      "por",
+      "de"
      ],
      "a": 0,
-     "e": "在某地开始，用 en。"
+     "e": "在某地开始，用 en。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "inolvidable",
       "olvidado",
       "olvidando",
+      "inolvidable",
       "olvidar"
      ],
-     "a": 0,
-     "e": "修饰名词 verano 要用形容词 inolvidable。"
+     "a": 2,
+     "e": "修饰名词 verano 要用形容词 inolvidable。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -216,50 +312,74 @@
       {
        "s": "¿Con quién fue Lucía al concierto?",
        "o": [
-        "Con su hermana.",
         "Con su prima.",
-        "Sola.",
-        "Con una amiga."
+        "Con una amiga.",
+        "Con su hermana.",
+        "Sola."
        ],
-       "a": 1,
+       "a": 0,
        "e": "Viajé con mi prima Marta。",
-       "ev": "Viajé con mi prima Marta"
+       "ev": "Viajé con mi prima Marta",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿A qué hora empezó el concierto?",
        "o": [
-        "A las tres.",
+        "A las doce.",
         "A las ocho.",
         "A la una.",
-        "A las doce."
+        "A las tres."
        ],
        "a": 1,
        "e": "三点是到场时间，八点开始。",
-       "ev": "El concierto empezó a las ocho"
+       "ev": "El concierto empezó a las ocho",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Por qué Marta prefirió «JUMP»?",
        "o": [
+        "Es en español.",
         "Es más larga.",
         "Es más nueva.",
-        "Es en español.",
         "La canta Lisa sola."
        ],
-       "a": 1,
+       "a": 2,
        "e": "porque es más nueva。",
-       "ev": "porque es más nueva"
+       "ev": "porque es más nueva",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Cómo estaba Lucía al volver al hotel?",
        "o": [
         "Triste y aburrida.",
-        "Cansada pero feliz.",
         "Enfadada.",
+        "Cansada pero feliz.",
         "Nerviosa."
        ],
-       "a": 1,
+       "a": 2,
        "e": "-ísima 表示“非常”。",
-       "ev": "Estaba cansadísima, pero muy feliz"
+       "ev": "Estaba cansadísima, pero muy feliz",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       }
      ]
     },
@@ -276,38 +396,56 @@
       {
        "s": "¿Cuántas canciones tiene <i>Deadline</i>?",
        "o": [
-        "Cuatro.",
         "Cinco.",
         "Diez.",
+        "Cuatro.",
         "Dieciséis."
        ],
-       "a": 1,
+       "a": 0,
        "e": "16 是城市数，干扰项。",
-       "ev": "El álbum tiene cinco canciones"
+       "ev": "El álbum tiene cinco canciones",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Dónde terminó la gira?",
        "o": [
-        "En Goyang.",
+        "En Seúl.",
         "En Londres.",
-        "En Hong Kong.",
-        "En Seúl."
+        "En Goyang.",
+        "En Hong Kong."
        ],
-       "a": 2,
+       "a": 3,
        "e": "terminó en enero de 2026 en Hong Kong。",
-       "ev": "terminó en enero de 2026 en Hong Kong"
+       "ev": "terminó en enero de 2026 en Hong Kong",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "En el texto, «encabezar un concierto» significa ___.",
        "o": [
+        "ver el concierto en casa",
         "ser el artista principal",
         "comprar las entradas",
-        "cancelar el concierto",
-        "ver el concierto en casa"
+        "cancelar el concierto"
        ],
-       "a": 0,
+       "a": 1,
        "e": "encabezar 来自 cabeza（头），指担任头牌主演。",
-       "ev": "encabezar un concierto"
+       "ev": "encabezar un concierto",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué frase es VERDADERA?",
@@ -319,7 +457,13 @@
        ],
        "a": 1,
        "e": "JUMP 2025 年 7 月，专辑 2026 年 2 月。",
-       "ev": "que salió en julio de 2025"
+       "ev": "que salió en julio de 2025",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     }
@@ -886,5 +1030,6 @@
   "a2-09",
   "a2-11",
   "a1-09"
- ]
+ ],
+ "ver": 2
 }

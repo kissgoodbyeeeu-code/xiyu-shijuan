@@ -21,134 +21,206 @@
     {
      "s": "En cuanto ___ las fechas de la gira, compraré las entradas.",
      "o": [
-      "anuncien",
-      "anuncian",
       "anunciarán",
+      "anuncian",
+      "anuncien",
       "anunciaron"
      ],
-     "a": 0,
-     "e": "指将来：en cuanto + 虚拟式。"
+     "a": 2,
+     "e": "指将来：en cuanto + 虚拟式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "En cuanto ___ las fechas, compré las entradas.",
      "o": [
+      "anunciarán",
       "anunciaron",
       "anuncien",
-      "anunciarán",
       "anunciaran"
      ],
-     "a": 0,
-     "e": "指过去事实：陈述式。"
+     "a": 1,
+     "e": "指过去事实：陈述式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Una vez que ___ el álbum, podrás opinar.",
      "o": [
       "hayas escuchado",
-      "has escuchado",
       "escucharás",
-      "escuchaste"
+      "escuchaste",
+      "has escuchado"
      ],
      "a": 0,
-     "e": "将来完成意义：una vez que + 虚拟式现在完成时。"
+     "e": "将来完成意义：una vez que + 虚拟式现在完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "No saldremos del estadio hasta que ___ la última canción.",
      "o": [
+      "terminará",
       "termine",
       "termina",
-      "terminará",
       "terminó"
      ],
-     "a": 0,
-     "e": "hasta que 指将来 + 虚拟式。"
+     "a": 1,
+     "e": "hasta que 指将来 + 虚拟式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Las chicas siempre ensayan hasta que ___ agotadas.",
      "o": [
-      "quedan",
-      "queden",
       "quedarán",
-      "quedaran"
+      "quedaran",
+      "quedan",
+      "queden"
      ],
-     "a": 0,
-     "e": "习惯性动作：陈述式。"
+     "a": 2,
+     "e": "习惯性动作：陈述式。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Tenemos que irnos antes de que ___ a llover.",
      "o": [
       "empiece",
-      "empieza",
       "empezará",
+      "empieza",
       "empezó"
      ],
      "a": 0,
-     "e": "antes de que + 虚拟式。"
+     "e": "antes de que + 虚拟式。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Me llamó después de que ___ el concierto.",
      "o": [
+      "termina",
       "terminara",
       "termine",
-      "terminará",
-      "termina"
+      "terminará"
      ],
-     "a": 0,
-     "e": "过去语境：después de que + 虚拟式过去时（也常用陈述式）。"
+     "a": 1,
+     "e": "过去语境：después de que + 虚拟式过去时（也常用陈述式）。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "Mientras ___ en el grupo, no podrá hacer otros proyectos.",
      "o": [
-      "esté",
       "está",
       "estará",
+      "esté",
       "estuvo"
      ],
-     "a": 0,
-     "e": "mientras 指将来的一段时间 + 虚拟式。"
+     "a": 2,
+     "e": "mientras 指将来的一段时间 + 虚拟式。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Cada vez que ___ esa canción, me acuerdo de ti.",
      "o": [
       "escucho",
-      "escuche",
+      "escuchara",
       "escucharé",
-      "escuchara"
+      "escuche"
      ],
      "a": 0,
-     "e": "习惯：陈述式。"
+     "e": "习惯：陈述式。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Dijo que nos avisaría tan pronto como ___ noticias.",
      "o": [
-      "tuviera",
-      "tiene",
       "tendrá",
-      "tenga ya"
+      "tenga ya",
+      "tiene",
+      "tuviera"
      ],
-     "a": 0,
-     "e": "过去转述中的将来：虚拟式过去时。"
+     "a": 3,
+     "e": "过去转述中的将来：虚拟式过去时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Apenas ___ el escenario, el público empezó a gritar.",
      "o": [
-      "pisaron",
-      "pisen",
       "pisarán",
+      "pisen",
+      "pisaron",
       "pisaran"
      ],
-     "a": 0,
-     "e": "过去事实：陈述式。"
+     "a": 2,
+     "e": "过去事实：陈述式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Cuando ___ mayor, quiero trabajar en televisión.",
      "o": [
-      "sea",
       "soy",
+      "sea",
       "seré",
       "fuera"
      ],
-     "a": 0,
-     "e": "指将来：cuando + 虚拟式。"
+     "a": 1,
+     "e": "指将来：cuando + 虚拟式。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Espera aquí hasta que yo ___.",
@@ -159,29 +231,47 @@
       "volví"
      ],
      "a": 0,
-     "e": "hasta que 指将来 + 虚拟式。"
+     "e": "hasta que 指将来 + 虚拟式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Antes de ___ al escenario, siempre respiran hondo.",
      "o": [
-      "salir",
-      "salgan",
       "salen",
-      "saldrán"
+      "saldrán",
+      "salgan",
+      "salir"
      ],
-     "a": 0,
-     "e": "主语相同：antes de + 原形。"
+     "a": 3,
+     "e": "主语相同：antes de + 原形。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Desde que ___ el grupo, no he faltado a ningún concierto en Europa.",
      "o": [
-      "debutó",
       "debute",
       "debutará",
-      "debutara"
+      "debutara",
+      "debutó"
      ],
-     "a": 0,
-     "e": "desde que + 陈述式（过去起点）。"
+     "a": 3,
+     "e": "desde que + 陈述式（过去起点）。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     }
    ]
   },
@@ -200,93 +290,147 @@
    "items": [
     {
      "o": [
-      "saliera",
       "sale",
       "salga",
+      "saliera",
       "saldrá"
      ],
-     "a": 0,
-     "e": "antes de que + 虚拟式（过去语境 → 虚拟式过去时）。"
+     "a": 2,
+     "e": "antes de que + 虚拟式（过去语境 → 虚拟式过去时）。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
+      "terminará",
       "terminó",
       "termine",
-      "terminara",
-      "terminará"
+      "terminara"
      ],
-     "a": 0,
-     "e": "过去已发生的事实：陈述式。"
+     "a": 1,
+     "e": "过去已发生的事实：陈述式。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "debutó",
-      "debute",
       "debutara",
-      "debutará"
+      "debutará",
+      "debute",
+      "debutó"
      ],
-     "a": 0,
-     "e": "desde que + 陈述式（过去起点）。"
+     "a": 3,
+     "e": "desde que + 陈述式（过去起点）。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "esté",
-      "está",
       "estará",
+      "está",
+      "esté",
       "estuvo"
      ],
-     "a": 0,
-     "e": "mientras 指将来：虚拟式。"
+     "a": 2,
+     "e": "mientras 指将来：虚拟式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "termine",
-      "termino",
       "terminaré",
-      "terminé"
+      "terminé",
+      "termino",
+      "termine"
      ],
-     "a": 0,
-     "e": "cuando 指将来 + 虚拟式。"
+     "a": 3,
+     "e": "cuando 指将来 + 虚拟式。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "consiga",
-      "consigo",
       "conseguiré",
+      "consigo",
       "conseguí"
      ],
      "a": 0,
-     "e": "hasta que 指将来 + 虚拟式。"
+     "e": "hasta que 指将来 + 虚拟式。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "se apagan",
       "se apaguen",
+      "se apagaron",
       "se apagarán",
-      "se apagaron"
+      "se apagan"
      ],
-     "a": 0,
-     "e": "惯常情况（每次下台后）：陈述式。"
+     "a": 3,
+     "e": "惯常情况（每次下台后）：陈述式。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "entrara",
       "entra",
       "entre",
-      "entrará"
+      "entrará",
+      "entrara"
      ],
-     "a": 0,
-     "e": "antes de que（主句为条件式）+ 虚拟式过去时。"
+     "a": 3,
+     "e": "antes de que（主句为条件式）+ 虚拟式过去时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "la hiciera",
+      "la hará",
       "la hace",
       "la haga ya",
-      "la hará"
+      "la hiciera"
      ],
-     "a": 0,
-     "e": "过去转述中的将来：tan pronto como + 虚拟式过去时。"
+     "a": 3,
+     "e": "过去转述中的将来：tan pronto como + 虚拟式过去时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
@@ -296,7 +440,13 @@
       "enseñará"
      ],
      "a": 0,
-     "e": "转述请求：que me la enseñara（这里省略了 le dije que）。"
+     "e": "转述请求：que me la enseñara（这里省略了 le dije que）。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿Cuándo se lanzó «REVIVE+»?",
        "o": [
-        "En enero de 2026.",
+        "En 2025.",
         "El 23 de febrero de 2026.",
         "En abril de 2026.",
-        "En 2025."
+        "En enero de 2026."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "El 23 de febrero de 2026"
+       "ev": "El 23 de febrero de 2026",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué ocurrió un mes antes del lanzamiento?",
        "o": [
-        "El grupo se separó.",
         "Ganó dos premios en los Golden Disc Awards.",
         "Hizo una gira por Europa.",
-        "Cambió de agencia."
+        "Cambió de agencia.",
+        "El grupo se separó."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "había ganado dos premios en la 40.ª edición de los Golden Disc Awards"
+       "ev": "había ganado dos premios en la 40.ª edición de los Golden Disc Awards",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué consiguieron «IVE EMPATHY» e «IVE SECRET»?",
        "o": [
-        "Superar el millón de copias cada uno.",
+        "Nada especial.",
         "Ser número uno en España.",
         "Ganar un Grammy.",
-        "Nada especial."
+        "Superar el millón de copias cada uno."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第二段。",
-       "ev": "habían superado el millón de copias vendidas cada uno"
+       "ev": "habían superado el millón de copias vendidas cada uno",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Dónde comenzó la segunda gira mundial?",
        "o": [
-        "En Seúl.",
-        "En Kuala Lumpur.",
         "En Tokio.",
+        "En Kuala Lumpur.",
+        "En Seúl.",
         "En Sídney."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "comenzó en abril de 2026 en Kuala Lumpur"
+       "ev": "comenzó en abril de 2026 en Kuala Lumpur",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -379,50 +553,74 @@
       {
        "s": "¿Qué riesgo tiene la fama temprana, según los psicólogos?",
        "o": [
-        "Ganar demasiado dinero.",
-        "Generar ansiedad y necesidad de aprobación.",
+        "Aprender idiomas.",
         "Viajar mucho.",
-        "Aprender idiomas."
+        "Generar ansiedad y necesidad de aprobación.",
+        "Ganar demasiado dinero."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "puede generar ansiedad y una necesidad excesiva de aprobación"
+       "ev": "puede generar ansiedad y una necesidad excesiva de aprobación",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué recomiendan antes de que un adolescente se exponga a una gran audiencia?",
        "o": [
         "Que tenga una red de apoyo sólida.",
-        "Que deje de estudiar.",
+        "Que viva solo.",
         "Que no use redes sociales nunca.",
-        "Que viva solo."
+        "Que deje de estudiar."
        ],
        "a": 0,
        "e": "第二段。",
-       "ev": "cuente con una red de apoyo sólida"
+       "ev": "cuente con una red de apoyo sólida",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Qué tipo de amigos se mencionan?",
        "o": [
         "Amigos de la industria.",
+        "Periodistas.",
         "Amigos fuera de la industria.",
-        "Fans.",
-        "Periodistas."
+        "Fans."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "amigos fuera de la industria"
+       "ev": "amigos fuera de la industria",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "Según la especialista, ¿qué es necesario aprender?",
        "o": [
-        "A cantar mejor.",
         "A separar la imagen pública de la persona real.",
-        "A hablar inglés.",
-        "A bailar."
+        "A cantar mejor.",
+        "A bailar.",
+        "A hablar inglés."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "separar la imagen pública de la persona real"
+       "ev": "separar la imagen pública de la persona real",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       }
      ]
     },
@@ -440,50 +638,74 @@
       {
        "s": "¿Qué hacen muchos jóvenes antes de los dieciocho años?",
        "o": [
-        "Trabajar.",
-        "Cambiar varias veces de profesión soñada.",
         "Viajar al extranjero.",
-        "Dejar los estudios."
+        "Cambiar varias veces de profesión soñada.",
+        "Dejar los estudios.",
+        "Trabajar."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "cambian de «profesión soñada» varias veces"
+       "ev": "cambian de «profesión soñada» varias veces",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué profesiones aparecen en la adolescencia?",
        "o": [
-        "Futbolista y veterinaria.",
         "Diseñador de videojuegos y psicóloga.",
+        "Cantante y actor.",
         "Médico y abogado.",
-        "Cantante y actor."
+        "Futbolista y veterinaria."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "diseñador de videojuegos o psicóloga"
+       "ev": "diseñador de videojuegos o psicóloga",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Cómo ven los orientadores estos cambios?",
        "o": [
         "Como algo negativo.",
+        "Les da igual.",
         "Como algo positivo.",
-        "Como algo peligroso.",
-        "Les da igual."
+        "Como algo peligroso."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "consideran que estos cambios son positivos"
+       "ev": "consideran que estos cambios son positivos",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué aconsejan?",
        "o": [
-        "Decidir pronto.",
+        "Elegir lo que digan los padres.",
         "No tomar decisiones definitivas antes de tiempo.",
         "No hacer prácticas.",
-        "Elegir lo que digan los padres."
+        "Decidir pronto."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "no tomar decisiones definitivas antes de tiempo"
+       "ev": "no tomar decisiones definitivas antes de tiempo",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       }
      ]
     }
@@ -502,35 +724,44 @@
     "Por último, el día del concierto, no te vayas hasta que hayas disfrutado del último minuto. {4}"
    ],
    "options": [
-    "Estos consejos te ayudarán a vivir la experiencia sin estrés.",
-    "Muchas veces solo los usuarios registrados pueden participar en la preventa.",
-    "Así evitarás perder tu oportunidad por un error técnico de última hora.",
-    "Nunca compartas el código QR en redes sociales, porque alguien podría usarlo antes que tú.",
-    "A menudo el grupo prepara una sorpresa para despedirse.",
     "Las entradas siempre son gratuitas para los fans.",
-    "Es mejor llegar cuando el concierto ya ha terminado."
+    "Es mejor llegar cuando el concierto ya ha terminado.",
+    "Nunca compartas el código QR en redes sociales, porque alguien podría usarlo antes que tú.",
+    "Muchas veces solo los usuarios registrados pueden participar en la preventa.",
+    "A menudo el grupo prepara una sorpresa para despedirse.",
+    "Así evitarás perder tu oportunidad por un error técnico de última hora.",
+    "Estos consejos te ayudarán a vivir la experiencia sin estrés."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 6,
      "e": "总起：这些建议帮你轻松体验。"
     },
     {
-     "a": 1,
+     "a": 3,
      "e": "解释为什么要注册。"
     },
     {
-     "a": 2,
+     "a": 5,
      "e": "解释为什么要提前检查。"
     },
     {
-     "a": 3,
+     "a": 2,
      "e": "与“妥善保存门票”呼应。"
     },
     {
      "a": 4,
      "e": "与“别提前离开”呼应。"
     }
+   ],
+   "p": [
+    5,
+    6,
+    3,
+    1,
+    4,
+    2,
+    0
    ]
   },
   {
@@ -748,5 +979,6 @@
    "n.f.",
    "针"
   ]
- ]
+ ],
+ "ver": 2
 }

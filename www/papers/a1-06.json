@@ -21,112 +21,172 @@
     {
      "s": "Jennie ___ un álbum nuevo.",
      "o": [
-      "tiene",
       "tene",
-      "tienes",
-      "tengo"
+      "tiene",
+      "tengo",
+      "tienes"
      ],
-     "a": 0,
-     "e": "tener e→ie：tiene。"
+     "a": 1,
+     "e": "tener e→ie：tiene。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Yo ___ ir al concierto con mis amigas.",
      "o": [
       "quiero",
-      "quero",
       "quiere",
-      "queremos"
+      "queremos",
+      "quero"
      ],
      "a": 0,
-     "e": "querer e→ie：quiero。"
+     "e": "querer e→ie：quiero。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "¿Tú ___ cantar en inglés?",
      "o": [
-      "puedes",
       "podes",
       "puede",
-      "puedo"
+      "puedo",
+      "puedes"
      ],
-     "a": 0,
-     "e": "poder o→ue：puedes。"
+     "a": 3,
+     "e": "poder o→ue：puedes。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Nosotros ___ cantar en coreano.",
      "o": [
-      "podemos",
-      "puedemos",
+      "puedo",
       "pueden",
-      "puedo"
+      "podemos",
+      "puedemos"
      ],
-     "a": 0,
-     "e": "nosotros 不变：podemos。"
+     "a": 2,
+     "e": "nosotros 不变：podemos。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Yo ___ los deberes por la tarde.",
      "o": [
       "hago",
-      "hace",
       "haco",
-      "hacemos"
+      "hacemos",
+      "hace"
      ],
      "a": 0,
-     "e": "hacer 第一人称不规则：hago。"
+     "e": "hacer 第一人称不规则：hago。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Mi hermana ___ a casa a las nueve.",
      "o": [
       "vuelve",
+      "volvemos",
       "volve",
-      "vuelvo",
-      "volvemos"
+      "vuelvo"
      ],
      "a": 0,
-     "e": "volver o→ue：vuelve。"
+     "e": "volver o→ue：vuelve。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "El concierto ___ a las ocho.",
      "o": [
-      "empieza",
+      "empiezan",
       "empeza",
-      "empiezo",
-      "empiezan"
+      "empieza",
+      "empiezo"
      ],
-     "a": 0,
-     "e": "empezar e→ie：empieza。"
+     "a": 2,
+     "e": "empezar e→ie：empieza。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "¿Adónde ___ (vosotros) este sábado?",
      "o": [
-      "vais",
       "van",
+      "vais",
       "vamos",
       "vas"
      ],
-     "a": 0,
-     "e": "ir：voy, vas, va, vamos, vais, van。"
+     "a": 1,
+     "e": "ir：voy, vas, va, vamos, vais, van。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Yo ___ de casa a las siete y media.",
      "o": [
-      "salgo",
+      "salimos",
       "sale",
       "salo",
-      "salimos"
+      "salgo"
      ],
-     "a": 0,
-     "e": "salir 第一人称 salgo。"
+     "a": 3,
+     "e": "salir 第一人称 salgo。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "En el restaurante, yo siempre ___ arroz.",
      "o": [
-      "pido",
       "pedo",
       "pide",
+      "pido",
       "pedimos"
      ],
-     "a": 0,
-     "e": "pedir e→i：pido。"
+     "a": 2,
+     "e": "pedir e→i：pido。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -143,63 +203,99 @@
    "items": [
     {
      "o": [
-      "tiene",
-      "tene",
       "tengo",
-      "tienen"
+      "tene",
+      "tienen",
+      "tiene"
      ],
-     "a": 0,
-     "e": "tener → tiene。"
+     "a": 3,
+     "e": "tener → tiene。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "hay",
       "están",
       "es",
-      "son"
+      "son",
+      "hay"
      ],
-     "a": 0,
-     "e": "“有……歌”：hay。"
+     "a": 3,
+     "e": "“有……歌”：hay。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "dicen",
-      "dice",
+      "dicemos",
       "decimos",
-      "dicemos"
+      "dicen",
+      "dice"
      ],
-     "a": 0,
-     "e": "decir：dicen（e→i）。"
+     "a": 2,
+     "e": "decir：dicen（e→i）。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "escucho",
-      "escucha",
       "escuchas",
-      "escuchan"
+      "escucho",
+      "escuchan",
+      "escucha"
      ],
-     "a": 0,
-     "e": "yo → escucho。"
+     "a": 1,
+     "e": "yo → escucho。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "es",
-      "está",
       "hay",
-      "son"
+      "está",
+      "son",
+      "es"
      ],
-     "a": 0,
-     "e": "ser 单数。"
+     "a": 3,
+     "e": "ser 单数。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
       "quiero",
       "quero",
-      "quiere",
-      "querer"
+      "querer",
+      "quiere"
      ],
      "a": 0,
-     "e": "querer → quiero。"
+     "e": "querer → quiero。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
@@ -209,17 +305,29 @@
       "pueden"
      ],
      "a": 0,
-     "e": "poder → puede。"
+     "e": "poder → puede。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "vamos",
       "van",
+      "vamos",
       "vais",
       "voy"
      ],
-     "a": 0,
-     "e": "nosotros → vamos。"
+     "a": 1,
+     "e": "nosotros → vamos。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -244,48 +352,72 @@
        "o": [
         "En Japón.",
         "En Nueva Zelanda.",
-        "En Australia.",
-        "En Estados Unidos."
+        "En Estados Unidos.",
+        "En Australia."
        ],
        "a": 1,
        "e": "estudia unos años en Nueva Zelanda。",
-       "ev": "estudia unos años en Nueva Zelanda"
+       "ev": "estudia unos años en Nueva Zelanda",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué es «Ruby»?",
        "o": [
-        "Una película.",
         "Su primer álbum completo en solitario.",
         "Una canción de BLACKPINK.",
+        "Una película.",
         "Su perro."
        ],
-       "a": 1,
+       "a": 0,
        "e": "su primer álbum completo en solitario。",
-       "ev": "su primer álbum completo en solitario"
+       "ev": "su primer álbum completo en solitario",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Con quién canta en el álbum?",
        "o": [
-        "Con Bruno Mars.",
-        "Con Dua Lipa y Doechii.",
         "Con Rosé.",
+        "Con Dua Lipa y Doechii.",
+        "Con Bruno Mars.",
         "Con BTS."
        ],
        "a": 1,
        "e": "con artistas como Dua Lipa y Doechii。",
-       "ev": "con artistas como Dua Lipa y Doechii"
+       "ev": "con artistas como Dua Lipa y Doechii",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Cómo la llaman muchas personas?",
        "o": [
-        "«La reina del K-pop».",
         "«La princesa de Corea».",
         "«La chica del año».",
+        "«La reina del K-pop».",
         "«La mejor bailarina»."
        ],
-       "a": 0,
+       "a": 2,
        "e": "«la reina del K-pop»。",
-       "ev": "«la reina del K-pop»"
+       "ev": "«la reina del K-pop»",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -303,50 +435,74 @@
       {
        "s": "¿Qué quiere hacer Marina el sábado?",
        "o": [
-        "Ir al cine.",
-        "Ir a una tienda de K-pop.",
         "Ir a clase de piano.",
-        "Ir a un concierto."
+        "Ir a una tienda de K-pop.",
+        "Ir a un concierto.",
+        "Ir al cine."
        ],
        "a": 1,
        "e": "quiero ir a la tienda de K-pop。",
-       "ev": "quiero ir a la tienda de K-pop"
+       "ev": "quiero ir a la tienda de K-pop",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Por qué Sara no puede ir por la mañana?",
        "o": [
         "Tiene clase de piano.",
-        "Está enferma.",
         "Trabaja.",
-        "Visita a su abuela."
+        "Visita a su abuela.",
+        "Está enferma."
        ],
        "a": 0,
        "e": "tengo clase de piano。",
-       "ev": "tengo clase de piano"
+       "ev": "tengo clase de piano",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "¿A qué hora cierra la tienda?",
        "o": [
-        "A las cinco.",
         "A las seis.",
+        "A las cinco.",
         "A las ocho.",
         "A las diez."
        ],
        "a": 2,
        "e": "La tienda cierra a las ocho。",
-       "ev": "La tienda cierra a las ocho"
+       "ev": "La tienda cierra a las ocho",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Dónde quedan?",
        "o": [
+        "En la heladería.",
         "En la tienda.",
-        "En la plaza.",
         "En casa de Sara.",
-        "En la heladería."
+        "En la plaza."
        ],
-       "a": 1,
+       "a": 3,
        "e": "¿Quedamos a las cinco en la plaza?",
-       "ev": "en la plaza"
+       "ev": "en la plaza",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       }
      ]
     }
@@ -475,5 +631,6 @@
    "点（餐）；要求",
    "Siempre pido arroz."
   ]
- ]
+ ],
+ "ver": 2
 }

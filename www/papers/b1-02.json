@@ -27,161 +27,251 @@
       "me casara"
      ],
      "a": 0,
-     "e": "“如果我是她”的假设：条件式。"
+     "e": "“如果我是她”的假设：条件式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "¿___ ayudarme con los deberes de español?",
      "o": [
-      "Podrías",
-      "Podrás",
       "Puedas",
-      "Pudiste"
+      "Pudiste",
+      "Podrás",
+      "Podrías"
      ],
-     "a": 0,
-     "e": "礼貌请求：¿Podrías…?"
+     "a": 3,
+     "e": "礼貌请求：¿Podrías…?",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Me ___ conocer a Tian Xiwei algún día.",
      "o": [
-      "encantaría",
-      "encantará",
+      "encantaba",
       "encante",
-      "encantaba"
+      "encantará",
+      "encantaría"
      ],
-     "a": 0,
-     "e": "愿望（委婉）：me encantaría + 原形。"
+     "a": 3,
+     "e": "愿望（委婉）：me encantaría + 原形。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Deberías ___ la novela antes de ver la serie.",
      "o": [
-      "leer",
       "leas",
+      "leído",
       "leyendo",
-      "leído"
+      "leer"
      ],
-     "a": 0,
-     "e": "deberías + 原形 = 你应该。"
+     "a": 3,
+     "e": "deberías + 原形 = 你应该。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "—¿Qué ___ tú con un millón de euros? —Viajaría por el mundo.",
      "o": [
+      "hacías",
       "harías",
       "harás",
-      "hacías",
       "hiciste"
      ],
-     "a": 0,
-     "e": "假设性提问用条件式：harías。"
+     "a": 1,
+     "e": "假设性提问用条件式：harías。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Dijo que ___ a las ocho, pero llegó a las diez.",
      "o": [
       "vendría",
       "vendrá",
-      "viene",
-      "venga"
+      "venga",
+      "viene"
      ],
      "a": 0,
-     "e": "过去说的将来 → 条件式：vendría。"
+     "e": "过去说的将来 → 条件式：vendría。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "Yo que tú, ___ una semana antes de decidir.",
      "o": [
       "esperaría",
-      "esperaré",
+      "esperara",
       "espero",
-      "esperara"
+      "esperaré"
      ],
      "a": 0,
-     "e": "Yo que tú = 要是我是你，后接条件式。"
+     "e": "Yo que tú = 要是我是你，后接条件式。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "¿Te ___ venir conmigo al estreno?",
      "o": [
+      "importaba",
       "importaría",
       "importará",
-      "importe",
-      "importaba"
+      "importe"
      ],
-     "a": 0,
-     "e": "礼貌请求：¿Te importaría…?"
+     "a": 1,
+     "e": "礼貌请求：¿Te importaría…?",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "Con dos papeles a la vez, cualquier actriz ___ cansadísima.",
      "o": [
-      "estaría",
-      "estará",
       "esté",
-      "estuvo"
+      "estuvo",
+      "estaría",
+      "estará"
      ],
-     "a": 0,
-     "e": "假设情况下的结果：条件式。"
+     "a": 2,
+     "e": "假设情况下的结果：条件式。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Nosotros ___ más episodios, pero mañana hay clase.",
      "o": [
+      "viéramos",
       "veríamos",
-      "veremos",
       "vemos",
-      "viéramos"
+      "veremos"
      ],
-     "a": 0,
-     "e": "“本来会多看几集”：条件式。"
+     "a": 1,
+     "e": "“本来会多看几集”：条件式。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "¿Cuántos años ___ la protagonista en esa época? Tal vez dieciséis.",
      "o": [
-      "tendría",
+      "tiene",
       "tendrá",
-      "tenga",
-      "tiene"
+      "tendría",
+      "tenga"
      ],
-     "a": 0,
-     "e": "对过去的推测用条件式：tendría。"
+     "a": 2,
+     "e": "对过去的推测用条件式：tendría。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Me dijo que nunca ___ a nadie su secreto.",
      "o": [
-      "contaría",
+      "cuente",
       "contará",
-      "cuenta",
-      "cuente"
+      "contaría",
+      "cuenta"
      ],
-     "a": 0,
-     "e": "间接引语中过去的将来：contaría。"
+     "a": 2,
+     "e": "间接引语中过去的将来：contaría。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Sería mejor que no ___ spoilers en el grupo.",
      "o": [
       "mandaras",
-      "mandarías",
+      "mandarás",
       "mandas",
-      "mandarás"
+      "mandarías"
      ],
      "a": 0,
-     "e": "sería mejor que + 虚拟式过去时（了解即可）。"
+     "e": "sería mejor que + 虚拟式过去时（了解即可）。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "¿___ (usted) decirme dónde está la taquilla?",
      "o": [
-      "Podría",
-      "Podrá",
+      "Pudo",
       "Pueda",
-      "Pudo"
+      "Podría",
+      "Podrá"
      ],
-     "a": 0,
-     "e": "对 usted 的礼貌请求：¿Podría…?"
+     "a": 2,
+     "e": "对 usted 的礼貌请求：¿Podría…?",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Yo ___ el final de otra manera.",
      "o": [
+      "escribía",
       "escribiría",
-      "escribirá",
       "escriba",
-      "escribía"
+      "escribirá"
      ],
-     "a": 0,
-     "e": "表达个人假设：escribiría。"
+     "a": 1,
+     "e": "表达个人假设：escribiría。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     }
    ]
   },
@@ -200,103 +290,163 @@
    "items": [
     {
      "o": [
+      "hay",
       "está",
       "es",
-      "hay",
       "tiene"
      ],
-     "a": 0,
-     "e": "在平台上：está en Netflix。"
+     "a": 1,
+     "e": "在平台上：está en Netflix。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
       "cara",
-      "casa",
       "edad",
+      "casa",
       "ropa"
      ],
      "a": 0,
-     "e": "“长得一模一样”：la misma cara。"
+     "e": "“长得一模一样”：la misma cara。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "ocupe",
+      "ocuparía",
       "ocupa",
       "ocupará",
-      "ocuparía"
+      "ocupe"
      ],
-     "a": 0,
-     "e": "para que + 虚拟式：ocupe su lugar。"
+     "a": 3,
+     "e": "para que + 虚拟式：ocupe su lugar。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "confía",
-      "confiaría",
+      "confiaba en",
       "confíe",
-      "confiaba en"
+      "confía",
+      "confiaría"
      ],
-     "a": 0,
-     "e": "叙述剧情用现在时：no confía en ella。"
+     "a": 2,
+     "e": "叙述剧情用现在时：no confía en ella。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "harías",
-      "harás",
       "haces",
-      "hicieras"
+      "harás",
+      "hicieras",
+      "harías"
      ],
-     "a": 0,
-     "e": "假设提问：¿Tú qué harías?"
+     "a": 3,
+     "e": "假设提问：¿Tú qué harías?",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "me casaría",
       "me casaré",
       "me caso",
+      "me casaría",
       "me casé"
      ],
-     "a": 0,
-     "e": "假设：条件式。"
+     "a": 2,
+     "e": "假设：条件式。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
       "necesitara",
-      "necesita",
+      "necesitaría",
       "necesitará",
-      "necesitaría"
+      "necesita"
      ],
      "a": 0,
-     "e": "si + 虚拟式过去时，主句条件式（B1 了解）。"
+     "e": "si + 虚拟式过去时，主句条件式（B1 了解）。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "haría",
-      "hará",
+      "hice",
       "hago",
-      "hice"
+      "haría",
+      "hará"
      ],
-     "a": 0,
-     "e": "与上一空对应：条件式。"
+     "a": 2,
+     "e": "与上一空对应：条件式。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "intentaría",
+      "intentara",
       "intentaré",
       "intento",
-      "intentara"
+      "intentaría"
      ],
-     "a": 0,
-     "e": "个人假设：intentaría。"
+     "a": 3,
+     "e": "个人假设：intentaría。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "habría",
       "habrá",
       "hay",
-      "haya"
+      "haya",
+      "habría"
      ],
-     "a": 0,
-     "e": "“那就不会有这部剧了”：no habría serie。"
+     "a": 3,
+     "e": "“那就不会有这部剧了”：no habría serie。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     }
    ]
   },
@@ -326,43 +476,67 @@
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "Se emitió en CCTV-8 y en Youku, y se estrenó al mismo tiempo en Netflix"
+       "ev": "Se emitió en CCTV-8 y en Youku, y se estrenó al mismo tiempo en Netflix",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué pasó antes del estreno?",
        "o": [
         "Cambiaron a la actriz.",
+        "Bajó el precio.",
         "Más de cinco millones de personas la reservaron.",
-        "Se canceló un episodio.",
-        "Bajó el precio."
+        "Se canceló un episodio."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段最后一句。",
-       "ev": "más de cinco millones de personas ya la habían reservado"
+       "ev": "más de cinco millones de personas ya la habían reservado",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cómo es la joven noble?",
        "o": [
-        "Humilde y valiente.",
+        "Pobre y trabajadora.",
         "Caprichosa y fría.",
         "Tímida y dulce.",
-        "Pobre y trabajadora."
+        "Humilde y valiente."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "una joven noble, caprichosa y fría"
+       "ev": "una joven noble, caprichosa y fría",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué dicen los fans sobre Tian Xiwei?",
        "o": [
-        "Que parece dos actrices distintas.",
+        "Que habla muy rápido.",
         "Que no le gustan sus papeles.",
-        "Que es demasiado joven.",
-        "Que habla muy rápido."
+        "Que parece dos actrices distintas.",
+        "Que es demasiado joven."
        ],
-       "a": 0,
+       "a": 2,
        "e": "es como ver a dos actrices distintas。",
-       "ev": "es como ver a dos actrices distintas"
+       "ev": "es como ver a dos actrices distintas",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       }
      ]
     },
@@ -380,50 +554,74 @@
       {
        "s": "¿Cuál es el problema de Marta?",
        "o": [
-        "Suspendió un examen.",
         "Su mejor amiga no tiene tiempo para ella.",
-        "Discutió con sus padres.",
-        "No tiene dinero."
+        "No tiene dinero.",
+        "Suspendió un examen.",
+        "Discutió con sus padres."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "ya no tiene tiempo para mí"
+       "ev": "ya no tiene tiempo para mí",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué haría la autora en el lugar de Marta?",
        "o": [
-        "Dejaría de hablar con su amiga.",
-        "Hablaría con su amiga con sinceridad.",
         "Se enfadaría con el chico.",
-        "Cambiaría de instituto."
+        "Dejaría de hablar con su amiga.",
+        "Cambiaría de instituto.",
+        "Hablaría con su amiga con sinceridad."
        ],
-       "a": 1,
+       "a": 3,
        "e": "Yo, en tu lugar, hablaría con ella con sinceridad。",
-       "ev": "hablaría con ella con sinceridad"
+       "ev": "hablaría con ella con sinceridad",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Qué NO le recomienda?",
        "o": [
-        "Explicar cómo se siente.",
         "Hacer reproches a su amiga.",
         "Quedar con otras personas.",
-        "Apuntarse a una actividad nueva."
+        "Apuntarse a una actividad nueva.",
+        "Explicar cómo se siente."
        ],
-       "a": 1,
+       "a": 0,
        "e": "No le haría reproches。",
-       "ev": "No le haría reproches"
+       "ev": "No le haría reproches",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué idea transmite el final?",
        "o": [
-        "Que las amistades duran poco.",
+        "Que los chicos son un problema.",
         "Que una amistad verdadera no desaparece fácilmente.",
-        "Que Marta debe olvidar a su amiga.",
-        "Que los chicos son un problema."
+        "Que las amistades duran poco.",
+        "Que Marta debe olvidar a su amiga."
        ],
        "a": 1,
        "e": "最后一段。",
-       "ev": "una amistad de verdad no desaparece por un cambio"
+       "ev": "una amistad de verdad no desaparece por un cambio",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       }
      ]
     },
@@ -440,50 +638,74 @@
       {
        "s": "¿Qué descubrió el estudio?",
        "o": [
-        "Que los dobles son siempre familia.",
         "Que muchas personas sin relación familiar tienen caras casi idénticas.",
-        "Que los gemelos no se parecen.",
-        "Que las fotos mienten."
+        "Que los dobles son siempre familia.",
+        "Que las fotos mienten.",
+        "Que los gemelos no se parecen."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "muchas personas sin ninguna relación familiar tienen caras casi idénticas"
+       "ev": "muchas personas sin ninguna relación familiar tienen caras casi idénticas",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Cuántas parejas estudiaron?",
        "o": [
+        "50.",
         "12.",
         "23.",
-        "32.",
-        "50."
+        "32."
        ],
-       "a": 2,
+       "a": 3,
        "e": "32 parejas。",
-       "ev": "fotos de 32 parejas"
+       "ev": "fotos de 32 parejas",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué pasó en la mitad de los casos?",
        "o": [
-        "Las parejas se conocieron.",
         "El ordenador no pudo distinguirlas.",
+        "Las parejas se conocieron.",
         "Las fotos se perdieron.",
         "Nadie se parecía."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "el ordenador no pudo distinguir a una persona de la otra"
+       "ev": "el ordenador no pudo distinguir a una persona de la otra",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué tono tiene la última frase?",
        "o": [
         "Triste.",
         "Humorístico.",
-        "Enfadado.",
-        "Científico."
+        "Científico.",
+        "Enfadado."
        ],
        "a": 1,
        "e": "玩笑口吻结尾。",
-       "ev": "¡nadie te pediría casarte en su lugar!"
+       "ev": "¡nadie te pediría casarte en su lugar!",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       }
      ]
     }
@@ -502,17 +724,17 @@
     "Por último, grabaría mi voz una vez a la semana. {4} ¡Te sorprenderías de lo mucho que se puede mejorar en un mes!"
    ],
    "options": [
-    "Les preocupa cometer errores o no entender a los demás.",
+    "El español es la lengua más difícil del mundo.",
     "Hablar de tus aficiones es mucho más fácil y divertido.",
+    "Las academias de idiomas son muy caras en verano.",
     "Nadie habla sin errores, ni siquiera los nativos.",
     "Tú le ayudarías con el chino y él te ayudaría con el español.",
     "Escuchar las grabaciones antiguas te mostraría tu progreso.",
-    "El español es la lengua más difícil del mundo.",
-    "Las academias de idiomas son muy caras en verano."
+    "Les preocupa cometer errores o no entender a los demás."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 6,
      "e": "说明“害怕”的原因。"
     },
     {
@@ -520,17 +742,26 @@
      "e": "解释为什么从喜欢的东西开始。"
     },
     {
-     "a": 2,
+     "a": 3,
      "e": "与“不要等完美”呼应。"
     },
     {
-     "a": 3,
+     "a": 4,
      "e": "解释语伴交换。"
     },
     {
-     "a": 4,
+     "a": 5,
      "e": "解释录音的作用。"
     }
+   ],
+   "p": [
+    5,
+    1,
+    6,
+    2,
+    3,
+    4,
+    0
    ]
   },
   {
@@ -758,5 +989,6 @@
    "录音",
    "Escucha tus grabaciones."
   ]
- ]
+ ],
+ "ver": 2
 }

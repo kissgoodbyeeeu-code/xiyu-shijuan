@@ -21,112 +21,172 @@
     {
      "s": "LE SSERAFIM es ___ grupo de chicas.",
      "o": [
-      "un",
-      "una",
+      "el",
       "unos",
-      "el"
+      "una",
+      "un"
      ],
-     "a": 0,
-     "e": "grupo 阳性单数，首次提到用不定冠词。"
+     "a": 3,
+     "e": "grupo 阳性单数，首次提到用不定冠词。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "___ nombre del grupo es especial.",
      "o": [
       "El",
-      "La",
+      "Un",
       "Los",
-      "Un"
+      "La"
      ],
      "a": 0,
-     "e": "nombre 阳性。"
+     "e": "nombre 阳性。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Kazuha es ___ bailarina muy buena.",
      "o": [
       "una",
+      "unas",
       "un",
-      "la",
-      "unas"
+      "la"
      ],
      "a": 0,
-     "e": "职业名词带形容词时加不定冠词：una bailarina muy buena。"
+     "e": "职业名词带形容词时加不定冠词：una bailarina muy buena。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Tienen muchos ___.",
      "o": [
+      "álbunes",
       "álbumes",
-      "álbums",
       "álbum",
-      "álbunes"
+      "álbums"
      ],
-     "a": 0,
-     "e": "álbum → álbumes。"
+     "a": 1,
+     "e": "álbum → álbumes。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "___ canción «ANTIFRAGILE» es muy famosa.",
      "o": [
-      "La",
       "El",
-      "Las",
-      "Una"
+      "Una",
+      "La",
+      "Las"
      ],
-     "a": 0,
-     "e": "canción 阴性。"
+     "a": 2,
+     "e": "canción 阴性。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Me gustan ___ fotos del concierto.",
      "o": [
-      "las",
       "los",
       "la",
+      "las",
       "el"
      ],
-     "a": 0,
-     "e": "fotos 阴性复数（la foto）。"
+     "a": 2,
+     "e": "fotos 阴性复数（la foto）。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Escribo ___ mensaje a mi amiga.",
      "o": [
       "un",
-      "una",
       "el",
+      "una",
       "unos"
      ],
      "a": 0,
-     "e": "mensaje 阳性。"
+     "e": "mensaje 阳性。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "En el escenario hay cinco ___.",
      "o": [
-      "luces",
       "luzes",
+      "luces",
       "luz",
       "luzs"
      ],
-     "a": 0,
-     "e": "luz → luces（z 变 c）。"
+     "a": 1,
+     "e": "luz → luces（z 变 c）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "___ agua está fría.",
      "o": [
       "El",
-      "La",
       "Los",
-      "Un"
+      "Un",
+      "La"
      ],
      "a": 0,
-     "e": "agua 是阴性，但重读 a 开头单数前用 el。"
+     "e": "agua 是阴性，但重读 a 开头单数前用 el。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "___ días de la semana son siete.",
      "o": [
-      "Los",
-      "Las",
       "El",
-      "Unos"
+      "Los",
+      "Unos",
+      "Las"
      ],
-     "a": 0,
-     "e": "día 以 -a 结尾却是阳性：el día → los días。"
+     "a": 1,
+     "e": "día 以 -a 结尾却是阳性：el día → los días。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -144,83 +204,131 @@
    "items": [
     {
      "o": [
-      "un",
       "una",
+      "la",
+      "el",
+      "un"
+     ],
+     "a": 3,
+     "e": "grupo 阳性，首次提到。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "una",
+      "un",
       "el",
       "la"
      ],
-     "a": 0,
-     "e": "grupo 阳性，首次提到。"
+     "a": 3,
+     "e": "agencia 阴性，特指。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
+      "Un",
+      "Una",
+      "La",
+      "El"
+     ],
+     "a": 3,
+     "e": "nombre 阳性，特指。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "una",
       "la",
       "el",
-      "una",
       "un"
      ],
      "a": 0,
-     "e": "agencia 阴性，特指。"
+     "e": "veterana 阴性单数。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "El",
-      "La",
-      "Un",
-      "Una"
-     ],
-     "a": 0,
-     "e": "nombre 阳性，特指。"
-    },
-    {
-     "o": [
-      "una",
-      "un",
-      "la",
-      "el"
-     ],
-     "a": 0,
-     "e": "veterana 阴性单数。"
-    },
-    {
-     "o": [
-      "unos",
       "unas",
-      "un",
-      "una"
+      "una",
+      "unos",
+      "un"
      ],
-     "a": 0,
-     "e": "unos años = 几年。"
+     "a": 2,
+     "e": "unos años = 几年。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
       "los",
-      "las",
       "el",
+      "las",
       "unos"
      ],
      "a": 0,
-     "e": "todos los álbumes。"
+     "e": "todos los álbumes。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "unas",
       "unos",
-      "una",
-      "las"
+      "las",
+      "unas",
+      "una"
      ],
-     "a": 0,
-     "e": "luces 阴性复数，泛指 → unas。"
+     "a": 2,
+     "e": "luces 阴性复数，泛指 → unas。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
       "un",
+      "la",
       "una",
-      "el",
-      "la"
+      "el"
      ],
      "a": 0,
-     "e": "museo 阳性单数。"
+     "e": "museo 阳性单数。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -244,49 +352,73 @@
        "s": "¿Cuándo debuta el grupo?",
        "o": [
         "En 2020.",
-        "En mayo de 2022.",
+        "En 2025.",
         "En 2024.",
-        "En 2025."
+        "En mayo de 2022."
        ],
-       "a": 1,
+       "a": 3,
        "e": "debuta en mayo de 2022。",
-       "ev": "debuta en mayo de 2022"
+       "ev": "debuta en mayo de 2022",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Qué significa el nombre?",
        "o": [
         "«Somos amigas».",
+        "«Cinco estrellas».",
         "«No tengo miedo».",
-        "«Me gusta bailar».",
-        "«Cinco estrellas»."
+        "«Me gusta bailar»."
        ],
-       "a": 1,
+       "a": 2,
        "e": "«I'm fearless» = 不害怕。",
-       "ev": "un anagrama de «I'm fearless»"
+       "ev": "un anagrama de «I'm fearless»",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cuántas miembros son japonesas?",
        "o": [
         "Una.",
-        "Dos.",
         "Tres.",
+        "Dos.",
         "Ninguna."
        ],
-       "a": 1,
+       "a": 2,
        "e": "dos japonesas。",
-       "ev": "dos japonesas"
+       "ev": "dos japonesas",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Cómo son sus canciones?",
        "o": [
+        "Antiguas.",
         "Tristes.",
-        "Enérgicas.",
         "Lentas.",
-        "Antiguas."
+        "Enérgicas."
        ],
-       "a": 1,
+       "a": 3,
        "e": "Sus canciones son enérgicas。",
-       "ev": "Sus canciones son enérgicas"
+       "ev": "Sus canciones son enérgicas",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       }
      ]
     },
@@ -311,43 +443,67 @@
        ],
        "a": 1,
        "e": "es pequeña pero me encanta。",
-       "ev": "Mi habitación es pequeña pero me encanta"
+       "ev": "Mi habitación es pequeña pero me encanta",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué hay en las paredes?",
        "o": [
         "Fotos de familia.",
         "Pósteres de grupos.",
-        "Mapas.",
-        "Nada."
+        "Nada.",
+        "Mapas."
        ],
        "a": 1,
        "e": "hay muchos pósteres。",
-       "ev": "hay muchos pósteres de mis grupos favoritos"
+       "ev": "hay muchos pósteres de mis grupos favoritos",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Dónde están las cajas?",
        "o": [
         "En el escritorio.",
         "Debajo de la cama.",
-        "En el armario.",
-        "En la ventana."
+        "En la ventana.",
+        "En el armario."
        ],
        "a": 1,
        "e": "Debajo de la cama hay unas cajas。",
-       "ev": "Debajo de la cama hay unas cajas"
+       "ev": "Debajo de la cama hay unas cajas",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Por qué entra mucha luz?",
        "o": [
-        "Porque la ventana es grande.",
         "Porque hay una lámpara.",
+        "Porque la ventana es grande.",
         "Porque es de noche.",
         "Porque no hay paredes."
        ],
-       "a": 0,
+       "a": 1,
        "e": "La ventana es grande y … entra mucha luz。",
-       "ev": "La ventana es grande"
+       "ev": "La ventana es grande",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       }
      ]
     }
@@ -476,5 +632,6 @@
    "笔袋",
    "En el estuche tengo lápices."
   ]
- ]
+ ],
+ "ver": 2
 }

@@ -12,7 +12,8 @@ const choice = t => ['mc', 'cloze', 'reading', 'seven'].includes(t);
 const DB = 'sx1';
 let S; try { S = JSON.parse(localStorage.getItem(DB)) || {}; } catch { S = {}; }
 S.rec ??= {}; S.wrong ??= {}; S.words ??= {}; S.set ??= {}; S.set.model ??= 'deepseek-flash'; S.lv ??= 'A2';
-const save = () => { try { localStorage.setItem(DB, JSON.stringify(S)); } catch { toast('存储空间不足，部分数据没保存'); } };
+let onSaved = null;
+const save = () => { try { localStorage.setItem(DB, JSON.stringify(S)); } catch { toast('存储空间不足，部分数据没保存'); } onSaved?.(); };
 let saveT; const saveSoon = () => { clearTimeout(saveT); saveT = setTimeout(save, 400); };
 const imgKey = (pid, l) => `img:${pid}:${l}`;
 const getImg = (pid, l) => { try { return localStorage.getItem(imgKey(pid, l)); } catch { return null; } };
@@ -22,6 +23,23 @@ function toast(t) { document.querySelectorAll('.toast').forEach(x => x.remove())
 let INDEX = null; const PC = {};
 const getIndex = async () => INDEX ??= await (await fetch('papers/index.json')).json();
 const getPaper = async id => PC[id] ??= await (await fetch(`papers/${id}.json`)).json();
+/* papers v2 shuffled the options; remap answers saved under the old order */
+function migRec(P, R) {
+  if (P.ver !== 2 || R.v === 2) return false;
+  const remap = (k, perm) => { const a = R.ans?.[k]; if (typeof a === 'number') R.ans[k] = perm.indexOf(a); if (R.ex) delete R.ex[k]; };
+  P.sections.forEach((s, si) => {
+    if (s.type === 'mc' || s.type === 'cloze') s.items.forEach((q, i) => q.p && remap(`${si}-${i}`, q.p));
+    if (s.type === 'reading') s.passages.forEach((p, pi) => p.items.forEach((q, i) => q.p && remap(`${si}-${pi}-${i}`, q.p)));
+    if (s.type === 'seven' && s.p) s.items.forEach((_, i) => remap(`${si}-${i}`, s.p));
+  });
+  R.v = 2; return true;
+}
+async function migrateAll() {
+  let ch = false;
+  for (const [id, r] of Object.entries(S.rec)) { if (r.v === 2) continue; try { if (migRec(await getPaper(id), r)) ch = true; } catch {} }
+  if (ch) save();
+  return ch;
+}
 function index(P) {
   const K = [], KM = {}; let n = 0;
   P.sections.forEach((s, si) => {
@@ -115,7 +133,7 @@ const I = {
   plug: '<path d="M9 2v6M15 2v6M7 8h10v4a5 5 0 0 1-10 0zM12 17v5"/>', spark: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/>',
   plus: '<path d="M12 5v14M5 12h14"/>', book: '<path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5H13z"/>',
   bookmark: '<path d="M6.5 3h11c.8 0 1.5.7 1.5 1.5V21l-7-4.2L5 21V4.5C5 3.7 5.7 3 6.5 3z"/>', star: '<path d="M12 3.2l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.6l-5.2 2.8 1-5.9L3.5 9.4l5.9-.8z"/>',
-  x: '<path d="M6 6l12 12M18 6L6 18"/>', chev: '<path d="M9 18l6-6-6-6"/>', crop: '<path d="M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14"/>', layers: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>', down: '<path d="M6 9l6 6 6-6"/>'
+  x: '<path d="M6 6l12 12M18 6L6 18"/>', chev: '<path d="M9 18l6-6-6-6"/>', crop: '<path d="M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14"/>', layers: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>', sync: '<path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.5 4.5L20 16M20 20v-4h-4"/>', down: '<path d="M6 9l6 6 6-6"/>'
 };
 const ic = (n, cls = 'i') => `<svg class="${cls}" viewBox="0 0 24 24">${I[n]}</svg>`;
 const hap = (s = 'LIGHT') => { try { window.Capacitor?.Plugins?.Haptics?.impact({ style: s }); } catch {} };
@@ -407,7 +425,8 @@ async function vUnit(id) {
   </div></div>`;
   uqScore(u);
 }
-const uqHtml = (u, q, j) => { const a = uq[j]; return `<div class="glass uqi st" style="--i:${j + 2}"><p>${j + 1}. ${esc(q.s)}</p><div class="uqo">${q.o.map((o, k) => `<button data-uq="${u.id}|${j}|${k}" class="${a != null ? (k === q.a ? 'rt' : k === a ? 'wr' : '') : ''}" ${a != null ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>${a != null ? `<p class="uqe ${a === q.a ? 'ok' : ''}">${a === q.a ? '答对了！' : '正确答案：' + esc(q.o[q.a]) + '。'}${esc(q.e)}</p>` : ''}</div>`; };
+const seedPerm = (str, n) => { let h = 2166136261; for (const ch of str) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); const a = [...Array(n).keys()]; for (let i = n - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0; const r = h % (i + 1); [a[i], a[r]] = [a[r], a[i]]; } return a; };
+const uqHtml = (u, q, j) => { const a = uq[j]; return `<div class="glass uqi st" style="--i:${j + 2}"><p>${j + 1}. ${esc(q.s)}</p><div class="uqo">${seedPerm(u.id + '#' + j, q.o.length).map(k => [q.o[k], k]).map(([o, k]) => `<button data-uq="${u.id}|${j}|${k}" class="${a != null ? (k === q.a ? 'rt' : k === a ? 'wr' : '') : ''}" ${a != null ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>${a != null ? `<p class="uqe ${a === q.a ? 'ok' : ''}">${a === q.a ? '答对了！' : '正确答案：' + esc(q.o[q.a]) + '。'}${esc(q.e)}</p>` : ''}</div>`; };
 function uqScore(u) { const n = Object.keys(uq).length, c = Object.entries(uq).filter(([j, a]) => u.q[j].a === a).length; const el = $('#uqs'); if (el) el.textContent = n ? `${c} / ${u.q.length} 正确` : `${u.q.length} 题`; return { n, c }; }
 async function answerUq(uid, j, k) {
   const { u } = await unitById(uid); if (uq[j] != null) return;
@@ -488,7 +507,7 @@ function vSettings(still) {
   setLv(S.lv);
   const y = scrollY;
   const seg = (attr, cur, opts) => `<div class="seg3">${opts.map(([k, n]) => `<button ${attr}="${k}" aria-pressed="${cur === k}">${n}</button>`).join('')}</div>`;
-  app.innerHTML = `<div class="view${still ? ' still' : ''}"><header class="ph"><div class="tt"><small>Ajustes</small><h1>设置</h1></div></header><div class="wrapc">
+  app.innerHTML = `<div class="view setv${still ? ' still' : ''}"><header class="ph"><div class="tt"><small>Ajustes</small><h1>设置</h1></div></header><div class="wrapc">
   <p class="grp">个性化</p>
   <div class="glass list st" style="--i:0">
     <button class="row rowbtn" data-go="#wall"><span class="wthumb" style="background:${bgCss()}"></span><span class="lb">壁纸与外观<small>${S.ap.bg === 'photo' ? '我的照片' : (BG[S.ap.bg] || BG.cream).n} · ${S.ap.ui === 'clear' ? '全透明' : '毛玻璃'} · ${{ auto: '自动', light: '浅色', dark: '深色' }[S.ap.theme]}</small></span>${ic('chev')}</button>
@@ -500,12 +519,14 @@ function vSettings(still) {
     <div class="row"><span class="ic" style="background:#ff9f0a">${ic('plug')}</span><span class="lb">测试连接</span><button class="lnk" id="testai">测试</button></div>
     <p class="msg" id="msg"></p>
   </div>
+  <p class="grp">多端同步</p>
+  ${syncHtml()}
   <p class="grp">数据</p>
   <div class="glass list st" style="--i:3">
     <div class="row"><span class="ic" style="background:#30b0c7">${ic('copy')}</span><span class="lb">复制备份<small>做题记录、学习进度、错题、生词</small></span><button class="lnk" id="copyback">复制</button></div>
     <div class="row"><span class="ic" style="background:#ff3b30">${ic('trash')}</span><span class="lb">清空做题记录</span><button class="lnk danger" id="clearrec">清空</button></div>
   </div>
-  <p class="about">西语试卷 v1.5 · 数据只保存在这台手机上</p></div></div>`;
+  <p class="about">西语试卷 v1.6 · ${SY.token ? '已开启同步，手机和电脑数据一致' : '未开启同步，数据只保存在本机'}</p></div></div>`;
   if (still) scrollTo(0, y);
 }
 
@@ -738,7 +759,8 @@ async function openPaper(id) {
   if (!location.hash.startsWith('#paper/' + id)) return;
   P = paper; setLv(P.level); S.last = id;
   ({ K, KM } = index(P));
-  R = S.rec[id] ??= { ans: {}, done: false, essay: '', time: 0 };
+  R = S.rec[id] ??= { ans: {}, done: false, essay: '', time: 0, v: 2 };
+  if (migRec(P, R)) save();
   uz = 1; ft = 0; fi = 0; xk = null; armed = false;
   app.innerHTML = `
   <header class="top"><div class="row">
@@ -1176,7 +1198,120 @@ document.addEventListener('change', e => { const f = e.target.files?.[0]; if (f 
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && P) { ['fx', 'xp', 'kd'].forEach(id => $('#' + id)?.classList.remove('on')); $('#res')?.classList.remove('on'); document.body.style.overflow = ''; } });
 document.addEventListener('visibilitychange', () => { if (document.hidden) { if (P && !R.done) R.time = Math.floor((Date.now() - t0) / 1000); save(); } });
 
+/* ---------- sync (GitHub Gist) ---------- */
+const SYNC_FILE = 'xiyu-sync.json', SYNC_DESC = '西语试卷 · 同步数据（请勿删除）', NOSYNC = ['ap', 'set', 'sync'];
+const DEVICE = /Electron/.test(navigator.userAgent) ? 'Windows 电脑' : /iPad/.test(navigator.userAgent) ? 'iPad' : 'iPhone';
+const TOKEN_URL = 'https://github.com/settings/tokens/new?scopes=gist&description=XiyuShijuan-sync';
+let SY; try { SY = JSON.parse(localStorage.getItem('sxsync')) || {}; } catch { SY = {}; }
+const saveSY = () => { try { localStorage.setItem('sxsync', JSON.stringify(SY)); } catch {} };
+const J = v => JSON.stringify(v);
+const pickSync = o => { const r = {}; for (const k in o) if (!NOSYNC.includes(k)) r[k] = o[k]; return r; };
+const isMap = v => !!v && typeof v === 'object' && !Array.isArray(v);
+function winOf(l, r) {
+  if (isMap(l) && isMap(r) && 'ans' in l && 'ans' in r) { const sc = x => (x.done ? 1e6 : 0) + Object.keys(x.ans || {}).length * 10 + (x.essay ? 1 : 0) + (x.eg ? 2 : 0); return sc(r) > sc(l) ? r : l; }
+  if (isMap(l) && isMap(r) && 't' in l && 't' in r) return r.t > l.t ? r : l;
+  if (typeof l === 'number' && typeof r === 'number') return Math.max(l, r);
+  return l ?? r;
+}
+function merge3(b, l, r, deep) {
+  const out = {};
+  for (const k of new Set([...Object.keys(b || {}), ...Object.keys(l || {}), ...Object.keys(r || {})])) {
+    const bv = b?.[k], lv = l?.[k], rv = r?.[k]; let v;
+    if (J(lv) === J(rv)) v = lv;
+    else if (J(lv) === J(bv)) v = rv;
+    else if (J(rv) === J(bv)) v = lv;
+    else if (deep && isMap(lv) && isMap(rv)) v = merge3(isMap(bv) ? bv : {}, lv, rv, false);
+    else v = winOf(lv, rv);
+    if (v !== undefined) out[k] = v;
+  }
+  return out;
+}
+async function gh(path, opt = {}) {
+  let r;
+  try { r = await fetch('https://api.github.com' + path, { ...opt, cache: 'no-store', headers: { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + SY.token, ...(opt.body ? { 'Content-Type': 'application/json' } : {}) } }); }
+  catch { throw new Error('网络连接失败'); }
+  if (r.status === 401) throw new Error('令牌无效或已过期，请重新填写');
+  if (r.status === 403) throw new Error('令牌没有 gist 权限，或请求过于频繁');
+  if (r.status === 404) { const e = new Error('找不到同步数据'); e.nf = 1; throw e; }
+  if (!r.ok) throw new Error('GitHub 请求失败（' + r.status + '）');
+  return r.status === 204 ? null : r.json();
+}
+let syncing = null, syncAgain = false, syncT = null;
+const syncSoon = (ms = 6000) => { if (!SY.token) return; clearTimeout(syncT); syncT = setTimeout(() => syncNow(), ms); };
+function syncNow(manual) {
+  if (!SY.token) return Promise.resolve();
+  if (P && !manual) { syncSoon(); return Promise.resolve(); }
+  if (syncing) { syncAgain = true; return syncing; }
+  clearTimeout(syncT);
+  syncing = (async () => {
+    SY.busy = true; paintSync();
+    try {
+      if (!SY.gist) { const list = await gh('/gists?per_page=100'); const g = list.find(x => x.description === SYNC_DESC || x.files?.[SYNC_FILE]); if (g) SY.gist = g.id; }
+      let remote = null;
+      if (SY.gist) {
+        try {
+          const g = await gh('/gists/' + SY.gist + '?t=' + Date.now()), f = g.files?.[SYNC_FILE];
+          if (f) { const txt = f.truncated ? await (await fetch(f.raw_url, { cache: 'no-store' })).text() : f.content; remote = JSON.parse(txt).data || null; }
+        } catch (e) { if (e.nf) SY.gist = null; else throw e; }
+      }
+      const local = pickSync(S); let base = null; try { base = JSON.parse(localStorage.getItem('sxbase')); } catch {}
+      const merged = remote ? merge3(base || {}, local, remote, true) : local;
+      if (J(pickSync(S)) !== J(local)) { syncAgain = true; return; }
+      const changed = J(merged) !== J(local);
+      if (changed) { for (const k of Object.keys(S)) if (!NOSYNC.includes(k)) delete S[k]; Object.assign(S, merged); fillDefaults(); try { localStorage.setItem(DB, JSON.stringify(S)); } catch {} }
+      if (!remote || J(merged) !== J(remote)) {
+        const content = J({ v: 1, at: Date.now(), dev: DEVICE, data: merged });
+        if (SY.gist) await gh('/gists/' + SY.gist, { method: 'PATCH', body: J({ files: { [SYNC_FILE]: { content } } }) });
+        else SY.gist = (await gh('/gists', { method: 'POST', body: J({ description: SYNC_DESC, public: false, files: { [SYNC_FILE]: { content } } }) })).id;
+      }
+      try { localStorage.setItem('sxbase', J(merged)); } catch {}
+      SY.at = Date.now(); SY.err = '';
+      if (manual) { toast(changed ? '已同步，并合并了另一台设备的数据' : '已同步'); hapOk(); }
+      if (changed) await migrateAll();
+      if (changed && !P) { const y = scrollY, h = location.hash; await route(); if (location.hash === h) { app.firstElementChild?.classList.add('still'); scrollTo(0, y); } }
+    } catch (e) { SY.err = e.message; if (manual) toast('同步失败：' + e.message); }
+    finally { SY.busy = false; saveSY(); syncing = null; paintSync(); if (syncAgain) { syncAgain = false; syncSoon(800); } }
+  })();
+  return syncing;
+}
+function fillDefaults() { S.rec ??= {}; S.wrong ??= {}; S.words ??= {}; S.days ??= {}; S.learn ??= {}; S.wu ??= {}; S.lv ??= 'A2'; }
+const ago = t => { const s = (Date.now() - t) / 1000; return s < 60 ? '刚刚' : s < 3600 ? Math.floor(s / 60) + ' 分钟前' : s < 86400 ? Math.floor(s / 3600) + ' 小时前' : new Date(t).toLocaleDateString(); };
+function syncState() { return SY.busy ? '<span class="spin"></span> 同步中…' : SY.err ? '⚠️ ' + esc(SY.err) : SY.at ? '上次同步：' + ago(SY.at) : '尚未同步'; }
+function syncHtml() {
+  if (!SY.token) return `<div class="glass list st" style="--i:3" id="syncbox">
+    <div class="row"><span class="ic" style="background:#24292f">${ic('sync')}</span><span class="lb">GitHub 令牌<small>手机和电脑填同一个令牌，数据自动同步</small></span></div>
+    <div class="row"><input id="ghtok" class="tokin" type="password" placeholder="ghp_… 或 github_pat_…" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="lnk" id="ghgo">连接</button></div>
+    <div class="row sync-help"><span class="lb"><small>如何获取：在浏览器登录 GitHub，打开下面的链接，拉到底点 Generate token，复制生成的令牌粘贴到上面。只需要勾选 <b>gist</b> 一项权限。</small></span><button class="lnk" id="ghurl">复制链接</button></div>
+    <p class="msg" id="smsg"></p></div>`;
+  return `<div class="glass list st" style="--i:3" id="syncbox">
+    <div class="row"><span class="ic" style="background:#34c759">${ic('sync')}</span><span class="lb">已开启同步<small id="sstate">${syncState()}</small></span><button class="lnk" id="ghnow">立即同步</button></div>
+    <div class="row"><span class="ic" style="background:#8e8e93">${ic('x')}</span><span class="lb">关闭同步<small>本机数据保留，不再自动上传</small></span><button class="lnk danger" id="ghoff">关闭</button></div>
+    <p class="msg">同步内容：做题记录、错题本、生词本、学习进度、单元自测、打卡。壁纸、外观和 API key 每台设备单独设置。</p></div>`;
+}
+function paintSync() { const el = $('#sstate'); if (el) el.innerHTML = syncState(); }
+onSaved = () => syncSoon();
+document.addEventListener('click', async e => {
+  const t = e.target;
+  if (t.closest('#ghurl')) { try { await navigator.clipboard.writeText(TOKEN_URL); toast('链接已复制，到浏览器打开'); } catch { toast(TOKEN_URL); } return; }
+  if (t.closest('#ghgo')) {
+    const v = $('#ghtok').value.trim(), m = $('#smsg'); if (!v) { m.className = 'msg err'; m.textContent = '请先粘贴令牌'; return; }
+    m.className = 'msg'; m.innerHTML = '<span class="spin"></span>　正在连接 GitHub…';
+    SY = { token: v };
+    try { const u = await gh('/user'); SY.user = u.login; saveSY(); await syncNow(true); if (SY.err) throw new Error(SY.err); vSettings(true); }
+    catch (er) { SY = {}; saveSY(); m.className = 'msg err'; m.textContent = er.message; }
+    return;
+  }
+  if (t.closest('#ghnow')) { hap(); return syncNow(true); }
+  if (t.closest('#ghoff')) { const b = t.closest('#ghoff'); if (b.dataset.arm) { SY = {}; saveSY(); try { localStorage.removeItem('sxbase'); } catch {} toast('已关闭同步'); vSettings(true); } else { b.dataset.arm = 1; b.textContent = '再点一次确认'; } }
+});
+let lastFocusSync = 0;
+const focusSync = () => { if (Date.now() - lastFocusSync > 15000) { lastFocusSync = Date.now(); syncNow(); } };
+document.addEventListener('visibilitychange', () => { if (document.hidden) { if (!P) syncNow(); } else focusSync(); });
+window.addEventListener('focus', focusSync);
+window.addEventListener('hashchange', () => { if (!location.hash.startsWith('#paper')) syncSoon(1500); });
+if (/Electron/.test(navigator.userAgent)) document.documentElement.classList.add('electron');
+
 applyAp();
-route();
+migrateAll().finally(() => route().then(() => setTimeout(() => syncNow(), 800)));
 walls();
 })();

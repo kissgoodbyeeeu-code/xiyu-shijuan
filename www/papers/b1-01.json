@@ -21,167 +21,257 @@
     {
      "s": "El año que viene BLACKPINK ___ nuevas canciones, según los rumores.",
      "o": [
+      "sacara",
       "sacará",
-      "sacaría",
       "saca",
-      "sacara"
+      "sacaría"
      ],
-     "a": 0,
-     "e": "对将来的预告用将来时：sacará。"
+     "a": 1,
+     "e": "对将来的预告用将来时：sacará。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Si consigo entradas, ___ al concierto con mi hermana.",
      "o": [
       "iré",
-      "iría",
+      "fuera",
       "voy a ir a",
-      "fuera"
+      "iría"
      ],
      "a": 0,
-     "e": "真实条件句：si + 现在时，主句用将来时。"
+     "e": "真实条件句：si + 现在时，主句用将来时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "¿Cuántos fans ___ en el estadio? Supongo que unos cincuenta mil.",
      "o": [
       "habrá",
-      "haberá",
       "hayan",
+      "haberá",
       "había"
      ],
      "a": 0,
-     "e": "haber 的将来时不规则：habrá；这里表示对现在的推测。"
+     "e": "haber 的将来时不规则：habrá；这里表示对现在的推测。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Mañana te ___ todas las fotos del concierto.",
      "o": [
       "mandaré",
+      "mandé",
       "mandaba",
-      "mandaría",
-      "mandé"
+      "mandaría"
      ],
      "a": 0,
-     "e": "承诺未来的动作：mandaré。"
+     "e": "承诺未来的动作：mandaré。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "—¿Dónde está Lisa? —No sé, ___ en el camerino.",
      "o": [
       "estará",
-      "estaba",
       "esté",
+      "estaba",
       "estuvo"
      ],
      "a": 0,
-     "e": "将来时表示对现在的猜测：“大概在……”。"
+     "e": "将来时表示对现在的猜测：“大概在……”。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Nosotros ___ que esperar dos horas para entrar.",
      "o": [
-      "tendremos",
       "teneremos",
+      "tenemos que",
       "tendríamos",
-      "tenemos que"
+      "tendremos"
      ],
-     "a": 0,
-     "e": "tener 将来时不规则：tendr-。"
+     "a": 3,
+     "e": "tener 将来时不规则：tendr-。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Cuando ___ el nuevo álbum, lo compraré.",
      "o": [
-      "salga",
       "saldrá",
-      "sale",
-      "salió"
+      "salga",
+      "salió",
+      "sale"
      ],
-     "a": 0,
-     "e": "cuando 引导将来的时间从句要用虚拟式现在时：cuando salga。"
+     "a": 1,
+     "e": "cuando 引导将来的时间从句要用虚拟式现在时：cuando salga。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Las chicas ___ en Tokio en enero.",
      "o": [
-      "actuarán",
-      "actuaban",
+      "actuarían",
       "actúen",
-      "actuarían"
+      "actuarán",
+      "actuaban"
      ],
-     "a": 0,
-     "e": "计划中的将来行为：actuarán。"
+     "a": 2,
+     "e": "计划中的将来行为：actuarán。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "¿Qué ___ tú en mi lugar?",
      "o": [
-      "harías",
-      "harás",
       "hiciste",
-      "hacías"
+      "hacías",
+      "harás",
+      "harías"
      ],
-     "a": 0,
-     "e": "假设“如果你是我”用条件式：harías。"
+     "a": 3,
+     "e": "假设“如果你是我”用条件式：harías。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Te prometo que no ___ nada a nadie.",
      "o": [
-      "diré",
-      "deciré",
       "diría",
-      "dijera"
+      "dijera",
+      "deciré",
+      "diré"
      ],
-     "a": 0,
-     "e": "decir 将来时：diré。"
+     "a": 3,
+     "e": "decir 将来时：diré。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Jennie ___ veintinueve o treinta años, ¿no?",
      "o": [
-      "tendrá",
+      "tenga",
       "tiene que",
       "tuviera",
-      "tenga"
+      "tendrá"
      ],
-     "a": 0,
-     "e": "对年龄的推测用将来时。"
+     "a": 3,
+     "e": "对年龄的推测用将来时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Dentro de diez años, los fans todavía ___ sus canciones.",
      "o": [
       "recordarán",
+      "recordaban",
       "recordaron",
-      "recuerden",
-      "recordaban"
+      "recuerden"
      ],
      "a": 0,
-     "e": "dentro de + 时间 → 将来时。"
+     "e": "dentro de + 时间 → 将来时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "—Mi madre dice que no puedo ir. —No te preocupes, ___ otra oportunidad.",
      "o": [
-      "habrá",
-      "hay que",
       "había",
-      "haya"
+      "hay que",
+      "haya",
+      "habrá"
      ],
-     "a": 0,
-     "e": "“会有机会的”：habrá。"
+     "a": 3,
+     "e": "“会有机会的”：habrá。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "¿___ (vosotros) venir a mi casa a ver el directo?",
      "o": [
-      "Podréis",
-      "Poderéis",
       "Pudisteis",
+      "Poderéis",
+      "Podréis",
       "Podáis"
      ],
-     "a": 0,
-     "e": "poder 将来时不规则：podr- + -éis。"
+     "a": 2,
+     "e": "poder 将来时不规则：podr- + -éis。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Creo que el EP ___ un éxito enorme.",
      "o": [
-      "será",
-      "sea",
       "fuera",
+      "sea",
+      "será",
       "sido"
      ],
-     "a": 0,
-     "e": "creer que（肯定）+ 陈述式：será。"
+     "a": 2,
+     "e": "creer que（肯定）+ 陈述式：será。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -199,103 +289,163 @@
    "items": [
     {
      "o": [
-      "empezó",
       "empezaba",
+      "empezó",
       "empezará",
       "empiece"
      ],
-     "a": 0,
-     "e": "过去某个时间点开始的动作：简单过去时。"
+     "a": 1,
+     "e": "过去某个时间点开始的动作：简单过去时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "terminó",
-      "terminará",
       "termine",
-      "terminaría"
+      "terminaría",
+      "terminará",
+      "terminó"
      ],
-     "a": 0,
-     "e": "2023 年结束：简单过去时。"
+     "a": 3,
+     "e": "2023 年结束：简单过去时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "veremos",
+      "viéramos",
       "vemos",
-      "veríamos",
-      "viéramos"
+      "veríamos"
      ],
      "a": 0,
-     "e": "“我们很快会再见”：将来时。"
+     "e": "“我们很快会再见”：将来时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "echaremos",
-      "echamos",
       "echaríamos",
-      "echábamos"
+      "echábamos",
+      "echaremos",
+      "echamos"
      ],
-     "a": 0,
-     "e": "echar de menos = 想念；对未来的预告。"
+     "a": 2,
+     "e": "echar de menos = 想念；对未来的预告。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
       "terminó",
-      "terminará",
       "terminaba",
+      "terminará",
       "termine"
      ],
      "a": 0,
-     "e": "叙述过去：terminó。"
+     "e": "叙述过去：terminó。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "ahorraré",
       "ahorré",
       "ahorraría",
+      "ahorraré",
       "ahorre"
      ],
-     "a": 0,
-     "e": "计划：将来时。"
+     "a": 2,
+     "e": "计划：将来时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
       "iré",
-      "iría",
       "fui",
+      "iría",
       "vaya"
      ],
      "a": 0,
-     "e": "si + 现在时 → 主句将来时。"
+     "e": "si + 现在时 → 主句将来时。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
+      "Hice",
       "Haré",
-      "Haceré",
       "Haría",
-      "Hice"
+      "Haceré"
      ],
-     "a": 0,
-     "e": "hacer 将来时不规则：haré。"
+     "a": 1,
+     "e": "hacer 将来时不规则：haré。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "o": [
+      "tenga",
       "tendrá",
-      "tenía",
       "tendría",
-      "tenga"
+      "tenía"
      ],
-     "a": 0,
-     "e": "对她未来的提醒：tendrá que esperar。"
+     "a": 1,
+     "e": "对她未来的提醒：tendrá que esperar。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "verás",
       "ves",
-      "vieras",
-      "veas"
+      "veas",
+      "verás",
+      "vieras"
      ],
-     "a": 0,
-     "e": "“走着瞧/你会看到的”：¡Ya verás!"
+     "a": 2,
+     "e": "“走着瞧/你会看到的”：¡Ya verás!",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     }
    ]
   },
@@ -318,50 +468,74 @@
       {
        "s": "¿Dónde empezó la gira?",
        "o": [
-        "En Los Ángeles.",
-        "En el Goyang Stadium.",
         "En Tokio.",
-        "En Hong Kong."
+        "En Hong Kong.",
+        "En Los Ángeles.",
+        "En el Goyang Stadium."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段：comenzó … en el Goyang Stadium。",
-       "ev": "comenzó el 5 de julio de 2025 en el Goyang Stadium"
+       "ev": "comenzó el 5 de julio de 2025 en el Goyang Stadium",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué tenía de especial esta gira?",
        "o": [
-        "Era la primera solo en estadios.",
-        "Era gratis.",
+        "Solo tenía un concierto.",
         "Duró diez años.",
-        "Solo tenía un concierto."
+        "Era gratis.",
+        "Era la primera solo en estadios."
        ],
-       "a": 0,
+       "a": 3,
        "e": "la primera gira … solo por conciertos en estadios。",
-       "ev": "la primera gira del grupo formada solo por conciertos en estadios"
+       "ev": "la primera gira del grupo formada solo por conciertos en estadios",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué consiguió el grupo en Los Ángeles?",
        "o": [
         "Cancelar un concierto.",
         "Llenar dos noches seguidas el SoFi Stadium.",
-        "Grabar una película.",
-        "Ganar un premio."
+        "Ganar un premio.",
+        "Grabar una película."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "llenó dos noches seguidas el SoFi Stadium"
+       "ev": "llenó dos noches seguidas el SoFi Stadium",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Cuándo salió el mini álbum «DEADLINE»?",
        "o": [
-        "En julio de 2025.",
         "En enero de 2026.",
         "El 27 de febrero de 2026.",
+        "En julio de 2025.",
         "En 2023."
        ],
-       "a": 2,
+       "a": 1,
        "e": "最后一段：el 27 de febrero。",
-       "ev": "el 27 de febrero, el grupo publicó el mini álbum"
+       "ev": "el 27 de febrero, el grupo publicó el mini álbum",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -379,50 +553,74 @@
       {
        "s": "¿Desde cuándo sigue Paula a Rosé?",
        "o": [
-        "Desde hace un año.",
-        "Desde que tenía doce años.",
         "Desde este verano.",
-        "Desde que nació."
+        "Desde que nació.",
+        "Desde que tenía doce años.",
+        "Desde hace un año."
        ],
-       "a": 1,
+       "a": 2,
        "e": "te sigo desde que tenía doce。",
-       "ev": "te sigo desde que tenía doce"
+       "ev": "te sigo desde que tenía doce",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué hará Paula el año que viene?",
        "o": [
         "Viajará a Corea.",
-        "Empezará la universidad.",
         "Trabajará en una tienda.",
+        "Empezará la universidad.",
         "Dará un concierto."
        ],
-       "a": 1,
+       "a": 2,
        "e": "El año que viene empezaré la universidad。",
-       "ev": "El año que viene empezaré la universidad"
+       "ev": "El año que viene empezaré la universidad",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Por qué estudiará música?",
        "o": [
         "Porque sus padres quieren.",
+        "Porque no tiene otra opción.",
         "Porque Rosé le enseñó a perseguir sus sueños.",
-        "Porque es fácil.",
-        "Porque no tiene otra opción."
+        "Porque es fácil."
        ],
-       "a": 1,
+       "a": 2,
        "e": "porque tú me enseñaste que nunca es tarde para perseguir un sueño。",
-       "ev": "porque tú me enseñaste que nunca es tarde para perseguir un sueño"
+       "ev": "porque tú me enseñaste que nunca es tarde para perseguir un sueño",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué piensa Paula sobre la carta?",
        "o": [
         "Que Rosé la contestará.",
-        "Que Rosé probablemente no la leerá.",
         "Que la publicará en internet.",
-        "Que es demasiado larga."
+        "Que es demasiado larga.",
+        "Que Rosé probablemente no la leerá."
        ],
-       "a": 1,
+       "a": 3,
        "e": "Sé que nunca leerás esta carta。",
-       "ev": "Sé que nunca leerás esta carta"
+       "ev": "Sé que nunca leerás esta carta",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿De qué trata el texto?",
        "o": [
-        "De la historia del K-pop.",
-        "De cómo serán los conciertos del futuro.",
         "De cómo comprar entradas.",
-        "De un grupo nuevo."
+        "De cómo serán los conciertos del futuro.",
+        "De un grupo nuevo.",
+        "De la historia del K-pop."
        ],
        "a": 1,
        "e": "第一段提出主题。",
-       "ev": "¿Cómo serán los conciertos del futuro?"
+       "ev": "¿Cómo serán los conciertos del futuro?",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "Según algunos estudios, ¿qué podrán hacer los fans dentro de diez años?",
        "o": [
         "Cantar en el escenario.",
         "Ver los conciertos con gafas de realidad virtual.",
-        "Conocer a los artistas.",
-        "Entrar gratis."
+        "Entrar gratis.",
+        "Conocer a los artistas."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "verán los conciertos desde casa con gafas de realidad virtual"
+       "ev": "verán los conciertos desde casa con gafas de realidad virtual",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué opina la mayoría de los fans?",
        "o": [
-        "Que la realidad virtual es mejor.",
         "Que nada sustituirá la emoción del concierto en directo.",
-        "Que los conciertos son caros.",
-        "Que no les importa."
+        "Que no les importa.",
+        "Que la realidad virtual es mejor.",
+        "Que los conciertos son caros."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段引语。",
-       "ev": "Nada sustituirá la emoción de cantar con miles de personas a la vez"
+       "ev": "Nada sustituirá la emoción de cantar con miles de personas a la vez",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué conclusión da el autor?",
        "o": [
         "El futuro mezclará las dos cosas.",
-        "Los conciertos desaparecerán.",
+        "Nadie irá a los estadios.",
         "Solo habrá conciertos virtuales.",
-        "Nadie irá a los estadios."
+        "Los conciertos desaparecerán."
        ],
        "a": 0,
        "e": "最后一句。",
-       "ev": "Probablemente el futuro mezclará las dos cosas"
+       "ev": "Probablemente el futuro mezclará las dos cosas",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       }
      ]
     }
@@ -499,35 +721,44 @@
     "Dentro del estadio, bebe agua y no te olvides de comer algo. {3} Y cuando termine el concierto, no corras hacia la salida. {4} ¡Así el recuerdo será perfecto de principio a fin!"
    ],
    "options": [
-    "Aquí tienes algunos consejos para que todo salga bien.",
-    "Habrá mucha gente y las colas serán largas.",
-    "Las fotos y los vídeos consumen mucha energía.",
     "Cantar y bailar durante tres horas cansa más de lo que crees.",
+    "El precio de las entradas bajará el año que viene.",
+    "Aquí tienes algunos consejos para que todo salga bien.",
     "Espera unos minutos y saldrás sin empujones.",
     "Los artistas nunca firman autógrafos.",
-    "El precio de las entradas bajará el año que viene."
+    "Habrá mucha gente y las colas serán largas.",
+    "Las fotos y los vídeos consumen mucha energía."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 2,
      "e": "总起句，引出后文的建议。"
     },
     {
-     "a": 1,
+     "a": 5,
      "e": "解释为什么要提前出门。"
     },
     {
-     "a": 2,
+     "a": 6,
      "e": "解释为什么要带充电宝。"
     },
     {
-     "a": 3,
+     "a": 0,
      "e": "解释为什么要喝水吃东西。"
     },
     {
-     "a": 4,
+     "a": 3,
      "e": "解释为什么不要急着往外冲。"
     }
+   ],
+   "p": [
+    3,
+    6,
+    0,
+    4,
+    5,
+    1,
+    2
    ]
   },
   {
@@ -756,5 +987,6 @@
    "支持",
    "Mis padres me apoyan."
   ]
- ]
+ ],
+ "ver": 2
 }

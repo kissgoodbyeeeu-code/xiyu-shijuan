@@ -1,0 +1,20 @@
+{
+  "name": "xiyu-shijuan",
+  "productName": "西语试卷",
+  "version": "1.6.0",
+  "description": "西语试卷 · 西班牙语练习卷",
+  "author": "xiyu",
+  "main": "main.js",
+  "build": {
+    "appId": "com.xiyu.shijuan",
+    "productName": "西语试卷",
+    "files": ["main.js", "icon.png", "www/**/*"],
+    "win": { "target": [{ "target": "nsis", "arch": ["x64"] }], "icon": "icon.png" },
+    "nsis": {
+      "oneClick": false, "perMachine": false, "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true, "createStartMenuShortcut": true, "shortcutName": "西语试卷",
+      "artifactName": "XiyuShijuan-Setup-${version}.${ext}"
+    }
+  },
+  "devDependencies": { "electron": "^33.2.0", "electron-builder": "^25.1.8" }
+}

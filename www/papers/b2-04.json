@@ -22,45 +22,69 @@
      "s": "La serie tuvo un éxito enorme; ___, generó un intenso debate sobre la desigualdad.",
      "o": [
       "asimismo",
+      "a pesar de",
       "sin embargo",
-      "en cambio",
-      "a pesar de"
+      "en cambio"
      ],
      "a": 0,
-     "e": "asimismo = 同样地/此外，表示补充。"
+     "e": "asimismo = 同样地/此外，表示补充。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Muchos esperaban una tercera temporada alegre. ___, el final fue muy duro.",
      "o": [
       "No obstante",
-      "Por lo tanto",
       "Además",
+      "Por lo tanto",
       "Es decir"
      ],
      "a": 0,
-     "e": "转折：No obstante。"
+     "e": "转折：No obstante。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "El presupuesto era limitado; ___, el resultado visual fue impresionante.",
      "o": [
-      "aun así",
-      "por eso",
       "es decir",
+      "por eso",
+      "aun así",
       "puesto que"
      ],
-     "a": 0,
-     "e": "让步转折：aun así（尽管如此）。"
+     "a": 2,
+     "e": "让步转折：aun así（尽管如此）。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "La serie se emitió en más de 190 países, ___ demuestra su alcance global.",
      "o": [
-      "lo cual",
-      "el cual",
       "cuyo",
-      "quien"
+      "quien",
+      "lo cual",
+      "el cual"
      ],
-     "a": 0,
-     "e": "指代整句：lo cual。"
+     "a": 2,
+     "e": "指代整句：lo cual。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "___ los datos de la plataforma, fue la serie más vista de su historia.",
@@ -71,117 +95,183 @@
       "Tras de"
      ],
      "a": 0,
-     "e": "引用来源：según。"
+     "e": "引用来源：según。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Primero, analizaremos el argumento; ___, hablaremos de los personajes.",
      "o": [
-      "a continuación",
       "sin embargo",
-      "por consiguiente",
-      "aunque"
+      "a continuación",
+      "aunque",
+      "por consiguiente"
      ],
-     "a": 0,
-     "e": "顺序：a continuación（接下来）。"
+     "a": 1,
+     "e": "顺序：a continuación（接下来）。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "La serie critica el sistema económico; ___, muestra cómo la deuda destruye a las personas.",
      "o": [
-      "en concreto",
       "no obstante",
+      "por el contrario",
       "en cambio",
-      "por el contrario"
+      "en concreto"
      ],
-     "a": 0,
-     "e": "具体说明：en concreto。"
+     "a": 3,
+     "e": "具体说明：en concreto。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Muchos espectadores se identificaron con los personajes, ___ eran personas corrientes con problemas reales.",
      "o": [
-      "ya que",
-      "aunque",
+      "sino",
       "para que",
-      "sino"
+      "ya que",
+      "aunque"
      ],
-     "a": 0,
-     "e": "原因：ya que。"
+     "a": 2,
+     "e": "原因：ya que。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "___, la serie demostró que una producción no inglesa puede triunfar en todo el mundo.",
      "o": [
-      "En definitiva",
       "Por ejemplo",
-      "Sin embargo",
-      "Mientras"
+      "En definitiva",
+      "Mientras",
+      "Sin embargo"
      ],
-     "a": 0,
-     "e": "总结：En definitiva。"
+     "a": 1,
+     "e": "总结：En definitiva。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "No es solo un thriller, ___ una reflexión sobre la sociedad.",
      "o": [
-      "sino",
-      "pero",
       "sino que",
+      "pero",
+      "sino",
       "si no"
      ],
-     "a": 0,
-     "e": "no… sino + 名词短语。"
+     "a": 2,
+     "e": "no… sino + 名词短语。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "No se limitó a entretener, ___ abrió un debate social.",
      "o": [
+      "pero",
       "sino que",
       "sino",
-      "pero",
       "si no"
      ],
-     "a": 0,
-     "e": "no… sino que + 动词变位。"
+     "a": 1,
+     "e": "no… sino que + 动词变位。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "___ el éxito de la primera temporada, la plataforma aumentó su inversión en Corea.",
      "o": [
-      "Tras",
       "Durante que",
-      "Mientras",
-      "Aunque"
+      "Tras",
+      "Aunque",
+      "Mientras"
      ],
-     "a": 0,
-     "e": "tras + 名词 = 在……之后。"
+     "a": 1,
+     "e": "tras + 名词 = 在……之后。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Me gustó la serie; ___, el último episodio me decepcionó.",
      "o": [
       "ahora bien",
       "por tanto",
-      "es decir",
-      "así pues"
+      "así pues",
+      "es decir"
      ],
      "a": 0,
-     "e": "ahora bien = 不过（转折）。"
+     "e": "ahora bien = 不过（转折）。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "Las escenas son violentas; ___, no se recomienda para menores.",
      "o": [
+      "aunque",
       "por consiguiente",
       "sin embargo",
-      "aunque",
       "es más"
      ],
-     "a": 0,
-     "e": "结果：por consiguiente。"
+     "a": 1,
+     "e": "结果：por consiguiente。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "El juego parece infantil, ___, sencillo y conocido por todos.",
      "o": [
+      "aunque",
       "es decir",
-      "no obstante",
       "sin embargo",
-      "aunque"
+      "no obstante"
      ],
-     "a": 0,
-     "e": "解释：es decir。"
+     "a": 1,
+     "e": "解释：es decir。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     }
    ]
   },
@@ -202,11 +292,17 @@
      "o": [
       "Según",
       "Mediante",
-      "Para",
-      "Hacia"
+      "Hacia",
+      "Para"
      ],
      "a": 0,
-     "e": "引用来源：según。"
+     "e": "引用来源：según。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
@@ -216,87 +312,141 @@
       "si no"
      ],
      "a": 0,
-     "e": "no únicamente… sino también…"
+     "e": "no únicamente… sino también…",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "sino",
-      "sino que",
       "pero",
-      "si no"
+      "si no",
+      "sino",
+      "sino que"
      ],
-     "a": 0,
-     "e": "no eran héroes, sino personas…（接名词）。"
+     "a": 2,
+     "e": "no eran héroes, sino personas…（接名词）。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "lo cual",
+      "cuyo",
       "el cual",
       "la cual",
-      "cuyo"
+      "lo cual"
      ],
-     "a": 0,
-     "e": "指代前面整句：lo cual。"
+     "a": 3,
+     "e": "指代前面整句：lo cual。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "Sin embargo",
-      "Por lo tanto",
       "Es decir",
-      "Por ejemplo"
-     ],
-     "a": 0,
-     "e": "转折：然而结局引起分歧。"
-    },
-    {
-     "o": [
-      "Más allá",
-      "A causa",
-      "Debido",
-      "En vez"
-     ],
-     "a": 0,
-     "e": "más allá de = 撇开……不谈。"
-    },
-    {
-     "o": [
-      "Por un lado",
-      "Por fin",
+      "Por lo tanto",
       "Por ejemplo",
-      "Por eso"
-     ],
-     "a": 0,
-     "e": "列举：Por un lado… Por otro…"
-    },
-    {
-     "o": [
-      "Por otro",
-      "Por un lado",
-      "En cambio",
       "Sin embargo"
      ],
-     "a": 0,
-     "e": "与 Por un lado 呼应：Por otro。"
+     "a": 3,
+     "e": "转折：然而结局引起分歧。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "En definitiva",
+      "En vez",
+      "Debido",
+      "A causa",
+      "Más allá"
+     ],
+     "a": 3,
+     "e": "más allá de = 撇开……不谈。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
       "Por ejemplo",
-      "No obstante",
-      "A continuación"
+      "Por fin",
+      "Por eso",
+      "Por un lado"
      ],
-     "a": 0,
-     "e": "总结：En definitiva。"
+     "a": 3,
+     "e": "列举：Por un lado… Por otro…",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "No es de extrañar",
-      "No es extraño de",
-      "No extraña de",
-      "Es raro de"
+      "Por un lado",
+      "En cambio",
+      "Por otro",
+      "Sin embargo"
      ],
-     "a": 0,
-     "e": "固定表达：No es de extrañar que + 虚拟式（难怪……）。"
+     "a": 2,
+     "e": "与 Por un lado 呼应：Por otro。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "No obstante",
+      "En definitiva",
+      "A continuación",
+      "Por ejemplo"
+     ],
+     "a": 1,
+     "e": "总结：En definitiva。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "No es extraño de",
+      "No es de extrañar",
+      "Es raro de",
+      "No extraña de"
+     ],
+     "a": 1,
+     "e": "固定表达：No es de extrañar que + 虚拟式（难怪……）。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿Qué cifra alcanzó la serie en sus primeras cuatro semanas?",
        "o": [
-        "160 millones de horas.",
         "Más de 1.600 millones de horas.",
-        "16 millones de horas.",
-        "No se dice."
+        "No se dice.",
+        "160 millones de horas.",
+        "16 millones de horas."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "más de 1.600 millones de horas de visualización"
+       "ev": "más de 1.600 millones de horas de visualización",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué consiguió Lee Jung-jae en 2022?",
        "o": [
         "Un Óscar.",
-        "El Emmy al mejor actor de drama.",
+        "Un premio en Cannes.",
         "Un Grammy.",
-        "Un premio en Cannes."
+        "El Emmy al mejor actor de drama."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "ganó el premio Emmy al mejor actor de drama"
+       "ev": "ganó el premio Emmy al mejor actor de drama",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Cuándo concluyó la historia?",
        "o": [
-        "En 2021.",
-        "En diciembre de 2024.",
         "En junio de 2025.",
-        "En 2026."
+        "En 2026.",
+        "En 2021.",
+        "En diciembre de 2024."
        ],
-       "a": 2,
+       "a": 0,
        "e": "第三段。",
-       "ev": "concluyó con la tercera en junio de 2025"
+       "ev": "concluyó con la tercera en junio de 2025",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "Según los analistas, ¿qué cambió la serie?",
        "o": [
         "El precio de Netflix.",
-        "La percepción mundial de la ficción coreana.",
         "Las reglas de los juegos infantiles.",
-        "El idioma de las series."
+        "El idioma de las series.",
+        "La percepción mundial de la ficción coreana."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "cambió la percepción que el mundo tenía de la ficción coreana"
+       "ev": "cambió la percepción que el mundo tenía de la ficción coreana",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -380,49 +554,73 @@
        "s": "¿Qué hay detrás del éxito de las series coreanas, según el texto?",
        "o": [
         "La suerte.",
-        "Décadas de inversión en la industria cultural.",
         "Un solo director.",
+        "Décadas de inversión en la industria cultural.",
         "La publicidad en Europa."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "décadas de inversión pública y privada en la industria cultural"
+       "ev": "décadas de inversión pública y privada en la industria cultural",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué papel tuvieron las plataformas de streaming?",
        "o": [
-        "Frenaron el proceso.",
         "Aceleraron el proceso eliminando barreras lingüísticas.",
         "Prohibieron los subtítulos.",
+        "Frenaron el proceso.",
         "No tuvieron ningún papel."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "Las plataformas de streaming aceleraron este proceso"
+       "ev": "Las plataformas de streaming aceleraron este proceso",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué función tiene «Ahora bien» en el tercer párrafo?",
        "o": [
-        "Introducir una conclusión.",
         "Introducir un matiz o contraste.",
+        "Expresar una causa.",
         "Dar un ejemplo.",
-        "Expresar una causa."
+        "Introducir una conclusión."
        ],
-       "a": 1,
+       "a": 0,
        "e": "ahora bien 引出补充性的转折。",
-       "ev": "Ahora bien, algunos profesionales del sector advierten"
+       "ev": "Ahora bien, algunos profesionales del sector advierten",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué advierten algunos profesionales?",
        "o": [
         "Que las series son peores.",
-        "Que hay jornadas más largas y más presión.",
         "Que ya no hay demanda.",
+        "Que hay jornadas más largas y más presión.",
         "Que los subtítulos son malos."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "jornadas de rodaje más largas y una presión creciente"
+       "ev": "jornadas de rodaje más largas y una presión creciente",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       }
      ]
     },
@@ -440,49 +638,73 @@
        "s": "¿Qué problema universal abordaba la serie?",
        "o": [
         "El cambio climático.",
-        "El endeudamiento.",
         "La educación.",
-        "El deporte."
+        "El deporte.",
+        "El endeudamiento."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "abordaba un problema universal: el endeudamiento"
+       "ev": "abordaba un problema universal: el endeudamiento",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "¿A qué se enfrentan muchos jóvenes, según el texto?",
        "o": [
-        "A alquileres elevados y salarios bajos.",
         "A demasiado tiempo libre.",
         "A precios bajos.",
-        "A pocos estudios."
+        "A pocos estudios.",
+        "A alquileres elevados y salarios bajos."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第一段。",
-       "ev": "alquileres elevados, salarios bajos"
+       "ev": "alquileres elevados, salarios bajos",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Cómo funcionan las ficciones distópicas para algunos sociólogos?",
        "o": [
-        "Como un espejo deformado de la realidad.",
-        "Como un simple entretenimiento.",
         "Como documentales.",
-        "Como publicidad."
+        "Como un espejo deformado de la realidad.",
+        "Como publicidad.",
+        "Como un simple entretenimiento."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第二段。",
-       "ev": "funcionan como un espejo deformado de la realidad"
+       "ev": "funcionan como un espejo deformado de la realidad",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Qué riesgo señalan otros?",
        "o": [
-        "Que la gente deje de ver series.",
-        "Convertir el sufrimiento en espectáculo.",
+        "Que no haya subtítulos.",
         "Que las series sean demasiado caras.",
-        "Que no haya subtítulos."
+        "Convertir el sufrimiento en espectáculo.",
+        "Que la gente deje de ver series."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "convertir el sufrimiento en espectáculo"
+       "ev": "convertir el sufrimiento en espectáculo",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       }
      ]
     }
@@ -502,12 +724,12 @@
    ],
    "options": [
     "Una buena reseña ayuda al lector a decidir si le interesa ver la obra.",
-    "De este modo, el lector se sitúa desde la primera línea.",
-    "Revelar el desenlace es uno de los errores más graves que puede cometer un crítico.",
+    "Nunca se debe dar una opinión personal en una reseña.",
     "Lo ideal es justificar cada opinión con ejemplos concretos.",
-    "Conviene indicar a qué tipo de público puede gustarle y a quién no.",
     "Las reseñas deben tener al menos diez páginas.",
-    "Nunca se debe dar una opinión personal en una reseña."
+    "Revelar el desenlace es uno de los errores más graves que puede cometer un crítico.",
+    "De este modo, el lector se sitúa desde la primera línea.",
+    "Conviene indicar a qué tipo de público puede gustarle y a quién no."
    ],
    "items": [
     {
@@ -515,21 +737,30 @@
      "e": "总起：好的影评帮读者做决定。"
     },
     {
-     "a": 1,
+     "a": 5,
      "e": "“简要介绍作品”的作用。"
     },
     {
-     "a": 2,
+     "a": 4,
      "e": "与“不剧透结局”呼应。"
     },
     {
-     "a": 3,
+     "a": 2,
      "e": "引出“举具体例子”，后接 Por ejemplo。"
     },
     {
-     "a": 4,
+     "a": 6,
      "e": "与“明确推荐”呼应。"
     }
+   ],
+   "p": [
+    0,
+    6,
+    3,
+    5,
+    2,
+    1,
+    4
    ]
   },
   {
@@ -754,5 +985,6 @@
    "v.",
    "揭露"
   ]
- ]
+ ],
+ "ver": 2
 }

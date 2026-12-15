@@ -21,35 +21,53 @@
     {
      "s": "___ los webtoons ya tienen millones de lectores, las productoras se arriesgan menos.",
      "o": [
+      "En definitiva",
       "Dado que",
       "De ahí que",
-      "Por consiguiente",
-      "En definitiva"
+      "Por consiguiente"
      ],
-     "a": 0,
-     "e": "dado que = 既然（原因，置于句首）。"
+     "a": 1,
+     "e": "dado que = 既然（原因，置于句首）。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "Muchos fans conocen la historia; ___, las expectativas son muy altas.",
      "o": [
-      "por consiguiente",
-      "puesto que",
       "dado que",
-      "aunque"
+      "aunque",
+      "puesto que",
+      "por consiguiente"
      ],
-     "a": 0,
-     "e": "por consiguiente = 因此（结果）。"
+     "a": 3,
+     "e": "por consiguiente = 因此（结果）。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "El final de la serie fue distinto del del cómic, de ahí que muchos lectores ___.",
      "o": [
-      "protestaran",
+      "protestarán",
       "protestaron",
-      "protestan",
-      "protestarán"
+      "protestaran",
+      "protestan"
      ],
-     "a": 0,
-     "e": "de ahí que + 虚拟式。"
+     "a": 2,
+     "e": "de ahí que + 虚拟式。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "___, la adaptación fue un éxito, a pesar de las críticas.",
@@ -60,128 +78,200 @@
       "Ya que"
      ],
      "a": 0,
-     "e": "总结：en definitiva。"
+     "e": "总结：en definitiva。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "No veré la segunda temporada, ___ no me gustó la primera.",
      "o": [
-      "ya que",
       "por consiguiente",
       "de ahí que",
+      "ya que",
       "así pues"
      ],
-     "a": 0,
-     "e": "ya que = 因为。"
+     "a": 2,
+     "e": "ya que = 因为。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "El presupuesto era limitado. ___, tuvieron que reducir los efectos especiales.",
      "o": [
-      "Así pues",
       "Puesto que",
+      "Así pues",
       "Dado que",
       "Ya que"
      ],
-     "a": 0,
-     "e": "结果：así pues。"
+     "a": 1,
+     "e": "结果：así pues。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "___ que el cómic es muy largo, la serie solo adapta la primera parte.",
      "o": [
+      "Así",
       "Puesto",
-      "Dado",
       "Ya",
-      "Así"
+      "Dado"
      ],
-     "a": 0,
-     "e": "puesto que = 既然。"
+     "a": 1,
+     "e": "puesto que = 既然。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Es una historia muy visual; ___ su éxito en la pantalla.",
      "o": [
-      "de ahí",
-      "puesto que",
+      "dado",
       "ya que",
-      "dado"
+      "puesto que",
+      "de ahí"
      ],
-     "a": 0,
-     "e": "de ahí + 名词：由此产生……"
+     "a": 3,
+     "e": "de ahí + 名词：由此产生……",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Por un lado, la adaptación respeta la trama; ___, cambia la personalidad del protagonista.",
      "o": [
       "por otro",
+      "ya que",
       "por eso",
-      "en definitiva",
-      "ya que"
+      "en definitiva"
      ],
      "a": 0,
-     "e": "por un lado… por otro…"
+     "e": "por un lado… por otro…",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "___ de lo que muchos pensaban, la serie no fue un fracaso.",
      "o": [
-      "Al contrario",
+      "Dado que",
       "Por consiguiente",
-      "Así pues",
-      "Dado que"
+      "Al contrario",
+      "Así pues"
      ],
-     "a": 0,
-     "e": "与预期相反：al contrario de lo que…"
+     "a": 2,
+     "e": "与预期相反：al contrario de lo que…",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "En primer lugar, analizaremos la trama; ___, los personajes.",
      "o": [
-      "en segundo lugar",
       "en definitiva",
       "por consiguiente",
+      "en segundo lugar",
       "puesto que"
      ],
-     "a": 0,
-     "e": "列举：en segundo lugar。"
+     "a": 2,
+     "e": "列举：en segundo lugar。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "El cómic tiene escenas violentas; ___, la serie no es apta para menores.",
      "o": [
-      "por lo tanto",
       "puesto que",
+      "por lo tanto",
       "ya que",
       "dado que"
      ],
-     "a": 0,
-     "e": "结果：por lo tanto。"
+     "a": 1,
+     "e": "结果：por lo tanto。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Lo vio todo en un día, ___ estaba de vacaciones.",
      "o": [
       "porque",
-      "así que",
       "por consiguiente",
-      "de ahí que"
+      "de ahí que",
+      "así que"
      ],
      "a": 0,
-     "e": "原因：porque。"
+     "e": "原因：porque。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "No había leído el cómic, ___ no conocía el final.",
      "o": [
-      "así que",
-      "porque",
       "puesto que",
-      "dado que"
+      "porque",
+      "dado que",
+      "así que"
      ],
-     "a": 0,
-     "e": "结果：así que。"
+     "a": 3,
+     "e": "结果：así que。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "___ los lectores aprueban el reparto, la serie tendrá un buen comienzo.",
      "o": [
-      "si",
-      "de ahí que",
+      "así pues",
       "por consiguiente",
-      "así pues"
+      "si",
+      "de ahí que"
      ],
-     "a": 0,
-     "e": "条件：si。"
+     "a": 2,
+     "e": "条件：si。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     }
    ]
   },
@@ -200,103 +290,163 @@
    "items": [
     {
      "o": [
-      "Dado que",
-      "De ahí que",
       "Por consiguiente",
-      "Sin embargo"
+      "Sin embargo",
+      "Dado que",
+      "De ahí que"
      ],
-     "a": 0,
-     "e": "原因：dado que。"
+     "a": 2,
+     "e": "原因：dado que。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
+      "Ya que",
       "Por consiguiente",
       "Puesto que",
-      "Ya que",
       "Aunque"
      ],
-     "a": 0,
-     "e": "结果：por consiguiente。"
+     "a": 1,
+     "e": "结果：por consiguiente。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "por lo que",
       "ya que",
       "aunque",
-      "para que"
+      "para que",
+      "por lo que"
      ],
-     "a": 0,
-     "e": "结果：por lo que。"
+     "a": 3,
+     "e": "结果：por lo que。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
       "siempre",
-      "nunca",
       "jamás",
+      "nunca",
       "tampoco"
      ],
      "a": 0,
-     "e": "no siempre = 不一定。"
+     "e": "no siempre = 不一定。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
+      "para que",
+      "puesto que",
       "de modo que",
-      "puesto que",
-      "aunque",
-      "para que"
+      "aunque"
      ],
-     "a": 0,
-     "e": "结果：de modo que。"
+     "a": 2,
+     "e": "结果：de modo que。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "por eso",
       "puesto que",
+      "por eso",
       "aunque",
       "para que"
      ],
-     "a": 0,
-     "e": "结果：por eso。"
+     "a": 1,
+     "e": "结果：por eso。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
       "incluso",
+      "sin",
       "después",
-      "para",
-      "sin"
+      "para"
      ],
      "a": 0,
-     "e": "强调：incluso antes de = 甚至在……之前。"
+     "e": "强调：incluso antes de = 甚至在……之前。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "En definitiva",
-      "Dado que",
+      "Aunque",
       "Puesto que",
-      "Aunque"
+      "Dado que"
      ],
      "a": 0,
-     "e": "总结：en definitiva。"
+     "e": "总结：en definitiva。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "aunque",
+      "puesto que",
       "porque",
       "de ahí que",
-      "puesto que"
+      "aunque"
      ],
-     "a": 0,
-     "e": "让步：aunque。"
+     "a": 3,
+     "e": "让步：aunque。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
+      "Aunque",
       "Así pues",
       "Dado que",
-      "Ya que",
-      "Aunque"
+      "Ya que"
      ],
-     "a": 0,
-     "e": "结论：así pues。"
+     "a": 1,
+     "e": "结论：así pues。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -319,38 +469,56 @@
       {
        "s": "¿Dónde nació el webtoon?",
        "o": [
-        "En Japón.",
         "En Corea del Sur.",
+        "En Japón.",
         "En China.",
         "En Estados Unidos."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "nacido en Corea del Sur"
+       "ev": "nacido en Corea del Sur",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cómo se lee un webtoon?",
        "o": [
-        "De izquierda a derecha.",
-        "De arriba abajo, deslizando el dedo.",
         "Solo en papel.",
-        "En voz alta."
+        "En voz alta.",
+        "De arriba abajo, deslizando el dedo.",
+        "De izquierda a derecha."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "se lee de arriba abajo, deslizando el dedo por la pantalla"
+       "ev": "se lee de arriba abajo, deslizando el dedo por la pantalla",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Por qué se adaptó bien a la vida de los jóvenes?",
        "o": [
         "Porque es gratis.",
-        "Porque se lee en el móvil.",
+        "Porque es en inglés.",
         "Porque es corto.",
-        "Porque es en inglés."
+        "Porque se lee en el móvil."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "Dado que se lee en el móvil"
+       "ev": "Dado que se lee en el móvil",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Qué expresa «De ahí que» en el último párrafo?",
@@ -362,7 +530,13 @@
        ],
        "a": 1,
        "e": "de ahí que = 因此（+ 虚拟式）。",
-       "ev": "De ahí que hoy sea habitual"
+       "ev": "De ahí que hoy sea habitual",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     },
@@ -380,49 +554,73 @@
        "s": "¿Por qué los lectores reaccionan con fuerza al reparto?",
        "o": [
         "Porque no les gusta la televisión.",
+        "Porque es obligatorio opinar.",
         "Porque llevan años imaginando a los personajes.",
-        "Porque conocen a los actores.",
-        "Porque es obligatorio opinar."
+        "Porque conocen a los actores."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "Puesto que llevan años imaginando a los personajes"
+       "ev": "Puesto que llevan años imaginando a los personajes",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué hacen algunas productoras para comprobar la reacción del público?",
        "o": [
-        "Cancelan la serie.",
         "Publican fotos de prueba de vestuario y peinado.",
+        "Cancelan la serie.",
         "Cambian el título.",
         "No anuncian el reparto."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "publican primero fotos de prueba de vestuario y peinado"
+       "ev": "publican primero fotos de prueba de vestuario y peinado",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué han hecho algunas tras las críticas?",
        "o": [
         "Modificar detalles del aspecto de los personajes.",
-        "Despedir al director.",
+        "Cambiar el idioma.",
         "Cerrar la plataforma.",
-        "Cambiar el idioma."
+        "Despedir al director."
        ],
        "a": 0,
        "e": "第二段。",
-       "ev": "han modificado detalles del aspecto de los personajes"
+       "ev": "han modificado detalles del aspecto de los personajes",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "Según la directora de casting, ¿qué es lo más importante?",
        "o": [
+        "La edad del actor.",
         "El parecido físico.",
-        "Captar el alma del personaje.",
         "La fama del actor.",
-        "La edad del actor."
+        "Captar el alma del personaje."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "captar perfectamente el alma del personaje"
+       "ev": "captar perfectamente el alma del personaje",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿Por dónde suelen empezar los guionistas?",
        "o": [
-        "Por elegir a los actores.",
-        "Por identificar el conflicto central.",
         "Por escribir el final.",
-        "Por diseñar el vestuario."
+        "Por diseñar el vestuario.",
+        "Por elegir a los actores.",
+        "Por identificar el conflicto central."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "identificar el conflicto central de la historia"
+       "ev": "identificar el conflicto central de la historia",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué hacen con las tramas secundarias que no refuerzan el conflicto?",
        "o": [
-        "Las amplían.",
-        "Las eliminan.",
         "Las convierten en películas.",
-        "Las dejan igual."
+        "Las amplían.",
+        "Las dejan igual.",
+        "Las eliminan."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "eliminar las tramas secundarias que no lo refuerzan"
+       "ev": "eliminar las tramas secundarias que no lo refuerzan",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿En qué deben traducirse los recursos visuales del cómic?",
        "o": [
-        "En más diálogos.",
         "En actuación, música o movimientos de cámara.",
-        "En subtítulos.",
-        "En anuncios."
+        "En más diálogos.",
+        "En anuncios.",
+        "En subtítulos."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "deben traducirse en actuación, música o movimientos de cámara"
+       "ev": "deben traducirse en actuación, música o movimientos de cámara",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "Según el texto, ¿qué es el guionista de una adaptación?",
        "o": [
-        "Un simple copista.",
-        "Un autor que reinterpreta la obra.",
         "Un traductor.",
+        "Un autor que reinterpreta la obra.",
+        "Un simple copista.",
         "Un actor."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "un autor que reinterpreta la obra"
+       "ev": "un autor que reinterpreta la obra",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       }
      ]
     }
@@ -502,12 +724,12 @@
    ],
    "options": [
     "Para ello, me centraré en tres aspectos: el público, las historias y los riesgos.",
-    "Por consiguiente, la serie parte con una ventaja que una historia nueva no tiene.",
     "De ahí que resulten tan atractivas para los directores que buscan algo diferente.",
-    "Dado que los lectores conocen bien la historia, cualquier cambio puede ser criticado.",
+    "Los webtoons no tienen lectores fuera de Corea.",
     "Así pues, una buena adaptación no copia: reinterpreta.",
     "Personalmente, prefiero leer novelas en papel.",
-    "Los webtoons no tienen lectores fuera de Corea."
+    "Por consiguiente, la serie parte con una ventaja que una historia nueva no tiene.",
+    "Dado que los lectores conocen bien la historia, cualquier cambio puede ser criticado."
    ],
    "items": [
     {
@@ -515,21 +737,30 @@
      "e": "引言：说明论述结构。"
     },
     {
-     "a": 1,
+     "a": 5,
      "e": "与“已有忠实读者”构成因果。"
     },
     {
-     "a": 2,
+     "a": 1,
      "e": "与“故事很有画面感”构成因果。"
     },
     {
-     "a": 3,
+     "a": 6,
      "e": "解释风险。"
     },
     {
-     "a": 4,
+     "a": 3,
      "e": "最终结论。"
     }
+   ],
+   "p": [
+    0,
+    2,
+    6,
+    4,
+    5,
+    1,
+    3
    ]
   },
   {
@@ -741,5 +972,6 @@
    "短语",
    "抱幻想"
   ]
- ]
+ ],
+ "ver": 2
 }

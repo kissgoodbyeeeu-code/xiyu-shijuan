@@ -21,79 +21,121 @@
     {
      "s": "Majestad, no ___ (usted) de mí. Le diré la verdad.",
      "o": [
-      "desconfíe",
-      "desconfía",
       "desconfíes",
-      "desconfiad"
+      "desconfiad",
+      "desconfía",
+      "desconfíe"
      ],
-     "a": 0,
-     "e": "usted 否定命令：no desconfíe。"
+     "a": 3,
+     "e": "usted 否定命令：no desconfíe。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Wan Yin, ___ (tú) la lista de ministros en esta tabla.",
      "o": [
-      "organiza",
       "organizas",
+      "organice",
       "organices",
-      "organice"
+      "organiza"
      ],
-     "a": 0,
-     "e": "tú 肯定命令：organiza。"
+     "a": 3,
+     "e": "tú 肯定命令：organiza。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "No ___ (tú) a nadie que también vienes del mundo moderno.",
      "o": [
-      "le digas",
-      "le dices",
       "dile",
-      "le di"
+      "le digas",
+      "le di",
+      "le dices"
      ],
-     "a": 0,
-     "e": "否定命令 + 代词前置：no le digas。"
+     "a": 1,
+     "e": "否定命令 + 代词前置：no le digas。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "El plan es secreto: ___ (tú) en voz baja.",
      "o": [
-      "háblame",
       "me habla",
-      "hábleme",
-      "me hables"
+      "háblame",
+      "me hables",
+      "hábleme"
      ],
-     "a": 0,
-     "e": "tú 肯定命令 + 代词后置：háblame。"
+     "a": 1,
+     "e": "tú 肯定命令 + 代词后置：háblame。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Si encontráis el libro, ___ inmediatamente.",
      "o": [
-      "traédmelo",
-      "traedme lo",
       "me lo traed",
-      "traérmelo"
+      "traérmelo",
+      "traédmelo",
+      "traedme lo"
      ],
-     "a": 0,
-     "e": "vosotros 肯定命令 + me + lo 后置连写：traédmelo。"
+     "a": 2,
+     "e": "vosotros 肯定命令 + me + lo 后置连写：traédmelo。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "No ___ (vosotros) nervios delante del emperador.",
      "o": [
-      "mostréis",
       "mostrad",
-      "mostráis",
-      "muestres"
+      "muestres",
+      "mostréis",
+      "mostráis"
      ],
-     "a": 0,
-     "e": "vosotros 否定命令：no mostréis。"
+     "a": 2,
+     "e": "vosotros 否定命令：no mostréis。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Por favor, ___ (ustedes) asiento.",
      "o": [
-      "tomen",
+      "tome",
       "toman",
-      "tomad",
-      "tome"
+      "tomen",
+      "tomad"
      ],
-     "a": 0,
-     "e": "ustedes 命令：tomen。"
+     "a": 2,
+     "e": "ustedes 命令：tomen。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Esa carta es peligrosa. ¡No ___ leas!",
@@ -104,40 +146,64 @@
       "se"
      ],
      "a": 0,
-     "e": "carta 阴性：no la leas。"
+     "e": "carta 阴性：no la leas。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "___ (nosotros) una alianza para sobrevivir.",
      "o": [
-      "Hagamos",
-      "Hacemos",
       "Haced",
-      "Hagan"
+      "Hagamos",
+      "Hagan",
+      "Hacemos"
      ],
-     "a": 0,
-     "e": "nosotros 命令（让我们）：hagamos。"
+     "a": 1,
+     "e": "nosotros 命令（让我们）：hagamos。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "___ (tú) tranquila, todo saldrá bien.",
      "o": [
-      "Quédate",
+      "Te quedes",
       "Te quedas",
       "Quédese",
-      "Te quedes"
+      "Quédate"
      ],
-     "a": 0,
-     "e": "代词式动词 tú 命令：quédate。"
+     "a": 3,
+     "e": "代词式动词 tú 命令：quédate。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "No ___ (tú) tarde a la reunión de la mañana.",
      "o": [
-      "llegues",
       "llegas",
+      "llegue",
       "llega",
-      "llegue"
+      "llegues"
      ],
-     "a": 0,
-     "e": "否定命令：no llegues。"
+     "a": 3,
+     "e": "否定命令：no llegues。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "___ (vosotros) temprano; mañana hay audiencia.",
@@ -148,40 +214,64 @@
       "Acostáos"
      ],
      "a": 0,
-     "e": "vosotros 代词式命令：去 -d 加 -os：acostaos。"
+     "e": "vosotros 代词式命令：去 -d 加 -os：acostaos。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Si el ministro pregunta por el plan, no ___ expliques.",
      "o": [
-      "se lo",
-      "le lo",
       "lo le",
-      "se le"
+      "le lo",
+      "se le",
+      "se lo"
      ],
-     "a": 0,
-     "e": "le + lo → se lo；否定命令前置。"
+     "a": 3,
+     "e": "le + lo → se lo；否定命令前置。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Señora, ___ (usted) aquí y espere un momento.",
      "o": [
-      "siéntese",
       "siéntate",
+      "siéntese",
       "se siente",
       "sentaos"
      ],
-     "a": 0,
-     "e": "usted 代词式肯定命令：siéntese。"
+     "a": 1,
+     "e": "usted 代词式肯定命令：siéntese。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "___ (tú) el teléfono, que estamos en el palacio.",
      "o": [
+      "Apagues",
       "Apaga",
       "Apagas",
-      "Apagues",
       "Apague"
      ],
-     "a": 0,
-     "e": "tú 肯定命令：apaga。"
+     "a": 1,
+     "e": "tú 肯定命令：apaga。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     }
    ]
   },
@@ -201,92 +291,146 @@
     {
      "o": [
       "lee",
+      "lea",
       "lees",
-      "leas",
-      "lea"
+      "leas"
      ],
      "a": 0,
-     "e": "tú 肯定命令：lee。"
+     "e": "tú 肯定命令：lee。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "apréndetelo",
       "te lo aprende",
-      "apréndete lo",
-      "aprendételo"
+      "apréndetelo",
+      "aprendételo",
+      "apréndete lo"
      ],
-     "a": 0,
-     "e": "aprenderse algo：tú 命令 aprende + te + lo，后置连写并加重音。"
+     "a": 1,
+     "e": "aprenderse algo：tú 命令 aprende + te + lo，后置连写并加重音。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "te fíes",
-      "te fías",
       "fíate",
-      "se fíe"
+      "se fíe",
+      "te fías"
      ],
      "a": 0,
-     "e": "否定命令 + 代词前置：no te fíes。"
+     "e": "否定命令 + 代词前置：no te fíes。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
       "le digas",
+      "le di",
       "le dices",
-      "dile",
-      "le di"
+      "dile"
      ],
      "a": 0,
-     "e": "否定命令：no le digas。"
+     "e": "否定命令：no le digas。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "dile",
       "le di",
       "dígale",
+      "dile",
       "le digas"
      ],
-     "a": 0,
-     "e": "肯定命令 + 代词后置：dile。"
+     "a": 2,
+     "e": "肯定命令 + 代词后置：dile。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "mantente",
       "te mantén",
-      "manténte",
-      "mantenerte"
+      "mantente",
+      "mantenerte",
+      "manténte"
      ],
-     "a": 0,
-     "e": "mantenerse 的 tú 命令：mantente（不加重音）。"
+     "a": 1,
+     "e": "mantenerse 的 tú 命令：mantente（不加重音）。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "tómate",
       "te toma",
-      "tomate",
-      "te tomes"
+      "te tomes",
+      "tómate",
+      "tomate"
      ],
-     "a": 0,
-     "e": "tomarse 的 tú 命令：tómate。"
+     "a": 2,
+     "e": "tomarse 的 tú 命令：tómate。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
       "cuenta",
-      "cuentas",
       "cuentes",
+      "cuentas",
       "contá"
      ],
      "a": 0,
-     "e": "contar 的 tú 命令：cuenta。"
+     "e": "contar 的 tú 命令：cuenta。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "Léete",
       "Te lees",
       "Léate",
+      "Léete",
       "Leerte"
      ],
-     "a": 0,
-     "e": "leerse 的 tú 命令：léete。"
+     "a": 2,
+     "e": "leerse 的 tú 命令：léete。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
@@ -296,7 +440,13 @@
       "contarás"
      ],
      "a": 0,
-     "e": "否定命令：no me cuentes。"
+     "e": "否定命令：no me cuentes。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿Cuántos episodios tiene la serie?",
        "o": [
+        "40.",
         "24.",
         "30.",
-        "32.",
-        "40."
+        "32."
        ],
-       "a": 2,
+       "a": 3,
        "e": "第一段。",
-       "ev": "Tiene 32 episodios"
+       "ev": "Tiene 32 episodios",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué le pasa a la protagonista al principio?",
        "o": [
         "Pierde su trabajo.",
-        "Entra en una novela.",
         "Viaja a Corea.",
+        "Entra en una novela.",
         "Se casa."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "entra en una novela"
+       "ev": "entra en una novela",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué tiene de especial el emperador?",
        "o": [
-        "Es muy viejo.",
-        "También viene del mundo moderno.",
         "No habla.",
-        "Es un actor."
+        "Es un actor.",
+        "También viene del mundo moderno.",
+        "Es muy viejo."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "también es un viajero del mundo moderno"
+       "ev": "también es un viajero del mundo moderno",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "Según Xinhua, ¿por qué tuvo éxito la serie?",
        "o": [
-        "Por sus efectos especiales.",
         "Porque mezcla humor y crítica social.",
-        "Por su música.",
-        "Porque es muy corta."
+        "Por sus efectos especiales.",
+        "Porque es muy corta.",
+        "Por su música."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "mezcla humor y crítica social"
+       "ev": "mezcla humor y crítica social",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       }
      ]
     },
@@ -379,50 +553,74 @@
       {
        "s": "¿Qué es el «burnout»?",
        "o": [
-        "Una enfermedad de la piel.",
         "Un agotamiento causado por el estrés del trabajo.",
+        "Una serie.",
         "Un tipo de deporte.",
-        "Una serie."
+        "Una enfermedad de la piel."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "un tipo de agotamiento causado por el estrés del trabajo"
+       "ev": "un tipo de agotamiento causado por el estrés del trabajo",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Cuál de estos síntomas se menciona?",
        "o": [
-        "Fiebre alta.",
         "Pérdida de motivación.",
         "Dolor de muelas.",
-        "Hambre."
+        "Hambre.",
+        "Fiebre alta."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "pierden la motivación"
+       "ev": "pierden la motivación",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué NO recomiendan los expertos?",
        "o": [
-        "Hacer pausas cortas.",
-        "Contestar correos fuera del horario.",
         "Dormir bien.",
-        "Aprender a decir «no»."
+        "Aprender a decir «no».",
+        "Hacer pausas cortas.",
+        "Contestar correos fuera del horario."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段：不要在下班后回邮件。",
-       "ev": "no contestes correos fuera del horario laboral"
+       "ev": "no contestes correos fuera del horario laboral",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Por qué tienen éxito las comedias entre los jóvenes trabajadores, según el texto?",
        "o": [
-        "Porque son gratis.",
-        "Porque les hacen reír y ayudan contra el estrés.",
+        "Porque son en inglés.",
         "Porque son cortas.",
-        "Porque son en inglés."
+        "Porque son gratis.",
+        "Porque les hacen reír y ayudan contra el estrés."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "buscar actividades que nos hagan reír"
+       "ev": "buscar actividades que nos hagan reír",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿Cómo empiezan muchas de estas novelas?",
        "o": [
-        "Como películas.",
-        "Como historias por capítulos en internet.",
         "Como obras de teatro.",
-        "Como canciones."
+        "Como historias por capítulos en internet.",
+        "Como canciones.",
+        "Como películas."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "empiezan como historias por capítulos"
+       "ev": "empiezan como historias por capítulos",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "Según el editor, ¿por qué tienen éxito?",
        "o": [
         "Porque son cortas.",
         "Porque escuchan a sus lectores.",
-        "Porque son gratis.",
-        "Porque tienen fotos."
+        "Porque tienen fotos.",
+        "Porque son gratis."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "porque escuchan a sus lectores"
+       "ev": "porque escuchan a sus lectores",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué hacen las productoras con una novela muy popular?",
        "o": [
-        "La prohíben.",
-        "Compran los derechos para hacer una serie.",
+        "La venden en papel.",
         "La traducen.",
-        "La venden en papel."
+        "Compran los derechos para hacer una serie.",
+        "La prohíben."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "las productoras compran los derechos para convertirla en serie"
+       "ev": "las productoras compran los derechos para convertirla en serie",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué dicen algunos fans?",
        "o": [
-        "Que prefieren no saber nada antes de ver la serie.",
-        "Que odian las novelas.",
         "Que solo ven series coreanas.",
-        "Que no tienen móvil."
+        "Que odian las novelas.",
+        "Que no tienen móvil.",
+        "Que prefieren no saber nada antes de ver la serie."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第三段。",
-       "ev": "No me cuentes nada, quiero descubrirlo en la pantalla"
+       "ev": "No me cuentes nada, quiero descubrirlo en la pantalla",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       }
      ]
     }
@@ -502,12 +724,12 @@
    ],
    "options": [
     "Seguro que algunos te sirven.",
-    "Así causarás buena impresión desde el principio.",
-    "Es mejor preguntar dos veces que equivocarse una.",
-    "Los primeros días recibirás mucha información y es fácil olvidarla.",
-    "Descansar también forma parte de hacer bien tu trabajo.",
     "Las empresas nunca contratan a estudiantes.",
-    "No le hables a nadie durante la primera semana."
+    "Los primeros días recibirás mucha información y es fácil olvidarla.",
+    "No le hables a nadie durante la primera semana.",
+    "Descansar también forma parte de hacer bien tu trabajo.",
+    "Es mejor preguntar dos veces que equivocarse una.",
+    "Así causarás buena impresión desde el principio."
    ],
    "items": [
     {
@@ -515,21 +737,30 @@
      "e": "与“给你一些建议”呼应。"
     },
     {
-     "a": 1,
+     "a": 6,
      "e": "提前到的好处。"
     },
     {
-     "a": 2,
+     "a": 5,
      "e": "解释为什么不要怕问。"
     },
     {
-     "a": 3,
+     "a": 2,
      "e": "解释为什么要记笔记。"
     },
     {
      "a": 4,
      "e": "与“不要把工作带回家”呼应。"
     }
+   ],
+   "p": [
+    0,
+    5,
+    3,
+    6,
+    4,
+    2,
+    1
    ]
   },
   {
@@ -746,5 +977,6 @@
    "听从",
    "Jaime le hizo caso."
   ]
- ]
+ ],
+ "ver": 2
 }

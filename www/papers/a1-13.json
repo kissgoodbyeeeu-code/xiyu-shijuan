@@ -27,18 +27,30 @@
       "gustas"
      ],
      "a": 0,
-     "e": "原形作主语 → gusta。"
+     "e": "原形作主语 → gusta。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "A mí me ___ las canciones de «AMORTAGE».",
      "o": [
-      "gustan",
-      "gusta",
       "gusto",
+      "gusta",
+      "gustan",
       "gustamos"
      ],
-     "a": 0,
-     "e": "las canciones 复数 → gustan。"
+     "a": 2,
+     "e": "las canciones 复数 → gustan。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "¿A ti ___ gusta el K-pop?",
@@ -49,84 +61,132 @@
       "tu"
      ],
      "a": 0,
-     "e": "a ti → te。"
+     "e": "a ti → te。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "A nosotros nos ___ mucho los dramas coreanos.",
      "o": [
       "encantan",
-      "encanta",
+      "encanto",
       "encantamos",
-      "encanto"
+      "encanta"
      ],
      "a": 0,
-     "e": "los dramas 复数 → encantan。"
+     "e": "los dramas 复数 → encantan。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "A mis padres no ___ gusta la música alta.",
      "o": [
       "les",
+      "se",
       "le",
-      "los",
-      "se"
+      "los"
      ],
      "a": 0,
-     "e": "a mis padres → les。"
+     "e": "a mis padres → les。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "—Me gusta «earthquake». —A mí ___.",
      "o": [
+      "no",
       "también",
-      "tampoco",
       "sí",
-      "no"
+      "tampoco"
      ],
-     "a": 0,
-     "e": "肯定附和：también。"
+     "a": 1,
+     "e": "肯定附和：también。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "—No me gustan las películas de zombis. —A mí ___.",
      "o": [
-      "tampoco",
+      "no",
       "también",
-      "sí",
-      "no"
+      "tampoco",
+      "sí"
      ],
-     "a": 0,
-     "e": "否定附和：tampoco。"
+     "a": 2,
+     "e": "否定附和：tampoco。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "A Rosé y a Jisoo les ___ bailar juntas.",
      "o": [
+      "gustas",
       "gusta",
       "gustan",
-      "gustas",
       "gustamos"
      ],
-     "a": 0,
-     "e": "原形 bailar 作主语 → gusta。"
+     "a": 1,
+     "e": "原形 bailar 作主语 → gusta。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "¿Qué te ___ más, cantar o bailar?",
      "o": [
       "gusta",
-      "gustan",
       "gustas",
+      "gustan",
       "gusto"
      ],
      "a": 0,
-     "e": "原形作主语 → gusta。"
+     "e": "原形作主语 → gusta。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "A vosotros ___ encanta el chocolate, ¿no?",
      "o": [
+      "vos",
       "os",
       "nos",
-      "les",
-      "vos"
+      "les"
      ],
-     "a": 0,
-     "e": "a vosotros → os。"
+     "a": 1,
+     "e": "a vosotros → os。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -144,83 +204,131 @@
    "items": [
     {
      "o": [
+      "encanto",
       "encanta",
       "encantan",
-      "encanto",
       "encantas"
      ],
-     "a": 0,
-     "e": "原形 cantar 作主语 → encanta。"
+     "a": 1,
+     "e": "原形 cantar 作主语 → encanta。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "gusta",
-      "gustan",
-      "gustas",
-      "gustamos"
-     ],
-     "a": 0,
-     "e": "el vídeo 单数 → gusta。"
-    },
-    {
-     "o": [
+      "gustamos",
       "gustan",
       "gusta",
-      "gusto",
       "gustas"
      ],
-     "a": 0,
-     "e": "las películas 复数。"
+     "a": 2,
+     "e": "el vídeo 单数 → gusta。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
+      "gustas",
       "gusta",
-      "gustan",
       "gusto",
-      "gustamos"
+      "gustan"
      ],
-     "a": 0,
-     "e": "esta serie 单数（主语省略）。"
+     "a": 3,
+     "e": "las películas 复数。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "gusto",
+      "gustamos",
+      "gustan",
+      "gusta"
+     ],
+     "a": 3,
+     "e": "esta serie 单数（主语省略）。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "le",
-      "la",
       "les",
-      "se"
+      "se",
+      "la"
      ],
      "a": 0,
-     "e": "a Lucía → le。"
+     "e": "a Lucía → le。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "me",
       "mí",
-      "yo",
-      "mi"
+      "me",
+      "mi",
+      "yo"
      ],
-     "a": 0,
-     "e": "a mí me gusta。"
+     "a": 1,
+     "e": "a mí me gusta。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "encanta",
-      "encantan",
       "encantamos",
-      "encanto"
+      "encanta",
+      "encanto",
+      "encantan"
      ],
-     "a": 0,
-     "e": "原形 hacer 作主语 → encanta。"
+     "a": 1,
+     "e": "原形 hacer 作主语 → encanta。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "más",
-      "mucho",
       "mejor",
+      "mucho",
+      "más",
       "muy"
      ],
-     "a": 0,
-     "e": "“更喜欢”：te gusta más。"
+     "a": 2,
+     "e": "“更喜欢”：te gusta más。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -243,50 +351,74 @@
       {
        "s": "¿Qué día sale «AMORTAGE»?",
        "o": [
-        "El 7 de febrero.",
-        "El 14 de febrero.",
         "El 14 de marzo.",
-        "El 1 de enero."
+        "El 7 de febrero.",
+        "El 1 de enero.",
+        "El 14 de febrero."
        ],
-       "a": 1,
+       "a": 3,
        "e": "el 14 de febrero de 2025。",
-       "ev": "el 14 de febrero de 2025"
+       "ev": "el 14 de febrero de 2025",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Cuántas canciones tiene el álbum?",
        "o": [
-        "Dos.",
-        "Cuatro.",
+        "Diez.",
         "Seis.",
-        "Diez."
+        "Dos.",
+        "Cuatro."
        ],
-       "a": 1,
+       "a": 3,
        "e": "tiene cuatro canciones。",
-       "ev": "El álbum tiene cuatro canciones"
+       "ev": "El álbum tiene cuatro canciones",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Cómo se llama su agencia?",
        "o": [
-        "YG.",
-        "BLISSOO.",
+        "THEBLACKLABEL.",
         "HYBE.",
-        "THEBLACKLABEL."
+        "YG.",
+        "BLISSOO."
        ],
-       "a": 1,
+       "a": 3,
        "e": "su propia agencia, BLISSOO。",
-       "ev": "su propia agencia, BLISSOO"
+       "ev": "su propia agencia, BLISSOO",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Con quién actúa en «Newtopia»?",
        "o": [
-        "Con Park Jeong-min.",
-        "Con Rosé.",
         "Con Kim Seon-ho.",
-        "Con Lisa."
+        "Con Park Jeong-min.",
+        "Con Lisa.",
+        "Con Rosé."
        ],
-       "a": 0,
+       "a": 1,
        "e": "con el actor Park Jeong-min。",
-       "ev": "con el actor Park Jeong-min"
+       "ev": "con el actor Park Jeong-min",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -305,49 +437,73 @@
        "s": "¿Qué es lo más popular?",
        "o": [
         "Ver series.",
+        "Leer.",
         "Escuchar música.",
-        "Hacer deporte.",
-        "Leer."
+        "Hacer deporte."
        ],
-       "a": 1,
+       "a": 2,
        "e": "12 人喜欢听音乐，最多。",
-       "ev": "A 12 estudiantes les gusta escuchar música"
+       "ev": "A 12 estudiantes les gusta escuchar música",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿A cuántos estudiantes les encanta hacer deporte?",
        "o": [
-        "A 3.",
         "A 6.",
-        "A 9.",
-        "A 12."
+        "A 3.",
+        "A 12.",
+        "A 9."
        ],
-       "a": 1,
+       "a": 0,
        "e": "A 6 les encanta hacer deporte。",
-       "ev": "A 6 les encanta hacer deporte"
+       "ev": "A 6 les encanta hacer deporte",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Cuántos estudiantes hay en la clase?",
        "o": [
-        "15.",
+        "33.",
         "20.",
         "30.",
-        "33."
+        "15."
        ],
        "a": 2,
        "e": "de los 30 estudiantes de la clase。",
-       "ev": "de los 30 estudiantes de la clase"
+       "ev": "de los 30 estudiantes de la clase",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿A qué parte de la clase le gusta el K-pop?",
        "o": [
-        "A todos.",
-        "A la mitad.",
         "A un tercio.",
-        "A nadie."
+        "A todos.",
+        "A nadie.",
+        "A la mitad."
        ],
-       "a": 1,
+       "a": 3,
        "e": "30 人中 15 人 = 一半。",
-       "ev": "a 15 de los 30 estudiantes"
+       "ev": "a 15 de los 30 estudiantes",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       }
      ]
     }
@@ -476,5 +632,6 @@
    "更喜欢",
    "Prefiero las series."
   ]
- ]
+ ],
+ "ver": 2
 }

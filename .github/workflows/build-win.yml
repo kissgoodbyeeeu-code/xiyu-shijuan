@@ -1,0 +1,41 @@
+name: Build Windows
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build installer
+        run: |
+          exec > >(tee -a "$RUNNER_TEMP/build.log") 2>&1
+          cd desktop
+          rm -rf www && cp -r ../www www && cp ../resources/icon.png icon.png
+          npm install --no-audit --no-fund
+          npx electron-builder --win --publish never
+          ls -la dist
+      - name: Publish installer to the exe branch
+        run: |
+          mkdir -p "$RUNNER_TEMP/out" && cp desktop/dist/*.exe "$RUNNER_TEMP/out/XiyuShijuan-Setup.exe" && cd "$RUNNER_TEMP/out"
+          git init -q -b exe && git add . && git -c user.name=ci -c user.email=ci@local commit -qm "EXE ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" exe
+      - name: Publish log on failure
+        if: failure()
+        run: |
+          mkdir -p "$RUNNER_TEMP/log" && cd "$RUNNER_TEMP/log"
+          tail -c 200000 "$RUNNER_TEMP/build.log" > build.log 2>/dev/null || echo "no log" > build.log
+          git init -q -b winlog && git add . && git -c user.name=ci -c user.email=ci@local commit -qm "log ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" winlog

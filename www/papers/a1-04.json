@@ -21,35 +21,53 @@
     {
      "s": "Yo ___ a las siete de la mañana.",
      "o": [
-      "me levanto",
       "te levantas",
-      "se levanta",
-      "levanto"
+      "levanto",
+      "me levanto",
+      "se levanta"
      ],
-     "a": 0,
-     "e": "yo → me levanto。"
+     "a": 2,
+     "e": "yo → me levanto。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Los chicos ___ muy tarde después del concierto.",
      "o": [
-      "se acuestan",
+      "acuestan",
       "se acuesta",
-      "nos acostamos",
-      "acuestan"
+      "se acuestan",
+      "nos acostamos"
      ],
-     "a": 0,
-     "e": "ellos → se acuestan（o→ue）。"
+     "a": 2,
+     "e": "ellos → se acuestan（o→ue）。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "¿A qué hora ___ tú?",
      "o": [
-      "te duchas",
-      "me ducho",
+      "duchas",
       "se ducha",
-      "duchas"
+      "me ducho",
+      "te duchas"
      ],
-     "a": 0,
-     "e": "tú → te duchas。"
+     "a": 3,
+     "e": "tú → te duchas。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Nosotros ___ en el gimnasio por la mañana.",
@@ -60,73 +78,115 @@
       "entrenas"
      ],
      "a": 0,
-     "e": "nosotros → -amos。"
+     "e": "nosotros → -amos。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Jungkook ___ mucho deporte.",
      "o": [
-      "hace",
       "haces",
+      "hace",
       "hago",
       "hacen"
      ],
-     "a": 0,
-     "e": "hacer 第三人称 hace。"
+     "a": 1,
+     "e": "hacer 第三人称 hace。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "¿Cómo ___ llamas?",
      "o": [
-      "te",
       "se",
       "me",
+      "te",
       "tu"
      ],
-     "a": 0,
-     "e": "tú → te llamas。"
+     "a": 2,
+     "e": "tú → te llamas。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Primero desayuno y ___ voy al instituto.",
      "o": [
+      "nunca",
       "después",
       "antes",
-      "nunca",
       "ya"
      ],
-     "a": 0,
-     "e": "先……然后……：primero … después。"
+     "a": 1,
+     "e": "先……然后……：primero … después。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Mi madre ___ a las seis.",
      "o": [
       "se despierta",
-      "me despierto",
       "despierta",
+      "me despierto",
       "se despiertan"
      ],
      "a": 0,
-     "e": "despertarse e→ie，ella → se despierta。"
+     "e": "despertarse e→ie，ella → se despierta。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Los ensayos ___ cuatro horas.",
      "o": [
       "duran",
-      "dura",
+      "duro",
       "duramos",
-      "duro"
+      "dura"
      ],
      "a": 0,
-     "e": "los ensayos 复数 → duran。"
+     "e": "los ensayos 复数 → duran。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Por la noche yo ___ los dientes.",
      "o": [
-      "me lavo",
       "se lava",
-      "lavo me",
-      "me lava"
+      "me lavo",
+      "me lava",
+      "lavo me"
      ],
-     "a": 0,
-     "e": "lavarse los dientes = 刷牙。"
+     "a": 1,
+     "e": "lavarse los dientes = 刷牙。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     }
    ]
   },
@@ -143,13 +203,19 @@
    "items": [
     {
      "o": [
+      "levanto",
       "levanta",
       "levantan",
-      "levanto",
       "levantas"
      ],
-     "a": 0,
-     "e": "se levanta，主语单数。"
+     "a": 1,
+     "e": "se levanta，主语单数。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
@@ -159,57 +225,93 @@
       "vas"
      ],
      "a": 0,
-     "e": "ir 第三人称单数 va。"
+     "e": "ir 第三人称单数 va。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "terminan",
+      "terminas",
       "termina",
       "termino",
-      "terminas"
+      "terminan"
      ],
-     "a": 0,
-     "e": "los chicos → terminan。"
+     "a": 3,
+     "e": "los chicos → terminan。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "hacen",
       "hace",
       "hago",
-      "haces"
+      "haces",
+      "hacen"
      ],
-     "a": 0,
-     "e": "ellos → hacen。"
+     "a": 3,
+     "e": "ellos → hacen。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "hablan",
+      "hablas",
       "habla",
       "hablo",
-      "hablas"
+      "hablan"
      ],
-     "a": 0,
-     "e": "ellos → hablan。"
+     "a": 3,
+     "e": "ellos → hablan。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "duchan",
-      "ducha",
       "ducho",
-      "duchas"
+      "duchas",
+      "duchan",
+      "ducha"
      ],
-     "a": 0,
-     "e": "se duchan。"
+     "a": 2,
+     "e": "se duchan。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
+      "acuesto",
       "acuestan",
       "acosta",
-      "acuesto",
       "acostan"
      ],
-     "a": 0,
-     "e": "acostarse o→ue：se acuestan。"
+     "a": 1,
+     "e": "acostarse o→ue：se acuestan。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
@@ -219,7 +321,13 @@
       "largas"
      ],
      "a": 0,
-     "e": "día 阳性 → largo。"
+     "e": "día 阳性 → largo。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -243,49 +351,73 @@
        "s": "¿Cuántos miembros tiene BTS?",
        "o": [
         "Cinco.",
-        "Seis.",
         "Siete.",
+        "Seis.",
         "Ocho."
        ],
-       "a": 2,
+       "a": 1,
        "e": "siete chicos。",
-       "ev": "siete chicos"
+       "ev": "siete chicos",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Quién es el más joven?",
        "o": [
-        "RM.",
+        "V.",
         "Jin.",
         "Jungkook.",
-        "V."
+        "RM."
        ],
        "a": 2,
        "e": "Jungkook es el miembro más joven。",
-       "ev": "Jungkook es el miembro más joven"
+       "ev": "Jungkook es el miembro más joven",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Quién es el líder?",
        "o": [
-        "Suga.",
         "RM.",
+        "j-hope.",
         "Jimin.",
-        "j-hope."
+        "Suga."
        ],
-       "a": 1,
+       "a": 0,
        "e": "RM es el líder。",
-       "ev": "RM es el líder"
+       "ev": "RM es el líder",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Cómo se llaman sus fans?",
        "o": [
         "BLINK.",
-        "ARMY.",
         "MIDZY.",
+        "ARMY.",
         "FEARNOT."
        ],
-       "a": 1,
+       "a": 2,
        "e": "Sus fans se llaman ARMY。",
-       "ev": "Sus fans se llaman ARMY"
+       "ev": "Sus fans se llaman ARMY",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       }
      ]
     },
@@ -303,38 +435,56 @@
       {
        "s": "¿Qué desayuna Tomás?",
        "o": [
-        "Pan y café.",
-        "Leche con galletas.",
+        "Arroz.",
         "Fruta.",
-        "Arroz."
+        "Pan y café.",
+        "Leche con galletas."
        ],
-       "a": 1,
+       "a": 3,
        "e": "desayuno leche con galletas。",
-       "ev": "desayuno leche con galletas"
+       "ev": "desayuno leche con galletas",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Cómo va al instituto?",
        "o": [
-        "En autobús.",
         "A pie.",
         "En bicicleta.",
+        "En autobús.",
         "En coche."
        ],
-       "a": 2,
+       "a": 1,
        "e": "Voy al instituto en bicicleta。",
-       "ev": "Voy al instituto en bicicleta"
+       "ev": "Voy al instituto en bicicleta",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿A qué hora terminan las clases?",
        "o": [
-        "A las dos y media.",
+        "A la una.",
         "A las ocho y media.",
         "A las tres.",
-        "A la una."
+        "A las dos y media."
        ],
-       "a": 0,
+       "a": 3,
        "e": "terminan a las dos y media。",
-       "ev": "terminan a las dos y media"
+       "ev": "terminan a las dos y media",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué hace los martes y los jueves?",
@@ -346,7 +496,13 @@
        ],
        "a": 0,
        "e": "Los martes y los jueves voy a clase de baile。",
-       "ev": "voy a clase de baile"
+       "ev": "voy a clase de baile",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     }
@@ -481,5 +637,6 @@
    "画画",
    "Le gusta dibujar."
   ]
- ]
+ ],
+ "ver": 2
 }

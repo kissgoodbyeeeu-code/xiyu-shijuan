@@ -21,101 +21,155 @@
     {
      "s": "Creo que BABYMONSTER ___ a Europa el año que viene.",
      "o": [
-      "vendrá",
       "venga",
-      "viniera",
-      "haya venido"
+      "vendrá",
+      "haya venido",
+      "viniera"
      ],
-     "a": 0,
-     "e": "肯定的 creer que + 陈述式。"
+     "a": 1,
+     "e": "肯定的 creer que + 陈述式。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "No creo que ___ entradas baratas.",
      "o": [
-      "haya",
       "hay",
+      "haya",
       "habrá",
       "había"
      ],
-     "a": 0,
-     "e": "否定的 creer que + 虚拟式。"
+     "a": 1,
+     "e": "否定的 creer que + 虚拟式。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Es probable que la gira ___ hasta mayo de 2027.",
      "o": [
-      "dure",
       "dura",
+      "durara",
       "durará",
-      "durara"
+      "dure"
      ],
-     "a": 0,
-     "e": "es probable que + 虚拟式。"
+     "a": 3,
+     "e": "es probable que + 虚拟式。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "A lo mejor ___ en Barcelona.",
      "o": [
-      "actúan",
       "actúen",
+      "actúan",
       "actuaran",
       "hayan actuado"
      ],
-     "a": 0,
-     "e": "a lo mejor + 陈述式。"
+     "a": 1,
+     "e": "a lo mejor + 陈述式。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Quizás ___ más conciertos si las entradas se agotan.",
      "o": [
+      "añadido",
       "añadan",
-      "añadieron",
       "añadían",
-      "añadido"
+      "añadieron"
      ],
-     "a": 0,
-     "e": "quizá(s) 表示较大不确定 + 虚拟式（也可陈述式）。"
+     "a": 1,
+     "e": "quizá(s) 表示较大不确定 + 虚拟式（也可陈述式）。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Puede que ya ___ la lista de ciudades.",
      "o": [
+      "publicarán",
       "hayan publicado",
       "han publicado",
-      "publicaban",
-      "publicarán"
+      "publicaban"
      ],
-     "a": 0,
-     "e": "puede que + 虚拟式现在完成时。"
+     "a": 1,
+     "e": "puede que + 虚拟式现在完成时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "Dudo que ___ tiempo para descansar durante la gira.",
      "o": [
-      "tengan",
-      "tienen",
+      "tuvieron",
       "tendrán",
-      "tuvieron"
+      "tengan",
+      "tienen"
      ],
-     "a": 0,
-     "e": "dudar que + 虚拟式。"
+     "a": 2,
+     "e": "dudar que + 虚拟式。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Estoy segura de que el concierto ___ increíble.",
      "o": [
-      "será",
-      "sea",
       "fuera",
+      "sea",
+      "será",
       "haya sido"
      ],
-     "a": 0,
-     "e": "estar seguro de que + 陈述式。"
+     "a": 2,
+     "e": "estar seguro de que + 陈述式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "No estoy segura de que ___ venir conmigo.",
      "o": [
-      "puedas",
       "puedes",
+      "podías",
       "podrás",
-      "podías"
+      "puedas"
      ],
-     "a": 0,
-     "e": "否定 + 虚拟式。"
+     "a": 3,
+     "e": "否定 + 虚拟式。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "¿No crees que ___ demasiado caro?",
@@ -126,29 +180,47 @@
       "haya sido"
      ],
      "a": 0,
-     "e": "否定疑问句寻求认同时常用陈述式。"
+     "e": "否定疑问句寻求认同时常用陈述式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Me parece que ___ razón.",
      "o": [
       "tienes",
-      "tengas",
       "tuvieras",
-      "hayas tenido"
+      "hayas tenido",
+      "tengas"
      ],
      "a": 0,
-     "e": "me parece que + 陈述式。"
+     "e": "me parece que + 陈述式。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "No me parece que ___ una buena idea.",
      "o": [
-      "sea",
-      "es",
       "será",
-      "era"
+      "era",
+      "sea",
+      "es"
      ],
-     "a": 0,
-     "e": "否定 + 虚拟式。"
+     "a": 2,
+     "e": "否定 + 虚拟式。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Seguramente ___ un nuevo álbum antes del verano.",
@@ -159,29 +231,47 @@
       "hayan sacado"
      ],
      "a": 0,
-     "e": "seguramente + 陈述式。"
+     "e": "seguramente + 陈述式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Es posible que no ___ a tiempo.",
      "o": [
-      "lleguemos",
       "llegamos",
+      "hemos llegado",
       "llegaremos",
-      "hemos llegado"
+      "lleguemos"
      ],
-     "a": 0,
-     "e": "es posible que + 虚拟式。"
+     "a": 3,
+     "e": "es posible que + 虚拟式。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Tal vez ayer ___ demasiado tarde para comprar las entradas.",
      "o": [
-      "era",
-      "sea",
       "será",
-      "es"
+      "es",
+      "era",
+      "sea"
      ],
-     "a": 0,
-     "e": "对过去的推测，倾向于事实时可用陈述式。"
+     "a": 2,
+     "e": "对过去的推测，倾向于事实时可用陈述式。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     }
    ]
   },
@@ -200,13 +290,19 @@
    "items": [
     {
      "o": [
-      "será",
       "sea",
+      "será",
       "fuera",
       "haya sido"
      ],
-     "a": 0,
-     "e": "肯定的 creer que + 陈述式（将来时）。"
+     "a": 1,
+     "e": "肯定的 creer que + 陈述式（将来时）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
@@ -216,17 +312,29 @@
       "tenían"
      ],
      "a": 0,
-     "e": "no creo que + 虚拟式。"
+     "e": "no creo que + 虚拟式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "se agoten",
       "se agotan",
+      "se agotaron",
       "se agotarán",
-      "se agotaron"
+      "se agoten"
      ],
-     "a": 0,
-     "e": "es probable que + 虚拟式。"
+     "a": 3,
+     "e": "es probable que + 虚拟式。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
@@ -236,7 +344,13 @@
       "tenía"
      ],
      "a": 0,
-     "e": "dudo que + 虚拟式。"
+     "e": "dudo que + 虚拟式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
@@ -246,57 +360,93 @@
       "añadido"
      ],
      "a": 0,
-     "e": "a lo mejor + 陈述式。"
+     "e": "a lo mejor + 陈述式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "es",
       "sea",
-      "fuera",
-      "haya sido"
+      "haya sido",
+      "es",
+      "fuera"
      ],
-     "a": 0,
-     "e": "piensa que（肯定）+ 陈述式。"
+     "a": 2,
+     "e": "piensa que（肯定）+ 陈述式。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "haya",
-      "hay",
+      "había",
       "habrá",
-      "había"
+      "hay",
+      "haya"
      ],
-     "a": 0,
-     "e": "puede que + 虚拟式。"
+     "a": 3,
+     "e": "puede que + 虚拟式。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "será",
-      "sea",
       "fuera",
+      "sea",
       "haya sido"
      ],
      "a": 0,
-     "e": "seguramente + 陈述式。"
+     "e": "seguramente + 陈述式。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "tenga",
+      "tenía",
       "tiene",
-      "tendrá",
-      "tenía"
+      "tenga",
+      "tendrá"
      ],
-     "a": 0,
-     "e": "no estar seguro de que + 虚拟式。"
+     "a": 2,
+     "e": "no estar seguro de que + 虚拟式。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "sea",
-      "es por",
       "fuera",
-      "haya"
+      "sea",
+      "haya",
+      "es por"
      ],
-     "a": 0,
-     "e": "quizá 置于句首表示不确定：虚拟式。"
+     "a": 1,
+     "e": "quizá 置于句首表示不确定：虚拟式。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿Cuántas personas asistieron aproximadamente a «HELLO MONSTERS»?",
        "o": [
-        "Treinta mil.",
+        "Un millón.",
         "Cien mil.",
         "Trescientas mil.",
-        "Un millón."
+        "Treinta mil."
        ],
        "a": 2,
        "e": "第一段。",
-       "ev": "ante unas trescientas mil personas"
+       "ev": "ante unas trescientas mil personas",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Cuándo comenzó la nueva gira?",
        "o": [
-        "El 4 de mayo de 2026.",
         "El 26 de junio de 2026.",
-        "En mayo de 2027.",
-        "En 2024."
+        "El 4 de mayo de 2026.",
+        "En 2024.",
+        "En mayo de 2027."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "el 26 de junio, comenzó una nueva gira mundial"
+       "ev": "el 26 de junio, comenzó una nueva gira mundial",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Cuántas ciudades incluye la nueva gira?",
        "o": [
-        "26.",
         "43.",
+        "26.",
         "30.",
         "12."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第二段。",
-       "ev": "cuarenta y tres conciertos en veintiséis ciudades"
+       "ev": "cuarenta y tres conciertos en veintiséis ciudades",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué opinan muchos analistas?",
        "o": [
-        "Que la gira será cancelada.",
         "Que la gira puede determinar si el grupo se consolida.",
         "Que el grupo se separará.",
-        "Que no habrá más álbumes."
+        "Que no habrá más álbumes.",
+        "Que la gira será cancelada."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "es probable que esta gira determine si el grupo puede consolidarse"
+       "ev": "es probable que esta gira determine si el grupo puede consolidarse",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       }
      ]
     },
@@ -379,50 +553,74 @@
       {
        "s": "¿Qué ocurre cuando se abre la venta?",
        "o": [
-        "Hay pocas personas conectadas.",
         "Decenas de miles se conectan a la vez.",
-        "Las entradas son gratis.",
-        "La web se cierra."
+        "Hay pocas personas conectadas.",
+        "La web se cierra.",
+        "Las entradas son gratis."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "decenas de miles de personas se conectan a la vez"
+       "ev": "decenas de miles de personas se conectan a la vez",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué advierten las empresas de venta?",
        "o": [
-        "Que es obligatorio usar varios dispositivos.",
-        "Que el sistema puede detectar y bloquear la compra.",
+        "Que las entradas son ilimitadas.",
         "Que no hay cola virtual.",
-        "Que las entradas son ilimitadas."
+        "Que es obligatorio usar varios dispositivos.",
+        "Que el sistema puede detectar y bloquear la compra."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "puede que el sistema lo detecte y bloquee la compra"
+       "ev": "puede que el sistema lo detecte y bloquee la compra",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué recomiendan los expertos?",
        "o": [
-        "Comprar siempre en reventa.",
+        "No registrarse.",
         "Registrarse con antelación y tener los datos de pago preparados.",
-        "Esperar al último día.",
-        "No registrarse."
+        "Comprar siempre en reventa.",
+        "Esperar al último día."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "registrarse con antelación, tener los datos de pago preparados"
+       "ev": "registrarse con antelación, tener los datos de pago preparados",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Por qué hay que desconfiar de la reventa?",
        "o": [
         "Porque es muy barata.",
-        "Porque es muy posible que las entradas sean falsas.",
         "Porque es más rápida.",
-        "Porque es oficial."
+        "Porque es oficial.",
+        "Porque es muy posible que las entradas sean falsas."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "es muy posible que las entradas que se ofrecen a precios desorbitados en las redes sean falsas"
+       "ev": "es muy posible que las entradas que se ofrecen a precios desorbitados en las redes sean falsas",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿Con quién se compara la preparación de los artistas?",
        "o": [
-        "Con la de un estudiante.",
-        "Con la de un deportista.",
         "Con la de un cocinero.",
-        "Con la de un piloto."
+        "Con la de un estudiante.",
+        "Con la de un piloto.",
+        "Con la de un deportista."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "una preparación física comparable a la de un deportista"
+       "ev": "una preparación física comparable a la de un deportista",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Cuál es uno de los mayores riesgos durante la gira?",
        "o": [
+        "El frío.",
         "El aburrimiento.",
         "El cansancio acumulado.",
-        "El frío.",
         "La comida."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "el cansancio acumulado es uno de los mayores riesgos"
+       "ev": "el cansancio acumulado es uno de los mayores riesgos",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿En qué insisten los equipos médicos?",
        "o": [
         "En entrenar más.",
-        "En dormir bien y respetar los días de descanso.",
         "En viajar en tren.",
+        "En dormir bien y respetar los días de descanso.",
         "En comer menos."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "es fundamental dormir bien y respetar los días de descanso"
+       "ev": "es fundamental dormir bien y respetar los días de descanso",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "Según el preparador, ¿qué funciona?",
        "o": [
-        "Un truco mágico.",
-        "La constancia y escuchar al cuerpo.",
         "Entrenar solo antes de la gira.",
-        "Tomar café."
+        "Un truco mágico.",
+        "Tomar café.",
+        "La constancia y escuchar al cuerpo."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段引语。",
-       "ev": "Lo que funciona es la constancia y escuchar al cuerpo"
+       "ev": "Lo que funciona es la constancia y escuchar al cuerpo",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       }
      ]
     }
@@ -501,35 +723,44 @@
     "Pablo: Pues yo pienso intentarlo de todas formas. {4}"
    ],
    "options": [
-    "¡Creo que esta vez por fin podremos verlas en directo!",
     "En la primera lista de ciudades no aparece ninguna española.",
     "Con la otra gira pasó lo mismo y al final añadieron dos conciertos en Europa.",
+    "¡Creo que esta vez por fin podremos verlas en directo!",
+    "No me gusta nada la música en directo.",
     "Y aunque lo fueran, es probable que se agoten en cinco minutos.",
     "Si no lo consigo, por lo menos no me quedaré con la duda.",
-    "No me gusta nada la música en directo.",
     "Estoy segura de que regalarán las entradas."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 2,
      "e": "开启话题：表达期待。"
     },
     {
-     "a": 1,
+     "a": 0,
      "e": "解释为什么认为不会来西班牙。"
     },
     {
-     "a": 2,
+     "a": 1,
      "e": "为“可能加场”提供依据。"
     },
     {
-     "a": 3,
+     "a": 4,
      "e": "在“票不便宜”基础上追加担忧。"
     },
     {
-     "a": 4,
+     "a": 5,
      "e": "坚持尝试的理由。"
     }
+   ],
+   "p": [
+    1,
+    2,
+    0,
+    5,
+    3,
+    4,
+    6
    ]
   },
   {
@@ -741,5 +972,6 @@
    "v.",
    "后悔"
   ]
- ]
+ ],
+ "ver": 2
 }

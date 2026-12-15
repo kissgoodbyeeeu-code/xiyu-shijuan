@@ -21,123 +21,189 @@
     {
      "s": "Cuando llegué al cine, la película ya ___.",
      "o": [
-      "había empezado",
-      "empezó",
+      "empezaba",
       "ha empezado",
-      "empezaba"
+      "había empezado",
+      "empezó"
      ],
-     "a": 0,
-     "e": "过去某时之前已完成：过去完成时。"
+     "a": 2,
+     "e": "过去某时之前已完成：过去完成时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Antes de 2023, Bao Shangen ya ___ en varias series.",
      "o": [
       "había trabajado",
+      "trabaje",
       "trabajó ya",
-      "ha trabajado",
-      "trabaje"
+      "ha trabajado"
      ],
      "a": 0,
-     "e": "antes de + 过去时间点 → 过去完成时。"
+     "e": "antes de + 过去时间点 → 过去完成时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Nunca ___ una serie tan emocionante hasta que vi «炽夏».",
      "o": [
-      "había visto",
-      "vi",
       "he visto",
+      "vi",
+      "había visto",
       "veía"
      ],
-     "a": 0,
-     "e": "nunca + 过去完成时：“在那之前从未……”。"
+     "a": 2,
+     "e": "nunca + 过去完成时：“在那之前从未……”。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Me dijo que ya ___ la novela original.",
      "o": [
-      "había leído",
       "leyó",
       "ha leído",
+      "había leído",
       "leía"
      ],
-     "a": 0,
-     "e": "转述中的“之前已读”。"
+     "a": 2,
+     "e": "转述中的“之前已读”。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Cuando la conocí, ella ya ___ en la universidad.",
      "o": [
       "había terminado sus estudios",
       "terminó sus estudios",
-      "ha terminado sus estudios",
-      "terminaba sus estudios"
+      "terminaba sus estudios",
+      "ha terminado sus estudios"
      ],
      "a": 0,
-     "e": "过去之前的过去。"
+     "e": "过去之前的过去。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "No pude entrar porque ___ las llaves en casa.",
      "o": [
-      "me había dejado",
       "me dejo",
-      "me he dejado",
-      "me dejaré"
+      "me había dejado",
+      "me dejaré",
+      "me he dejado"
      ],
-     "a": 0,
-     "e": "原因发生在“不能进”之前。"
+     "a": 1,
+     "e": "原因发生在“不能进”之前。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Los fans estaban felices porque la serie ___ un gran éxito.",
      "o": [
-      "había tenido",
-      "ha tenido",
       "tendrá",
-      "tenga"
+      "tenga",
+      "ha tenido",
+      "había tenido"
      ],
-     "a": 0,
-     "e": "过去完成时表示先于过去状态的事。"
+     "a": 3,
+     "e": "过去完成时表示先于过去状态的事。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "¿___ (tú) estado alguna vez en Hengdian antes de aquel viaje?",
      "o": [
+      "Habrías",
       "Habías",
       "Has",
-      "Habrías",
       "Hayas"
      ],
-     "a": 0,
-     "e": "询问“在那次旅行之前”：habías estado。"
+     "a": 1,
+     "e": "询问“在那次旅行之前”：habías estado。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Cuando empezó el segundo episodio, mi hermana ya se ___.",
      "o": [
-      "había dormido",
       "durmió",
+      "dormía",
       "ha dormido",
-      "dormía"
+      "había dormido"
      ],
-     "a": 0,
-     "e": "dormirse 的过去完成时：se había dormido。"
+     "a": 3,
+     "e": "dormirse 的过去完成时：se había dormido。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "El director dijo que nunca ___ con una actriz tan joven.",
      "o": [
+      "trabajará",
       "había trabajado",
       "trabajó",
-      "trabajará",
       "trabaje"
      ],
-     "a": 0,
-     "e": "转述 + 过去完成时。"
+     "a": 1,
+     "e": "转述 + 过去完成时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Hasta ese día, nosotros no ___ de ella.",
      "o": [
-      "habíamos oído hablar",
       "oímos hablar",
+      "oiremos",
       "hemos oído",
-      "oiremos"
+      "habíamos oído hablar"
      ],
-     "a": 0,
-     "e": "hasta ese día + 过去完成时。"
+     "a": 3,
+     "e": "hasta ese día + 过去完成时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Ella se puso a llorar porque alguien le ___ una carta preciosa.",
@@ -148,7 +214,13 @@
       "escriba"
      ],
      "a": 0,
-     "e": "escribir 的过去分词不规则：escrito。"
+     "e": "escribir 的过去分词不规则：escrito。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Cuando volvimos, alguien ya ___ la ventana.",
@@ -159,29 +231,47 @@
       "ha abierto"
      ],
      "a": 0,
-     "e": "abrir → abierto（不规则）。"
+     "e": "abrir → abierto（不规则）。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Ya ___ (yo) la cena cuando llamaste.",
      "o": [
-      "había hecho",
-      "había hacido",
       "hice",
-      "hago"
+      "había hacido",
+      "hago",
+      "había hecho"
      ],
-     "a": 0,
-     "e": "hacer → hecho（不规则）。"
+     "a": 3,
+     "e": "hacer → hecho（不规则）。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Le pregunté si ___ el final de la serie.",
      "o": [
-      "había visto",
-      "había veído",
       "vio ya",
-      "vea"
+      "había veído",
+      "vea",
+      "había visto"
      ],
-     "a": 0,
-     "e": "ver → visto（不规则）。"
+     "a": 3,
+     "e": "ver → visto（不规则）。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     }
    ]
   },
@@ -200,13 +290,19 @@
    "items": [
     {
      "o": [
-      "había oído hablar",
-      "oyó hablar",
       "ha oído hablar",
+      "oyó hablar",
+      "había oído hablar",
       "oiga hablar"
      ],
-     "a": 0,
-     "e": "hasta entonces + 过去完成时。"
+     "a": 2,
+     "e": "hasta entonces + 过去完成时。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "o": [
@@ -216,77 +312,125 @@
       "sorprenda"
      ],
      "a": 0,
-     "e": "在“人们好奇”之前已经惊艳了大家。"
+     "e": "在“人们好奇”之前已经惊艳了大家。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
+      "ha encontrado",
       "había encontrado",
       "encontró",
-      "ha encontrado",
       "encuentra"
      ],
-     "a": 0,
-     "e": "cuando… ya + 过去完成时。"
+     "a": 1,
+     "e": "cuando… ya + 过去完成时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "habían visto",
-      "vieron",
+      "vean",
       "han visto",
-      "vean"
+      "habían visto",
+      "vieron"
      ],
-     "a": 0,
-     "e": "nunca + 过去完成时（转述）。"
+     "a": 2,
+     "e": "nunca + 过去完成时（转述）。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "había leído",
+      "lea",
       "leyó",
-      "ha leído",
-      "lea"
+      "había leído",
+      "ha leído"
      ],
-     "a": 0,
-     "e": "antes de + 过去完成时。"
+     "a": 2,
+     "e": "antes de + 过去完成时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "había",
-      "ha",
+      "haya",
       "hubo",
-      "haya"
+      "había",
+      "ha"
      ],
-     "a": 0,
-     "e": "与上一空并列：había llorado。"
+     "a": 2,
+     "e": "与上一空并列：había llorado。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "tenía",
       "tuvo",
-      "tiene",
-      "tendrá"
+      "tendrá",
+      "tenía",
+      "tiene"
      ],
-     "a": 0,
-     "e": "过去的状态：未完成过去时。"
+     "a": 2,
+     "e": "过去的状态：未完成过去时。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
       "había enamorado",
-      "enamoró",
+      "enamora",
       "ha enamorado",
-      "enamora"
+      "enamoró"
      ],
      "a": 0,
-     "e": "cuando terminó…, ya se había enamorado。"
+     "e": "cuando terminó…, ya se había enamorado。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
+      "he visto",
       "había visto",
       "vi",
-      "he visto",
       "veré"
      ],
-     "a": 0,
-     "e": "原话 Nunca había visto…：在那之前从未见过。"
+     "a": 1,
+     "e": "原话 Nunca había visto…：在那之前从未见过。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
@@ -296,7 +440,13 @@
       "contará"
      ],
      "a": 0,
-     "e": "叙述过去具体动作：简单过去时。"
+     "e": "叙述过去具体动作：简单过去时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -326,43 +476,67 @@
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "se estrenó el 16 de junio de 2026 en Mango TV y Netflix"
+       "ev": "se estrenó el 16 de junio de 2026 en Mango TV y Netflix",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué tienen en común los dos protagonistas?",
        "o": [
-        "Son hermanos.",
+        "Estudiaron juntos.",
         "Nacieron el mismo año.",
         "Son de Taiwán.",
-        "Estudiaron juntos."
+        "Son hermanos."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "dos actores que nacieron el mismo año"
+       "ev": "dos actores que nacieron el mismo año",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué los separa en la historia?",
        "o": [
-        "Un viaje.",
         "Un malentendido.",
-        "Una guerra.",
-        "Una enfermedad."
+        "Una enfermedad.",
+        "Un viaje.",
+        "Una guerra."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "Un malentendido los separa"
+       "ev": "Un malentendido los separa",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué sabemos del director?",
        "o": [
+        "Es de Corea.",
         "Era su primera serie.",
         "Ya había ganado premios importantes.",
-        "Es actor.",
-        "Es de Corea."
+        "Es actor."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "ya había ganado premios importantes en Taiwán"
+       "ev": "ya había ganado premios importantes en Taiwán",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       }
      ]
     },
@@ -379,50 +553,74 @@
       {
        "s": "¿Desde cuándo se celebra el festival de Busan?",
        "o": [
-        "Desde 1986.",
         "Desde 1996.",
         "Desde 2006.",
+        "Desde 1986.",
         "Desde 2023."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "Se celebra cada otoño desde 1996"
+       "ev": "Se celebra cada otoño desde 1996",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué hizo Bao Shangen en el festival de 2023?",
        "o": [
-        "Presentó su película.",
+        "Cantó.",
         "Entregó un premio como invitada.",
         "Ganó un premio.",
-        "Cantó."
+        "Presentó su película."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "participó como invitada para entregar un premio"
+       "ev": "participó como invitada para entregar un premio",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Era Bao una actriz sin experiencia en ese momento?",
        "o": [
+        "Sí, era estudiante.",
         "Sí, era su primer trabajo.",
-        "No, ya había trabajado en varias series.",
         "No se dice.",
-        "Sí, era estudiante."
+        "No, ya había trabajado en varias series."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "ya había trabajado en varias series"
+       "ev": "ya había trabajado en varias series",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       },
       {
        "s": "Según el texto, ¿para qué sirven estos festivales?",
        "o": [
-        "Para vender entradas.",
         "Para darse a conocer fuera de su país.",
         "Para descansar.",
+        "Para vender entradas.",
         "Para estudiar coreano."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "una oportunidad para darse a conocer fuera de su país"
+       "ev": "una oportunidad para darse a conocer fuera de su país",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿De qué tratan las historias de reencuentros?",
        "o": [
-        "De personas que se conocen por primera vez.",
-        "De personas que se vuelven a ver después de años.",
         "De viajes en el tiempo.",
+        "De personas que se vuelven a ver después de años.",
+        "De personas que se conocen por primera vez.",
         "De familias grandes."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "dos personas que se habían conocido de jóvenes se vuelven a ver años después"
+       "ev": "dos personas que se habían conocido de jóvenes se vuelven a ver años después",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "Según la profesora, ¿cuál es la clave?",
        "o": [
         "El dinero.",
-        "El tiempo.",
         "La música.",
-        "El lugar."
+        "El lugar.",
+        "El tiempo."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "la clave está en el tiempo"
+       "ev": "la clave está en el tiempo",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Qué compara el lector?",
        "o": [
-        "Dos países.",
-        "Quiénes eran y quiénes son los personajes.",
         "Dos novelas.",
-        "Los precios."
+        "Dos países.",
+        "Los precios.",
+        "Quiénes eran y quiénes son los personajes."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "compara quiénes eran y quiénes son ahora"
+       "ev": "compara quiénes eran y quiénes son ahora",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Por qué nos emocionan estas historias, según el último párrafo?",
        "o": [
-        "Porque son cortas.",
-        "Porque nos hacen pensar en nuestras vidas.",
         "Porque tienen finales tristes.",
-        "Porque son reales."
+        "Porque son reales.",
+        "Porque son cortas.",
+        "Porque nos hacen pensar en nuestras vidas."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "estas historias nos hacen pensar en nuestras propias vidas"
+       "ev": "estas historias nos hacen pensar en nuestras propias vidas",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       }
      ]
     }
@@ -501,35 +723,44 @@
     "Lo mejor del día fue al salir: la actriz principal había venido por sorpresa a saludar al público. {4} ¡Al final, el día no fue tan malo!"
    ],
    "options": [
+    "Nadie nos había dicho que iba a estar allí.",
+    "Yo no tenía mi entrada, porque la había comprado mi amiga Lucía.",
+    "El cine había cerrado hacía años.",
+    "Nunca me han gustado las películas.",
     "Llevábamos semanas esperando ese día.",
     "La noche anterior me había acostado a las dos viendo vídeos.",
-    "Yo no tenía mi entrada, porque la había comprado mi amiga Lucía.",
-    "Vi toda la película un poco borrosa.",
-    "Nadie nos había dicho que iba a estar allí.",
-    "El cine había cerrado hacía años.",
-    "Nunca me han gustado las películas."
+    "Vi toda la película un poco borrosa."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 4,
      "e": "“我们早就计划好了”→ 期待已久。"
     },
     {
-     "a": 1,
+     "a": 5,
      "e": "解释为什么没设闹钟/起晚。"
     },
     {
-     "a": 2,
+     "a": 1,
      "e": "解释为什么只能在门口等。"
     },
     {
-     "a": 3,
+     "a": 6,
      "e": "忘带眼镜的结果。"
     },
     {
-     "a": 4,
+     "a": 0,
      "e": "与“女主角突然到场”呼应。"
     }
+   ],
+   "p": [
+    4,
+    2,
+    5,
+    6,
+    0,
+    1,
+    3
    ]
   },
   {
@@ -751,5 +982,6 @@
    "模糊的",
    "Vi la película borrosa."
   ]
- ]
+ ],
+ "ver": 2
 }

@@ -22,90 +22,138 @@
     {
      "s": "—¿Qué haces? —___ el nuevo episodio de «Love in the Clouds».",
      "o": [
-      "Estoy viendo",
-      "Estoy visto",
       "Soy viendo",
-      "Estaba ver"
+      "Estoy visto",
+      "Estaba ver",
+      "Estoy viendo"
      ],
-     "a": 0,
-     "e": "estar + 副动词表示正在做。"
+     "a": 3,
+     "e": "estar + 副动词表示正在做。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "¡___ (tú) esta serie, te va a encantar!",
      "o": [
-      "Mira",
-      "Miras",
       "Mirar",
-      "Mire"
+      "Mire",
+      "Mira",
+      "Miras"
      ],
-     "a": 0,
-     "e": "tú 的肯定命令式 = 第三人称单数现在时。"
+     "a": 2,
+     "e": "tú 的肯定命令式 = 第三人称单数现在时。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Cuando llegué, mi hermana ___ y no me oyó.",
      "o": [
       "estaba llorando",
-      "está llorando",
+      "ha llorado",
       "lloró",
-      "ha llorado"
+      "está llorando"
      ],
      "a": 0,
-     "e": "过去某时刻正在进行：estaba + 副动词。"
+     "e": "过去某时刻正在进行：estaba + 副动词。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "¡___ aquí y siéntate conmigo! (venir)",
      "o": [
+      "Vienes",
       "Ven",
       "Viene",
-      "Vienes",
       "Venga"
      ],
-     "a": 0,
-     "e": "venir 的 tú 命令式不规则：ven。"
+     "a": 1,
+     "e": "venir 的 tú 命令式不规则：ven。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "La protagonista ___ una gran guerrera antes del veneno.",
      "o": [
-      "era",
-      "estaba",
+      "está",
       "fue siendo",
-      "está"
+      "estaba",
+      "era"
      ],
-     "a": 0,
-     "e": "过去的身份背景用 ser 的未完成过去时。"
+     "a": 3,
+     "e": "过去的身份背景用 ser 的未完成过去时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "¡No me lo cuentes! ___ (decírmelo) mañana.",
      "o": [
-      "Dímelo",
       "Me lo di",
+      "Dilo me",
       "Me lo dices",
-      "Dilo me"
+      "Dímelo"
      ],
-     "a": 0,
-     "e": "代词连写在命令式后：di + me + lo → dímelo。"
+     "a": 3,
+     "e": "代词连写在命令式后：di + me + lo → dímelo。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "El estreno ___ el 8 de octubre de 2025.",
      "o": [
-      "fue",
-      "estuvo",
       "era",
-      "estaba"
+      "estaba",
+      "fue",
+      "estuvo"
      ],
-     "a": 0,
-     "e": "事件发生用 ser：el estreno fue…"
+     "a": 2,
+     "e": "事件发生用 ser：el estreno fue…",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Leer el capítulo final me ___ (poner) muy nerviosa.",
      "o": [
       "puso",
+      "pusé",
       "ponía",
-      "pone a",
-      "pusé"
+      "pone a"
      ],
      "a": 0,
-     "e": "poner 的简单过去时 puso。"
+     "e": "poner 的简单过去时 puso。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -129,77 +177,125 @@
       "prepara"
      ],
      "a": 0,
-     "e": "mientras 后的持续动作，用未完成过去时。"
+     "e": "mientras 后的持续动作，用未完成过去时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "ganó",
+      "ganará",
       "ganaba",
-      "gana",
-      "ganará"
+      "ganó",
+      "gana"
      ],
-     "a": 0,
-     "e": "“连续七年获胜”是已完成的整体事实，用简单过去时。"
+     "a": 2,
+     "e": "“连续七年获胜”是已完成的整体事实，用简单过去时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "ha envenenado",
-      "envenena",
+      "envenenaba",
       "envenenará",
-      "envenenaba"
+      "envenena",
+      "ha envenenado"
      ],
-     "a": 0,
-     "e": "对现在有影响的刚发生的事，用现在完成时。"
+     "a": 3,
+     "e": "对现在有影响的刚发生的事，用现在完成时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "decide",
       "decidía",
-      "decidió",
-      "decidido"
+      "decidido",
+      "decidió"
      ],
      "a": 0,
-     "e": "介绍剧情用现在时。"
+     "e": "介绍剧情用现在时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "Apaga",
       "Apagas",
-      "Apagar",
-      "Apague"
+      "Apaga",
+      "Apague",
+      "Apagar"
      ],
-     "a": 0,
-     "e": "tú 的肯定命令式：apaga。"
+     "a": 1,
+     "e": "tú 的肯定命令式：apaga。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "están",
-      "son",
       "hay",
+      "son",
       "estaban"
      ],
      "a": 0,
-     "e": "estar a punto de = 正要；此刻正在播，用现在时。"
+     "e": "estar a punto de = 正要；此刻正在播，用现在时。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "vio",
       "veía",
-      "ha visto",
-      "ve"
+      "vio",
+      "ve",
+      "ha visto"
      ],
-     "a": 0,
-     "e": "一次性完成的动作，简单过去时。"
+     "a": 1,
+     "e": "一次性完成的动作，简单过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "está siguiendo",
       "es siguiendo",
       "estaba seguido",
+      "está siguiendo",
       "sigue a"
      ],
-     "a": 0,
-     "e": "现在正在追剧：estar + siguiendo。"
+     "a": 2,
+     "e": "现在正在追剧：estar + siguiendo。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -222,38 +318,56 @@
       {
        "s": "¿Cuándo se estrenó la serie?",
        "o": [
-        "En octubre de 2025.",
-        "En marzo de 2026.",
+        "En agosto de 2025.",
         "En diciembre de 2024.",
-        "En agosto de 2025."
+        "En marzo de 2026.",
+        "En octubre de 2025."
        ],
-       "a": 0,
+       "a": 3,
        "e": "se estrenó en Youku el 8 de octubre de 2025。",
-       "ev": "el 8 de octubre de 2025"
+       "ev": "el 8 de octubre de 2025",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Cuántos episodios tiene?",
        "o": [
-        "24.",
-        "36.",
+        "48.",
         "40.",
-        "48."
+        "36.",
+        "24."
        ],
-       "a": 1,
+       "a": 2,
        "e": "Tiene 36 episodios。",
-       "ev": "Tiene 36 episodios"
+       "ev": "Tiene 36 episodios",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿En qué está basada la serie?",
        "o": [
-        "En un videojuego.",
+        "En una historia real.",
         "En una novela.",
         "En una película.",
-        "En una historia real."
+        "En un videojuego."
        ],
        "a": 1,
        "e": "está basada en una novela。",
-       "ev": "está basada en una novela"
+       "ev": "está basada en una novela",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Por qué tiene seguidores en muchos países?",
@@ -265,7 +379,13 @@
        ],
        "a": 1,
        "e": "se puede ver también en otras plataformas internacionales。",
-       "ev": "se puede ver también en otras plataformas internacionales"
+       "ev": "se puede ver también en otras plataformas internacionales",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     },
@@ -284,49 +404,73 @@
        "s": "¿Qué le recomienda Elena a Lin sobre el primer episodio?",
        "o": [
         "Saltarlo.",
+        "Verlo sin sonido.",
         "Verlo entero.",
-        "Verlo dos veces.",
-        "Verlo sin sonido."
+        "Verlo dos veces."
        ],
-       "a": 1,
+       "a": 2,
        "e": "mira el primer episodio entero。",
-       "ev": "mira el primer episodio entero"
+       "ev": "mira el primer episodio entero",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Para qué sirven los subtítulos en español?",
        "o": [
-        "Para dormir mejor.",
+        "Para entender el chino.",
         "Para aprender palabras nuevas.",
-        "Para ver más rápido.",
-        "Para entender el chino."
+        "Para dormir mejor.",
+        "Para ver más rápido."
        ],
        "a": 1,
        "e": "así aprendes palabras nuevas。",
-       "ev": "así aprendes palabras nuevas"
+       "ev": "así aprendes palabras nuevas",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Por qué necesita pañuelos?",
        "o": [
-        "Porque hace frío.",
-        "Porque hay escenas muy tristes.",
         "Porque está enferma.",
-        "Porque come mientras mira."
+        "Porque hace frío.",
+        "Porque come mientras mira.",
+        "Porque hay escenas muy tristes."
        ],
-       "a": 1,
+       "a": 3,
        "e": "porque hay escenas muy tristes。",
-       "ev": "porque hay escenas muy tristes"
+       "ev": "porque hay escenas muy tristes",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Qué hizo Elena y luego lo lamentó?",
        "o": [
         "Buscó el final en internet.",
-        "Vio la serie sin subtítulos.",
+        "Le contó el final a Lin.",
         "Se durmió en el último episodio.",
-        "Le contó el final a Lin."
+        "Vio la serie sin subtítulos."
        ],
        "a": 0,
        "e": "no busques el final en internet. Yo lo hice y me arrepentí。",
-       "ev": "Yo lo hice y me arrepentí"
+       "ev": "Yo lo hice y me arrepentí",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       }
      ]
     }
@@ -469,5 +613,6 @@
    "后悔",
    "Lo hice y me arrepentí."
   ]
- ]
+ ],
+ "ver": 2
 }

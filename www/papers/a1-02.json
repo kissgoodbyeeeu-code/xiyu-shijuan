@@ -21,13 +21,19 @@
     {
      "s": "Las chicas ___ muy bien.",
      "o": [
-      "canta",
-      "cantan",
       "cantamos",
-      "canto"
+      "canta",
+      "canto",
+      "cantan"
      ],
-     "a": 1,
-     "e": "ellas → cantan。"
+     "a": 3,
+     "e": "ellas → cantan。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Yo ___ la película con mi hermano.",
@@ -38,95 +44,149 @@
       "miran"
      ],
      "a": 0,
-     "e": "yo → -o。"
+     "e": "yo → -o。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "¿Tú ___ la canción «Golden»?",
      "o": [
+      "escuchan",
       "escucho",
-      "escuchas",
       "escucha",
-      "escuchan"
+      "escuchas"
      ],
-     "a": 1,
-     "e": "tú → -as。"
+     "a": 3,
+     "e": "tú → -as。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Nosotros ___ en Madrid.",
      "o": [
-      "vivimos",
-      "viven",
       "vivo",
-      "vivís"
+      "vivimos",
+      "vivís",
+      "viven"
      ],
-     "a": 0,
-     "e": "nosotros → -imos。"
+     "a": 1,
+     "e": "nosotros → -imos。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Rumi ___ con sus amigas.",
      "o": [
-      "baila",
-      "bailas",
       "bailo",
-      "bailan"
+      "bailan",
+      "baila",
+      "bailas"
      ],
-     "a": 0,
-     "e": "ella → -a。"
+     "a": 2,
+     "e": "ella → -a。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Mis padres ___ pizza los viernes.",
      "o": [
-      "comen",
       "come",
       "comemos",
-      "como"
+      "como",
+      "comen"
      ],
-     "a": 0,
-     "e": "ellos → -en。"
+     "a": 3,
+     "e": "ellos → -en。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "¿Vosotras ___ español en clase?",
      "o": [
-      "habláis",
       "hablan",
-      "hablamos",
-      "hablas"
+      "habláis",
+      "hablas",
+      "hablamos"
      ],
-     "a": 0,
-     "e": "vosotras → -áis。"
+     "a": 1,
+     "e": "vosotras → -áis。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "La película ___ en Netflix.",
      "o": [
+      "son",
       "está",
-      "es",
       "hay",
-      "son"
+      "es"
      ],
-     "a": 0,
-     "e": "位置/在哪里能看：está en Netflix。"
+     "a": 1,
+     "e": "位置/在哪里能看：está en Netflix。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Mi hermana ___ cartas a sus amigas.",
      "o": [
-      "escribe",
-      "escribes",
       "escriben",
-      "escribo"
+      "escribo",
+      "escribe",
+      "escribes"
      ],
-     "a": 0,
-     "e": "ella → -e。"
+     "a": 2,
+     "e": "ella → -e。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "—¿Te gusta la película? —Sí, me ___ mucho.",
      "o": [
       "gusta",
-      "gustan",
       "gusto",
-      "gustas"
+      "gustas",
+      "gustan"
      ],
      "a": 0,
-     "e": "la película 单数 → gusta。"
+     "e": "la película 单数 → gusta。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -143,23 +203,35 @@
    "items": [
     {
      "o": [
+      "Son",
       "Es",
       "Está",
-      "Son",
       "Hay"
      ],
-     "a": 0,
-     "e": "身份/年份：Es de 2025。"
+     "a": 1,
+     "e": "身份/年份：Es de 2025。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "cantan",
+      "cantas",
       "canta",
-      "cantamos",
-      "cantas"
+      "cantan",
+      "cantamos"
      ],
-     "a": 0,
-     "e": "tres chicas → cantan。"
+     "a": 2,
+     "e": "tres chicas → cantan。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
@@ -169,57 +241,93 @@
       "luchas"
      ],
      "a": 0,
-     "e": "las chicas → luchan。"
+     "e": "las chicas → luchan。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "protege",
       "proteges",
-      "protegen",
-      "protejo"
+      "protege",
+      "protejo",
+      "protegen"
      ],
-     "a": 0,
-     "e": "su música 单数 → protege。"
+     "a": 1,
+     "e": "su música 单数 → protege。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "vemos",
-      "ven",
       "veo",
-      "ves"
+      "ves",
+      "ven",
+      "vemos"
      ],
-     "a": 0,
-     "e": "mi hermana y yo = nosotras → vemos。"
+     "a": 3,
+     "e": "mi hermana y yo = nosotras → vemos。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "canta",
-      "cantan",
       "canto",
-      "cantas"
+      "canta",
+      "cantas",
+      "cantan"
      ],
-     "a": 0,
-     "e": "ella → canta。"
+     "a": 1,
+     "e": "ella → canta。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "o": [
       "es",
       "son",
-      "está",
-      "eres"
+      "eres",
+      "está"
      ],
      "a": 0,
-     "e": "ser 单数。"
+     "e": "ser 单数。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "bonita",
-      "bonito",
       "bonitas",
-      "bonitos"
+      "bonitos",
+      "bonito",
+      "bonita"
      ],
-     "a": 0,
-     "e": "canción 阴性 → bonita。"
+     "a": 3,
+     "e": "canción 阴性 → bonita。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     }
    ]
   },
@@ -242,50 +350,74 @@
       {
        "s": "¿Qué tipo de película es?",
        "o": [
-        "De animación.",
-        "De terror.",
         "Un documental.",
-        "Una película antigua."
+        "Una película antigua.",
+        "De animación.",
+        "De terror."
        ],
-       "a": 0,
+       "a": 2,
        "e": "una película de animación。",
-       "ev": "una película de animación"
+       "ev": "una película de animación",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Cuántas chicas hay en el grupo?",
        "o": [
-        "Dos.",
         "Tres.",
-        "Cuatro.",
-        "Cinco."
+        "Cinco.",
+        "Dos.",
+        "Cuatro."
        ],
-       "a": 1,
+       "a": 0,
        "e": "tres chicas。",
-       "ev": "tres chicas"
+       "ev": "tres chicas",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué son los Saja Boys en realidad?",
        "o": [
+        "Profesores.",
         "Bailarines.",
         "Demonios.",
-        "Profesores.",
         "Fans."
        ],
-       "a": 1,
+       "a": 2,
        "e": "son demonios。",
-       "ev": "son demonios"
+       "ev": "son demonios",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué consigue la canción «Golden»?",
        "o": [
-        "Llega al número uno en Billboard.",
         "Gana un Óscar.",
         "Es la canción más larga.",
-        "Está en español."
+        "Está en español.",
+        "Llega al número uno en Billboard."
        ],
-       "a": 0,
+       "a": 3,
        "e": "Llega al número uno en la lista Billboard Hot 100。",
-       "ev": "Llega al número uno"
+       "ev": "Llega al número uno",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       }
      ]
     },
@@ -309,43 +441,67 @@
        ],
        "a": 2,
        "e": "Hora: 18:00。",
-       "ev": "Hora: 18:00"
+       "ev": "Hora: 18:00",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cuánto paga un niño de 10 años?",
        "o": [
-        "2 euros.",
         "4 euros.",
+        "2 euros.",
         "6 euros.",
         "8 euros."
        ],
-       "a": 1,
+       "a": 0,
        "e": "menores de 12 años: 4 euros。",
-       "ev": "menores de 12 años: 4 euros"
+       "ev": "menores de 12 años: 4 euros",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué aparece en la pantalla?",
        "o": [
         "Las letras de las canciones.",
-        "Anuncios.",
         "Fotos de fans.",
+        "Anuncios.",
         "El precio."
        ],
        "a": 0,
        "e": "las letras de las canciones aparecen en la pantalla。",
-       "ev": "las letras de las canciones aparecen en la pantalla"
+       "ev": "las letras de las canciones aparecen en la pantalla",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué NO puedes hacer?",
        "o": [
-        "Cantar.",
-        "Llevar ropa de personaje.",
+        "Ir con amigos.",
         "Comer en la sala.",
-        "Ir con amigos."
+        "Llevar ropa de personaje.",
+        "Cantar."
        ],
-       "a": 2,
+       "a": 1,
        "e": "No está permitido comer en la sala。",
-       "ev": "No está permitido comer en la sala"
+       "ev": "No está permitido comer en la sala",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       }
      ]
     }
@@ -478,5 +634,6 @@
    "动画片",
    "Mi hermano prefiere los dibujos animados."
   ]
- ]
+ ],
+ "ver": 2
 }

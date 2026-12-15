@@ -21,112 +21,172 @@
     {
      "s": "MEOVV ___ un grupo de chicas.",
      "o": [
-      "es",
-      "son",
       "está",
-      "soy"
+      "soy",
+      "son",
+      "es"
      ],
-     "a": 0,
-     "e": "主语 MEOVV 单数，ser → es。"
+     "a": 3,
+     "e": "主语 MEOVV 单数，ser → es。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Las chicas ___ de Corea.",
      "o": [
+      "eres",
       "es",
-      "son",
       "somos",
-      "eres"
+      "son"
      ],
-     "a": 1,
-     "e": "主语复数，ser → son。"
+     "a": 3,
+     "e": "主语复数，ser → son。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Yo ___ fan de MEOVV.",
      "o": [
       "es",
-      "soy",
+      "son",
       "eres",
-      "son"
+      "soy"
      ],
-     "a": 1,
-     "e": "yo → soy。"
+     "a": 3,
+     "e": "yo → soy。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "___ canción «MEOW» es muy bonita.",
      "o": [
       "El",
-      "La",
       "Los",
+      "La",
       "Un"
      ],
-     "a": 1,
-     "e": "canción 阴性单数 → la。"
+     "a": 2,
+     "e": "canción 阴性单数 → la。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Tengo ___ álbum de MEOVV.",
      "o": [
-      "una",
+      "la",
       "un",
-      "unos",
-      "la"
+      "una",
+      "unos"
      ],
      "a": 1,
-     "e": "álbum 阳性单数 → un。"
+     "e": "álbum 阳性单数 → un。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Las chicas son muy ___.",
      "o": [
       "guapo",
+      "guapa",
       "guapas",
-      "guapos",
-      "guapa"
+      "guapos"
      ],
-     "a": 1,
-     "e": "形容词与 las chicas 一致：guapas。"
+     "a": 2,
+     "e": "形容词与 las chicas 一致：guapas。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "—¿De dónde ___ tú? —Soy de China.",
      "o": [
-      "es",
       "eres",
       "soy",
-      "son"
+      "son",
+      "es"
      ],
-     "a": 1,
-     "e": "tú → eres。"
+     "a": 0,
+     "e": "tú → eres。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "El grupo tiene cinco ___.",
      "o": [
-      "miembro",
-      "miembros",
       "miembras",
+      "miembros",
+      "miembro",
       "miembroes"
      ],
      "a": 1,
-     "e": "复数：miembros。"
+     "e": "复数：miembros。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Mi amiga y yo ___ estudiantes.",
      "o": [
       "somos",
-      "son",
+      "es",
       "sois",
-      "es"
+      "son"
      ],
      "a": 0,
-     "e": "mi amiga y yo = nosotras → somos。"
+     "e": "mi amiga y yo = nosotras → somos。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "—¿Cómo se llama la canción? —Se llama «MEOW». Es ___ canción nueva.",
      "o": [
-      "un",
+      "los",
       "una",
       "el",
-      "los"
+      "un"
      ],
      "a": 1,
-     "e": "canción 阴性 → una。"
+     "e": "canción 阴性 → una。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     }
    ]
   },
@@ -144,82 +204,130 @@
     {
      "o": [
       "es",
-      "son",
-      "está",
-      "hay"
-     ],
-     "a": 0,
-     "e": "身份用 ser，单数。"
-    },
-    {
-     "o": [
-      "es",
       "está",
       "son",
       "hay"
      ],
      "a": 0,
-     "e": "ser de + 公司。"
+     "e": "身份用 ser，单数。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
+      "hay",
+      "son",
+      "está",
+      "es"
+     ],
+     "a": 3,
+     "e": "ser de + 公司。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "unas",
       "una",
       "un",
-      "la",
-      "unas"
+      "la"
      ],
-     "a": 0,
-     "e": "canción 阴性单数，不定冠词 una。"
+     "a": 1,
+     "e": "canción 阴性单数，不定冠词 una。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "negra",
-      "negro",
       "negras",
+      "negro",
       "negros"
      ],
      "a": 0,
-     "e": "ropa 阴性单数 → negra。"
+     "e": "ropa 阴性单数 → negra。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
+      "me llama",
       "me llamo",
       "se llama",
-      "llamo",
-      "me llama"
+      "llamo"
      ],
-     "a": 0,
-     "e": "我叫：me llamo。"
+     "a": 1,
+     "e": "我叫：me llamo。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "somos",
-      "son",
       "sois",
-      "es"
+      "es",
+      "son"
      ],
      "a": 0,
-     "e": "nosotras → somos。"
+     "e": "nosotras → somos。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "Las",
-      "Los",
+      "Unas",
       "La",
-      "Unas"
+      "Las",
+      "Los"
      ],
-     "a": 0,
-     "e": "chicas 阴性复数 → las。"
+     "a": 2,
+     "e": "chicas 阴性复数 → las。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "cantantes",
       "cantante",
-      "cantantas",
-      "cantantos"
+      "cantantes",
+      "cantantos",
+      "cantantas"
      ],
-     "a": 0,
-     "e": "cantante 以 -e 结尾，复数加 -s。"
+     "a": 1,
+     "e": "cantante 以 -e 结尾，复数加 -s。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     }
    ]
   },
@@ -242,50 +350,74 @@
       {
        "s": "¿Cuántos miembros tiene MEOVV?",
        "o": [
+        "Siete.",
         "Tres.",
         "Cuatro.",
-        "Cinco.",
-        "Siete."
+        "Cinco."
        ],
-       "a": 2,
+       "a": 3,
        "e": "El grupo tiene cinco miembros。",
-       "ev": "El grupo tiene cinco miembros"
+       "ev": "El grupo tiene cinco miembros",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cuál es su primera canción?",
        "o": [
+        "«APT.».",
         "«Magnetic».",
         "«MEOW».",
-        "«Golden».",
-        "«APT.»."
+        "«Golden»."
        ],
-       "a": 1,
+       "a": 2,
        "e": "con la canción «MEOW»。",
-       "ev": "con la canción «MEOW»"
+       "ev": "con la canción «MEOW»",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿De dónde viene el nombre del grupo?",
        "o": [
-        "Del sonido de los gatos.",
         "De una ciudad.",
-        "De un color.",
-        "De una comida."
+        "De una comida.",
+        "Del sonido de los gatos.",
+        "De un color."
        ],
-       "a": 0,
+       "a": 2,
        "e": "el sonido de los gatos。",
-       "ev": "el sonido de los gatos"
+       "ev": "el sonido de los gatos",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Cómo es el estilo del grupo, según los fans?",
        "o": [
-        "Triste y lento.",
         "Fuerte y elegante.",
         "Infantil.",
+        "Triste y lento.",
         "Aburrido."
        ],
-       "a": 1,
+       "a": 0,
        "e": "el estilo del grupo es fuerte y elegante。",
-       "ev": "fuerte y elegante"
+       "ev": "fuerte y elegante",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -303,50 +435,74 @@
       {
        "s": "¿De dónde es Lin Yue?",
        "o": [
-        "De España.",
         "De China.",
+        "De España.",
         "De Corea.",
         "De Japón."
        ],
-       "a": 1,
+       "a": 0,
        "e": "soy china。",
-       "ev": "soy china"
+       "ev": "soy china",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cuántos años tiene?",
        "o": [
-        "Diez.",
         "Catorce.",
         "Quince.",
+        "Diez.",
         "Dieciséis."
        ],
-       "a": 2,
+       "a": 1,
        "e": "Tengo quince años。",
-       "ev": "Tengo quince años"
+       "ev": "Tengo quince años",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Cuáles son sus asignaturas favoritas?",
        "o": [
-        "El español y la música.",
-        "Las matemáticas.",
         "La historia.",
-        "El inglés y el arte."
+        "El inglés y el arte.",
+        "El español y la música.",
+        "Las matemáticas."
        ],
-       "a": 0,
+       "a": 2,
        "e": "el español y la música。",
-       "ev": "el español y la música"
+       "ev": "el español y la música",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué le gusta a su hermano?",
        "o": [
-        "El K-pop.",
-        "El fútbol.",
+        "Los dramas.",
         "El baile.",
-        "Los dramas."
+        "El K-pop.",
+        "El fútbol."
        ],
-       "a": 1,
+       "a": 3,
        "e": "su pasión es el fútbol。",
-       "ev": "su pasión es el fútbol"
+       "ev": "su pasión es el fútbol",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       }
      ]
     }
@@ -479,5 +635,6 @@
    "热爱",
    "Su pasión es el fútbol."
   ]
- ]
+ ],
+ "ver": 2
 }

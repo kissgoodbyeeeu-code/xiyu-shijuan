@@ -21,112 +21,172 @@
     {
      "s": "Shang Zhitao ___ en una agencia de publicidad.",
      "o": [
-      "trabaja",
-      "trabajo",
       "trabajan",
-      "trabajas"
+      "trabaja",
+      "trabajas",
+      "trabajo"
      ],
-     "a": 0,
-     "e": "ella → -ar 动词 -a。"
+     "a": 1,
+     "e": "ella → -ar 动词 -a。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Yo ___ en el metro todos los días.",
      "o": [
-      "leo",
+      "leemos",
       "lee",
-      "lees",
-      "leemos"
+      "leo",
+      "lees"
      ],
-     "a": 0,
-     "e": "yo → -o。"
+     "a": 2,
+     "e": "yo → -o。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "¿Tú ___ en Pekín?",
      "o": [
-      "vives",
-      "vive",
+      "viven",
       "vivo",
-      "viven"
+      "vive",
+      "vives"
      ],
-     "a": 0,
-     "e": "tú → -ir 动词 -es。"
+     "a": 3,
+     "e": "tú → -ir 动词 -es。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Nosotros ___ un anuncio nuevo.",
      "o": [
       "diseñamos",
-      "diseñan",
       "diseño",
-      "diseñáis"
+      "diseñáis",
+      "diseñan"
      ],
      "a": 0,
-     "e": "nosotros → -amos。"
+     "e": "nosotros → -amos。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Los jefes ___ las ideas de los empleados.",
      "o": [
-      "escuchan",
       "escucha",
+      "escucho",
       "escuchamos",
-      "escucho"
+      "escuchan"
      ],
-     "a": 0,
-     "e": "ellos → -an。"
+     "a": 3,
+     "e": "ellos → -an。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Luan Nian ___ mucho y habla poco.",
      "o": [
-      "observa",
       "observan",
-      "observo",
-      "observas"
+      "observas",
+      "observa",
+      "observo"
      ],
-     "a": 0,
-     "e": "él → -a。"
+     "a": 2,
+     "e": "él → -a。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "¿Vosotros ___ café por la mañana?",
      "o": [
       "bebéis",
-      "beben",
       "bebemos",
+      "beben",
       "bebes"
      ],
      "a": 0,
-     "e": "vosotros -er → -éis。"
+     "e": "vosotros -er → -éis。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Mi compañera y yo ___ la comida juntas.",
      "o": [
       "compartimos",
       "comparten",
-      "compartemos",
-      "comparto"
+      "comparto",
+      "compartemos"
      ],
      "a": 0,
-     "e": "nosotras -ir → -imos。"
+     "e": "nosotras -ir → -imos。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "Ella ___ correos a los clientes.",
      "o": [
-      "escribe",
       "escriba",
-      "escribo",
-      "escriben"
+      "escriben",
+      "escribe",
+      "escribo"
      ],
-     "a": 0,
-     "e": "ella -ir → -e。"
+     "a": 2,
+     "e": "ella -ir → -e。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "¿Dónde ___ (ustedes)?",
      "o": [
-      "trabajan",
-      "trabajáis",
       "trabaja",
-      "trabajamos"
+      "trabajamos",
+      "trabajáis",
+      "trabajan"
      ],
-     "a": 0,
-     "e": "ustedes 用第三人称复数。"
+     "a": 3,
+     "e": "ustedes 用第三人称复数。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     }
    ]
   },
@@ -144,43 +204,67 @@
    "items": [
     {
      "o": [
-      "llega",
-      "llegan",
+      "llegas",
       "llego",
-      "llegas"
+      "llegan",
+      "llega"
      ],
-     "a": 0,
-     "e": "ella → llega。"
+     "a": 3,
+     "e": "ella → llega。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "entra",
       "entran",
-      "entro",
-      "entramos"
+      "entra",
+      "entramos",
+      "entro"
      ],
-     "a": 0,
-     "e": "entrar en = 进入（公司）；ella → entra。"
+     "a": 1,
+     "e": "entrar en = 进入（公司）；ella → entra。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "usa",
-      "usan",
       "uso",
-      "usas"
+      "usas",
+      "usan",
+      "usa"
      ],
-     "a": 0,
-     "e": "él → usa。"
+     "a": 3,
+     "e": "él → usa。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "aprende",
-      "aprenden",
       "aprendo",
-      "aprendes"
+      "aprende",
+      "aprendes",
+      "aprenden"
      ],
-     "a": 0,
-     "e": "ella -er → aprende。"
+     "a": 1,
+     "e": "ella -er → aprende。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "o": [
@@ -190,37 +274,61 @@
       "abandonas"
      ],
      "a": 0,
-     "e": "no abandona nunca = 从不放弃。"
+     "e": "no abandona nunca = 从不放弃。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "comprenden",
       "comprende",
+      "comprenden",
       "comprendemos",
       "comprendo"
      ],
-     "a": 0,
-     "e": "los dos → se comprenden。"
+     "a": 1,
+     "e": "los dos → se comprenden。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "miramos",
       "miran",
-      "miro",
-      "miráis"
+      "miráis",
+      "miramos",
+      "miro"
      ],
-     "a": 0,
-     "e": "nosotras → miramos。"
+     "a": 2,
+     "e": "nosotras → miramos。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "Miras",
       "Mira",
       "Miro",
-      "Miran"
+      "Miran",
+      "Miras"
      ],
-     "a": 0,
-     "e": "tú → miras。"
+     "a": 3,
+     "e": "tú → miras。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     }
    ]
   },
@@ -243,50 +351,74 @@
       {
        "s": "¿Cómo es la serie en 2026?",
        "o": [
-        "Una de las más vistas.",
         "Muy aburrida.",
-        "Solo para niños.",
-        "Una película."
+        "Una película.",
+        "Una de las más vistas.",
+        "Solo para niños."
        ],
-       "a": 0,
+       "a": 2,
        "e": "una de las series chinas más vistas de 2026。",
-       "ev": "una de las series chinas más vistas de 2026"
+       "ev": "una de las series chinas más vistas de 2026",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Dónde trabaja Shang Zhitao?",
        "o": [
-        "En un hospital.",
         "En una agencia de publicidad.",
+        "En un hospital.",
         "En una escuela.",
         "En un restaurante."
        ],
-       "a": 1,
+       "a": 0,
        "e": "Entra en una agencia de publicidad。",
-       "ev": "Entra en una agencia de publicidad"
+       "ev": "Entra en una agencia de publicidad",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cómo es Luan Nian?",
        "o": [
-        "Inteligente pero con mal carácter.",
-        "Tímido y simpático.",
         "Perezoso.",
-        "Muy hablador."
+        "Muy hablador.",
+        "Inteligente pero con mal carácter.",
+        "Tímido y simpático."
        ],
-       "a": 0,
+       "a": 2,
        "e": "muy inteligente, pero tiene mal carácter。",
-       "ev": "es un hombre muy inteligente, pero tiene mal carácter"
+       "ev": "es un hombre muy inteligente, pero tiene mal carácter",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿De qué habla la serie?",
        "o": [
         "De deportes.",
         "Del trabajo, los sueños y el amor.",
-        "De historia antigua.",
-        "De animales."
+        "De animales.",
+        "De historia antigua."
        ],
        "a": 1,
        "e": "habla del trabajo, de los sueños de los jóvenes y del amor。",
-       "ev": "habla del trabajo, de los sueños de los jóvenes y del amor"
+       "ev": "habla del trabajo, de los sueños de los jóvenes y del amor",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       }
      ]
     },
@@ -305,50 +437,74 @@
       {
        "s": "¿A qué hora empiezan a trabajar?",
        "o": [
-        "A las ocho.",
         "A las nueve.",
         "A las diez.",
+        "A las ocho.",
         "A las seis."
        ],
-       "a": 1,
+       "a": 0,
        "e": "Llegamos a la oficina a las nueve。",
-       "ev": "Llegamos a la oficina a las nueve"
+       "ev": "Llegamos a la oficina a las nueve",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Dónde comen?",
        "o": [
-        "En un restaurante.",
         "En el comedor del segundo piso.",
+        "En un restaurante.",
         "En casa.",
         "En la reunión."
        ],
-       "a": 1,
+       "a": 0,
        "e": "en el comedor del segundo piso。",
-       "ev": "en el comedor del segundo piso"
+       "ev": "en el comedor del segundo piso",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cuándo es la reunión de equipo?",
        "o": [
+        "Todos los días.",
         "Los lunes a las diez.",
         "Los viernes.",
-        "Todos los días.",
         "Los domingos."
        ],
-       "a": 0,
+       "a": 1,
        "e": "Los lunes a las diez celebramos una reunión。",
-       "ev": "Los lunes a las diez celebramos una reunión"
+       "ev": "Los lunes a las diez celebramos una reunión",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué hacen los viernes?",
        "o": [
-        "Descansan.",
+        "Limpian la oficina.",
         "Presentan ideas a los clientes.",
-        "Comen fuera.",
-        "Limpian la oficina."
+        "Descansan.",
+        "Comen fuera."
        ],
        "a": 1,
        "e": "Cada viernes presentamos nuestras ideas a los clientes。",
-       "ev": "presentamos nuestras ideas a los clientes"
+       "ev": "presentamos nuestras ideas a los clientes",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       }
      ]
     }
@@ -477,5 +633,6 @@
    "海报",
    "Diseña carteles."
   ]
- ]
+ ],
+ "ver": 2
 }

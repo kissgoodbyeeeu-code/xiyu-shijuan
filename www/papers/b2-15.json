@@ -21,134 +21,206 @@
     {
      "s": "Zhao Jinmai ___ a actuar cuando todavía era una niña.",
      "o": [
-      "empezó",
-      "empezaba",
+      "empieza",
       "había empezado",
-      "empieza"
+      "empezó",
+      "empezaba"
      ],
-     "a": 0,
-     "e": "过去的一次性动作：简单过去时。"
+     "a": 2,
+     "e": "过去的一次性动作：简单过去时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Cuando se estrenó «La Tierra errante», ___ solo dieciséis años.",
      "o": [
-      "tenía",
       "tuvo",
-      "había tenido",
-      "tiene"
+      "tiene",
+      "tenía",
+      "había tenido"
      ],
-     "a": 0,
-     "e": "背景（年龄）：过去未完成时。"
+     "a": 2,
+     "e": "背景（年龄）：过去未完成时。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Antes de hacerse famosa, ya ___ en muchas series infantiles.",
      "o": [
       "había trabajado",
-      "trabajó",
+      "ha trabajado",
       "trabaja",
-      "ha trabajado"
+      "trabajó"
      ],
      "a": 0,
-     "e": "过去之前的过去：过去完成时。"
+     "e": "过去之前的过去：过去完成时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "___ muchos años que se dedica a la interpretación.",
      "o": [
-      "Hace",
       "Desde",
-      "Lleva",
-      "Hacía que"
+      "Hacía que",
+      "Hace",
+      "Lleva"
      ],
-     "a": 0,
-     "e": "hace + 时间 + que + 现在时。"
+     "a": 2,
+     "e": "hace + 时间 + que + 现在时。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "___ muchos años actuando.",
      "o": [
       "Lleva",
-      "Hace",
       "Desde",
-      "Está"
+      "Está",
+      "Hace"
      ],
      "a": 0,
-     "e": "llevar + 时间 + 副动词。"
+     "e": "llevar + 时间 + 副动词。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Actúa ___ que era pequeña.",
      "o": [
-      "desde",
-      "hace",
+      "durante",
       "lleva",
-      "durante"
+      "hace",
+      "desde"
      ],
-     "a": 0,
-     "e": "desde que + 从句。"
+     "a": 3,
+     "e": "desde que + 从句。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Mientras ___ «Reset», se publicaban teorías sobre el final cada día.",
      "o": [
       "se emitía",
+      "se emite",
       "se emitió",
-      "se había emitido",
-      "se emite"
+      "se había emitido"
      ],
      "a": 0,
-     "e": "mientras + 过去未完成时（同时进行的背景）。"
+     "e": "mientras + 过去未完成时（同时进行的背景）。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Cuando terminé el primer episodio, ya ___ de la serie.",
      "o": [
       "me había enamorado",
-      "me enamoré",
       "me enamoraba",
-      "me enamoro"
+      "me enamoro",
+      "me enamoré"
      ],
      "a": 0,
-     "e": "先于另一个过去动作：过去完成时。"
+     "e": "先于另一个过去动作：过去完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "La serie se estrenó en 2022 y ___ un gran éxito.",
      "o": [
-      "fue",
       "era",
-      "había sido",
-      "es"
+      "fue",
+      "es",
+      "había sido"
      ],
-     "a": 0,
-     "e": "对过去事件的总体评价：简单过去时。"
+     "a": 1,
+     "e": "对过去事件的总体评价：简单过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "De pequeña, Zhao ___ ir al set con su madre.",
      "o": [
-      "solía",
       "soló",
+      "solía",
       "había solido",
       "suele"
      ],
-     "a": 0,
-     "e": "soler 的过去未完成时：过去习惯。"
+     "a": 1,
+     "e": "soler 的过去未完成时：过去习惯。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "___ dos años que no veía una serie tan buena.",
      "o": [
-      "Hacía",
-      "Hace",
       "Llevaba",
+      "Hace",
+      "Hacía",
       "Desde"
      ],
-     "a": 0,
-     "e": "过去语境：hacía + 时间 + que + 过去未完成时。"
+     "a": 2,
+     "e": "过去语境：hacía + 时间 + que + 过去未完成时。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Cuando la conocí, ella ___ diez años en el mundo del espectáculo.",
      "o": [
       "llevaba",
-      "llevó",
+      "había llevado",
       "lleva",
-      "había llevado"
+      "llevó"
      ],
      "a": 0,
-     "e": "llevaba + 时间：过去某时刻之前持续的时间。"
+     "e": "llevaba + 时间：过去某时刻之前持续的时间。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Ayer vi «Cherry Amber» de un tirón: ___ seis episodios seguidos.",
@@ -159,29 +231,47 @@
       "veo"
      ],
      "a": 0,
-     "e": "完整的过去动作：简单过去时。"
+     "e": "完整的过去动作：简单过去时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "El año pasado, ___ la serie en Youku, buscaba información del rodaje.",
      "o": [
-      "cada vez que terminaba",
-      "cuando terminé",
       "cuando había terminado",
-      "terminando"
+      "terminando",
+      "cuando terminé",
+      "cada vez que terminaba"
      ],
-     "a": 0,
-     "e": "习惯性重复：cada vez que + 过去未完成时。"
+     "a": 3,
+     "e": "习惯性重复：cada vez que + 过去未完成时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Me dijo que ya ___ el libro antes de ver la serie.",
      "o": [
       "había leído",
       "leyó",
-      "leía",
-      "ha leído"
+      "ha leído",
+      "leía"
      ],
      "a": 0,
-     "e": "间接引语中的“更早的过去”：过去完成时。"
+     "e": "间接引语中的“更早的过去”：过去完成时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     }
    ]
   },
@@ -199,103 +289,163 @@
    "items": [
     {
      "o": [
-      "empezó",
+      "empieza",
       "empezaba",
-      "había empezado",
-      "empieza"
+      "empezó",
+      "había empezado"
      ],
-     "a": 0,
-     "e": "一次性开始：简单过去时。"
+     "a": 2,
+     "e": "一次性开始：简单过去时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "participó",
-      "participaba",
       "había participado",
-      "participa"
+      "participa",
+      "participó",
+      "participaba"
      ],
-     "a": 0,
-     "e": "童年期间整体完成的事实：简单过去时（也可接受未完成时，但此处强调总结）。"
+     "a": 2,
+     "e": "童年期间整体完成的事实：简单过去时（也可接受未完成时，但此处强调总结）。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "tenía",
       "tuvo",
       "tiene",
-      "tendría"
+      "tendría",
+      "tenía"
      ],
-     "a": 0,
-     "e": "状态描写：过去未完成时。"
+     "a": 3,
+     "e": "状态描写：过去未完成时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "dio vida",
       "daba vida",
+      "dio vida",
       "había dado vida",
       "da vida"
      ],
-     "a": 0,
-     "e": "具体角色：简单过去时。"
+     "a": 1,
+     "e": "具体角色：简单过去时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "consagró",
       "consagraba",
+      "consagra",
       "había consagrado",
-      "consagra"
+      "consagró"
      ],
-     "a": 0,
-     "e": "一次性的结果：简单过去时。"
+     "a": 3,
+     "e": "一次性的结果：简单过去时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
+      "queda",
       "quedaba",
-      "quedó",
       "había quedado",
-      "queda"
+      "quedó"
      ],
-     "a": 0,
-     "e": "剧情设定（持续状态）：过去未完成时。"
+     "a": 1,
+     "e": "剧情设定（持续状态）：过去未完成时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "o": [
+      "había viajado",
       "viajaba",
       "viajó",
-      "había viajado",
       "viaja"
      ],
-     "a": 0,
-     "e": "背景：过去未完成时。"
+     "a": 1,
+     "e": "背景：过去未完成时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "se emitían",
-      "se emitieron",
+      "se emiten",
       "se habían emitido",
-      "se emiten"
+      "se emitían",
+      "se emitieron"
      ],
-     "a": 0,
-     "e": "mientras + 过去未完成时。"
+     "a": 2,
+     "e": "mientras + 过去未完成时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
+      "había seguido",
       "ha seguido",
       "siguió",
-      "seguía",
-      "había seguido"
+      "seguía"
      ],
-     "a": 0,
-     "e": "desde entonces（到现在）：现在完成时。"
+     "a": 1,
+     "e": "desde entonces（到现在）：现在完成时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "Lleva",
-      "Hace",
       "Desde",
-      "Llevaba"
+      "Llevaba",
+      "Lleva",
+      "Hace"
      ],
-     "a": 0,
-     "e": "llevar + 时间（到现在）。"
+     "a": 2,
+     "e": "llevar + 时间（到现在）。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     }
    ]
   },
@@ -318,50 +468,74 @@
       {
        "s": "¿Qué le ocurre a Li Shiqing en la serie?",
        "o": [
-        "Pierde la memoria.",
+        "Se convierte en otra persona.",
         "Queda atrapada en un bucle temporal.",
         "Viaja al pasado lejano.",
-        "Se convierte en otra persona."
+        "Pierde la memoria."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "está atrapada en un bucle temporal"
+       "ev": "está atrapada en un bucle temporal",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué recuerdan los protagonistas cada vez que el bucle se reinicia?",
        "o": [
-        "Nada.",
-        "Lo ocurrido en los intentos anteriores.",
+        "El futuro.",
         "Solo su nombre.",
-        "El futuro."
+        "Nada.",
+        "Lo ocurrido en los intentos anteriores."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "recuerdan lo que había ocurrido en los intentos anteriores"
+       "ev": "recuerdan lo que había ocurrido en los intentos anteriores",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué hacían los espectadores mientras se emitía la serie?",
        "o": [
-        "Apagaban la tele.",
         "Compartían teorías en las redes.",
+        "Escribían cartas.",
         "Viajaban en autobús.",
-        "Escribían cartas."
+        "Apagaban la tele."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "miles de espectadores compartían sus teorías en las redes"
+       "ev": "miles de espectadores compartían sus teorías en las redes",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué efecto tuvo el papel en la carrera de Zhao Jinmai?",
        "o": [
-        "La alejó de la interpretación.",
         "La convirtió en una de las actrices más populares de su generación.",
-        "Ninguno.",
-        "La llevó a Hollywood."
+        "La llevó a Hollywood.",
+        "La alejó de la interpretación.",
+        "Ninguno."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "en una de las actrices más populares de su generación"
+       "ev": "en una de las actrices más populares de su generación",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       }
      ]
     },
@@ -379,13 +553,19 @@
        "s": "¿Dónde se estrenó «Cherry Amber»?",
        "o": [
         "En Netflix.",
-        "En Youku.",
         "En el cine.",
-        "En la radio."
+        "En la radio.",
+        "En Youku."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "se estrenó en Youku el 14 de julio de 2025"
+       "ev": "se estrenó en Youku el 14 de julio de 2025",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "¿En qué época está ambientada la serie?",
@@ -397,31 +577,49 @@
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "ambientada a principios de los años 2000"
+       "ev": "ambientada a principios de los años 2000",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Dónde habían coincidido antes los dos protagonistas?",
        "o": [
-        "En «Reset».",
-        "En «Love Game in Eastern Fantasy».",
         "En «La Tierra errante».",
+        "En «Love Game in Eastern Fantasy».",
+        "En «Reset».",
         "En ninguna otra obra."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "ya habían coincidido en «Love Game in Eastern Fantasy»"
+       "ev": "ya habían coincidido en «Love Game in Eastern Fantasy»",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué despertó la serie en los espectadores más jóvenes?",
        "o": [
-        "Miedo.",
-        "Curiosidad por la vida de sus padres.",
+        "Interés por la ciencia.",
         "Aburrimiento.",
-        "Interés por la ciencia."
+        "Curiosidad por la vida de sus padres.",
+        "Miedo."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "despertó curiosidad por la vida de sus padres"
+       "ev": "despertó curiosidad por la vida de sus padres",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       }
      ]
     },
@@ -439,49 +637,73 @@
        "s": "¿Qué dificultad tienen muchos actores que empiezan de niños?",
        "o": [
         "Ganar poco dinero.",
-        "Que el público los vea como adultos.",
         "Aprender idiomas.",
-        "Viajar mucho."
+        "Viajar mucho.",
+        "Que el público los vea como adultos."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "tienen dificultades para que el público los vea como adultos"
+       "ev": "tienen dificultades para que el público los vea como adultos",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "Según los expertos, ¿qué NO es una característica de los que se mantienen?",
        "o": [
-        "Una familia que protege su vida privada.",
+        "Mostrar nuevas facetas.",
         "Una formación sólida.",
-        "Elegir siempre el mismo tipo de papel.",
-        "Mostrar nuevas facetas."
+        "Una familia que protege su vida privada.",
+        "Elegir siempre el mismo tipo de papel."
        ],
-       "a": 2,
+       "a": 3,
        "e": "第二段。",
-       "ev": "la capacidad de elegir papeles que les permitan mostrar nuevas facetas"
+       "ev": "la capacidad de elegir papeles que les permitan mostrar nuevas facetas",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué significa «lleva años trabajando»?",
        "o": [
-        "Trabajó hace años.",
         "Trabaja desde hace años y sigue haciéndolo.",
-        "Dejó de trabajar.",
-        "Trabajará durante años."
+        "Trabajará durante años.",
+        "Trabajó hace años.",
+        "Dejó de trabajar."
        ],
-       "a": 1,
+       "a": 0,
        "e": "llevar + 时间 + 副动词。",
-       "ev": "lleva años trabajando con jóvenes artistas"
+       "ev": "lleva años trabajando con jóvenes artistas",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "Según la psicóloga, ¿qué te mantiene en la profesión?",
        "o": [
         "La suerte.",
-        "La paciencia y la capacidad de cambiar sin perderte.",
         "La fama.",
-        "El dinero."
+        "El dinero.",
+        "La paciencia y la capacidad de cambiar sin perderte."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段引语。",
-       "ev": "lo que te mantiene dentro es la paciencia y la capacidad de cambiar"
+       "ev": "lo que te mantiene dentro es la paciencia y la capacidad de cambiar",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       }
      ]
     }
@@ -500,35 +722,44 @@
     "Llevo años recomendándola a mis amigos, y todavía no se ha quejado nadie. {4}"
    ],
    "options": [
-    "Mi hermana mayor la había visto antes y no paraba de hablar de ella.",
-    "Sin embargo, después del tercer bucle ya no podía dejar de verla.",
-    "Había visto quince episodios seguidos y no me sentía nada cansada.",
-    "La que más me gustó fue «Cherry Amber», porque me recordaba a las fotos de mis padres.",
-    "Al contrario: algunos me han dado las gracias.",
     "Nunca he visto una serie china.",
-    "Hace dos años que odio las series de misterio."
+    "Hace dos años que odio las series de misterio.",
+    "Mi hermana mayor la había visto antes y no paraba de hablar de ella.",
+    "Había visto quince episodios seguidos y no me sentía nada cansada.",
+    "Al contrario: algunos me han dado las gracias.",
+    "La que más me gustó fue «Cherry Amber», porque me recordaba a las fotos de mis padres.",
+    "Sin embargo, después del tercer bucle ya no podía dejar de verla."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 2,
      "e": "与“第一次看”呼应：姐姐先看过（过去完成时）。"
     },
     {
-     "a": 1,
+     "a": 6,
      "e": "与“原以为普通”形成转折。"
     },
     {
-     "a": 2,
+     "a": 3,
      "e": "与“凌晨三点”呼应。"
     },
     {
-     "a": 3,
+     "a": 5,
      "e": "与“看了她几乎所有剧”呼应。"
     },
     {
      "a": 4,
      "e": "与“没人抱怨”呼应。"
     }
+   ],
+   "p": [
+    5,
+    6,
+    0,
+    2,
+    4,
+    3,
+    1
    ]
   },
   {
@@ -740,5 +971,6 @@
    "v.",
    "报名参加"
   ]
- ]
+ ],
+ "ver": 2
 }

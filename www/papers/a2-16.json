@@ -23,89 +23,137 @@
      "s": "En los años cincuenta, la gente de Jeju ___ del mar.",
      "o": [
       "vivía",
-      "vivió ya",
       "ha vivido",
-      "vive"
+      "vive",
+      "vivió ya"
      ],
      "a": 0,
-     "e": "过去长期的生活方式，未完成过去时。"
+     "e": "过去长期的生活方式，未完成过去时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Ae-sun ___ ser poeta cuando era niña.",
      "o": [
       "quería",
-      "quiso",
       "ha querido",
-      "quiere"
+      "quiere",
+      "quiso"
      ],
      "a": 0,
-     "e": "小时候的愿望，背景。"
+     "e": "小时候的愿望，背景。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Gwan-sik siempre la ___ en silencio.",
      "o": [
-      "ayudaba",
       "ayudó",
       "ha ayudado",
+      "ayudaba",
       "ayuda"
      ],
-     "a": 0,
-     "e": "siempre + 过去的习惯。"
+     "a": 2,
+     "e": "siempre + 过去的习惯。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Este mes ___ (yo) la serie dos veces.",
      "o": [
-      "he visto",
       "vi",
-      "veía",
-      "veo"
+      "veo",
+      "he visto",
+      "veía"
      ],
-     "a": 0,
-     "e": "este mes，现在完成时。"
+     "a": 2,
+     "e": "este mes，现在完成时。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "¿Ya ___ (tú) el último episodio?",
      "o": [
-      "has visto",
-      "viste ayer",
       "veías",
-      "ves"
+      "ves",
+      "viste ayer",
+      "has visto"
      ],
-     "a": 0,
-     "e": "ya + 现在完成时。"
+     "a": 3,
+     "e": "ya + 现在完成时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "La serie tiene 16 episodios y es ___ larga que otras.",
      "o": [
-      "más",
       "muy",
+      "más",
       "tan",
       "mejor"
      ],
-     "a": 0,
-     "e": "más … que。"
+     "a": 1,
+     "e": "más … que。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Mi abuela ___ mucho cuando vio el final.",
      "o": [
       "lloró",
-      "lloraba",
       "ha llorado",
-      "llora"
+      "llora",
+      "lloraba"
      ],
      "a": 0,
-     "e": "一次性反应，简单过去时。"
+     "e": "一次性反应，简单过去时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Nunca ___ (yo) una historia tan bonita.",
      "o": [
-      "he visto",
-      "vi",
+      "ver",
       "veía",
-      "ver"
+      "he visto",
+      "vi"
      ],
-     "a": 0,
-     "e": "nunca + 现在完成时表示经历。"
+     "a": 2,
+     "e": "nunca + 现在完成时表示经历。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     }
    ]
   },
@@ -123,83 +171,131 @@
    "items": [
     {
      "o": [
-      "empieza",
-      "empezaba",
+      "ha empezado",
       "empezó",
-      "ha empezado"
+      "empieza",
+      "empezaba"
      ],
-     "a": 0,
-     "e": "介绍剧情用现在时。"
+     "a": 2,
+     "e": "介绍剧情用现在时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "soñaba con",
-      "soñó",
       "sueña",
-      "ha soñado"
+      "soñaba con",
+      "ha soñado",
+      "soñó"
      ],
-     "a": 0,
-     "e": "soñar con = 梦想；过去持续的愿望。"
+     "a": 1,
+     "e": "soñar con = 梦想；过去持续的愿望。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "era",
+      "es",
       "estaba",
       "fue",
-      "es"
+      "era"
      ],
-     "a": 0,
-     "e": "家境贫穷是长期状态，ser pobre，背景用 era。"
+     "a": 3,
+     "e": "家境贫穷是长期状态，ser pobre，背景用 era。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
+      "quiere",
       "quería",
       "quiso",
-      "quiere",
       "ha querido"
      ],
-     "a": 0,
-     "e": "从小一直爱着她：持续状态。"
+     "a": 1,
+     "e": "从小一直爱着她：持续状态。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
       "interpretan",
       "interpretaban",
-      "interpretaron",
-      "interpretan a"
+      "interpretan a",
+      "interpretaron"
      ],
      "a": 0,
-     "e": "介绍现在仍成立的事实，现在时。"
+     "e": "介绍现在仍成立的事实，现在时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "fue",
       "estuvo",
       "era",
+      "fue",
       "ha sido"
      ],
-     "a": 2,
-     "e": "描写过去的情况，未完成过去时 era。"
+     "a": 1,
+     "e": "描写过去的情况，未完成过去时 era。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
+      "ha habido",
       "había",
       "hubo",
-      "hay",
-      "ha habido"
+      "hay"
      ],
-     "a": 0,
-     "e": "haber 的未完成过去时 había，描写背景。"
+     "a": 1,
+     "e": "haber 的未完成过去时 había，描写背景。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "hemos visto",
       "vimos",
       "veíamos",
+      "hemos visto",
       "veremos"
      ],
-     "a": 0,
-     "e": "este año，现在完成时。"
+     "a": 2,
+     "e": "este año，现在完成时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -222,50 +318,74 @@
       {
        "s": "¿Cómo publicó Netflix los episodios?",
        "o": [
+        "Uno cada día.",
         "Todos el mismo día.",
         "En cuatro partes, una por semana.",
-        "Uno cada día.",
         "Uno cada mes."
        ],
-       "a": 1,
+       "a": 2,
        "e": "en cuatro partes, una por semana。",
-       "ev": "en cuatro partes, una por semana"
+       "ev": "en cuatro partes, una por semana",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué quiere ser Ae-sun?",
        "o": [
         "Actriz.",
         "Poeta.",
-        "Médica.",
-        "Pescadora."
+        "Pescadora.",
+        "Médica."
        ],
        "a": 1,
        "e": "Ae-sun, quiere ser poeta。",
-       "ev": "quiere ser poeta"
+       "ev": "quiere ser poeta",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Cuántos años de historia muestra la serie?",
        "o": [
         "Diez.",
         "Veinte.",
-        "Más de cincuenta.",
-        "Cien."
+        "Cien.",
+        "Más de cincuenta."
        ],
-       "a": 2,
+       "a": 3,
        "e": "más de cincuenta años de su historia。",
-       "ev": "más de cincuenta años de su historia"
+       "ev": "más de cincuenta años de su historia",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué dijeron muchos espectadores?",
        "o": [
         "Que era aburrida.",
-        "Que lloraron en todos los episodios.",
         "Que era muy corta.",
-        "Que no la entendían."
+        "Que no la entendían.",
+        "Que lloraron en todos los episodios."
        ],
-       "a": 1,
+       "a": 3,
        "e": "lloraron en todos los episodios。",
-       "ev": "lloraron en todos los episodios"
+       "ev": "lloraron en todos los episodios",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -283,50 +403,74 @@
       {
        "s": "¿Qué hacía la abuela de niña?",
        "o": [
-        "Iba al cine.",
         "Ayudaba con las vacas.",
-        "Estudiaba piano.",
-        "Trabajaba en una tienda."
+        "Trabajaba en una tienda.",
+        "Iba al cine.",
+        "Estudiaba piano."
        ],
-       "a": 1,
+       "a": 0,
        "e": "se levantaba a las seis para ayudar … con las vacas。",
-       "ev": "para ayudar a sus padres con las vacas"
+       "ev": "para ayudar a sus padres con las vacas",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Dónde conoció a su marido?",
        "o": [
-        "En el río.",
-        "En un baile.",
         "En el colegio.",
-        "En un café."
+        "En el río.",
+        "En un café.",
+        "En un baile."
        ],
-       "a": 1,
+       "a": 3,
        "e": "conoció a mi abuelo en un baile。",
-       "ev": "conoció a mi abuelo en un baile"
+       "ev": "conoció a mi abuelo en un baile",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Cómo era el abuelo?",
        "o": [
-        "Tímido.",
-        "Muy hablador.",
+        "Rico.",
         "Muy buen bailarín.",
-        "Rico."
+        "Muy hablador.",
+        "Tímido."
        ],
-       "a": 0,
+       "a": 3,
        "e": "Él era tímido y no sabía bailar。",
-       "ev": "Él era tímido"
+       "ev": "Él era tímido",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué edad ha cumplido la abuela este año?",
        "o": [
-        "Sesenta.",
-        "Setenta.",
         "Ochenta.",
-        "Noventa."
+        "Noventa.",
+        "Setenta.",
+        "Sesenta."
        ],
-       "a": 2,
+       "a": 0,
        "e": "ha cumplido ochenta años。",
-       "ev": "ha cumplido ochenta años"
+       "ev": "ha cumplido ochenta años",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       }
      ]
     }
@@ -459,5 +603,6 @@
    "坦白",
    "Me ha confesado algo."
   ]
- ]
+ ],
+ "ver": 2
 }

@@ -21,35 +21,53 @@
     {
      "s": "«Pursuit of Jade» ___ en Netflix el 6 de marzo de 2026.",
      "o": [
-      "fue estrenada",
       "estrenó",
+      "fue estrenada",
       "se estrenaron",
       "fue estrenado por"
      ],
-     "a": 0,
-     "e": "ser + 过去分词，与主语阴阳性一致（la serie）。"
+     "a": 1,
+     "e": "ser + 过去分词，与主语阴阳性一致（la serie）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "En 2026 ___ cinco series chinas en el top 10 mundial de Netflix.",
      "o": [
-      "se colocaron",
-      "se colocó",
       "fueron colocado",
-      "colocaron se"
+      "colocaron se",
+      "se colocaron",
+      "se colocó"
      ],
-     "a": 0,
-     "e": "“自复”被动句：动词与复数主语一致。"
+     "a": 2,
+     "e": "“自复”被动句：动词与复数主语一致。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "___ que el interés por las series chinas seguirá creciendo.",
      "o": [
-      "Se espera",
       "Se esperan",
+      "Esperan se",
       "Es esperado",
-      "Esperan se"
+      "Se espera"
      ],
-     "a": 0,
-     "e": "无人称 se + que 从句：单数。"
+     "a": 3,
+     "e": "无人称 se + que 从句：单数。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Los subtítulos ___ a muchos idiomas.",
@@ -60,128 +78,200 @@
       "se tradujo"
      ],
      "a": 0,
-     "e": "los subtítulos（阳性复数）→ traducidos。"
+     "e": "los subtítulos（阳性复数）→ traducidos。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "En muchos países ___ series asiáticas cada vez más.",
      "o": [
-      "se ven",
-      "se ve",
+      "ven se",
       "son vista",
-      "ven se"
+      "se ve",
+      "se ven"
      ],
-     "a": 0,
-     "e": "se + 第三人称复数（主语 series）。"
+     "a": 3,
+     "e": "se + 第三人称复数（主语 series）。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "El récord ___ por «The Early Spring» en agosto.",
      "o": [
+      "fue batida",
       "fue batido",
-      "se batió por",
       "batió",
-      "fue batida"
+      "se batió por"
      ],
-     "a": 0,
-     "e": "有施事者时用 ser + 过去分词 + por；se 被动句一般不加 por。"
+     "a": 1,
+     "e": "有施事者时用 ser + 过去分词 + por；se 被动句一般不加 por。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "___ a los actores en el aeropuerto con pancartas.",
      "o": [
-      "Se recibió",
       "Se recibieron",
+      "Se recibió",
       "Fue recibido",
       "Recibió se"
      ],
-     "a": 0,
-     "e": "无人称 se + a + 人：动词用单数。"
+     "a": 1,
+     "e": "无人称 se + a + 人：动词用单数。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "La noticia ___ publicada en varios medios internacionales.",
      "o": [
       "fue",
-      "se",
+      "había",
       "estuvo",
-      "había"
+      "se"
      ],
      "a": 0,
-     "e": "ser + 过去分词（被动）。"
+     "e": "ser + 过去分词（被动）。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Cuando llegamos, las entradas ya ___ vendidas.",
      "o": [
       "estaban",
-      "fueron",
+      "eran",
       "se",
-      "eran"
+      "fueron"
      ],
      "a": 0,
-     "e": "estar + 过去分词：动作结果的状态。"
+     "e": "estar + 过去分词：动作结果的状态。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Según el informe, la serie ___ vista más de siete millones de veces.",
      "o": [
-      "ha sido",
-      "ha estado",
       "se ha",
-      "han sido"
+      "ha sido",
+      "han sido",
+      "ha estado"
      ],
-     "a": 0,
-     "e": "现在完成时被动：ha sido + 过去分词。"
+     "a": 1,
+     "e": "现在完成时被动：ha sido + 过去分词。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "En el texto ___ que el éxito se debe a varios factores.",
      "o": [
       "se afirma",
-      "se afirman",
       "es afirmado",
+      "se afirman",
       "afirma se"
      ],
      "a": 0,
-     "e": "学术语体中常见的无人称 se。"
+     "e": "学术语体中常见的无人称 se。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Las series de época ___ por su vestuario y sus paisajes.",
      "o": [
       "son admiradas",
+      "admiran",
       "son admirados",
-      "se admiran por",
-      "admiran"
+      "se admiran por"
      ],
      "a": 0,
-     "e": "series（阴性复数）→ admiradas。"
+     "e": "series（阴性复数）→ admiradas。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "No ___ por qué algunas series triunfan y otras no.",
      "o": [
       "se sabe",
       "se saben",
-      "es sabido",
-      "saben se"
+      "saben se",
+      "es sabido"
      ],
      "a": 0,
-     "e": "无人称 se：单数。"
+     "e": "无人称 se：单数。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "El acuerdo será ___ el próximo mes.",
      "o": [
+      "firmada",
       "firmado",
       "firmando",
-      "firmar",
-      "firmada"
+      "firmar"
      ],
-     "a": 0,
-     "e": "将来时被动：será + 过去分词（el acuerdo → firmado）。"
+     "a": 1,
+     "e": "将来时被动：será + 过去分词（el acuerdo → firmado）。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "Esta serie ___ adaptada de una novela publicada en internet.",
      "o": [
-      "fue",
-      "se",
       "estaba",
+      "se",
+      "fue",
       "ha"
      ],
-     "a": 0,
-     "e": "fue adaptada：被动。"
+     "a": 2,
+     "e": "fue adaptada：被动。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -199,103 +289,163 @@
    "items": [
     {
      "o": [
-      "será",
-      "fue",
       "es",
-      "era"
+      "fue",
+      "era",
+      "será"
      ],
-     "a": 0,
-     "e": "将来时被动：será recordado。"
+     "a": 3,
+     "e": "将来时被动：será recordado。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "se colocaron",
-      "se colocó",
+      "fueron colocado",
       "colocaron",
-      "fueron colocado"
+      "se colocaron",
+      "se colocó"
      ],
-     "a": 0,
-     "e": "自复被动：主语复数。"
+     "a": 2,
+     "e": "自复被动：主语复数。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "se estrenó",
       "fue estrenado",
+      "se estrenó",
       "estrenaron",
       "se estrenaron"
      ],
-     "a": 0,
-     "e": "la serie 单数 → se estrenó（不能用阳性 estrenado）。"
+     "a": 1,
+     "e": "la serie 单数 → se estrenó（不能用阳性 estrenado）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "fue lanzada",
-      "fue lanzado",
       "se lanzaron",
-      "lanzó"
+      "lanzó",
+      "fue lanzado",
+      "fue lanzada"
      ],
-     "a": 0,
-     "e": "la serie → lanzada。"
+     "a": 3,
+     "e": "la serie → lanzada。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "figuraba",
-      "figuraban",
       "figuró por",
-      "era figurada"
+      "figuraba",
+      "era figurada",
+      "figuraban"
      ],
-     "a": 0,
-     "e": "主语 la serie：单数，背景描述用过去未完成时。"
+     "a": 1,
+     "e": "主语 la serie：单数，背景描述用过去未完成时。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "o": [
       "fue logrado",
       "fue lograda",
-      "se logró por",
-      "logró"
+      "logró",
+      "se logró por"
      ],
      "a": 0,
-     "e": "el mayor éxito（阳性）→ fue logrado por。"
+     "e": "el mayor éxito（阳性）→ fue logrado por。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "subió",
-      "fue subida",
+      "subieron",
       "se subieron",
-      "subieron"
+      "subió",
+      "fue subida"
      ],
-     "a": 0,
-     "e": "主动语态：la serie subió al número 2。"
+     "a": 2,
+     "e": "主动语态：la serie subió al número 2。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "acumuló",
-      "fue acumulado",
       "se acumularon",
+      "fue acumulado",
+      "acumuló",
       "acumularon"
      ],
-     "a": 0,
-     "e": "主动：la serie acumuló…"
+     "a": 2,
+     "e": "主动：la serie acumuló…",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "o": [
       "se limita",
+      "limita",
       "se limitan",
-      "es limitada",
-      "limita"
+      "es limitada"
      ],
      "a": 0,
-     "e": "el éxito no se limita a…"
+     "e": "el éxito no se limita a…",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "se encuentran",
       "se encuentra",
-      "son encontrado",
-      "encuentran se"
+      "encuentran se",
+      "se encuentran",
+      "son encontrado"
      ],
-     "a": 0,
-     "e": "主语 dramas（复数）→ se encuentran。"
+     "a": 2,
+     "e": "主语 dramas（复数）→ se encuentran。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     }
    ]
   },
@@ -318,50 +468,74 @@
       {
        "s": "¿Cuántas series chinas habían entrado en ese top 10 el año anterior?",
        "o": [
-        "Ninguna.",
-        "Una.",
         "Tres.",
-        "Cinco."
+        "Una.",
+        "Cinco.",
+        "Ninguna."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第一段。",
-       "ev": "frente a ninguna el año anterior"
+       "ev": "frente a ninguna el año anterior",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué serie obtuvo los mejores resultados?",
        "o": [
-        "«Pursuit of Jade».",
         "«Jia Jin Chai».",
         "«The Early Spring».",
+        "«Pursuit of Jade».",
         "No se dice."
        ],
-       "a": 2,
+       "a": 1,
        "e": "第二段。",
-       "ev": "La que obtuvo mejores resultados fue «The Early Spring»"
+       "ev": "La que obtuvo mejores resultados fue «The Early Spring»",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Cuántas visualizaciones aproximadas tuvo «Jia Jin Chai»?",
        "o": [
-        "7 millones.",
         "8 millones.",
         "9,7 millones.",
+        "7 millones.",
         "10 millones."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "con unos 8 millones"
+       "ev": "con unos 8 millones",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué indicaba el estudio citado?",
        "o": [
         "Que en Asia se ven pocas series chinas.",
-        "Que los espectadores asiáticos dedicaban casi ocho horas al mes a series chinas.",
         "Que las series chinas solo se ven en China.",
+        "Que los espectadores asiáticos dedicaban casi ocho horas al mes a series chinas.",
         "Que Netflix dejará de emitirlas."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "dedicaban de media casi ocho horas al mes"
+       "ev": "dedicaban de media casi ocho horas al mes",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       }
      ]
     },
@@ -379,49 +553,73 @@
        "s": "¿Qué ventaja tuvo el lanzamiento simultáneo, según los analistas?",
        "o": [
         "Abarató la producción.",
-        "Redujo la piratería.",
         "Aumentó el número de episodios.",
-        "Cambió el final."
+        "Cambió el final.",
+        "Redujo la piratería."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "redujo la piratería"
+       "ev": "redujo la piratería",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Qué puesto alcanzó «Pursuit of Jade» en Corea del Sur?",
        "o": [
+        "El décimo.",
         "El primero.",
-        "El segundo.",
         "El quinto.",
-        "El décimo."
+        "El segundo."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "llegó al segundo puesto en Corea del Sur"
+       "ev": "llegó al segundo puesto en Corea del Sur",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Qué tipo de serie es «The Early Spring»?",
        "o": [
-        "Histórica.",
         "Un drama urbano.",
+        "Histórica.",
         "De terror.",
         "De ciencia ficción."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "un drama urbano protagonizado por Jing Boran y Sun Qian"
+       "ev": "un drama urbano protagonizado por Jing Boran y Sun Qian",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué demostró «The Early Spring»?",
        "o": [
-        "Que solo interesan las series de época.",
-        "Que las historias urbanas también pueden cruzar fronteras.",
         "Que el público prefiere las películas.",
-        "Que las series largas no funcionan."
+        "Que las series largas no funcionan.",
+        "Que las historias urbanas también pueden cruzar fronteras.",
+        "Que solo interesan las series de época."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "también pueden cruzar fronteras"
+       "ev": "también pueden cruzar fronteras",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       }
      ]
     },
@@ -438,50 +636,74 @@
       {
        "s": "¿Por qué los subtítulos deben ser breves?",
        "o": [
+        "Porque los actores hablan poco.",
         "Porque son caros.",
-        "Porque el espectador tiene poco tiempo para leerlos.",
         "Porque lo exige la ley.",
-        "Porque los actores hablan poco."
+        "Porque el espectador tiene poco tiempo para leerlos."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "el espectador solo tiene unos segundos para leerlos"
+       "ev": "el espectador solo tiene unos segundos para leerlos",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Qué dificulta la traducción de las series de época?",
        "o": [
-        "Los efectos especiales.",
+        "La duración de los episodios.",
         "Los títulos, proverbios y referencias históricas.",
-        "La música.",
-        "La duración de los episodios."
+        "Los efectos especiales.",
+        "La música."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "los títulos nobiliarios, los proverbios y las referencias históricas"
+       "ev": "los títulos nobiliarios, los proverbios y las referencias históricas",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué significa «se pasan horas» en la cita?",
        "o": [
-        "Alguien en general pasa horas (impersonal).",
-        "Las horas pasan solas.",
+        "Se pierden las horas.",
         "Se pasea durante horas.",
-        "Se pierden las horas."
+        "Alguien en general pasa horas (impersonal).",
+        "Las horas pasan solas."
        ],
-       "a": 0,
+       "a": 2,
        "e": "无人称 se。",
-       "ev": "A veces se pasan horas buscando la palabra exacta"
+       "ev": "A veces se pasan horas buscando la palabra exacta",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué se ha comprobado, según el texto?",
        "o": [
         "Que la traducción no importa.",
-        "Que una buena traducción influye en el éxito de una serie.",
+        "Que las series largas fracasan.",
         "Que los espectadores prefieren el doblaje.",
-        "Que las series largas fracasan."
+        "Que una buena traducción influye en el éxito de una serie."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "una buena traducción influye directamente en el éxito"
+       "ev": "una buena traducción influye directamente en el éxito",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       }
      ]
     }
@@ -500,35 +722,44 @@
     "En conclusión, se puede afirmar que las series chinas han dejado de ser un fenómeno local. {4}"
    ],
    "options": [
+    "Me encanta ver series en el sofá con mi gato.",
+    "Ninguna serie china ha sido vista nunca fuera de Asia.",
     "El objetivo de este trabajo es explicar por qué cada vez se ven más series chinas fuera de China.",
-    "Según estos datos, en 2026 cinco series chinas fueron incluidas en el top 10 mundial de Netflix.",
+    "Se recomienda, por tanto, seguir estudiando este fenómeno en los próximos años.",
     "De ellos, más de la mitad afirmó haber visto al menos una serie china el último año.",
     "La mayoría de los encuestados declaró que los subtítulos les resultaban suficientes.",
-    "Se recomienda, por tanto, seguir estudiando este fenómeno en los próximos años.",
-    "Me encanta ver series en el sofá con mi gato.",
-    "Ninguna serie china ha sido vista nunca fuera de Asia."
+    "Según estos datos, en 2026 cinco series chinas fueron incluidas en el top 10 mundial de Netflix."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 2,
      "e": "报告开头：说明目的。"
     },
     {
-     "a": 1,
+     "a": 6,
      "e": "与“分析了数据”呼应。"
     },
     {
-     "a": 2,
+     "a": 4,
      "e": "与“做了问卷调查”呼应。"
     },
     {
-     "a": 3,
+     "a": 5,
      "e": "与“语言不是障碍”呼应。"
     },
     {
-     "a": 4,
+     "a": 3,
      "e": "结论后的建议。"
     }
+   ],
+   "p": [
+    5,
+    6,
+    0,
+    4,
+    2,
+    3,
+    1
    ]
   },
   {
@@ -746,5 +977,6 @@
    "v.",
    "上瘾，入迷"
   ]
- ]
+ ],
+ "ver": 2
 }

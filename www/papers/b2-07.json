@@ -21,35 +21,53 @@
     {
      "s": "Para finales de 2027, el grupo ___ su primera gira mundial.",
      "o": [
-      "habrá terminado",
-      "habría terminado",
+      "hubiera terminado",
       "terminaba",
-      "hubiera terminado"
+      "habría terminado",
+      "habrá terminado"
      ],
-     "a": 0,
-     "e": "para + 将来时间点：将来完成时（届时将已完成）。"
+     "a": 3,
+     "e": "para + 将来时间点：将来完成时（届时将已完成）。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "¿Dónde estará Martin? ___ ya al estudio.",
      "o": [
-      "Habrá ido",
-      "Habría ido",
       "Ha ido ya",
+      "Habría ido",
+      "Habrá ido",
       "Hubiera ido"
      ],
-     "a": 0,
-     "e": "对过去刚完成动作的推测：将来完成时（大概已经去了）。"
+     "a": 2,
+     "e": "对过去刚完成动作的推测：将来完成时（大概已经去了）。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Sin aquel primer premio, quizá no ___ tanta confianza.",
      "o": [
+      "tienen",
       "habrían tenido",
-      "habrán tenido",
       "tendrán",
-      "tienen"
+      "habrán tenido"
      ],
-     "a": 0,
-     "e": "与过去事实相反的结果：条件完成时。"
+     "a": 1,
+     "e": "与过去事实相反的结果：条件完成时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Me dijo que para junio ___ el nuevo álbum.",
@@ -60,128 +78,200 @@
       "grabaron"
      ],
      "a": 0,
-     "e": "转述过去所说的“将来完成”：条件完成时。"
+     "e": "转述过去所说的“将来完成”：条件完成时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "No contesta al teléfono; ___ dormido.",
      "o": [
-      "se habrá quedado",
-      "se habría quedado",
+      "se hubiera quedado",
       "se queda",
-      "se hubiera quedado"
+      "se habrá quedado",
+      "se habría quedado"
      ],
-     "a": 0,
-     "e": "推测：将来完成时。"
+     "a": 2,
+     "e": "推测：将来完成时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Yo, en tu lugar, ___ las entradas antes.",
      "o": [
       "habría comprado",
+      "compraba",
       "habré comprado",
-      "compraré",
-      "compraba"
+      "compraré"
      ],
      "a": 0,
-     "e": "对过去的建议/遗憾：条件完成时。"
+     "e": "对过去的建议/遗憾：条件完成时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Cuando llegues, ya ___ el ensayo.",
      "o": [
-      "habrán empezado",
-      "habrían empezado",
       "empiezan",
-      "empezaban"
+      "empezaban",
+      "habrían empezado",
+      "habrán empezado"
      ],
-     "a": 0,
-     "e": "将来某时之前完成：将来完成时。"
+     "a": 3,
+     "e": "将来某时之前完成：将来完成时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Si hubieran debutado antes, ___ menos experiencia.",
      "o": [
       "habrían tenido",
-      "habrán tenido",
+      "tuvieron",
       "tendrán",
-      "tuvieron"
+      "habrán tenido"
      ],
      "a": 0,
-     "e": "si + 虚拟式过去完成时，主句条件完成时。"
+     "e": "si + 虚拟式过去完成时，主句条件完成时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "El fan estaba seguro de que, para entonces, el grupo ___ famoso.",
      "o": [
+      "se hace",
       "se habría hecho",
       "se habrá hecho",
-      "se hace",
       "se hizo"
      ],
-     "a": 0,
-     "e": "过去视角的将来完成：条件完成时。"
+     "a": 1,
+     "e": "过去视角的将来完成：条件完成时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "¿Quién ___ escrito esta letra tan buena? Seguro que fue James.",
      "o": [
+      "ha",
       "habrá",
       "habría",
-      "ha",
       "hubiera"
      ],
-     "a": 0,
-     "e": "推测过去：将来完成时。"
+     "a": 1,
+     "e": "推测过去：将来完成时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Dentro de diez años, ___ cientos de canciones.",
      "o": [
       "habrán compuesto",
-      "habrían compuesto",
       "componían",
-      "compusieron"
+      "compusieron",
+      "habrían compuesto"
      ],
      "a": 0,
-     "e": "dentro de + 时间：将来完成时。"
+     "e": "dentro de + 时间：将来完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Con un poco más de tiempo, ___ terminado la coreografía.",
      "o": [
-      "habríamos",
-      "habremos",
+      "hubiéramos",
       "hemos",
-      "hubiéramos"
+      "habremos",
+      "habríamos"
      ],
-     "a": 0,
-     "e": "假设（与过去事实相反）：条件完成时。"
+     "a": 3,
+     "e": "假设（与过去事实相反）：条件完成时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Calculo que a estas horas ya ___ al aeropuerto de Tokio.",
      "o": [
-      "habrán llegado",
-      "habrían llegado",
       "llegaban",
-      "hubieran llegado"
+      "habrían llegado",
+      "hubieran llegado",
+      "habrán llegado"
      ],
-     "a": 0,
-     "e": "推测：将来完成时。"
+     "a": 3,
+     "e": "推测：将来完成时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "De haberlo sabido, ___ a verlos a Los Ángeles.",
      "o": [
       "habría ido",
       "habré ido",
-      "iré",
-      "iba"
+      "iba",
+      "iré"
      ],
      "a": 0,
-     "e": "de + 完成时原形 = si lo hubiera sabido；主句条件完成时。"
+     "e": "de + 完成时原形 = si lo hubiera sabido；主句条件完成时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "Pensé que a esa hora ya ___ el concierto.",
      "o": [
-      "habría empezado",
+      "empezará",
       "habrá empezado",
-      "empieza",
-      "empezará"
+      "habría empezado",
+      "empieza"
      ],
-     "a": 0,
-     "e": "过去的推测：条件完成时。"
+     "a": 2,
+     "e": "过去的推测：条件完成时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     }
    ]
   },
@@ -200,33 +290,51 @@
    "items": [
     {
      "o": [
-      "habían ganado",
+      "hubieran ganado",
       "habrán ganado",
       "ganarán",
-      "hubieran ganado"
+      "habían ganado"
      ],
-     "a": 0,
-     "e": "过去某时之前已完成：过去完成时。"
+     "a": 3,
+     "e": "过去某时之前已完成：过去完成时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "habrá",
       "habría",
+      "habrá",
       "ha",
       "hubiera"
      ],
-     "a": 0,
-     "e": "对将来的推测：将来完成时（届时将已取得什么）。"
+     "a": 1,
+     "e": "对将来的推测：将来完成时（届时将已取得什么）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "hubiera escrito",
-      "escribiera ya",
+      "ha escrito",
       "habría escrito",
-      "ha escrito"
+      "escribiera ya",
+      "hubiera escrito"
      ],
-     "a": 0,
-     "e": "与过去事实相反：si + 虚拟式过去完成时。"
+     "a": 3,
+     "e": "与过去事实相反：si + 虚拟式过去完成时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
@@ -236,67 +344,109 @@
       "es"
      ],
      "a": 0,
-     "e": "主句：条件完成时。"
+     "e": "主句：条件完成时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
+      "era",
       "habría sido",
       "habrá sido",
-      "fue",
-      "era"
+      "fue"
      ],
-     "a": 0,
-     "e": "与过去事实相反的假设结果：条件完成时。"
+     "a": 1,
+     "e": "与过去事实相反的假设结果：条件完成时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "habrán creado",
       "habrían creado",
       "crearon",
-      "crean"
+      "crean",
+      "habrán creado"
      ],
-     "a": 0,
-     "e": "para + 将来时间点：将来完成时。"
+     "a": 3,
+     "e": "para + 将来时间点：将来完成时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "habrán escrito",
+      "escriben",
       "habrían escrito",
-      "escribieron",
-      "escriben"
+      "habrán escrito",
+      "escribieron"
      ],
-     "a": 0,
-     "e": "与上一空并列：将来完成时。"
+     "a": 2,
+     "e": "与上一空并列：将来完成时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
       "habrán tomado",
-      "habrían tomado",
       "tomaron",
-      "toman"
+      "toman",
+      "habrían tomado"
      ],
      "a": 0,
-     "e": "对将来的推测：将来完成时。"
+     "e": "对将来的推测：将来完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "habrían hecho",
-      "habrán hecho",
       "hacían",
-      "harán"
+      "habrán hecho",
+      "harán",
+      "habrían hecho"
      ],
-     "a": 0,
-     "e": "与现实相反的条件 + 条件完成时。"
+     "a": 3,
+     "e": "与现实相反的条件 + 条件完成时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "habrá",
       "habría",
       "ha",
+      "habrá",
       "hubiera"
      ],
-     "a": 0,
-     "e": "dentro de unos años + 将来完成时。"
+     "a": 2,
+     "e": "dentro de unos años + 将来完成时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿Dónde recibió el grupo su primer premio estadounidense?",
        "o": [
-        "En Nueva York.",
         "En Los Ángeles.",
         "En Chicago.",
-        "En Seúl."
+        "En Seúl.",
+        "En Nueva York."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "recibió en Los Ángeles su primer galardón estadounidense"
+       "ev": "recibió en Los Ángeles su primer galardón estadounidense",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué efecto tuvo «GREENGREEN»?",
        "o": [
+        "No se publicó.",
         "Fue un fracaso.",
         "Consolidó al grupo.",
-        "Provocó su separación.",
-        "No se publicó."
+        "Provocó su separación."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "lo consolidó"
+       "ev": "lo consolidó",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cuándo ganaron el premio a Grabación del Año?",
        "o": [
-        "En marzo de 2026.",
-        "En julio de 2026, once meses después del debut.",
+        "En diciembre de 2026.",
         "En 2025.",
-        "En diciembre de 2026."
+        "En julio de 2026, once meses después del debut.",
+        "En marzo de 2026."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "En julio de 2026, once meses después de su debut"
+       "ev": "En julio de 2026, once meses después de su debut",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Por qué son especiales los premios para los miembros?",
        "o": [
-        "Porque son de oro.",
-        "Porque las canciones nacen de su propio trabajo creativo.",
         "Porque son los primeros de HYBE.",
+        "Porque las canciones nacen de su propio trabajo creativo.",
+        "Porque son de oro.",
         "Porque los votan sus familias."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "las canciones nacen de su propio trabajo creativo"
+       "ev": "las canciones nacen de su propio trabajo creativo",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -381,48 +555,72 @@
        "o": [
         "Porque la industria cambia de forma imprevisible.",
         "Porque los grupos son secretos.",
-        "Porque no hay datos.",
-        "Porque está prohibido."
+        "Porque está prohibido.",
+        "Porque no hay datos."
        ],
        "a": 0,
        "e": "第一段。",
-       "ev": "difícilmente habría acertado"
+       "ev": "difícilmente habría acertado",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué habría parecido ciencia ficción en 2015?",
        "o": [
-        "Los discos de vinilo.",
         "Las plataformas de vídeo corto y la IA, entre otras cosas.",
         "La radio.",
+        "Los discos de vinilo.",
         "Los conciertos."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "las plataformas de vídeo corto, la inteligencia artificial y las giras en estadios"
+       "ev": "las plataformas de vídeo corto, la inteligencia artificial y las giras en estadios",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "Según los analistas, ¿qué habrá pasado para 2030?",
        "o": [
         "Los grupos habrán desaparecido.",
         "Los grupos habrán incorporado herramientas digitales.",
-        "Nadie escuchará música.",
-        "Solo habrá música en inglés."
+        "Solo habrá música en inglés.",
+        "Nadie escuchará música."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "la mayoría de los grupos habrán incorporado herramientas digitales"
+       "ev": "la mayoría de los grupos habrán incorporado herramientas digitales",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué no se atreve a predecir nadie?",
        "o": [
         "El precio de las entradas.",
-        "Qué canciones se habrán convertido en clásicos.",
         "El número de fans.",
+        "Qué canciones se habrán convertido en clásicos.",
         "La edad de los artistas."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "qué canciones se habrán convertido en clásicos"
+       "ev": "qué canciones se habrán convertido en clásicos",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿Qué hacía falta antes para producir una canción profesional?",
        "o": [
-        "Un móvil.",
-        "Un estudio caro y técnicos.",
         "Una guitarra.",
+        "Un estudio caro y técnicos.",
+        "Un móvil.",
         "Nada."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "hacía falta un estudio caro y un equipo de técnicos"
+       "ev": "hacía falta un estudio caro y un equipo de técnicos",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué ha permitido la «democratización»?",
        "o": [
-        "Que surjan talentos que antes habrían pasado desapercibidos.",
-        "Que las canciones sean más caras.",
         "Que desaparezcan los estudios.",
+        "Que las canciones sean más caras.",
+        "Que surjan talentos que antes habrían pasado desapercibidos.",
         "Que todos sean famosos."
        ],
-       "a": 0,
+       "a": 2,
        "e": "第二段。",
-       "ev": "ha permitido que surjan talentos que, en otra época, habrían pasado desapercibidos"
+       "ev": "ha permitido que surjan talentos que, en otra época, habrían pasado desapercibidos",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué advierten los profesores de música?",
        "o": [
+        "Que el K-pop es fácil.",
         "Que la tecnología no sustituye la formación.",
-        "Que nadie debe componer.",
         "Que los ordenadores son caros.",
-        "Que el K-pop es fácil."
+        "Que nadie debe componer."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第三段。",
-       "ev": "la tecnología no sustituye la formación"
+       "ev": "la tecnología no sustituye la formación",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Qué expresa «habrían llegado mucho más lejos»?",
        "o": [
         "Una certeza sobre el futuro.",
-        "Una hipótesis sobre el pasado.",
+        "Un deseo presente.",
         "Una orden.",
-        "Un deseo presente."
+        "Una hipótesis sobre el pasado."
        ],
-       "a": 1,
+       "a": 3,
        "e": "条件完成时表示对过去的假设。",
-       "ev": "muchos jóvenes habrían llegado mucho más lejos"
+       "ev": "muchos jóvenes habrían llegado mucho más lejos",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       }
      ]
     }
@@ -501,21 +723,21 @@
     "Y, si no has conseguido todo lo que imaginabas, no te preocupes. {4}"
    ],
    "options": [
-    "Me pregunto cuántas cosas habrán cambiado en tu vida.",
     "Espero que hayas elegido una carrera que de verdad te guste, y no la que esperaban los demás.",
-    "Si no lo has hecho, ¿a qué esperas? Siempre decías que querías ver un concierto allí.",
     "Llevas años diciendo que lo harás, así que espero que por fin te hayas decidido.",
+    "Si no lo has hecho, ¿a qué esperas? Siempre decías que querías ver un concierto allí.",
+    "Nunca me ha gustado la música.",
     "Lo importante es que hayas disfrutado del camino.",
     "Las cartas al futuro están prohibidas en mi instituto.",
-    "Nunca me ha gustado la música."
+    "Me pregunto cuántas cosas habrán cambiado en tu vida."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 6,
      "e": "开头：好奇十年后的变化。"
     },
     {
-     "a": 1,
+     "a": 0,
      "e": "与“大学毕业”呼应。"
     },
     {
@@ -523,13 +745,22 @@
      "e": "与“去过首尔”呼应。"
     },
     {
-     "a": 3,
+     "a": 1,
      "e": "与“学乐器”呼应。"
     },
     {
      "a": 4,
      "e": "安慰：享受过程。"
     }
+   ],
+   "p": [
+    1,
+    3,
+    2,
+    6,
+    4,
+    5,
+    0
    ]
   },
   {
@@ -741,5 +972,6 @@
    "n.f.",
    "唱片公司"
   ]
- ]
+ ],
+ "ver": 2
 }

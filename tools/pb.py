@@ -52,6 +52,8 @@ def save(id, level, no, title, theme, focus, units, sections, points, vocab, min
     if os.path.exists(old):
         o = json.load(open(old))
         if 'explain' in o: p['explain'] = o['explain']
+    from shuf import shuffle_paper
+    shuffle_paper(p, remap_explain=False)
     json.dump(p, open(old, 'w'), ensure_ascii=False, indent=1)
 
 def index():

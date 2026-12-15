@@ -22,90 +22,138 @@
     {
      "s": "Soy fan de ITZY ___ 2019.",
      "o": [
-      "desde",
       "durante",
-      "hace",
-      "para"
+      "desde",
+      "para",
+      "hace"
      ],
-     "a": 0,
-     "e": "从某年起到现在：desde。"
+     "a": 1,
+     "e": "从某年起到现在：desde。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "ITZY debutó ___ más de siete años.",
      "o": [
-      "hace",
       "desde",
+      "por",
       "durante",
-      "por"
+      "hace"
      ],
-     "a": 0,
-     "e": "hace + 时段 = ……之前。"
+     "a": 3,
+     "e": "hace + 时段 = ……之前。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Practicamos el baile ___ tres horas sin parar.",
      "o": [
       "durante",
-      "desde",
       "hace",
+      "desde",
       "hasta"
      ],
      "a": 0,
-     "e": "持续多久：durante。"
+     "e": "持续多久：durante。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Estudio coreano ___ entender sus canciones.",
      "o": [
       "para",
-      "por",
       "desde",
+      "por",
       "hasta"
      ],
      "a": 0,
-     "e": "目的：para + 原形。"
+     "e": "目的：para + 原形。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Gracias ___ venir a nuestro concierto.",
      "o": [
-      "por",
-      "para",
+      "a",
       "de",
-      "a"
+      "por",
+      "para"
      ],
-     "a": 0,
-     "e": "gracias por + 原因。"
+     "a": 2,
+     "e": "gracias por + 原因。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Ayer ___ (yo) la coreografía de «Dalla Dalla».",
      "o": [
-      "aprendí",
       "aprendía",
-      "aprendo",
-      "he aprendido"
+      "he aprendido",
+      "aprendí",
+      "aprendo"
      ],
-     "a": 0,
-     "e": "ayer + 一次性完成，-er 动词 yo：-í。"
+     "a": 2,
+     "e": "ayer + 一次性完成，-er 动词 yo：-í。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "El concierto terminó ___ las once de la noche.",
      "o": [
       "a",
-      "en",
+      "desde",
       "por",
-      "desde"
+      "en"
      ],
      "a": 0,
-     "e": "在几点：a las once。"
+     "e": "在几点：a las once。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Esta camiseta es ___ ti. ¡Feliz cumpleaños!",
      "o": [
-      "para",
       "por",
+      "para",
       "de",
       "a"
      ],
-     "a": 0,
-     "e": "给某人（对象）：para ti。"
+     "a": 1,
+     "e": "给某人（对象）：para ti。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -123,63 +171,99 @@
    "items": [
     {
      "o": [
-      "debutó",
       "debutaba",
+      "debutó",
       "debuta",
       "ha debutado"
      ],
-     "a": 0,
-     "e": "具体日期，简单过去时。"
+     "a": 1,
+     "e": "具体日期，简单过去时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "ayudan",
       "ayudaron",
       "ayudaba",
+      "ayudan",
       "ayudar"
      ],
-     "a": 0,
-     "e": "现在仍然成立的事实，现在时复数。"
+     "a": 2,
+     "e": "现在仍然成立的事实，现在时复数。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "por",
+      "hasta",
       "para",
-      "desde",
-      "hasta"
+      "por",
+      "desde"
      ],
-     "a": 0,
-     "e": "通过某人（途径）：por mi prima。"
+     "a": 2,
+     "e": "通过某人（途径）：por mi prima。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
       "gustó",
-      "gustaron",
+      "gusta",
       "gustaba",
-      "gusta"
+      "gustaron"
      ],
      "a": 0,
-     "e": "me gustó（那个视频，单数，一次性）。"
+     "e": "me gustó（那个视频，单数，一次性）。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "Durante",
-      "Desde",
       "Hace",
-      "Para"
+      "Para",
+      "Desde",
+      "Durante"
      ],
-     "a": 0,
-     "e": "在那一周期间：durante esa semana。"
+     "a": 3,
+     "e": "在那一周期间：durante esa semana。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "por",
       "para",
+      "desde",
       "en",
-      "desde"
+      "por"
      ],
-     "a": 0,
-     "e": "por la mañana = 在早上。"
+     "a": 3,
+     "e": "por la mañana = 在早上。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
@@ -189,17 +273,29 @@
       "desde"
      ],
      "a": 0,
-     "e": "为了/给同学们跳：para mis compañeros。"
+     "e": "为了/给同学们跳：para mis compañeros。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
+      "más bueno",
       "mejor",
       "más bien",
-      "más bueno",
       "el mejor"
      ],
-     "a": 0,
-     "e": "bien 的比较级 mejor。"
+     "a": 1,
+     "e": "bien 的比较级 mejor。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     }
    ]
   },
@@ -229,43 +325,67 @@
        ],
        "a": 0,
        "e": "famoso por su energía en el escenario。",
-       "ev": "famoso por su energía en el escenario"
+       "ev": "famoso por su energía en el escenario",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Quién tiene una voz grave?",
        "o": [
-        "Yeji.",
-        "Ryujin.",
         "Lia.",
-        "Yuna."
+        "Yuna.",
+        "Yeji.",
+        "Ryujin."
        ],
-       "a": 1,
+       "a": 3,
        "e": "Ryujin … una voz grave。",
-       "ev": "Ryujin tiene un estilo muy seguro y una voz grave"
+       "ev": "Ryujin tiene un estilo muy seguro y una voz grave",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Cómo se llaman sus fans?",
        "o": [
-        "ARMY.",
         "BLINK.",
         "MIDZY.",
-        "DIVE."
+        "DIVE.",
+        "ARMY."
        ],
-       "a": 2,
+       "a": 1,
        "e": "Sus fans se llaman MIDZY。",
-       "ev": "Sus fans se llaman MIDZY"
+       "ev": "Sus fans se llaman MIDZY",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "Según el texto, Chaeryeong ___.",
        "o": [
         "es la líder",
-        "baila muy bien desde niña",
         "canta las notas más difíciles",
-        "es la mayor"
+        "es la mayor",
+        "baila muy bien desde niña"
        ],
-       "a": 1,
+       "a": 3,
        "e": "es una gran bailarina desde niña。",
-       "ev": "es una gran bailarina desde niña"
+       "ev": "es una gran bailarina desde niña",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -283,38 +403,56 @@
       {
        "s": "¿Cuánto tiempo puede bailar cada grupo como máximo?",
        "o": [
-        "Dos minutos.",
+        "Diez minutos.",
         "Cuatro minutos.",
-        "Seis minutos.",
-        "Diez minutos."
+        "Dos minutos.",
+        "Seis minutos."
        ],
        "a": 1,
        "e": "durante un máximo de cuatro minutos。",
-       "ev": "durante un máximo de cuatro minutos"
+       "ev": "durante un máximo de cuatro minutos",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Cómo se hace la inscripción?",
        "o": [
-        "Por teléfono.",
-        "Por internet.",
         "En el centro cultural.",
-        "Por carta."
+        "Por teléfono.",
+        "Por carta.",
+        "Por internet."
        ],
-       "a": 1,
+       "a": 3,
        "e": "Inscripción: por internet。",
-       "ev": "Inscripción: por internet"
+       "ev": "Inscripción: por internet",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Qué recibe el segundo grupo?",
        "o": [
         "300 euros y entradas.",
+        "Un viaje.",
         "150 euros.",
-        "Solo una camiseta.",
-        "Un viaje."
+        "Solo una camiseta."
        ],
-       "a": 1,
+       "a": 2,
        "e": "El segundo gana 150 euros。",
-       "ev": "El segundo gana 150 euros"
+       "ev": "El segundo gana 150 euros",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué frase es VERDADERA?",
@@ -326,7 +464,13 @@
        ],
        "a": 2,
        "e": "Todos los participantes reciben una camiseta。",
-       "ev": "Todos los participantes reciben una camiseta"
+       "ev": "Todos los participantes reciben una camiseta",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     }
@@ -459,5 +603,6 @@
    "得第二名",
    "Quedamos segundas."
   ]
- ]
+ ],
+ "ver": 2
 }

@@ -21,167 +21,257 @@
     {
      "s": "Song Weilong es el actor ___ protagoniza «骄阳似我».",
      "o": [
-      "que",
       "quien",
+      "que",
       "cual",
       "donde"
      ],
-     "a": 0,
-     "e": "限定性从句指人最常用 que。"
+     "a": 1,
+     "e": "限定性从句指人最常用 que。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "La serie ___ vi ayer era muy romántica.",
      "o": [
-      "que",
       "quien",
-      "donde",
-      "cuyo"
+      "que",
+      "cuyo",
+      "donde"
      ],
-     "a": 0,
-     "e": "指物用 que。"
+     "a": 1,
+     "e": "指物用 que。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Esta es la ciudad ___ se rodó la serie.",
      "o": [
-      "donde",
-      "que",
       "quien",
+      "que",
+      "donde",
       "cual"
      ],
-     "a": 0,
-     "e": "地点用 donde（= en la que）。"
+     "a": 2,
+     "e": "地点用 donde（= en la que）。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "No entiendo ___ dices.",
      "o": [
-      "lo que",
       "que",
+      "lo que",
       "el que",
       "cual"
      ],
-     "a": 0,
-     "e": "“你说的东西”：lo que（中性）。"
+     "a": 1,
+     "e": "“你说的东西”：lo que（中性）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "La actriz con ___ trabajó es Zhao Jinmai.",
      "o": [
-      "quien",
-      "que",
       "donde",
-      "cuya"
+      "quien",
+      "cuya",
+      "que"
      ],
-     "a": 0,
-     "e": "介词后指人：con quien / con la que。"
+     "a": 1,
+     "e": "介词后指人：con quien / con la que。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Mi amiga, ___ vive en Shanghái, vio el rodaje.",
      "o": [
+      "lo que",
       "que",
       "cual",
-      "donde",
-      "lo que"
+      "donde"
      ],
-     "a": 0,
-     "e": "非限定从句指人：que / quien。"
+     "a": 1,
+     "e": "非限定从句指人：que / quien。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "El papel por ___ es más conocido es Ling Xiao.",
      "o": [
-      "el que",
-      "que",
+      "donde",
       "quien",
-      "donde"
+      "que",
+      "el que"
      ],
-     "a": 0,
-     "e": "介词 + 阳性名词：por el que。"
+     "a": 3,
+     "e": "介词 + 阳性名词：por el que。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Todo ___ necesitas es paciencia.",
      "o": [
       "lo que",
+      "quien",
       "que",
-      "el que",
-      "quien"
+      "el que"
      ],
      "a": 0,
-     "e": "todo lo que = 你需要的一切。"
+     "e": "todo lo que = 你需要的一切。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Los fans ___ esperaban en la puerta gritaron su nombre.",
      "o": [
-      "que",
       "cuales",
-      "cuyos",
-      "donde"
+      "donde",
+      "que",
+      "cuyos"
      ],
-     "a": 0,
-     "e": "限定性从句一般用 que。"
+     "a": 2,
+     "e": "限定性从句一般用 que。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Es el restaurante en ___ comimos con el equipo.",
      "o": [
+      "que",
       "el que",
       "la que",
-      "que",
       "quien"
      ],
-     "a": 0,
-     "e": "restaurante 阳性：en el que。"
+     "a": 1,
+     "e": "restaurante 阳性：en el que。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "___ quiera ir al estreno, que se apunte aquí.",
      "o": [
-      "Quien",
-      "Que",
       "Lo que",
-      "Donde"
+      "Que",
+      "Donde",
+      "Quien"
      ],
-     "a": 0,
-     "e": "泛指“谁……”：Quien quiera…"
+     "a": 3,
+     "e": "泛指“谁……”：Quien quiera…",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Ella es la chica de ___ te hablé.",
      "o": [
-      "la que",
-      "que",
       "lo que",
-      "el que"
+      "que",
+      "el que",
+      "la que"
      ],
-     "a": 0,
-     "e": "chica 阴性 + 介词 de：de la que。"
+     "a": 3,
+     "e": "chica 阴性 + 介词 de：de la que。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Me regaló un póster, ___ me hizo muy feliz.",
      "o": [
-      "lo que",
-      "que",
       "el que",
-      "cual"
+      "que",
+      "cual",
+      "lo que"
      ],
-     "a": 0,
-     "e": "指代前面整件事：lo que。"
+     "a": 3,
+     "e": "指代前面整件事：lo que。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Las fotos ___ subió a Weibo tienen millones de «me gusta».",
      "o": [
-      "que",
-      "quien",
+      "lo que",
       "donde",
-      "lo que"
+      "quien",
+      "que"
      ],
-     "a": 0,
-     "e": "指物 que。"
+     "a": 3,
+     "e": "指物 que。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Es un actor a ___ admiro mucho.",
      "o": [
-      "quien",
       "que",
       "donde",
+      "quien",
       "lo que"
      ],
-     "a": 0,
-     "e": "介词 a + 人：a quien / al que。"
+     "a": 2,
+     "e": "介词 a + 人：a quien / al que。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -200,72 +290,114 @@
     {
      "o": [
       "que",
+      "cual",
       "quien",
-      "donde",
-      "cual"
-     ],
-     "a": 0,
-     "e": "指人限定从句：que。"
-    },
-    {
-     "o": [
-      "que",
-      "quien",
-      "el cual",
       "donde"
      ],
      "a": 0,
-     "e": "指人：que。"
+     "e": "指人限定从句：que。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "las que",
       "que",
-      "donde que",
+      "el cual",
+      "donde",
       "quien"
      ],
      "a": 0,
-     "e": "escenas 阴性复数 + en：en las que。"
+     "e": "指人：que。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
       "que",
       "quien",
+      "donde que",
+      "las que"
+     ],
+     "a": 3,
+     "e": "escenas 阴性复数 + en：en las que。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "que",
       "donde",
+      "quien",
       "cuya"
      ],
      "a": 0,
-     "e": "指物 que（serie 是 protagoniza 的宾语）。"
+     "e": "指物 que（serie 是 protagoniza 的宾语）。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
       "lo que",
-      "que",
       "el que",
+      "que",
       "la que"
      ],
      "a": 0,
-     "e": "指代前面整件事：lo que。"
+     "e": "指代前面整件事：lo que。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "que",
       "cual",
-      "quien",
-      "donde"
+      "que",
+      "donde",
+      "quien"
      ],
-     "a": 0,
-     "e": "Lo que + 从句：lo que más valoran。"
+     "a": 1,
+     "e": "Lo que + 从句：lo que más valoran。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "que",
       "cual",
       "donde",
+      "que",
       "lo que"
      ],
-     "a": 0,
-     "e": "非限定从句指人：que / quien。"
+     "a": 2,
+     "e": "非限定从句指人：que / quien。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
@@ -275,27 +407,45 @@
       "quien"
      ],
      "a": 0,
-     "e": "actor 阳性：con el que（“和他一起成长”）。"
+     "e": "actor 阳性：con el que（“和他一起成长”）。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "que",
-      "quien",
-      "cual",
-      "donde"
-     ],
-     "a": 0,
-     "e": "de las que：personas 阴性复数。"
-    },
-    {
-     "o": [
-      "que",
-      "cual",
       "donde",
-      "lo que"
+      "quien",
+      "que",
+      "cual"
      ],
-     "a": 0,
-     "e": "非限定从句指人。"
+     "a": 2,
+     "e": "de las que：personas 阴性复数。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "donde",
+      "que",
+      "lo que",
+      "cual"
+     ],
+     "a": 1,
+     "e": "非限定从句指人。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -318,50 +468,74 @@
       {
        "s": "¿Dónde se estrenó la serie?",
        "o": [
-        "En Youku.",
-        "En Tencent Video.",
         "En Mango TV.",
-        "En Netflix."
+        "En Netflix.",
+        "En Tencent Video.",
+        "En Youku."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "se estrenó en Tencent Video en diciembre de 2025"
+       "ev": "se estrenó en Tencent Video en diciembre de 2025",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué dicen las listas de 2026?",
        "o": [
-        "Que la serie fue un fracaso.",
         "Que estaba entre las cinco primeras.",
         "Que fue la última.",
+        "Que la serie fue un fracaso.",
         "Que no tenía datos."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "colocaron «骄阳似我» entre las cinco primeras"
+       "ev": "colocaron «骄阳似我» entre las cinco primeras",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué periodo de la vida cuenta la historia?",
        "o": [
-        "Solo la infancia.",
-        "De la adolescencia a la vida adulta.",
         "Solo la vejez.",
-        "Un solo día."
+        "Un solo día.",
+        "De la adolescencia a la vida adulta.",
+        "Solo la infancia."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "empieza en la adolescencia y continúa en la vida adulta"
+       "ev": "empieza en la adolescencia y continúa en la vida adulta",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué destacan muchos espectadores?",
        "o": [
-        "La música.",
-        "La química entre los actores.",
         "Los efectos especiales.",
-        "Los paisajes."
+        "Los paisajes.",
+        "La música.",
+        "La química entre los actores."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "la química entre los dos actores"
+       "ev": "la química entre los dos actores",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       }
      ]
     },
@@ -379,49 +553,73 @@
        "s": "¿Qué es Hengdian?",
        "o": [
         "Un parque natural.",
-        "Uno de los estudios de cine más grandes del mundo.",
         "Una universidad.",
+        "Uno de los estudios de cine más grandes del mundo.",
         "Un museo de arte."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "uno de los estudios de cine más grandes del mundo"
+       "ev": "uno de los estudios de cine más grandes del mundo",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué pueden ver los turistas?",
        "o": [
         "Rodajes reales.",
-        "Partidos de fútbol.",
+        "Animales salvajes.",
         "Conciertos de K-pop.",
-        "Animales salvajes."
+        "Partidos de fútbol."
        ],
        "a": 0,
        "e": "第二段。",
-       "ev": "pueden ver rodajes reales"
+       "ev": "pueden ver rodajes reales",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Por qué llegan extras de todo el país?",
        "o": [
         "Para hacer turismo.",
-        "Con la esperanza de conseguir un papel importante.",
         "Para estudiar.",
-        "Para vender comida."
+        "Para vender comida.",
+        "Con la esperanza de conseguir un papel importante."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "con la esperanza de conseguir un papel importante"
+       "ev": "con la esperanza de conseguir un papel importante",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Cuándo es mejor ir?",
        "o": [
-        "Los fines de semana.",
         "Entre semana.",
-        "En vacaciones.",
-        "De noche."
+        "Los fines de semana.",
+        "De noche.",
+        "En vacaciones."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "lo mejor es ir entre semana"
+       "ev": "lo mejor es ir entre semana",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       }
      ]
     },
@@ -438,50 +636,74 @@
       {
        "s": "¿Qué tienen en común los tres niños?",
        "o": [
+        "Son vecinos famosos.",
         "Son hermanos de sangre.",
         "Crecen juntos como hermanos.",
-        "Van al mismo colegio de baile.",
-        "Son vecinos famosos."
+        "Van al mismo colegio de baile."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "crecen juntos como hermanos aunque no comparten la misma sangre"
+       "ev": "crecen juntos como hermanos aunque no comparten la misma sangre",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué personaje interpretaba Song Weilong?",
        "o": [
-        "A Ling Xiao.",
         "Al padre.",
-        "Al profesor.",
-        "No se dice."
+        "A Ling Xiao.",
+        "No se dice.",
+        "Al profesor."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第一段。",
-       "ev": "Song Weilong interpretaba a Ling Xiao"
+       "ev": "Song Weilong interpretaba a Ling Xiao",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Cuál es el mensaje de la serie?",
        "o": [
-        "La familia es solo la de sangre.",
-        "La familia también son quienes te cuidan.",
         "Hay que vivir solo.",
-        "Los amigos no importan."
+        "La familia es solo la de sangre.",
+        "Los amigos no importan.",
+        "La familia también son quienes te cuidan."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "sino también aquellas que te cuidan y te acompañan"
+       "ev": "sino también aquellas que te cuidan y te acompañan",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Qué significa «una especie de abrazo» en el texto?",
        "o": [
-        "Un regalo físico.",
         "Un consuelo emocional.",
-        "Una canción.",
-        "Una crítica."
+        "Una crítica.",
+        "Un regalo físico.",
+        "Una canción."
        ],
-       "a": 1,
+       "a": 0,
        "e": "比喻：情感上的安慰。",
-       "ev": "la serie fue una especie de abrazo"
+       "ev": "la serie fue una especie de abrazo",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       }
      ]
     }
@@ -500,35 +722,44 @@
     "Por último, comenta los episodios con otros fans en el idioma que estás aprendiendo. {4}"
    ],
    "options": [
-    "Estos son algunos consejos que funcionan.",
     "Lo que ya sabes de la trama te ayudará a entender los diálogos.",
-    "Las palabras que oyes muchas veces son las más útiles.",
-    "Lo que dices en voz alta se queda mejor en la memoria.",
+    "Los subtítulos que llevan errores son divertidos.",
     "Las personas con las que hablas también te enseñarán palabras nuevas.",
-    "La serie que más me gusta es de 2019.",
-    "Los subtítulos que llevan errores son divertidos."
+    "Las palabras que oyes muchas veces son las más útiles.",
+    "Estos son algunos consejos que funcionan.",
+    "Lo que dices en voz alta se queda mejor en la memoria.",
+    "La serie que más me gusta es de 2019."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 4,
      "e": "总起句。"
     },
     {
-     "a": 1,
+     "a": 0,
      "e": "解释为什么选已看过的剧。"
     },
     {
-     "a": 2,
+     "a": 3,
      "e": "解释为什么记重复的表达。"
     },
     {
-     "a": 3,
+     "a": 5,
      "e": "解释大声重复的好处。"
     },
     {
-     "a": 4,
+     "a": 2,
      "e": "解释与粉丝交流的好处。"
     }
+   ],
+   "p": [
+    1,
+    6,
+    4,
+    2,
+    0,
+    3,
+    5
    ]
   },
   {
@@ -752,5 +983,6 @@
    "晕倒",
    "¡Casi me desmayo!"
   ]
- ]
+ ],
+ "ver": 2
 }

@@ -21,167 +21,257 @@
     {
      "s": "Por favor, ___ (tú) el móvil durante la clase.",
      "o": [
-      "apaga",
-      "apagas",
+      "apagues",
       "apague",
-      "apagues"
+      "apaga",
+      "apagas"
      ],
-     "a": 0,
-     "e": "tú 的肯定命令式 = 第三人称单数现在时：apaga。"
+     "a": 2,
+     "e": "tú 的肯定命令式 = 第三人称单数现在时：apaga。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "No ___ (tú) en los pasillos.",
      "o": [
-      "corras",
+      "corra",
       "corre",
-      "corres",
-      "corra"
+      "corras",
+      "corres"
      ],
-     "a": 0,
-     "e": "否定命令式用虚拟式：no corras。"
+     "a": 2,
+     "e": "否定命令式用虚拟式：no corras。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Chicos, ___ los libros en la página 20.",
      "o": [
       "abrid",
+      "abráis",
       "abrir",
-      "abrís",
-      "abráis"
+      "abrís"
      ],
      "a": 0,
-     "e": "vosotros 肯定命令式：原形去 -r 加 -d：abrid。"
+     "e": "vosotros 肯定命令式：原形去 -r 加 -d：abrid。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Señor director, ___ (usted) asiento, por favor.",
      "o": [
       "tome",
-      "toma",
       "tomas",
+      "toma",
       "tomad"
      ],
      "a": 0,
-     "e": "usted 命令式 = 虚拟式：tome。"
+     "e": "usted 命令式 = 虚拟式：tome。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Si tienes un problema, ___ a un profesor.",
      "o": [
       "díselo",
       "dísele",
-      "dilo se",
-      "se lo di"
+      "se lo di",
+      "dilo se"
      ],
      "a": 0,
-     "e": "肯定命令式代词后置并连写：díselo（se + lo）。"
+     "e": "肯定命令式代词后置并连写：díselo（se + lo）。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "No ___ (vosotros) eso en clase.",
      "o": [
-      "hagáis",
-      "haced",
       "hacéis",
-      "hagas"
+      "hagas",
+      "haced",
+      "hagáis"
      ],
-     "a": 0,
-     "e": "vosotros 否定命令式：no hagáis。"
+     "a": 3,
+     "e": "vosotros 否定命令式：no hagáis。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "___ (tú) aquí ahora mismo.",
      "o": [
-      "Ven",
       "Vienes",
+      "Ven",
       "Venga",
       "Vengas"
      ],
-     "a": 0,
-     "e": "venir 的 tú 命令式不规则：ven。"
+     "a": 1,
+     "e": "venir 的 tú 命令式不规则：ven。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "___ (tú) la verdad, por favor.",
      "o": [
-      "Di",
       "Dice",
+      "Dices",
       "Digas",
-      "Dices"
+      "Di"
      ],
-     "a": 0,
-     "e": "decir 的 tú 命令式：di。"
+     "a": 3,
+     "e": "decir 的 tú 命令式：di。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "No ___ (tú) tarde otra vez.",
      "o": [
-      "llegues",
-      "llegas",
       "llega",
-      "llegue"
+      "llegas",
+      "llegue",
+      "llegues"
      ],
-     "a": 0,
-     "e": "llegar 否定命令：no llegues（g → gu）。"
+     "a": 3,
+     "e": "llegar 否定命令：no llegues（g → gu）。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "El libro es de Ana. No ___ lo des a nadie más.",
      "o": [
       "se",
-      "le",
       "lo",
+      "le",
       "te"
      ],
      "a": 0,
-     "e": "le/les 在 lo/la 前变 se：no se lo des。"
+     "e": "le/les 在 lo/la 前变 se：no se lo des。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "___ (ustedes) con atención, por favor.",
      "o": [
+      "Escucha",
       "Escuchen",
-      "Escuchad",
       "Escuchan",
-      "Escucha"
+      "Escuchad"
      ],
-     "a": 0,
-     "e": "ustedes 命令式 = 虚拟式：escuchen。"
+     "a": 1,
+     "e": "ustedes 命令式 = 虚拟式：escuchen。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Levántate y ___ a clase.",
      "o": [
       "ve",
-      "vas",
       "vayas",
-      "id"
+      "id",
+      "vas"
      ],
      "a": 0,
-     "e": "ir 的 tú 命令式：ve。"
+     "e": "ir 的 tú 命令式：ve。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Pon la mochila en el suelo, no la ___ en la mesa.",
      "o": [
       "pongas",
+      "ponga",
       "pon",
-      "pones",
-      "ponga"
+      "pones"
      ],
      "a": 0,
-     "e": "否定命令：no la pongas。"
+     "e": "否定命令：no la pongas。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "___ (nosotros) un descanso de cinco minutos.",
      "o": [
-      "Hagamos",
-      "Hacemos",
       "Haced",
-      "Hagan"
+      "Hagan",
+      "Hagamos",
+      "Hacemos"
      ],
-     "a": 0,
-     "e": "nosotros 命令式 = 虚拟式：hagamos（让我们……）。"
+     "a": 2,
+     "e": "nosotros 命令式 = 虚拟式：hagamos（让我们……）。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Sé amable con tus compañeros y no les ___.",
      "o": [
+      "grita",
       "grites",
       "gritas",
-      "grita",
       "grite"
      ],
-     "a": 0,
-     "e": "否定命令：no les grites。"
+     "a": 1,
+     "e": "否定命令：no les grites。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     }
    ]
   },
@@ -200,83 +290,131 @@
    "items": [
     {
      "o": [
-      "recuperar",
-      "recupera",
       "recupere",
+      "recupera",
+      "recuperar",
       "recuperó"
      ],
-     "a": 0,
-     "e": "para + 原形。"
+     "a": 2,
+     "e": "para + 原形。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "o": [
+      "quería",
       "quiere",
       "quiera",
-      "querrá",
-      "quería"
+      "querrá"
      ],
-     "a": 0,
-     "e": "“想干什么就干什么”：hace lo que quiere。"
+     "a": 1,
+     "e": "“想干什么就干什么”：hace lo que quiere。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
-      "decirle",
-      "decirse",
+      "dile",
       "diciéndole",
-      "dile"
+      "decirse",
+      "decirle"
      ],
-     "a": 0,
-     "e": "atreverse a + 原形，代词后接：decirle。"
+     "a": 3,
+     "e": "atreverse a + 原形，代词后接：decirle。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "Guarda",
       "Guardas",
+      "Guardar",
       "Guardes",
-      "Guardar"
+      "Guarda"
      ],
-     "a": 0,
-     "e": "tú 肯定命令：guarda。"
+     "a": 3,
+     "e": "tú 肯定命令：guarda。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "escucha",
       "escuchas",
+      "escuchar",
       "escuches",
-      "escuchar"
+      "escucha"
      ],
-     "a": 0,
-     "e": "tú 肯定命令：escucha。"
+     "a": 3,
+     "e": "tú 肯定命令：escucha。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "esperes",
-      "esperas",
+      "esperar",
       "espera",
-      "esperar"
+      "esperes",
+      "esperas"
      ],
-     "a": 0,
-     "e": "否定命令：no esperes。"
+     "a": 2,
+     "e": "否定命令：no esperes。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
+      "encantaba",
       "encantó",
-      "encanté",
       "encantaron",
-      "encantaba"
+      "encanté"
      ],
-     "a": 0,
-     "e": "ver una historia 作主语，单数：encantó。"
+     "a": 1,
+     "e": "ver una historia 作主语，单数：encantó。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "os",
-      "se",
       "nos",
-      "les"
+      "les",
+      "se",
+      "os"
      ],
-     "a": 0,
-     "e": "preocuparse 的 vosotros 形式：no os preocupéis。"
+     "a": 3,
+     "e": "preocuparse 的 vosotros 形式：no os preocupéis。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
@@ -286,17 +424,29 @@
       "llame"
      ],
      "a": 0,
-     "e": "老师说“我会叫纳督察来”：将来时。"
+     "e": "老师说“我会叫纳督察来”：将来时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "se echó",
       "echó",
       "se echaba",
+      "se echó",
       "echaría"
      ],
-     "a": 0,
-     "e": "echarse a reír = 突然笑起来。"
+     "a": 2,
+     "e": "echarse a reír = 突然笑起来。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿En qué se basa la serie?",
        "o": [
-        "En una novela.",
-        "En un webtoon.",
+        "En una película.",
         "En una historia real.",
-        "En una película."
+        "En un webtoon.",
+        "En una novela."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "Está basada en un webtoon"
+       "ev": "Está basada en un webtoon",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Para qué crea el gobierno el departamento especial?",
        "o": [
         "Para proteger a los profesores.",
+        "Para organizar exámenes.",
         "Para cerrar colegios.",
-        "Para vigilar a los padres.",
-        "Para organizar exámenes."
+        "Para vigilar a los padres."
        ],
        "a": 0,
        "e": "第二段。",
-       "ev": "para proteger a los profesores"
+       "ev": "para proteger a los profesores",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cuál de estos casos NO se menciona?",
        "o": [
-        "Estudiantes violentos.",
-        "Padres que amenazan.",
         "Profesores que roban.",
+        "Padres que amenazan.",
+        "Estudiantes violentos.",
         "Mentiras en internet."
        ],
-       "a": 2,
+       "a": 0,
        "e": "文中没有提到老师偷东西。",
-       "ev": "estudiantes violentos, padres que amenazan a los profesores o alumnos que difunden mentiras"
+       "ev": "estudiantes violentos, padres que amenazan a los profesores o alumnos que difunden mentiras",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Cómo es Na Hwa-jin?",
        "o": [
-        "Grita mucho.",
-        "Tranquilo pero consigue respeto.",
         "Muy nervioso.",
-        "Débil."
+        "Débil.",
+        "Grita mucho.",
+        "Tranquilo pero consigue respeto."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "No grita ni pierde la calma, pero siempre consigue que los demás le respeten"
+       "ev": "No grita ni pierde la calma, pero siempre consigue que los demás le respeten",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       }
      ]
     },
@@ -381,50 +555,74 @@
       {
        "s": "¿Qué debes hacer si llegas tarde?",
        "o": [
-        "Entrar sin hablar.",
+        "Esperar fuera toda la clase.",
         "Pedir permiso antes de entrar.",
-        "Volver a casa.",
-        "Esperar fuera toda la clase."
+        "Entrar sin hablar.",
+        "Volver a casa."
        ],
        "a": 1,
        "e": "第 1 条。",
-       "ev": "Si llegas tarde, pide permiso antes de entrar"
+       "ev": "Si llegas tarde, pide permiso antes de entrar",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Dónde tienes que guardar el móvil?",
        "o": [
-        "En la mesa.",
-        "En la mochila.",
         "En el bolsillo.",
-        "En la secretaría."
+        "En la mochila.",
+        "En la secretaría.",
+        "En la mesa."
        ],
        "a": 1,
        "e": "第 2 条。",
-       "ev": "guárdalo en la mochila"
+       "ev": "guárdalo en la mochila",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "Si ves un caso de acoso, ¿qué puedes hacer?",
        "o": [
-        "Quedarte callado.",
         "Contárselo a un adulto o escribir al buzón anónimo.",
+        "Quedarte callado.",
         "Grabarlo con el móvil.",
         "Irte a casa."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第 5 条。",
-       "ev": "cuéntaselo a un adulto de confianza o escribe al buzón anónimo"
+       "ev": "cuéntaselo a un adulto de confianza o escribe al buzón anónimo",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "Según las normas, ¿qué es lo más importante?",
        "o": [
-        "Sacar buenas notas.",
-        "Pedir ayuda cuando la necesites.",
+        "No romper nada.",
         "Llegar pronto.",
-        "No romper nada."
+        "Sacar buenas notas.",
+        "Pedir ayuda cuando la necesites."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第 6 条。",
-       "ev": "pide ayuda cuando la necesites"
+       "ev": "pide ayuda cuando la necesites",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       }
      ]
     },
@@ -442,49 +640,73 @@
        "s": "¿Por qué celebraron la serie algunas asociaciones de profesores?",
        "o": [
         "Porque era gratis.",
-        "Porque hablaba de un problema que sufren los docentes.",
         "Porque era muy corta.",
+        "Porque hablaba de un problema que sufren los docentes.",
         "Porque salían profesores reales."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "celebraron que una serie popular hablara de este tema"
+       "ev": "celebraron que una serie popular hablara de este tema",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué critican algunos expertos?",
        "o": [
-        "Que es demasiado violenta.",
-        "Que es aburrida.",
         "Que los actores son jóvenes.",
+        "Que es aburrida.",
+        "Que es demasiado violenta.",
         "Que no tiene humor."
        ],
-       "a": 0,
+       "a": 2,
        "e": "第二段。",
-       "ev": "la serie es demasiado violenta"
+       "ev": "la serie es demasiado violenta",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "Según esos críticos, ¿cómo deberían resolverse los problemas?",
        "o": [
         "Con castigos duros.",
         "Con diálogo y apoyo psicológico.",
-        "Con más policía.",
-        "Cambiando de colegio."
+        "Cambiando de colegio.",
+        "Con más policía."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "con diálogo y apoyo psicológico"
+       "ev": "con diálogo y apoyo psicológico",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Cuál es la idea principal del último párrafo?",
        "o": [
-        "La serie es mala.",
-        "La serie ha abierto un debate importante.",
         "Los profesores deben dejar su trabajo.",
-        "Las escuelas son peligrosas."
+        "La serie ha abierto un debate importante.",
+        "Las escuelas son peligrosas.",
+        "La serie es mala."
        ],
        "a": 1,
        "e": "最后一段。",
-       "ev": "la serie ha abierto un debate importante"
+       "ev": "la serie ha abierto un debate importante",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       }
      ]
     }
@@ -503,25 +725,25 @@
     "Y sobre todo, sé tú mismo. {4} Con el tiempo, encontrarás a las personas que te valoran tal como eres."
    ],
    "options": [
+    "Compra todos los libros antes del verano.",
     "Sigue estos consejos y verás qué rápido te adaptas.",
     "No esperes a que los demás den el primer paso.",
-    "Allí conocerás a gente con tus mismas aficiones.",
     "Nadie nace sabiéndolo todo.",
-    "No intentes cambiar para gustar a todo el mundo.",
     "Los institutos nuevos siempre son mejores que los antiguos.",
-    "Compra todos los libros antes del verano."
+    "No intentes cambiar para gustar a todo el mundo.",
+    "Allí conocerás a gente con tus mismas aficiones."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 1,
      "e": "总起，引出下面的建议。"
     },
     {
-     "a": 1,
+     "a": 2,
      "e": "与“主动介绍自己”呼应。"
     },
     {
-     "a": 2,
+     "a": 6,
      "e": "解释参加课外活动的好处。"
     },
     {
@@ -529,9 +751,18 @@
      "e": "解释为什么不要怕问问题。"
     },
     {
-     "a": 4,
+     "a": 5,
      "e": "与“做你自己”呼应。"
     }
+   ],
+   "p": [
+    6,
+    0,
+    1,
+    3,
+    5,
+    4,
+    2
    ]
   },
   {
@@ -754,5 +985,6 @@
    "适应",
    "Te adaptarás rápido."
   ]
- ]
+ ],
+ "ver": 2
 }

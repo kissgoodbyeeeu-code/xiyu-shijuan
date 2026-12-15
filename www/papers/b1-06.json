@@ -21,167 +21,257 @@
     {
      "s": "En Corea ___ mucho K-pop en la radio.",
      "o": [
-      "se escucha",
       "se escuchan",
-      "escucha se",
-      "se escuchamos"
+      "se escuchamos",
+      "se escucha",
+      "escucha se"
      ],
-     "a": 0,
-     "e": "被动 se + 单数主语（K-pop）：se escucha。"
+     "a": 2,
+     "e": "被动 se + 单数主语（K-pop）：se escucha。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "s": "Las entradas ___ en mayo por internet.",
      "o": [
-      "se vendieron",
-      "se vendió",
       "vendieron se",
-      "se vendían a"
+      "se vendió",
+      "se vendían a",
+      "se vendieron"
      ],
-     "a": 0,
-     "e": "被动 se + 复数主语 las entradas：se vendieron。"
+     "a": 3,
+     "e": "被动 se + 复数主语 las entradas：se vendieron。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "¿Cómo ___ «aespa»? ¿Con «e» o con «æ»?",
      "o": [
       "se escribe",
       "se escriben",
-      "escribe se",
-      "se escribo"
+      "se escribo",
+      "escribe se"
      ],
      "a": 0,
-     "e": "无人称/被动：se escribe。"
+     "e": "无人称/被动：se escribe。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "En los conciertos no ___ entrar con comida.",
      "o": [
-      "se puede",
-      "se pueden",
+      "se podemos",
       "puede se",
-      "se podemos"
+      "se pueden",
+      "se puede"
      ],
-     "a": 0,
-     "e": "无人称 se + 第三人称单数：se puede + 原形。"
+     "a": 3,
+     "e": "无人称 se + 第三人称单数：se puede + 原形。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Desde el escenario ___ a miles de fans con lightsticks.",
      "o": [
-      "se veía",
-      "se veían",
+      "se vemos",
       "veían se",
-      "se vemos"
+      "se veía",
+      "se veían"
      ],
-     "a": 0,
-     "e": "人作宾语（a miles de fans）时用无人称单数：se veía a…"
+     "a": 2,
+     "e": "人作宾语（a miles de fans）时用无人称单数：se veía a…",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "___ que el nuevo álbum tendrá diez canciones.",
      "o": [
       "Se dice",
-      "Se dicen",
+      "Se decimos",
       "Dice se",
-      "Se decimos"
+      "Se dicen"
      ],
      "a": 0,
-     "e": "“据说”：Se dice que…"
+     "e": "“据说”：Se dice que…",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "En esta tienda ___ álbumes de K-pop.",
      "o": [
-      "se venden",
       "se vende",
-      "venden se",
-      "se vendemos"
+      "se venden",
+      "se vendemos",
+      "venden se"
      ],
-     "a": 0,
-     "e": "复数主语：se venden álbumes。"
+     "a": 1,
+     "e": "复数主语：se venden álbumes。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Aquí ___ muy bien: el sonido es perfecto.",
      "o": [
-      "se oye",
+      "se oímos",
       "se oyen",
-      "oye se",
-      "se oímos"
+      "se oye",
+      "oye se"
      ],
-     "a": 0,
-     "e": "无人称：se oye bien。"
+     "a": 2,
+     "e": "无人称：se oye bien。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "El tour ___ en Seúl y terminará en París.",
      "o": [
-      "empezará",
       "se empezarán",
+      "empezarán",
       "se empiezan",
-      "empezarán"
+      "empezará"
      ],
-     "a": 0,
-     "e": "这里 el tour 是主语，主动语态：empezará。"
+     "a": 3,
+     "e": "这里 el tour 是主语，主动语态：empezará。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "En España ___ a cenar muy tarde.",
      "o": [
       "se suele",
       "se suelen",
-      "suelen se",
-      "se solemos"
+      "se solemos",
+      "suelen se"
      ],
      "a": 0,
-     "e": "无人称 se + soler：se suele cenar。"
+     "e": "无人称 se + soler：se suele cenar。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "Las letras de las canciones ___ en coreano e inglés.",
      "o": [
-      "se escribieron",
       "se escribió",
+      "se escribía",
       "escribieron se",
-      "se escribía"
+      "se escribieron"
      ],
-     "a": 0,
-     "e": "复数主语 las letras：se escribieron。"
+     "a": 3,
+     "e": "复数主语 las letras：se escribieron。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "Cuando ___ bien, se aprende rápido.",
      "o": [
-      "se estudia",
-      "se estudian",
       "estudia se",
-      "se estudiamos"
+      "se estudian",
+      "se estudiamos",
+      "se estudia"
      ],
-     "a": 0,
-     "e": "无人称：cuando se estudia bien。"
+     "a": 3,
+     "e": "无人称：cuando se estudia bien。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "—¿Se puede hacer fotos? —No, aquí no ___.",
      "o": [
+      "se permitimos",
       "se permite",
-      "se permiten",
       "permite se",
-      "se permitimos"
+      "se permiten"
      ],
-     "a": 0,
-     "e": "无人称：no se permite。"
+     "a": 1,
+     "e": "无人称：no se permite。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "En el festival ___ más de cien mil personas.",
      "o": [
-      "se reunieron",
-      "se reunió",
+      "se reunía",
       "reunieron se",
-      "se reunía"
+      "se reunieron",
+      "se reunió"
      ],
-     "a": 0,
-     "e": "reunirse 是自复动词，主语 personas 复数。"
+     "a": 2,
+     "e": "reunirse 是自复动词，主语 personas 复数。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Este producto ___ en Corea.",
      "o": [
-      "se fabrica",
       "se fabrican",
       "fabrica se",
-      "se fabricamos"
+      "se fabricamos",
+      "se fabrica"
      ],
-     "a": 0,
-     "e": "被动 se + 单数主语。"
+     "a": 3,
+     "e": "被动 se + 单数主语。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     }
    ]
   },
@@ -199,53 +289,83 @@
    "items": [
     {
      "o": [
-      "publicaron",
       "se publicaron",
-      "publicó se",
-      "publicaban"
+      "publicaban",
+      "publicaron",
+      "publicó se"
      ],
-     "a": 0,
-     "e": "主语 aespa（她们）主动发布：publicaron。"
+     "a": 2,
+     "e": "主语 aespa（她们）主动发布：publicaron。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "se anunciaron",
-      "se anunció",
       "anunciaron se",
-      "se anunciaba"
+      "se anunciaron",
+      "se anunciaba",
+      "se anunció"
      ],
-     "a": 0,
-     "e": "被动 se + 复数主语 los detalles。"
+     "a": 1,
+     "e": "被动 se + 复数主语 los detalles。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "se reveló",
-      "se revelaron",
       "reveló se",
-      "se revelamos"
+      "se revelamos",
+      "se revelaron",
+      "se reveló"
      ],
-     "a": 0,
-     "e": "被动 se + 单数主语 una parte。"
+     "a": 3,
+     "e": "被动 se + 单数主语 una parte。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
+      "se compartimos",
       "se compartieron",
-      "se compartió",
       "compartió se",
-      "se compartimos"
+      "se compartió"
      ],
-     "a": 0,
-     "e": "被动 se + 复数主语 muchas teorías。"
+     "a": 1,
+     "e": "被动 se + 复数主语 muchas teorías。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "o": [
+      "se esperamos",
       "se espera",
       "se esperan",
-      "espera se",
-      "se esperamos"
+      "espera se"
      ],
-     "a": 0,
-     "e": "无人称 se espera que…（预计）。"
+     "a": 1,
+     "e": "无人称 se espera que…（预计）。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
@@ -255,47 +375,77 @@
       "se recibían"
      ],
      "a": 0,
-     "e": "被动 se + 单数主语 la noticia。"
+     "e": "被动 se + 单数主语 la noticia。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "o": [
-      "se habló",
       "se hablaron",
       "habló se",
-      "se hablamos"
+      "se hablamos",
+      "se habló"
      ],
-     "a": 0,
-     "e": "无人称：no se habló de otra cosa。"
+     "a": 3,
+     "e": "无人称：no se habló de otra cosa。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
       "se escucha",
       "se escuchan",
-      "escucha se",
-      "se escuchamos"
+      "se escuchamos",
+      "escucha se"
      ],
      "a": 0,
-     "e": "被动 se + 单数主语 «LEMONADE»。"
+     "e": "被动 se + 单数主语 «LEMONADE»。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "se sabe",
+      "se sabemos",
       "se saben",
-      "sabe se",
-      "se sabemos"
+      "se sabe",
+      "sabe se"
      ],
-     "a": 0,
-     "e": "saberse algo = 背熟：su abuela se sabe la coreografía。"
+     "a": 2,
+     "e": "saberse algo = 背熟：su abuela se sabe la coreografía。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "se pongan a la venta",
       "se pone a la venta",
       "pongan se",
-      "se ponemos"
+      "se ponemos",
+      "se pongan a la venta"
      ],
-     "a": 0,
-     "e": "esperar que + 虚拟式；主语 entradas 复数。"
+     "a": 3,
+     "e": "esperar que + 虚拟式；主语 entradas 复数。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     }
    ]
   },
@@ -319,49 +469,73 @@
        "s": "¿Cuántas canciones tiene «LEMONADE»?",
        "o": [
         "Seis.",
-        "Ocho.",
         "Diez.",
-        "Doce."
+        "Doce.",
+        "Ocho."
        ],
-       "a": 2,
+       "a": 1,
        "e": "第一段。",
-       "ev": "Contiene diez canciones"
+       "ev": "Contiene diez canciones",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "Según la prensa, ¿cómo es el sonido del álbum?",
        "o": [
-        "Más infantil.",
         "Más seguro y maduro.",
+        "Más infantil.",
         "Igual que antes.",
         "Muy triste."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "tiene un sonido más seguro y maduro"
+       "ev": "tiene un sonido más seguro y maduro",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué premio ganó el grupo en 2025?",
        "o": [
         "Mejor Canción en los Grammy.",
-        "Grupo del Año en Billboard Women in Music.",
         "Mejor Actriz.",
+        "Grupo del Año en Billboard Women in Music.",
         "Mejor Vídeo del Año."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "fue elegido «Grupo del Año»"
+       "ev": "fue elegido «Grupo del Año»",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Por qué se ha distinguido aespa desde su debut?",
        "o": [
-        "Por cantar solo en inglés.",
-        "Por un concepto que mezcla lo real y lo virtual.",
         "Por no bailar.",
-        "Por tener diez miembros."
+        "Por un concepto que mezcla lo real y lo virtual.",
+        "Por tener diez miembros.",
+        "Por cantar solo en inglés."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "un concepto original que mezcla el mundo real con un universo virtual"
+       "ev": "un concepto original que mezcla el mundo real con un universo virtual",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       }
      ]
     },
@@ -378,26 +552,38 @@
       {
        "s": "¿Dónde se celebra Lollapalooza?",
        "o": [
-        "En Nueva York.",
         "En el Grant Park de Chicago.",
+        "En Nueva York.",
         "En Los Ángeles.",
         "En Seúl."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "Se celebra cada verano en el Grant Park de Chicago"
+       "ev": "Se celebra cada verano en el Grant Park de Chicago",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué ha cambiado en los últimos años?",
        "o": [
-        "Hay más grupos de K-pop.",
         "Ya no hay rock.",
-        "Es gratis.",
-        "Se celebra en invierno."
+        "Hay más grupos de K-pop.",
+        "Se celebra en invierno.",
+        "Es gratis."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第二段。",
-       "ev": "se han visto cada vez más grupos de K-pop en su cartel"
+       "ev": "se han visto cada vez más grupos de K-pop en su cartel",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué tuvo de especial la actuación de aespa?",
@@ -409,19 +595,31 @@
        ],
        "a": 0,
        "e": "第二段。",
-       "ev": "fue la primera vez que el grupo participó en un festival"
+       "ev": "fue la primera vez que el grupo participó en un festival",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cómo reaccionó el público en las redes?",
        "o": [
-        "Muy mal.",
         "Con miles de comentarios positivos.",
-        "Nadie habló del concierto.",
-        "Pidieron que se cancelara."
+        "Muy mal.",
+        "Pidieron que se cancelara.",
+        "Nadie habló del concierto."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "se publicaron miles de comentarios positivos"
+       "ev": "se publicaron miles de comentarios positivos",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       }
      ]
     },
@@ -438,50 +636,74 @@
       {
        "s": "¿Qué es «ae» en el universo de aespa?",
        "o": [
+        "Una ciudad.",
         "Una canción.",
         "Un avatar de cada miembro.",
-        "Un premio.",
-        "Una ciudad."
+        "Un premio."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "cada miembro tiene un avatar llamado «ae»"
+       "ev": "cada miembro tiene un avatar llamado «ae»",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué pensaban muchas personas al principio?",
        "o": [
-        "Que el concepto era fácil.",
         "Que no entendían bien el concepto.",
         "Que era aburrido.",
-        "Que era real."
+        "Que era real.",
+        "Que el concepto era fácil."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "muchas personas no entendían bien el concepto"
+       "ev": "muchas personas no entendían bien el concepto",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué se puede elegir en muchas aplicaciones?",
        "o": [
-        "El precio.",
-        "La ropa, la cara y la voz del avatar.",
         "El país.",
-        "La edad real."
+        "La edad real.",
+        "La ropa, la cara y la voz del avatar.",
+        "El precio."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "se puede elegir la ropa, la cara y hasta la voz del avatar"
+       "ev": "se puede elegir la ropa, la cara y hasta la voz del avatar",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué advierten algunos expertos?",
        "o": [
-        "Que los avatares son peligrosos.",
-        "Que no se debe confundir la identidad digital con la real.",
         "Que hay que dejar los videojuegos.",
+        "Que no se debe confundir la identidad digital con la real.",
+        "Que los avatares son peligrosos.",
         "Que los avatares son caros."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "no se debe confundir la identidad digital con la real"
+       "ev": "no se debe confundir la identidad digital con la real",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       }
      ]
     }
@@ -500,17 +722,17 @@
     "Por último, se organiza el viaje de todo el equipo: técnicos, bailarines, maquilladores y cocineros. {4} ¡Es casi como mover una pequeña ciudad!"
    ],
    "options": [
-    "Sin embargo, detrás de cada concierto se esconde un trabajo enorme.",
+    "Las entradas se venden siempre en un minuto.",
     "Se decide qué canciones se van a interpretar y en qué orden.",
     "Las luces, las pantallas y los efectos se coordinan con la música al segundo.",
-    "Se practican las coreografías hasta que salen perfectas.",
+    "Sin embargo, detrás de cada concierto se esconde un trabajo enorme.",
     "En algunas giras viajan más de cien personas.",
-    "Las entradas se venden siempre en un minuto.",
-    "Se dice que el K-pop nació en Japón."
+    "Se dice que el K-pop nació en Japón.",
+    "Se practican las coreografías hasta que salen perfectas."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 3,
      "e": "与“很多人以为只是唱跳”形成转折。"
     },
     {
@@ -522,13 +744,22 @@
      "e": "解释舞台设计的复杂性，引出 Por eso。"
     },
     {
-     "a": 3,
+     "a": 6,
      "e": "与“排练几个月”呼应。"
     },
     {
      "a": 4,
      "e": "与“像移动一座小城市”呼应。"
     }
+   ],
+   "p": [
+    5,
+    1,
+    2,
+    0,
+    4,
+    6,
+    3
    ]
   },
   {
@@ -747,5 +978,6 @@
    "回报",
    "Como recompensa…"
   ]
- ]
+ ],
+ "ver": 2
 }

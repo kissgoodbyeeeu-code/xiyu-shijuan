@@ -21,167 +21,257 @@
     {
      "s": "Aunque al principio su estilo ___ raro, ahora es su seña de identidad.",
      "o": [
-      "parecía",
       "pareciera",
       "parezca",
-      "parecerá"
+      "parecerá",
+      "parecía"
      ],
-     "a": 0,
-     "e": "已知的过去事实：陈述式。"
+     "a": 3,
+     "e": "已知的过去事实：陈述式。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Muchos grupos siguen fórmulas conocidas, ___ NMIXX prefiere experimentar.",
      "o": [
+      "para que",
       "mientras que",
       "aunque",
-      "para que",
       "porque"
      ],
-     "a": 0,
-     "e": "对比：mientras que。"
+     "a": 1,
+     "e": "对比：mientras que。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Sus primeras canciones no tuvieron mucho éxito; ___, el grupo siguió apostando por su estilo.",
      "o": [
-      "sin embargo",
       "por lo tanto",
+      "sin embargo",
       "es decir",
       "además"
      ],
-     "a": 0,
-     "e": "转折：sin embargo。"
+     "a": 1,
+     "e": "转折：sin embargo。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "___ las críticas iniciales, no cambiaron su sonido.",
      "o": [
       "A pesar de",
-      "Aunque",
       "Sin embargo",
-      "Mientras"
+      "Mientras",
+      "Aunque"
      ],
      "a": 0,
-     "e": "a pesar de + 名词。"
+     "e": "a pesar de + 名词。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Por muy extraña que ___ la canción, la escucho todos los días.",
      "o": [
+      "pareció",
       "parezca",
       "parece",
-      "parecerá",
-      "pareció"
+      "parecerá"
      ],
-     "a": 0,
-     "e": "por muy + adj. + que + 虚拟式。"
+     "a": 1,
+     "e": "por muy + adj. + que + 虚拟式。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "A unos les encantó; a otros, ___, les pareció demasiado caótica.",
      "o": [
       "en cambio",
-      "por eso",
       "es decir",
-      "así que"
+      "así que",
+      "por eso"
      ],
      "a": 0,
-     "e": "对比：en cambio。"
+     "e": "对比：en cambio。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Aunque no ___ coreano, disfruto mucho de sus canciones.",
      "o": [
-      "hablo",
-      "hable",
+      "hablara",
       "hablaré",
-      "hablara"
+      "hable",
+      "hablo"
      ],
-     "a": 0,
-     "e": "陈述自身事实：陈述式。"
+     "a": 3,
+     "e": "陈述自身事实：陈述式。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Aunque mañana ___ a llover, iré al concierto.",
      "o": [
       "vaya",
-      "va",
       "irá",
+      "va",
       "fue"
      ],
      "a": 0,
-     "e": "未知的将来情况：虚拟式。"
+     "e": "未知的将来情况：虚拟式。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "___ era su primera gira, el público respondió con entusiasmo.",
      "o": [
-      "Aunque",
-      "Sin embargo",
+      "Por lo tanto",
       "En cambio",
-      "Por lo tanto"
+      "Sin embargo",
+      "Aunque"
      ],
-     "a": 0,
-     "e": "让步从句：Aunque…"
+     "a": 3,
+     "e": "让步从句：Aunque…",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "El concierto de Madrid fue pequeño, ___ muy emocionante.",
      "o": [
       "pero",
-      "sino",
       "sino que",
-      "si no"
+      "si no",
+      "sino"
      ],
      "a": 0,
-     "e": "转折：pero。"
+     "e": "转折：pero。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "No es un grupo convencional, ___ uno muy experimental.",
      "o": [
-      "sino",
+      "aunque",
       "pero",
       "sino que",
-      "aunque"
+      "sino"
      ],
-     "a": 0,
-     "e": "no… sino + 名词短语。"
+     "a": 3,
+     "e": "no… sino + 名词短语。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Si bien ___ mucho trabajo, la gira fue un éxito.",
      "o": [
-      "costó",
       "costara",
       "cueste",
+      "costó",
       "costará"
      ],
-     "a": 0,
-     "e": "si bien + 陈述式。"
+     "a": 2,
+     "e": "si bien + 陈述式。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Pese a que ___ cansadas, sonrieron hasta el final.",
      "o": [
-      "estaban",
-      "estuvieran",
+      "estarán",
       "estén",
-      "estarán"
+      "estaban",
+      "estuvieran"
      ],
-     "a": 0,
-     "e": "pese a que + 陈述式（已知事实）。"
+     "a": 2,
+     "e": "pese a que + 陈述式（已知事实）。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Por más que lo ___, no consigo bailar esa parte.",
      "o": [
-      "intento",
-      "intente",
       "intentaré",
-      "intenté"
+      "intenté",
+      "intento",
+      "intente"
      ],
-     "a": 0,
-     "e": "por más que + 陈述式：强调事实（我确实一直在试）。"
+     "a": 2,
+     "e": "por más que + 陈述式：强调事实（我确实一直在试）。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Me gusta su música, ___ prefiero sus canciones lentas.",
      "o": [
-      "aunque",
-      "sino",
       "para que",
+      "sino",
+      "aunque",
       "porque"
      ],
-     "a": 0,
-     "e": "轻微转折：aunque。"
+     "a": 2,
+     "e": "轻微转折：aunque。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     }
    ]
   },
@@ -200,103 +290,163 @@
    "items": [
     {
      "o": [
+      "Para que",
       "Aunque",
       "Porque",
-      "Para que",
       "Como"
      ],
-     "a": 0,
-     "e": "让步：Aunque + 陈述式。"
+     "a": 1,
+     "e": "让步：Aunque + 陈述式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "Si bien",
-      "Porque",
+      "Así que",
       "Por eso",
-      "Así que"
+      "Porque",
+      "Si bien"
      ],
-     "a": 0,
-     "e": "让步：Si bien + 陈述式。"
+     "a": 3,
+     "e": "让步：Si bien + 陈述式。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "en cambio",
+      "aunque",
+      "sino",
       "por eso",
-      "sino",
-      "aunque"
+      "en cambio"
      ],
-     "a": 0,
-     "e": "插入语表对比：en cambio（而，相反）。"
+     "a": 3,
+     "e": "插入语表对比：en cambio（而，相反）。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "Aunque",
-      "Porque",
+      "Para que",
       "Como",
-      "Para que"
-     ],
-     "a": 0,
-     "e": "让步：Aunque。"
-    },
-    {
-     "o": [
-      "Tras",
-      "Aunque",
-      "Sino",
-      "Mientras que"
-     ],
-     "a": 0,
-     "e": "tras + 名词：在……之后。"
-    },
-    {
-     "o": [
-      "pero",
-      "sino",
-      "sino que",
-      "si no"
-     ],
-     "a": 0,
-     "e": "转折：agotadas, pero felices。"
-    },
-    {
-     "o": [
-      "que",
-      "quien que",
-      "cuyo",
-      "donde"
-     ],
-     "a": 0,
-     "e": "关系代词 que（非限定从句）。"
-    },
-    {
-     "o": [
-      "Aunque",
       "Porque",
-      "Como",
-      "Ya que"
+      "Aunque"
      ],
-     "a": 0,
-     "e": "aunque + 虚拟式：说话人不情愿承认。"
+     "a": 3,
+     "e": "让步：Aunque。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "Mientras que",
-      "Porque",
-      "Para que",
-      "Sino"
+      "Sino",
+      "Aunque",
+      "Tras"
      ],
-     "a": 0,
-     "e": "对比：Mientras que。"
+     "a": 3,
+     "e": "tras + 名词：在……之后。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "Aun así",
+      "pero",
+      "si no",
+      "sino que",
+      "sino"
+     ],
+     "a": 0,
+     "e": "转折：agotadas, pero felices。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "donde",
+      "que",
+      "cuyo",
+      "quien que"
+     ],
+     "a": 1,
+     "e": "关系代词 que（非限定从句）。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "Como",
+      "Ya que",
+      "Aunque",
+      "Porque"
+     ],
+     "a": 2,
+     "e": "aunque + 虚拟式：说话人不情愿承认。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "Mientras que",
+      "Para que",
+      "Porque",
+      "Sino"
+     ],
+     "a": 0,
+     "e": "对比：Mientras que。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
       "Por eso",
+      "Aun así",
       "Es decir",
       "Por ejemplo"
      ],
-     "a": 0,
-     "e": "尽管如此：Aun así。"
+     "a": 1,
+     "e": "尽管如此：Aun así。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -319,26 +469,38 @@
       {
        "s": "¿Dónde empezó la gira?",
        "o": [
-        "En Madrid.",
-        "En Incheon.",
         "En París.",
-        "En Tokio."
+        "En Madrid.",
+        "En Tokio.",
+        "En Incheon."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "comenzó en Incheon"
+       "ev": "comenzó en Incheon",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Dónde se inauguró la etapa europea?",
        "o": [
-        "En Londres.",
         "En Madrid.",
+        "En Berlín.",
         "En París.",
-        "En Berlín."
+        "En Londres."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "La etapa europea se inauguró en Madrid el 17 de marzo de 2026"
+       "ev": "La etapa europea se inauguró en Madrid el 17 de marzo de 2026",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Cuántos conciertos tuvo la gira en total?",
@@ -350,19 +512,31 @@
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "la gira sumó veintiún conciertos en diecisiete ciudades"
+       "ev": "la gira sumó veintiún conciertos en diecisiete ciudades",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué tiene de especial el final de la gira?",
        "o": [
-        "Fue gratuito.",
-        "Fue en la misma ciudad donde empezó.",
+        "Fue online.",
         "Fue en España.",
-        "Fue online."
+        "Fue en la misma ciudad donde empezó.",
+        "Fue gratuito."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "con tres conciertos de despedida en Incheon"
+       "ev": "con tres conciertos de despedida en Incheon",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       }
      ]
     },
@@ -386,43 +560,67 @@
        ],
        "a": 0,
        "e": "第一段。",
-       "ev": "estrofa, estribillo, estrofa, estribillo y un puente final"
+       "ev": "estrofa, estribillo, estrofa, estribillo y un puente final",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué defienden los partidarios de las canciones que cambian de género?",
        "o": [
-        "Que son más cortas.",
-        "Que mantienen la atención del oyente.",
         "Que son más baratas.",
-        "Que son fáciles de bailar."
+        "Que mantienen la atención del oyente.",
+        "Que son fáciles de bailar.",
+        "Que son más cortas."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "mantiene la atención del oyente"
+       "ev": "mantiene la atención del oyente",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué opinan sus críticos?",
        "o": [
         "Que son demasiado lentas.",
-        "Que resultan difíciles de recordar.",
         "Que no tienen letra.",
+        "Que resultan difíciles de recordar.",
         "Que son aburridas."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "estas canciones resultan difíciles de recordar"
+       "ev": "estas canciones resultan difíciles de recordar",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué expresa «Aun así» en la última frase?",
        "o": [
-        "Causa.",
         "Concesión / contraste.",
         "Finalidad.",
+        "Causa.",
         "Tiempo."
        ],
-       "a": 1,
+       "a": 0,
        "e": "aun así = 尽管如此。",
-       "ev": "Aun así, nadie niega que han aportado frescura"
+       "ev": "Aun así, nadie niega que han aportado frescura",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿Qué dice el texto sobre el éxito?",
        "o": [
-        "Que siempre llega rápido.",
-        "Que rara vez llega de inmediato.",
         "Que no existe.",
-        "Que depende solo del dinero."
+        "Que depende solo del dinero.",
+        "Que rara vez llega de inmediato.",
+        "Que siempre llega rápido."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "el éxito rara vez llega de inmediato"
+       "ev": "el éxito rara vez llega de inmediato",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "Según los expertos, ¿cuál es la clave?",
        "o": [
-        "El talento inicial.",
-        "Mantener una identidad coherente a pesar de las críticas.",
         "Cambiar de estilo cada año.",
-        "Tener muchos seguidores."
+        "Tener muchos seguidores.",
+        "Mantener una identidad coherente a pesar de las críticas.",
+        "El talento inicial."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "la capacidad de mantener una identidad coherente a pesar de las críticas"
+       "ev": "la capacidad de mantener una identidad coherente a pesar de las críticas",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué acaba valorando el público, según la consultora?",
        "o": [
         "A quien tiene algo propio que decir.",
-        "A quien copia a otros.",
         "A quien es más joven.",
+        "A quien copia a otros.",
         "A quien gasta más."
        ],
        "a": 0,
        "e": "第二段引语。",
-       "ev": "El público acaba valorando a quien tiene algo propio que decir"
+       "ev": "El público acaba valorando a quien tiene algo propio que decir",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué NO significa «mantener el rumbo»?",
        "o": [
-        "Tener una identidad clara.",
+        "Ser constante.",
         "Ignorar las opiniones ajenas.",
-        "Distinguir críticas útiles.",
-        "Ser constante."
+        "Tener una identidad clara.",
+        "Distinguir críticas útiles."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "mantener el rumbo no significa ignorar las opiniones ajenas"
+       "ev": "mantener el rumbo no significa ignorar las opiniones ajenas",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       }
      ]
     }
@@ -501,35 +723,44 @@
     "Ahora es ella la que me manda vídeos de sus actuaciones cada día. {4}"
    ],
    "options": [
-    "«Parece que estén sonando tres canciones a la vez», me dijo.",
-    "Aunque no entendía bien la letra, me fascinaba que cada parte fuera tan distinta.",
     "Por mucho que le explicara la estructura de las canciones, ella seguía diciendo que no le gustaban.",
-    "A pesar de que al principio estaba de brazos cruzados, al final del concierto bailaba más que yo.",
-    "Mientras que antes me criticaba, ahora dice que soy yo la que no sabe apreciar las baladas.",
     "Irene nunca ha ido a un concierto en su vida, ni piensa ir.",
-    "Las dos odiamos la música coreana."
+    "Aunque no entendía bien la letra, me fascinaba que cada parte fuera tan distinta.",
+    "«Parece que estén sonando tres canciones a la vez», me dijo.",
+    "Las dos odiamos la música coreana.",
+    "Mientras que antes me criticaba, ahora dice que soy yo la que no sabe apreciar las baladas.",
+    "A pesar de que al principio estaba de brazos cruzados, al final del concierto bailaba más que yo."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 3,
      "e": "第一次听时的反应（皱眉）。"
     },
     {
-     "a": 1,
+     "a": 2,
      "e": "对比：我却一听就入迷。"
     },
     {
-     "a": 2,
+     "a": 0,
      "e": "与“怎么也说服不了她”呼应。"
     },
     {
-     "a": 3,
+     "a": 6,
      "e": "与“带她去演唱会”呼应。"
     },
     {
-     "a": 4,
+     "a": 5,
      "e": "与“现在她每天给我发视频”呼应。"
     }
+   ],
+   "p": [
+    2,
+    5,
+    1,
+    0,
+    6,
+    4,
+    3
    ]
   },
   {
@@ -749,5 +980,6 @@
    "短语",
    "袖手旁观，抱着胳膊"
   ]
- ]
+ ],
+ "ver": 2
 }

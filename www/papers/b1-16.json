@@ -21,24 +21,36 @@
     {
      "s": "Me parece increíble que una serie china ___ tanto éxito en Netflix.",
      "o": [
-      "tenga",
+      "tuvo",
       "tiene",
-      "tendrá",
-      "tuvo"
+      "tenga",
+      "tendrá"
      ],
-     "a": 0,
-     "e": "Me parece + 形容词 + que + 虚拟式。"
+     "a": 2,
+     "e": "Me parece + 形容词 + que + 虚拟式。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Me parece que Zhang Linghe ___ un actor muy versátil.",
      "o": [
       "es",
-      "sea",
       "fuera",
-      "será que"
+      "será que",
+      "sea"
      ],
      "a": 0,
-     "e": "Me parece que（= creo que）+ 陈述式。"
+     "e": "Me parece que（= creo que）+ 陈述式。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "Es normal que los fans ___ emocionados con el final.",
@@ -49,40 +61,64 @@
       "estaban"
      ],
      "a": 0,
-     "e": "Es normal que + 虚拟式。"
+     "e": "Es normal que + 虚拟式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Me sorprende que ___ ingeniería antes de ser actor.",
      "o": [
-      "estudiara",
-      "estudió",
       "estudia",
-      "estudiará"
+      "estudiará",
+      "estudiara",
+      "estudió"
      ],
-     "a": 0,
-     "e": "对过去事实的情感评价：que + 虚拟式过去时（B1 了解）。"
+     "a": 2,
+     "e": "对过去事实的情感评价：que + 虚拟式过去时（B1 了解）。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Es lógico que la serie ___ en tantos países.",
      "o": [
       "se vea",
+      "se vio",
       "se ve",
-      "se verá",
-      "se vio"
+      "se verá"
      ],
      "a": 0,
-     "e": "Es lógico que + 虚拟式。"
+     "e": "Es lógico que + 虚拟式。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Es evidente que el público ___ esta pareja.",
      "o": [
-      "adora",
-      "adore",
+      "adorase",
       "adorara",
-      "adorase"
+      "adore",
+      "adora"
      ],
-     "a": 0,
-     "e": "Es evidente que（确定）+ 陈述式。"
+     "a": 3,
+     "e": "Es evidente que（确定）+ 陈述式。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Me parece genial que ___ (ellos) una segunda temporada.",
@@ -93,95 +129,149 @@
       "hicieron"
      ],
      "a": 0,
-     "e": "评价 + 虚拟式。"
+     "e": "评价 + 虚拟式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "Es una lástima que la serie ___ ya.",
      "o": [
-      "termine",
       "termina",
       "terminará",
-      "terminaba"
+      "terminaba",
+      "termine"
      ],
-     "a": 0,
-     "e": "Es una lástima que + 虚拟式。"
+     "a": 3,
+     "e": "Es una lástima que + 虚拟式。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Es raro que no ___ (tú) visto «逐玉».",
      "o": [
       "hayas",
-      "has",
+      "habrás",
       "habías",
-      "habrás"
+      "has"
      ],
      "a": 0,
-     "e": "虚拟式现在完成时：hayas visto。"
+     "e": "虚拟式现在完成时：hayas visto。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Me molesta que la gente ___ spoilers en los comentarios.",
      "o": [
-      "ponga",
-      "pone",
       "pondrá",
-      "puso"
+      "puso",
+      "pone",
+      "ponga"
      ],
-     "a": 0,
-     "e": "Me molesta que + 虚拟式。"
+     "a": 3,
+     "e": "Me molesta que + 虚拟式。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Está claro que ___ el actor del momento.",
      "o": [
-      "es",
       "sea",
       "fuera",
+      "es",
       "esté"
      ],
-     "a": 0,
-     "e": "Está claro que（确定）+ 陈述式。"
+     "a": 2,
+     "e": "Está claro que（确定）+ 陈述式。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Es fantástico que un actor ___ tantos géneros distintos.",
      "o": [
-      "domine",
+      "dominó",
       "domina",
       "dominará",
-      "dominó"
+      "domine"
      ],
-     "a": 0,
-     "e": "评价 + 虚拟式。"
+     "a": 3,
+     "e": "评价 + 虚拟式。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "No es verdad que solo ___ papeles históricos.",
      "o": [
-      "haga",
       "hace",
+      "haga",
       "hará",
       "hizo"
      ],
-     "a": 0,
-     "e": "否定 + 虚拟式。"
+     "a": 1,
+     "e": "否定 + 虚拟式。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Es mejor ___ la serie en versión original.",
      "o": [
       "ver",
-      "veas",
+      "vemos",
       "vea",
-      "vemos"
+      "veas"
      ],
      "a": 0,
-     "e": "无人称评价且没有具体主语：es mejor + 原形。"
+     "e": "无人称评价且没有具体主语：es mejor + 原形。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Me alegra mucho que mi serie favorita ___ ganado un premio.",
      "o": [
-      "haya",
-      "ha",
       "había",
-      "habrá"
+      "habrá",
+      "haya",
+      "ha"
      ],
-     "a": 0,
-     "e": "que + 虚拟式现在完成时：haya ganado。"
+     "a": 2,
+     "e": "que + 虚拟式现在完成时：haya ganado。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     }
    ]
   },
@@ -200,103 +290,163 @@
    "items": [
     {
      "o": [
-      "haya",
+      "habrá",
       "ha",
-      "había",
-      "habrá"
+      "haya",
+      "había"
      ],
-     "a": 0,
-     "e": "sorprenderse de que + 虚拟式现在完成时。"
+     "a": 2,
+     "e": "sorprenderse de que + 虚拟式现在完成时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
+      "conseguirá",
       "haya conseguido",
-      "ha conseguido",
       "consiguió",
-      "conseguirá"
+      "ha conseguido"
      ],
-     "a": 0,
-     "e": "评价 + 虚拟式现在完成时。"
+     "a": 1,
+     "e": "评价 + 虚拟式现在完成时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "sea",
-      "es",
       "será",
-      "era"
+      "era",
+      "es",
+      "sea"
      ],
-     "a": 0,
-     "e": "Es lógico que + 虚拟式。"
+     "a": 3,
+     "e": "Es lógico que + 虚拟式。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "pase",
-      "paso",
       "pasaré",
-      "pasé"
+      "pase",
+      "pasé",
+      "paso"
      ],
-     "a": 0,
-     "e": "parecer extraño que + 虚拟式。"
+     "a": 1,
+     "e": "parecer extraño que + 虚拟式。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "cuenten",
-      "cuentan",
+      "contaron",
       "contarán",
-      "contaron"
+      "cuentan",
+      "cuenten"
      ],
-     "a": 0,
-     "e": "me molesta que + 虚拟式。"
+     "a": 3,
+     "e": "me molesta que + 虚拟式。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
+      "veo",
       "viera",
       "vi",
-      "veo",
       "vería"
      ],
-     "a": 0,
-     "e": "antes de que + 虚拟式（过去语境用虚拟式过去时）。"
+     "a": 1,
+     "e": "antes de que + 虚拟式（过去语境用虚拟式过去时）。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "hiciera",
       "hizo",
+      "haría",
       "hace",
-      "haría"
+      "hiciera"
      ],
-     "a": 0,
-     "e": "过去的评价：me pareció fatal que + 虚拟式过去时。"
+     "a": 3,
+     "e": "过去的评价：me pareció fatal que + 虚拟式过去时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
       "está",
-      "esté",
       "estuviera",
+      "esté",
       "estará que"
      ],
      "a": 0,
-     "e": "es evidente que（确定）+ 陈述式。"
+     "e": "es evidente que（确定）+ 陈述式。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "hiciera",
       "hace",
       "hará",
-      "haga ya"
+      "haga ya",
+      "hiciera"
      ],
-     "a": 0,
-     "e": "Me encantaría que + 虚拟式过去时。"
+     "a": 3,
+     "e": "Me encantaría que + 虚拟式过去时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
+      "tardó",
       "tarde",
       "tarda",
-      "tardará",
-      "tardó"
+      "tardará"
      ],
-     "a": 0,
-     "e": "Ojalá + 虚拟式。"
+     "a": 1,
+     "e": "Ojalá + 虚拟式。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿A quién interpreta Tian Xiwei?",
        "o": [
-        "A una princesa.",
         "A una carnicera de pueblo.",
-        "A una médica.",
-        "A una profesora."
+        "A una profesora.",
+        "A una princesa.",
+        "A una médica."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "una carnicera de pueblo muy fuerte y valiente"
+       "ev": "una carnicera de pueblo muy fuerte y valiente",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Quién es Xie Zheng?",
        "o": [
-        "Un marqués que ha perdido su posición.",
+        "Un emperador.",
         "Un cocinero.",
-        "Un estudiante.",
-        "Un emperador."
+        "Un marqués que ha perdido su posición.",
+        "Un estudiante."
        ],
-       "a": 0,
+       "a": 2,
        "e": "第一段。",
-       "ev": "un marqués que ha perdido su posición"
+       "ev": "un marqués que ha perdido su posición",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué les gustó a muchos espectadores?",
        "o": [
-        "Que no siguiera los clichés habituales.",
-        "Que fuera muy corta.",
         "Que no hubiera amor.",
+        "Que fuera muy corta.",
+        "Que no siguiera los clichés habituales.",
         "Que fuera en inglés."
        ],
-       "a": 0,
+       "a": 2,
        "e": "第二段。",
-       "ev": "que la historia no siguiera los clichés habituales"
+       "ev": "que la historia no siguiera los clichés habituales",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿En cuántos países y regiones se emitió?",
        "o": [
-        "En unos 20.",
+        "En 12.",
         "En más de 190.",
         "Solo en China.",
-        "En 12."
+        "En unos 20."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "se emitió en más de 190 países y regiones"
+       "ev": "se emitió en más de 190 países y regiones",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       }
      ]
     },
@@ -379,50 +553,74 @@
       {
        "s": "¿Qué profesión tiene He Suye?",
        "o": [
-        "Profesor.",
+        "Abogado.",
         "Médico de medicina tradicional china.",
-        "Cocinero.",
-        "Abogado."
+        "Profesor.",
+        "Cocinero."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "un médico de medicina tradicional china"
+       "ev": "un médico de medicina tradicional china",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué problema tiene la protagonista?",
        "o": [
+        "Está perdida.",
         "Insomnio.",
         "Miedo a volar.",
-        "No tiene trabajo.",
-        "Está perdida."
+        "No tiene trabajo."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第一段。",
-       "ev": "sufre insomnio"
+       "ev": "sufre insomnio",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cómo es el ritmo de la serie?",
        "o": [
         "Muy rápido.",
-        "Tranquilo.",
         "Violento.",
+        "Tranquilo.",
         "Irregular."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "tiene un ritmo tranquilo"
+       "ev": "tiene un ritmo tranquilo",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Qué consiguió la serie en 2025, según iQIYI?",
        "o": [
         "Ser la más vista de su versión internacional.",
         "Ganar un Oscar.",
-        "Ser cancelada.",
-        "Rodarse en Europa."
+        "Rodarse en Europa.",
+        "Ser cancelada."
        ],
        "a": 0,
        "e": "第三段。",
-       "ev": "fue la serie china más vista de su versión internacional en 2025"
+       "ev": "fue la serie china más vista de su versión internacional en 2025",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿Qué es cada vez más frecuente?",
        "o": [
-        "Que los actores no estudien.",
-        "Que los actores tengan estudios no artísticos.",
+        "Que los cantantes no canten.",
         "Que los actores sean médicos.",
-        "Que los cantantes no canten."
+        "Que los actores no estudien.",
+        "Que los actores tengan estudios no artísticos."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "tengan estudios universitarios que no tienen nada que ver con el arte"
+       "ev": "tengan estudios universitarios que no tienen nada que ver con el arte",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué estudió Zhang Linghe?",
        "o": [
-        "Medicina.",
         "Ingeniería eléctrica.",
-        "Derecho.",
-        "Matemáticas."
+        "Matemáticas.",
+        "Medicina.",
+        "Derecho."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "Zhang Linghe estudió ingeniería eléctrica"
+       "ev": "Zhang Linghe estudió ingeniería eléctrica",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "Según la profesora, ¿qué habilidades sirven en un rodaje?",
        "o": [
-        "Analizar, observar y entender.",
-        "Cantar y bailar.",
+        "Hablar idiomas.",
         "Correr rápido.",
-        "Hablar idiomas."
+        "Analizar, observar y entender.",
+        "Cantar y bailar."
        ],
-       "a": 0,
+       "a": 2,
        "e": "第二段引语。",
-       "ev": "hay que analizar, observar y entender"
+       "ev": "hay que analizar, observar y entender",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Cuál es su consejo para los jóvenes?",
        "o": [
-        "Estudiar solo arte.",
-        "No tener miedo de cambiar de camino.",
         "Dejar los estudios.",
-        "Ser ingeniero."
+        "No tener miedo de cambiar de camino.",
+        "Ser ingeniero.",
+        "Estudiar solo arte."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "no tener miedo de cambiar de camino"
+       "ev": "no tener miedo de cambiar de camino",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       }
      ]
     }
@@ -501,17 +723,17 @@
     "Ahora necesito una serie nueva. {4} ¡Mañana empiezo «爱你»!"
    ],
    "options": [
-    "Es increíble que una serie de 40 episodios se me haya hecho tan corta.",
-    "Es raro que en una serie histórica la chica sea la más fuerte de todas.",
     "Me habría gustado que la serie hablara más de ellos.",
+    "Es raro que en una serie histórica la chica sea la más fuerte de todas.",
     "Pero él lloró viendo un partido de fútbol la semana pasada.",
+    "Es la primera serie que veo en mi vida.",
+    "Es increíble que una serie de 40 episodios se me haya hecho tan corta.",
     "Mi amiga me ha recomendado otra del mismo actor.",
-    "No me gustan nada las series históricas.",
-    "Es la primera serie que veo en mi vida."
+    "No me gustan nada las series históricas."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 4,
      "e": "“看完了不知道干什么”→ 40 集也觉得短。"
     },
     {
@@ -519,17 +741,26 @@
      "e": "解释为什么喜欢女主。"
     },
     {
-     "a": 2,
+     "a": 0,
      "e": "与“配角消失太早”呼应。"
     },
     {
-     "a": 3,
+     "a": 2,
      "e": "对哥哥的反驳。"
     },
     {
-     "a": 4,
+     "a": 5,
      "e": "与“需要新剧”“明天开始看《爱你》”呼应。"
     }
+   ],
+   "p": [
+    2,
+    1,
+    3,
+    6,
+    0,
+    4,
+    5
    ]
   },
   {
@@ -754,5 +985,6 @@
    "业余的",
    "Un grupo de teatro amateur."
   ]
- ]
+ ],
+ "ver": 2
 }

@@ -23,33 +23,51 @@
      "o": [
       "empezó",
       "dejó",
-      "acabó",
-      "volvió"
+      "volvió",
+      "acabó"
      ],
      "a": 0,
-     "e": "empezar a + 原形：开始做。"
+     "e": "empezar a + 原形：开始做。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "s": "Después de «逐玉», muchos espectadores ___ de verla solo como una actriz «dulce».",
      "o": [
-      "dejaron",
-      "empezaron",
       "llegaron",
-      "volvieron"
+      "volvieron",
+      "empezaron",
+      "dejaron"
      ],
-     "a": 0,
-     "e": "dejar de + 原形：不再做。"
+     "a": 3,
+     "e": "dejar de + 原形：不再做。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "___ acabar de rodar una serie cuando anunció la siguiente.",
      "o": [
+      "Volvía a",
       "Acababa de",
       "Dejaba de",
-      "Volvía a",
       "Llegaba a"
      ],
-     "a": 0,
-     "e": "acabar de + 原形：刚刚做完。"
+     "a": 1,
+     "e": "acabar de + 原形：刚刚做完。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "Me gustó tanto la serie que la ___ ver en vacaciones.",
@@ -60,95 +78,149 @@
       "llegué de"
      ],
      "a": 0,
-     "e": "volver a + 原形：再次做。"
+     "e": "volver a + 原形：再次做。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "___ diez años trabajando como actriz.",
      "o": [
-      "Lleva",
       "Tiene",
       "Hace",
-      "Es"
+      "Es",
+      "Lleva"
      ],
-     "a": 0,
-     "e": "llevar + 时间 + 副动词：已经持续做……"
+     "a": 3,
+     "e": "llevar + 时间 + 副动词：已经持续做……",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Cuando vio el final, mi hermana ___ llorar.",
      "o": [
       "se echó a",
-      "dejó de",
       "acabó de",
-      "llegó a"
+      "llegó a",
+      "dejó de"
      ],
      "a": 0,
-     "e": "echarse a + 原形：突然开始（哭/笑）。"
+     "e": "echarse a + 原形：突然开始（哭/笑）。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "La serie ___ batir varios récords de audiencia.",
      "o": [
       "llegó a",
-      "dejó de",
       "volvió de",
-      "se puso de"
+      "se puso de",
+      "dejó de"
      ],
      "a": 0,
-     "e": "llegar a + 原形：达到、甚至做到。"
+     "e": "llegar a + 原形：达到、甚至做到。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "___ estudiar para el examen, pero me distraje con la serie.",
      "o": [
-      "Tenía que",
       "Acababa de",
-      "Dejaba de",
-      "Volvía de"
+      "Tenía que",
+      "Volvía de",
+      "Dejaba de"
      ],
-     "a": 0,
-     "e": "tener que + 原形：必须。"
+     "a": 1,
+     "e": "tener que + 原形：必须。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Seguimos ___ los episodios aunque es muy tarde.",
      "o": [
-      "viendo",
-      "ver",
+      "a ver",
       "visto",
-      "a ver"
+      "ver",
+      "viendo"
      ],
-     "a": 0,
-     "e": "seguir + 副动词：继续做。"
+     "a": 3,
+     "e": "seguir + 副动词：继续做。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Con los años, el público ___ valorando su versatilidad.",
      "o": [
-      "fue",
       "dejó",
       "acabó de",
+      "fue",
       "llegó a"
      ],
-     "a": 0,
-     "e": "ir + 副动词：逐渐（fue valorando）。"
+     "a": 2,
+     "e": "ir + 副动词：逐渐（fue valorando）。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Estaba ___ punto de apagar la tele cuando empezó la mejor escena.",
      "o": [
+      "por",
       "a",
-      "de",
       "en",
-      "por"
+      "de"
      ],
-     "a": 0,
-     "e": "estar a punto de + 原形：正要。"
+     "a": 1,
+     "e": "estar a punto de + 原形：正要。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Mi madre ___ ver la serie por mí, y ahora es más fan que yo.",
      "o": [
       "se puso a",
-      "dejó de",
       "acabó de",
+      "dejó de",
       "tuvo de"
      ],
      "a": 0,
-     "e": "ponerse a + 原形：开始做（某事）。"
+     "e": "ponerse a + 原形：开始做（某事）。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "Poco a poco ___ ganando confianza en papeles más complejos.",
@@ -159,29 +231,47 @@
       "dejó"
      ],
      "a": 0,
-     "e": "ir + 副动词：逐渐……"
+     "e": "ir + 副动词：逐渐……",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "No ___ dejar de pensar en el final de la serie.",
      "o": [
-      "puedo",
+      "tengo",
       "debo de",
       "suelo a",
-      "tengo"
+      "puedo"
      ],
-     "a": 0,
-     "e": "poder + 原形。"
+     "a": 3,
+     "e": "poder + 原形。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Esta serie ___ tener unos cuarenta episodios, creo.",
      "o": [
-      "debe de",
       "tiene que de",
-      "suele de",
-      "deja de"
+      "deja de",
+      "debe de",
+      "suele de"
      ],
-     "a": 0,
-     "e": "deber de + 原形：表推测（大概）。"
+     "a": 2,
+     "e": "deber de + 原形：表推测（大概）。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     }
    ]
   },
@@ -201,101 +291,161 @@
      "o": [
       "empezaron a",
       "dejaron de",
-      "acabaron de",
-      "volvieron de"
+      "volvieron de",
+      "acabaron de"
      ],
      "a": 0,
-     "e": "empezar a + 原形。"
+     "e": "empezar a + 原形。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "fue",
-      "dejó",
+      "llegó",
       "acabó",
-      "llegó"
+      "fue",
+      "dejó"
      ],
-     "a": 0,
-     "e": "ir + 副动词：逐渐证明（fue demostrando）。"
+     "a": 2,
+     "e": "ir + 副动词：逐渐证明（fue demostrando）。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "llegó a",
-      "dejó de",
       "acabó por no",
-      "volvió de"
+      "volvió de",
+      "dejó de",
+      "llegó a"
      ],
-     "a": 0,
-     "e": "llegar a + 原形：甚至做到。"
+     "a": 3,
+     "e": "llegar a + 原形：甚至做到。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
       "lograron",
-      "dejaron",
+      "volvieron",
       "acabaron",
-      "volvieron"
+      "dejaron"
      ],
      "a": 0,
-     "e": "lograr + 原形：成功做到。"
-    },
-    {
-     "o": [
-      "dejaron",
-      "empezaron",
-      "llegaron",
-      "acabaron"
-     ],
-     "a": 0,
-     "e": "dejar de + 原形：不再。"
+     "e": "lograr + 原形：成功做到。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
       "empezaron",
       "dejaron",
       "acabaron",
-      "volvieron"
+      "llegaron"
      ],
-     "a": 0,
-     "e": "empezar a + 原形。"
+     "a": 1,
+     "e": "dejar de + 原形：不再。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "lleva",
-      "tiene",
+      "empezaron",
+      "acabaron",
+      "volvieron",
+      "dejaron"
+     ],
+     "a": 0,
+     "e": "empezar a + 原形。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
       "hace",
+      "tiene",
+      "lleva",
       "es"
      ],
-     "a": 0,
-     "e": "llevar + 副动词：一直在做。"
+     "a": 2,
+     "e": "llevar + 副动词：一直在做。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "se echó a",
+      "llegó de",
       "dejó de",
-      "acabó de",
-      "llegó de"
+      "se echó a",
+      "acabó de"
      ],
-     "a": 0,
-     "e": "echarse a llorar：突然哭起来。"
+     "a": 2,
+     "e": "echarse a llorar：突然哭起来。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "Voy a volver a",
       "Acabo de dejar de",
       "Dejo de volver",
+      "Voy a volver a",
       "Llego de"
      ],
-     "a": 0,
-     "e": "ir a + volver a + 原形：打算再看一遍。"
+     "a": 2,
+     "e": "ir a + volver a + 原形：打算再看一遍。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "tenía que",
-      "acababa de",
       "dejaba de",
-      "volvía a"
+      "tenía que",
+      "volvía a",
+      "acababa de"
      ],
-     "a": 0,
-     "e": "tener que + 原形：必须。"
+     "a": 1,
+     "e": "tener que + 原形：必须。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     }
    ]
   },
@@ -319,49 +469,73 @@
        "s": "¿Dónde se formó Tian Xiwei?",
        "o": [
         "En Pekín.",
+        "En Chongqing.",
         "En la Academia de Teatro de Shanghái.",
-        "En Corea.",
-        "En Chongqing."
+        "En Corea."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "se formó en la Academia de Teatro de Shanghái"
+       "ev": "se formó en la Academia de Teatro de Shanghái",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Con qué serie se ganó al gran público?",
        "o": [
         "«逐玉».",
         "«卿卿日常».",
-        "«嫁金钗».",
-        "«子夜归»."
+        "«子夜归».",
+        "«嫁金钗»."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "Con «卿卿日常» (2022), una comedia de época, se ganó al gran público"
+       "ev": "Con «卿卿日常» (2022), una comedia de época, se ganó al gran público",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué género es «低智商犯罪»?",
        "o": [
-        "Comedia romántica.",
-        "Suspense policiaco.",
         "Fantasía.",
+        "Suspense policiaco.",
+        "Comedia romántica.",
         "Musical."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "el suspense policiaco de «低智商犯罪»"
+       "ev": "el suspense policiaco de «低智商犯罪»",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Cuál ha sido su principal mérito, según los analistas?",
        "o": [
-        "Cantar bien.",
-        "Negarse a quedarse en un único tipo de personaje.",
+        "Dirigir series.",
         "Trabajar en el extranjero.",
-        "Dirigir series."
+        "Cantar bien.",
+        "Negarse a quedarse en un único tipo de personaje."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "negarse a quedarse en un único tipo de personaje"
+       "ev": "negarse a quedarse en un único tipo de personaje",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
       }
      ]
     },
@@ -378,50 +552,74 @@
       {
        "s": "¿Qué tienen en común los dos personajes de «嫁金钗»?",
        "o": [
-        "La misma familia.",
-        "El mismo rostro.",
         "La misma edad exacta.",
-        "El mismo trabajo."
+        "El mismo trabajo.",
+        "El mismo rostro.",
+        "La misma familia."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第一段。",
-       "ev": "dos mujeres con el mismo rostro"
+       "ev": "dos mujeres con el mismo rostro",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Por qué es exigente interpretar a dos personajes?",
        "o": [
-        "Porque hay que cambiar solo de ropa.",
-        "Porque hay que modificar la forma de hablar, caminar y mirar.",
         "Porque se rueda más rápido.",
-        "Porque no hay guion."
+        "Porque no hay guion.",
+        "Porque hay que cambiar solo de ropa.",
+        "Porque hay que modificar la forma de hablar, caminar y mirar."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "hay que modificar la forma de hablar, de caminar e incluso de mirar"
+       "ev": "hay que modificar la forma de hablar, de caminar e incluso de mirar",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué recomiendan los profesores?",
        "o": [
-        "Improvisar siempre.",
-        "Construir una «biografía» detallada para cada personaje.",
         "No leer el guion.",
+        "Construir una «biografía» detallada para cada personaje.",
+        "Improvisar siempre.",
         "Copiar a otros actores."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "construyan para cada personaje una «biografía» detallada"
+       "ev": "construyan para cada personaje una «biografía» detallada",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué significa «de modo que» en el último párrafo?",
        "o": [
-        "Aunque.",
-        "Para que / así.",
         "Porque.",
+        "Para que / así.",
+        "Aunque.",
         "Antes de que."
        ],
        "a": 1,
        "e": "de modo que 表示目的或结果。",
-       "ev": "de modo que puedan entender sus reacciones"
+       "ev": "de modo que puedan entender sus reacciones",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -439,49 +637,73 @@
        "s": "¿Por qué una etiqueta puede ser una ayuda al principio?",
        "o": [
         "Porque permite que el público recuerde al artista.",
+        "Porque es divertida.",
         "Porque da dinero.",
-        "Porque es obligatoria.",
-        "Porque es divertida."
+        "Porque es obligatoria."
        ],
        "a": 0,
        "e": "第一段。",
-       "ev": "una imagen clara permite que el público recuerde al artista"
+       "ev": "una imagen clara permite que el público recuerde al artista",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Por qué puede ser una trampa?",
        "o": [
-        "Porque limita los papeles ofrecidos.",
-        "Porque es cara.",
         "Porque es ilegal.",
-        "Porque cambia cada año."
+        "Porque cambia cada año.",
+        "Porque limita los papeles ofrecidos.",
+        "Porque es cara."
        ],
-       "a": 0,
+       "a": 2,
        "e": "第一段。",
-       "ev": "puede limitar los papeles que se le ofrecen"
+       "ev": "puede limitar los papeles que se le ofrecen",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué exige romper con una etiqueta?",
        "o": [
-        "Suerte solamente.",
-        "Paciencia y riesgo.",
         "Mucho dinero.",
-        "Cambiar de país."
+        "Cambiar de país.",
+        "Suerte solamente.",
+        "Paciencia y riesgo."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "Romper con una etiqueta exige paciencia y riesgo"
+       "ev": "Romper con una etiqueta exige paciencia y riesgo",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Cómo suele reaccionar el público, según los expertos?",
        "o": [
-        "Con escepticismo al principio, pero acepta el cambio si el trabajo es sólido.",
         "Siempre con entusiasmo.",
         "Siempre lo rechaza.",
-        "Con indiferencia."
+        "Con indiferencia.",
+        "Con escepticismo al principio, pero acepta el cambio si el trabajo es sólido."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第三段。",
-       "ev": "termina aceptando el cambio cuando el trabajo es sólido"
+       "ev": "termina aceptando el cambio cuando el trabajo es sólido",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       }
      ]
     }
@@ -500,35 +722,44 @@
     "Hoy lleva ya dos temporadas compitiendo con el equipo de su ciudad. {4}"
    ],
    "options": [
-    "Siempre decía que era «la torpe de la familia» y evitaba cualquier actividad física.",
-    "Aunque al principio se negó, acabó aceptando ir a una clase de prueba.",
-    "Estuvo a punto de dejarlo varias veces, pero su entrenadora la convenció para seguir intentándolo.",
     "Empezó a entrenar tres veces por semana y llegó a ganar su primer partido a los seis meses.",
-    "Ha dejado de llamarse torpe y dice que ahora la etiqueta que le gusta es «constante».",
+    "Siempre decía que era «la torpe de la familia» y evitaba cualquier actividad física.",
     "Nunca ha visto un partido de bádminton.",
-    "Su familia le prohibió hacer deporte."
+    "Estuvo a punto de dejarlo varias veces, pero su entrenadora la convenció para seguir intentándolo.",
+    "Su familia le prohibió hacer deporte.",
+    "Aunque al principio se negó, acabó aceptando ir a una clase de prueba.",
+    "Ha dejado de llamarse torpe y dice que ahora la etiqueta que le gusta es «constante»."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 1,
      "e": "解释“深信自己不适合运动”。"
     },
     {
-     "a": 1,
+     "a": 5,
      "e": "与“朋友劝她试试”呼应：acabar + 副动词。"
     },
     {
-     "a": 2,
+     "a": 3,
      "e": "“一个球都接不住”→ 差点放弃。"
     },
     {
-     "a": 3,
+     "a": 0,
      "e": "逐渐进步：empezar a, llegar a。"
     },
     {
-     "a": 4,
+     "a": 6,
      "e": "现在：dejar de llamarse torpe。"
     }
+   ],
+   "p": [
+    3,
+    0,
+    5,
+    2,
+    6,
+    1,
+    4
    ]
   },
   {
@@ -746,5 +977,6 @@
    "adj.",
    "笨拙的"
   ]
- ]
+ ],
+ "ver": 2
 }

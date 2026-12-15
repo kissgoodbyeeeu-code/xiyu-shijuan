@@ -22,166 +22,256 @@
      "s": "Wang Anyu ___ en 1998 en la provincia de Zhejiang.",
      "o": [
       "nació",
-      "nacía",
       "había nacido",
+      "nacía",
       "nace"
      ],
      "a": 0,
-     "e": "过去一次性事件：简单过去时。"
+     "e": "过去一次性事件：简单过去时。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "s": "De niña, mi madre ___ muchas horas leyendo.",
      "o": [
       "pasaba",
-      "pasó",
+      "pase",
       "había pasado",
-      "pase"
+      "pasó"
      ],
      "a": 0,
-     "e": "过去的习惯：未完成过去时。"
+     "e": "过去的习惯：未完成过去时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Cuando entró en la universidad, ya ___ mucho para el examen.",
      "o": [
       "había estudiado",
-      "estudió",
+      "estudie",
       "estudiaba",
-      "estudie"
+      "estudió"
      ],
      "a": 0,
-     "e": "先于“进入大学”的动作：过去完成时。"
+     "e": "先于“进入大学”的动作：过去完成时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "En 2018 ___ en un programa de talentos musicales.",
      "o": [
-      "participó",
-      "participaba",
+      "participe",
       "había participado",
-      "participe"
+      "participó",
+      "participaba"
      ],
-     "a": 0,
-     "e": "过去具体事件：简单过去时。"
+     "a": 2,
+     "e": "过去具体事件：简单过去时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "Mientras rodaba «炽道», ___ todos los días en el estadio.",
      "o": [
-      "entrenaba",
       "entrenó",
-      "había entrenado",
-      "entrene"
+      "entrenaba",
+      "entrene",
+      "había entrenado"
      ],
-     "a": 0,
-     "e": "mientras + 过去持续动作：未完成过去时。"
+     "a": 1,
+     "e": "mientras + 过去持续动作：未完成过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "s": "Aquel día ___ mucho calor y el rodaje fue muy duro.",
      "o": [
-      "hacía",
-      "hizo ya",
       "había hecho",
+      "hizo ya",
+      "hacía",
       "haga"
      ],
-     "a": 0,
-     "e": "过去的背景描写：未完成过去时。"
+     "a": 2,
+     "e": "过去的背景描写：未完成过去时。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "Cuando lo vi en la tele, no sabía que antes ___ cantante.",
      "o": [
-      "había sido",
-      "fue",
+      "sea",
       "era",
-      "sea"
+      "había sido",
+      "fue"
      ],
-     "a": 0,
-     "e": "比“看到”更早：过去完成时。"
+     "a": 2,
+     "e": "比“看到”更早：过去完成时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "El año pasado ___ en tres películas.",
      "o": [
-      "actuó",
-      "actuaba",
       "había actuado",
-      "actúe"
+      "actuó",
+      "actúe",
+      "actuaba"
      ],
-     "a": 0,
-     "e": "el año pasado + 简单过去时（整体看作完成的动作）。"
+     "a": 1,
+     "e": "el año pasado + 简单过去时（整体看作完成的动作）。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Estaba viendo «小巷人家» cuando mi madre ___.",
      "o": [
-      "llegó",
       "llegaba",
       "había llegado",
+      "llegó",
       "llegue"
      ],
-     "a": 0,
-     "e": "进行中的动作被另一个动作打断：未完成 + 简单过去时。"
+     "a": 2,
+     "e": "进行中的动作被另一个动作打断：未完成 + 简单过去时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Mis padres me dijeron que de jóvenes ___ al cine cada semana.",
      "o": [
-      "iban",
-      "fueron",
+      "vayan",
       "habían ido ya",
-      "vayan"
+      "fueron",
+      "iban"
      ],
-     "a": 0,
-     "e": "过去的习惯：未完成过去时。"
+     "a": 3,
+     "e": "过去的习惯：未完成过去时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Antes de ser actor, ___ locución y presentación en la universidad.",
      "o": [
-      "había estudiado",
-      "estudiaba",
       "estudie",
-      "estudiará"
+      "había estudiado",
+      "estudiará",
+      "estudiaba"
      ],
-     "a": 0,
-     "e": "antes de + 另一个过去时间：过去完成时。"
+     "a": 1,
+     "e": "antes de + 另一个过去时间：过去完成时。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "Ayer ___ (yo) dos episodios seguidos.",
      "o": [
-      "vi",
-      "veía",
       "había visto",
-      "vea"
+      "vea",
+      "veía",
+      "vi"
      ],
-     "a": 0,
-     "e": "ayer + 简单过去时。"
+     "a": 3,
+     "e": "ayer + 简单过去时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Cuando era pequeño, mi hermano ___ ser deportista.",
      "o": [
       "quería",
-      "quiso",
+      "quiera",
       "había querido",
-      "quiera"
+      "quiso"
      ],
      "a": 0,
-     "e": "过去的愿望/状态：未完成过去时。"
+     "e": "过去的愿望/状态：未完成过去时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "No pude ver el final porque ___ el móvil sin batería.",
      "o": [
-      "me había quedado con",
       "me quedo con",
+      "me había quedado con",
       "me quedaré con",
       "me quede con"
      ],
-     "a": 0,
-     "e": "原因先于“看不了”：过去完成时。"
+     "a": 1,
+     "e": "原因先于“看不了”：过去完成时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Durante tres años ___ en la serie «欢乐颂».",
      "o": [
       "trabajó",
-      "trabajaba",
+      "trabaje",
       "había trabajado",
-      "trabaje"
+      "trabajaba"
      ],
      "a": 0,
-     "e": "durante + 明确时段：简单过去时。"
+     "e": "durante + 明确时段：简单过去时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     }
    ]
   },
@@ -200,103 +290,163 @@
    "items": [
     {
      "o": [
-      "nació",
-      "nacía",
       "había nacido",
-      "naciera"
+      "naciera",
+      "nació",
+      "nacía"
      ],
-     "a": 0,
-     "e": "出生：简单过去时。"
+     "a": 2,
+     "e": "出生：简单过去时。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
-      "era",
       "fue",
       "había sido",
+      "era",
       "sea"
      ],
-     "a": 0,
-     "e": "过去的特征：未完成过去时。"
+     "a": 2,
+     "e": "过去的特征：未完成过去时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
+      "obtenga",
       "obtuvo",
       "obtenía",
-      "había obtenido",
-      "obtenga"
+      "había obtenido"
      ],
-     "a": 0,
-     "e": "一次性的具体结果：简单过去时。"
+     "a": 1,
+     "e": "一次性的具体结果：简单过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "empezó",
-      "empezaba",
       "había empezado",
+      "empezaba",
       "empiece"
      ],
      "a": 0,
-     "e": "具体开始时间：简单过去时。"
+     "e": "具体开始时间：简单过去时。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "interpretaba",
-      "interpretó",
       "había interpretado",
-      "interprete"
+      "interprete",
+      "interpretó",
+      "interpretaba"
      ],
-     "a": 0,
-     "e": "描述剧中角色：未完成过去时（也可用简单过去时，这里强调描述）。"
+     "a": 3,
+     "e": "描述剧中角色：未完成过去时（也可用简单过去时，这里强调描述）。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "entrenó",
       "entrenaba",
       "había entrenado",
+      "entrenó",
       "entrene"
      ],
-     "a": 0,
-     "e": "durante meses 视为完成的整体：简单过去时。"
+     "a": 2,
+     "e": "durante meses 视为完成的整体：简单过去时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "había interpretado",
       "interpretó",
       "interpretaba",
+      "había interpretado",
       "interprete"
      ],
-     "a": 0,
-     "e": "antes ya + 过去完成时。"
+     "a": 2,
+     "e": "antes ya + 过去完成时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
       "era",
-      "fue",
       "había sido",
+      "fue",
       "sea"
      ],
      "a": 0,
-     "e": "cuando era joven：过去的状态。"
+     "e": "cuando era joven：过去的状态。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
     },
     {
      "o": [
-      "vivía",
+      "viva",
       "vivió",
       "había vivido",
-      "viva"
+      "vivía"
      ],
-     "a": 0,
-     "e": "过去的状态：未完成过去时。"
+     "a": 3,
+     "e": "过去的状态：未完成过去时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "ayudaban",
-      "ayudaron",
       "habían ayudado",
-      "ayuden"
+      "ayudaron",
+      "ayuden",
+      "ayudaban"
      ],
-     "a": 0,
-     "e": "过去的习惯：未完成过去时。"
+     "a": 3,
+     "e": "过去的习惯：未完成过去时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     }
    ]
   },
@@ -321,36 +471,54 @@
        "o": [
         "Natación.",
         "Esgrima.",
-        "Fútbol.",
-        "Baloncesto."
+        "Baloncesto.",
+        "Fútbol."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "era un joven que practicaba esgrima"
+       "ev": "era un joven que practicaba esgrima",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿A quién interpretó en «炽道»?",
        "o": [
-        "A un entrenador.",
         "A un saltador de altura.",
-        "A un médico.",
-        "A un cantante."
+        "A un entrenador.",
+        "A un cantante.",
+        "A un médico."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "interpretó a un saltador de altura"
+       "ev": "interpretó a un saltador de altura",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Qué comentaron muchos espectadores?",
        "o": [
-        "Que las escenas deportivas parecían reales.",
+        "Que era muy corta.",
         "Que la serie era aburrida.",
         "Que no sabía actuar.",
-        "Que era muy corta."
+        "Que las escenas deportivas parecían reales."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第二段。",
-       "ev": "las escenas deportivas parecían reales"
+       "ev": "las escenas deportivas parecían reales",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Cómo lo llaman algunos fans?",
@@ -362,7 +530,13 @@
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "«el actor atleta»"
+       "ev": "«el actor atleta»",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     },
@@ -379,50 +553,74 @@
       {
        "s": "¿En qué época se desarrolla la serie?",
        "o": [
-        "En los años cincuenta.",
+        "En el futuro.",
         "Entre finales de los setenta y los ochenta.",
-        "En 2024.",
-        "En el futuro."
+        "En los años cincuenta.",
+        "En 2024."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "entre finales de los años setenta y los años ochenta"
+       "ev": "entre finales de los años setenta y los años ochenta",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿De qué trata?",
        "o": [
-        "De dos familias vecinas.",
         "De una guerra.",
+        "De dos familias vecinas.",
         "De un concurso.",
         "De un viaje."
        ],
-       "a": 0,
+       "a": 1,
        "e": "第一段。",
-       "ev": "la vida de dos familias vecinas"
+       "ev": "la vida de dos familias vecinas",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cómo era la vida en el barrio en aquella época?",
        "o": [
-        "Los vecinos no se hablaban.",
         "Los vecinos se conocían y se ayudaban.",
-        "Nadie salía a la calle.",
-        "Todos eran ricos."
+        "Todos eran ricos.",
+        "Los vecinos no se hablaban.",
+        "Nadie salía a la calle."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "los vecinos se conocían todos"
+       "ev": "los vecinos se conocían todos",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué dijeron muchos espectadores mayores?",
        "o": [
         "Que la serie era falsa.",
-        "Que les había recordado su juventud.",
         "Que no la entendían.",
-        "Que era demasiado larga."
+        "Que era demasiado larga.",
+        "Que les había recordado su juventud."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "la serie les había recordado su propia juventud"
+       "ev": "la serie les había recordado su propia juventud",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "¿Qué necesitan a veces los actores que interpretan a deportistas?",
        "o": [
-        "Meses de preparación.",
+        "Nada.",
         "Un día de práctica.",
         "Ropa especial.",
-        "Nada."
+        "Meses de preparación."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第一段。",
-       "ev": "a veces necesita meses de preparación"
+       "ev": "a veces necesita meses de preparación",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "Según el entrenador, ¿qué es lo más difícil?",
        "o": [
-        "Aprender los movimientos.",
         "Que el cuerpo parezca el de un atleta.",
+        "Aprender los movimientos.",
         "Memorizar el guion.",
         "Llegar puntual."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "conseguir que el cuerpo parezca el de un atleta de verdad"
+       "ev": "conseguir que el cuerpo parezca el de un atleta de verdad",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Cómo estaban muchos actores al empezar?",
        "o": [
+        "Estaban lesionados.",
         "Muy en forma.",
         "No habían hecho deporte en años.",
-        "Eran atletas profesionales.",
-        "Estaban lesionados."
+        "Eran atletas profesionales."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "muchos actores no habían hecho deporte en años"
+       "ev": "muchos actores no habían hecho deporte en años",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Cuál es la mejor recompensa para el entrenador?",
        "o": [
+        "Conocer a famosos.",
         "Ganar dinero.",
-        "Que el deporte se quede en la vida del actor.",
         "Salir en la serie.",
-        "Conocer a famosos."
+        "Que el deporte se quede en la vida del actor."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第三段。",
-       "ev": "que el deporte se quede en la vida del actor"
+       "ev": "que el deporte se quede en la vida del actor",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
       }
      ]
     }
@@ -501,21 +723,21 @@
     "Hoy tengo diecisiete años y juego en el equipo de mi ciudad. {4} Si alguien me hubiera dicho entonces que acabaría así, no me lo habría creído."
    ],
    "options": [
+    "Poco a poco, el deporte que odiaba se convirtió en mi pasión.",
+    "Mi prima nunca había jugado al voleibol.",
+    "No tocaba la pelota y me caía cada dos minutos.",
     "Me sentía torpe y lenta.",
     "Acepté porque no tenía nada mejor que hacer.",
-    "No tocaba la pelota y me caía cada dos minutos.",
-    "Poco a poco, el deporte que odiaba se convirtió en mi pasión.",
     "El mes pasado ganamos el campeonato regional.",
-    "Mi prima nunca había jugado al voleibol.",
     "La entrenadora me echó del equipo."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 3,
      "e": "解释为什么讨厌体育课。"
     },
     {
-     "a": 1,
+     "a": 4,
      "e": "接受邀请的理由。"
     },
     {
@@ -523,13 +745,22 @@
      "e": "描述“开始时一团糟”。"
     },
     {
-     "a": 3,
+     "a": 0,
      "e": "坚持的结果。"
     },
     {
-     "a": 4,
+     "a": 5,
      "e": "现在的成就。"
     }
+   ],
+   "p": [
+    3,
+    5,
+    2,
+    0,
+    1,
+    4,
+    6
    ]
   },
   {
@@ -745,5 +976,6 @@
    "膝盖",
    "Se lesionó la rodilla."
   ]
- ]
+ ],
+ "ver": 2
 }

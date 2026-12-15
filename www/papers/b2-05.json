@@ -21,79 +21,121 @@
     {
      "s": "El director dijo: «Rodaremos la escena mañana». → Dijo que rodarían la escena ___.",
      "o": [
-      "al día siguiente",
-      "mañana",
       "ayer",
-      "hoy mismo"
+      "al día siguiente",
+      "hoy mismo",
+      "mañana"
      ],
-     "a": 0,
-     "e": "mañana → al día siguiente。"
+     "a": 1,
+     "e": "mañana → al día siguiente。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "«He leído la novela tres veces», afirmó la actriz. → Afirmó que ___ la novela tres veces.",
      "o": [
-      "había leído",
       "ha leído",
       "leyera",
-      "leerá"
+      "leerá",
+      "había leído"
      ],
-     "a": 0,
-     "e": "现在完成时 → 过去完成时。"
+     "a": 3,
+     "e": "现在完成时 → 过去完成时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "«Ojalá os guste», dijo el actor. → Dijo que ojalá nos ___.",
      "o": [
-      "gustara",
-      "guste",
+      "gustaba",
       "gustará",
-      "gustaba"
+      "gustara",
+      "guste"
      ],
-     "a": 0,
-     "e": "虚拟式现在时 → 虚拟式过去时。"
+     "a": 2,
+     "e": "虚拟式现在时 → 虚拟式过去时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
     },
     {
      "s": "«No toquéis el decorado», nos pidieron. → Nos pidieron que no ___ el decorado.",
      "o": [
+      "tocaremos",
       "tocáramos",
       "tocamos",
-      "tocaremos",
       "toquemos"
      ],
-     "a": 0,
-     "e": "否定命令 → que + 虚拟式过去时。"
+     "a": 1,
+     "e": "否定命令 → que + 虚拟式过去时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "«¿Habéis visto el primer episodio?», nos preguntó. → Nos preguntó ___ el primer episodio.",
      "o": [
       "si habíamos visto",
-      "que habíamos visto",
       "si hemos visto",
-      "qué habíamos visto"
+      "qué habíamos visto",
+      "que habíamos visto"
      ],
      "a": 0,
-     "e": "一般疑问 → si + 时态后移。"
+     "e": "一般疑问 → si + 时态后移。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "s": "«Este papel es el más difícil de mi carrera», declaró. → Declaró que ___ papel era el más difícil de su carrera.",
      "o": [
-      "aquel",
       "este",
+      "aquello",
       "esto",
-      "aquello"
+      "aquel"
      ],
-     "a": 0,
-     "e": "este → aquel/ese。"
+     "a": 3,
+     "e": "este → aquel/ese。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "s": "«Volveré aquí el año que viene», prometió. → Prometió que volvería ___ al año siguiente.",
      "o": [
-      "allí",
       "aquí",
       "acá",
+      "allí",
       "ahí mismo"
      ],
-     "a": 0,
-     "e": "aquí → allí。"
+     "a": 2,
+     "e": "aquí → allí。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "«Estoy muy nervioso», confesó. → Confesó que ___ muy nervioso.",
@@ -104,84 +146,132 @@
       "estará"
      ],
      "a": 0,
-     "e": "现在时 → 未完成过去时。"
+     "e": "现在时 → 未完成过去时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     },
     {
      "s": "«Cuando termine el rodaje, descansaré», dijo. → Dijo que cuando ___ el rodaje, descansaría.",
      "o": [
+      "terminará",
       "terminara",
       "termine",
-      "terminará",
       "terminaba"
      ],
-     "a": 0,
-     "e": "虚拟式现在时 → 虚拟式过去时。"
+     "a": 1,
+     "e": "虚拟式现在时 → 虚拟式过去时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "s": "«Si tuviera tiempo, aprendería a montar a caballo», comentó. → Comentó que si ___ tiempo, aprendería a montar a caballo.",
      "o": [
-      "tuviera",
       "tendría",
       "tenía",
+      "tuviera",
       "tenga"
      ],
-     "a": 0,
-     "e": "虚拟式过去时在转述中保持不变。"
+     "a": 2,
+     "e": "虚拟式过去时在转述中保持不变。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Me aconsejó que ___ la novela antes de ver la serie.",
      "o": [
-      "leyera",
+      "lea ya",
       "leo",
       "leeré",
-      "lea ya"
+      "leyera"
      ],
-     "a": 0,
-     "e": "aconsejar（过去）+ que + 虚拟式过去时。"
+     "a": 3,
+     "e": "aconsejar（过去）+ que + 虚拟式过去时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Le preguntaron ___ había sido lo más complicado.",
      "o": [
+      "cuál que",
       "qué",
       "si",
-      "que",
-      "cuál que"
+      "que"
      ],
-     "a": 0,
-     "e": "特殊疑问转述保留疑问词：qué。"
+     "a": 1,
+     "e": "特殊疑问转述保留疑问词：qué。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "«Ayer me caí del caballo», contó. → Contó que el día ___ se había caído del caballo.",
      "o": [
+      "después",
       "anterior",
-      "siguiente",
       "mismo",
-      "después"
+      "siguiente"
      ],
-     "a": 0,
-     "e": "ayer → el día anterior。"
+     "a": 1,
+     "e": "ayer → el día anterior。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Negó que la serie ___ a tener una segunda temporada.",
      "o": [
-      "fuera",
+      "irá",
       "iba",
-      "va",
-      "irá"
+      "fuera",
+      "va"
      ],
-     "a": 0,
-     "e": "negar（过去）+ que + 虚拟式过去时。"
+     "a": 2,
+     "e": "negar（过去）+ que + 虚拟式过去时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Insistió en que todos ___ puntuales al día siguiente.",
      "o": [
-      "fueran",
       "son",
       "serán",
-      "eran"
+      "eran",
+      "fueran"
      ],
-     "a": 0,
-     "e": "insistir en que（命令意义）+ 虚拟式过去时。"
+     "a": 3,
+     "e": "insistir en que（命令意义）+ 虚拟式过去时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     }
    ]
   },
@@ -200,93 +290,147 @@
    "items": [
     {
      "o": [
-      "habían sido",
       "han sido",
       "fueron",
-      "serán"
+      "serán",
+      "habían sido"
      ],
-     "a": 0,
-     "e": "转述中的过去之前：habían sido construidos。"
+     "a": 3,
+     "e": "转述中的过去之前：habían sido construidos。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "habían rodado",
       "han rodado",
       "ruedan",
-      "rodarán"
+      "rodarán",
+      "habían rodado"
      ],
-     "a": 0,
-     "e": "时态后移：过去完成时。"
+     "a": 3,
+     "e": "时态后移：过去完成时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "o": [
       "había",
-      "ha",
       "habría",
-      "haya"
+      "haya",
+      "ha"
      ],
      "a": 0,
-     "e": "原话 he terminado → había terminado。"
+     "e": "原话 he terminado → había terminado。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
       "estaba",
-      "está",
       "esté",
-      "estará"
+      "estará",
+      "está"
      ],
      "a": 0,
-     "e": "原话 estoy → estaba。"
+     "e": "原话 estoy → estaba。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "había visto",
+      "vea",
       "he visto",
-      "vi",
-      "vea"
+      "había visto",
+      "vi"
      ],
-     "a": 0,
-     "e": "原话 ¿has visto? → si había visto。"
+     "a": 2,
+     "e": "原话 ¿has visto? → si había visto。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "o": [
-      "la viera",
-      "la veo",
+      "la vea ya",
       "la veré",
-      "la vea ya"
+      "la veo",
+      "la viera"
      ],
-     "a": 0,
-     "e": "aconsejar que + 虚拟式过去时。"
+     "a": 3,
+     "e": "aconsejar que + 虚拟式过去时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "o": [
-      "habían",
-      "han",
       "habrían",
-      "hayan"
+      "hayan",
+      "habían",
+      "han"
      ],
-     "a": 0,
-     "e": "原话 han creado → habían creado。"
+     "a": 2,
+     "e": "原话 han creado → habían creado。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
       "siguiente",
-      "anterior",
       "pasada",
-      "que viene"
+      "que viene",
+      "anterior"
      ],
      "a": 0,
-     "e": "la semana que viene → la semana siguiente。"
+     "e": "la semana que viene → la semana siguiente。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "fuera",
       "voy",
       "iré",
+      "fuera",
       "vaya"
      ],
-     "a": 0,
-     "e": "原话 ven / vente → que fuera（venir → ir）。"
+     "a": 2,
+     "e": "原话 ven / vente → que fuera（venir → ir）。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
@@ -296,7 +440,13 @@
       "lleve"
      ],
      "a": 0,
-     "e": "pedir que + 虚拟式过去时；traer → llevar。"
+     "e": "pedir que + 虚拟式过去时；traer → llevar。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -320,49 +470,73 @@
        "s": "¿Qué mezcla el género «xianxia»?",
        "o": [
         "Ciencia ficción y deporte.",
-        "Mitología china, artes marciales y fantasía.",
         "Comedia y música.",
-        "Historia moderna y política."
+        "Historia moderna y política.",
+        "Mitología china, artes marciales y fantasía."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "mezcla elementos de la mitología china, artes marciales y fantasía"
+       "ev": "mezcla elementos de la mitología china, artes marciales y fantasía",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "¿Cuántos episodios tiene la serie?",
        "o": [
-        "24.",
         "30.",
+        "40.",
         "36.",
-        "40."
+        "24."
        ],
        "a": 2,
        "e": "第一段。",
-       "ev": "Consta de 36 episodios"
+       "ev": "Consta de 36 episodios",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
       },
       {
        "s": "¿Qué exige este tipo de producciones?",
        "o": [
+        "Rodar en el extranjero.",
         "Pocos actores.",
         "Un enorme trabajo de diseño.",
-        "Rodar en el extranjero.",
         "Mucha improvisación."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "exige un enorme trabajo de diseño"
+       "ev": "exige un enorme trabajo de diseño",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "Según algunos críticos, ¿cuál es el principal reto?",
        "o": [
         "Equilibrar el espectáculo visual con una historia creíble.",
-        "Conseguir financiación.",
+        "Traducir los subtítulos.",
         "Encontrar actores jóvenes.",
-        "Traducir los subtítulos."
+        "Conseguir financiación."
        ],
        "a": 0,
        "e": "第三段。",
-       "ev": "equilibrar el espectáculo visual con una historia emocionalmente creíble"
+       "ev": "equilibrar el espectáculo visual con una historia emocionalmente creíble",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       }
      ]
     },
@@ -381,49 +555,73 @@
        "s": "¿Qué hacen los actores antes de rodar escenas de vuelo?",
        "o": [
         "Nada especial.",
-        "Ensayan durante semanas con arneses y cables.",
+        "Toman clases de canto.",
         "Ven películas.",
-        "Toman clases de canto."
+        "Ensayan durante semanas con arneses y cables."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "los actores ensayan durante semanas con arneses y cables"
+       "ev": "los actores ensayan durante semanas con arneses y cables",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
       },
       {
        "s": "¿Cuál era la mayor dificultad, según la coordinadora?",
        "o": [
-        "La altura.",
         "Mantener una expresión natural suspendidos en el aire.",
         "Memorizar el guion.",
+        "La altura.",
         "El frío."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "mantener una expresión natural mientras el cuerpo está suspendido"
+       "ev": "mantener una expresión natural mientras el cuerpo está suspendido",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Qué les pide a los actores?",
        "o": [
-        "Que miren los cables.",
         "Que piensen en la emoción de la escena.",
         "Que no hablen.",
-        "Que cierren los ojos."
+        "Que cierren los ojos.",
+        "Que miren los cables."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段引语。",
-       "ev": "Les pido que piensen en la emoción de la escena"
+       "ev": "Les pido que piensen en la emoción de la escena",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué reconoció sobre los efectos digitales?",
        "o": [
-        "Que lo sustituyen todo.",
-        "Que han reducido algunos riesgos.",
         "Que son inútiles.",
+        "Que han reducido algunos riesgos.",
+        "Que lo sustituyen todo.",
         "Que son muy baratos."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "los efectos digitales habían reducido algunos riesgos"
+       "ev": "los efectos digitales habían reducido algunos riesgos",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -440,50 +638,74 @@
       {
        "s": "¿Qué hacían los grupos de voluntarios?",
        "o": [
-        "Vendían series.",
+        "Organizaban conciertos.",
         "Traducían episodios gratuitamente.",
-        "Producían series.",
-        "Organizaban conciertos."
+        "Vendían series.",
+        "Producían series."
        ],
        "a": 1,
        "e": "第一段。",
-       "ev": "traducían los episodios a otros idiomas"
+       "ev": "traducían los episodios a otros idiomas",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué ha cambiado con las plataformas internacionales?",
        "o": [
-        "Ya no hay series chinas.",
+        "Las series son más cortas.",
         "Muchas series se estrenan con subtítulos oficiales.",
-        "Los subtítulos son de pago.",
-        "Las series son más cortas."
+        "Ya no hay series chinas.",
+        "Los subtítulos son de pago."
        ],
        "a": 1,
        "e": "第二段。",
-       "ev": "muchas series se estrenan ya con subtítulos oficiales"
+       "ev": "muchas series se estrenan ya con subtítulos oficiales",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué ventaja tenían las traducciones voluntarias, según algunos fans?",
        "o": [
-        "Eran más rápidas que todo.",
         "Explicaban mejor las referencias culturales.",
+        "Eran más rápidas que todo.",
         "No tenían errores.",
         "Tenían doblaje."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第二段。",
-       "ev": "explicaban mejor las referencias culturales"
+       "ev": "explicaban mejor las referencias culturales",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué sería lo ideal, según los especialistas?",
        "o": [
-        "Prohibir las traducciones de fans.",
-        "Que las plataformas incorporaran más contexto cultural.",
         "Eliminar los subtítulos.",
-        "Que todos aprendieran chino."
+        "Que las plataformas incorporaran más contexto cultural.",
+        "Que todos aprendieran chino.",
+        "Prohibir las traducciones de fans."
        ],
        "a": 1,
        "e": "第三段。",
-       "ev": "incorporaran más contexto cultural en sus subtítulos"
+       "ev": "incorporaran más contexto cultural en sus subtítulos",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       }
      ]
     }
@@ -502,25 +724,25 @@
     "Al final, me pidió que animara a los lectores a aprender idiomas. {4}"
    ],
    "options": [
+    "Según ella, cada idioma nuevo es como abrir una puerta a otra forma de ver el mundo.",
     "Me recibió en la biblioteca de su facultad y respondió a todas mis preguntas con mucha paciencia.",
+    "No quiso responder a ninguna pregunta.",
+    "Me dijo que le encantaría, aunque reconoció que todavía le quedaba mucho por aprender.",
     "Me explicó que, dependiendo de la dificultad, podía tardar entre cuatro y ocho horas.",
     "Me contestó que lo más complicado eran los juegos de palabras y los poemas antiguos.",
-    "Me dijo que le encantaría, aunque reconoció que todavía le quedaba mucho por aprender.",
-    "Según ella, cada idioma nuevo es como abrir una puerta a otra forma de ver el mundo.",
-    "Me dijo que odiaba las series chinas.",
-    "No quiso responder a ninguna pregunta."
+    "Me dijo que odiaba las series chinas."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 1,
      "e": "采访的开场。"
     },
     {
-     "a": 1,
+     "a": 4,
      "e": "回答“翻译一集要多久”。"
     },
     {
-     "a": 2,
+     "a": 5,
      "e": "回答“最难的部分”。"
     },
     {
@@ -528,9 +750,18 @@
      "e": "回答“是否以此为职业”。"
     },
     {
-     "a": 4,
+     "a": 0,
      "e": "与“鼓励读者学语言”呼应。"
     }
+   ],
+   "p": [
+    4,
+    0,
+    6,
+    3,
+    1,
+    2,
+    5
    ]
   },
   {
@@ -742,5 +973,6 @@
    "n.m.",
    "周围环境"
   ]
- ]
+ ],
+ "ver": 2
 }

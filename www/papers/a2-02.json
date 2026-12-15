@@ -23,90 +23,138 @@
     {
      "s": "Cuando era niña, mi abuela ___ todos los domingos.",
      "o": [
-      "cocinó",
-      "cocinaba",
       "ha cocinado",
-      "cocina"
+      "cocina",
+      "cocinaba",
+      "cocinó"
      ],
-     "a": 1,
-     "e": "过去的习惯（todos los domingos），用未完成过去时。"
+     "a": 2,
+     "e": "过去的习惯（todos los domingos），用未完成过去时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Esta semana ___ tres capítulos de la serie.",
      "o": [
       "vi",
+      "veo",
       "veía",
-      "he visto",
-      "veo"
+      "he visto"
      ],
-     "a": 2,
-     "e": "esta semana 还没结束，用现在完成时。"
+     "a": 3,
+     "e": "esta semana 还没结束，用现在完成时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "¿___ alguna vez comida coreana?",
      "o": [
-      "Has probado",
       "Probabas",
       "Probaste ya",
-      "Pruebas"
+      "Pruebas",
+      "Has probado"
      ],
-     "a": 0,
-     "e": "alguna vez 问经历，用现在完成时。"
+     "a": 3,
+     "e": "alguna vez 问经历，用现在完成时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "A los protagonistas les ___ mucho la cocina.",
      "o": [
+      "gustamos",
       "gusta",
-      "gustan",
       "gusto",
-      "gustamos"
+      "gustan"
      ],
-     "a": 0,
-     "e": "la cocina 单数，用 gusta。"
+     "a": 1,
+     "e": "la cocina 单数，用 gusta。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Mientras la chef ___, el rey la miraba en silencio.",
      "o": [
-      "cocinó",
       "cocinaba",
       "ha cocinado",
-      "cocinará"
+      "cocinará",
+      "cocinó"
      ],
-     "a": 1,
-     "e": "mientras 连接同时进行的动作，用未完成过去时。"
+     "a": 0,
+     "e": "mientras 连接同时进行的动作，用未完成过去时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Ahora mismo mi hermana ___ el último episodio.",
      "o": [
       "está viendo",
+      "veía",
       "estaba viendo",
-      "ha visto",
-      "veía"
+      "ha visto"
      ],
      "a": 0,
-     "e": "ahora mismo + 进行时。"
+     "e": "ahora mismo + 进行时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "s": "Todavía no ___ el final. ¡No me lo cuentes!",
      "o": [
-      "vi",
       "he visto",
+      "vi",
       "veía",
       "veré"
      ],
-     "a": 1,
-     "e": "todavía no 常和现在完成时连用。"
+     "a": 0,
+     "e": "todavía no 常和现在完成时连用。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "El drama tuvo mucho éxito ___ todo el mundo.",
      "o": [
-      "para",
+      "desde",
       "en",
       "de",
-      "desde"
+      "para"
      ],
      "a": 1,
-     "e": "en todo el mundo = 在全世界。"
+     "e": "en todo el mundo = 在全世界。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     }
    ]
   },
@@ -123,83 +171,131 @@
    "items": [
     {
      "o": [
-      "vi",
-      "veía",
-      "he visto",
-      "veo"
-     ],
-     "a": 0,
-     "e": "ayer por la noche 是过去的具体时间，用简单过去时。"
-    },
-    {
-     "o": [
-      "viaja",
-      "viajaba",
-      "ha viajado",
-      "viajará"
-     ],
-     "a": 0,
-     "e": "介绍剧情一般用现在时。"
-    },
-    {
-     "o": [
       "veía",
       "vi",
       "veo",
       "he visto"
      ],
-     "a": 0,
-     "e": "mientras 后是持续的背景动作。"
+     "a": 1,
+     "e": "ayer por la noche 是过去的具体时间，用简单过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "parecían",
-      "parecieron",
-      "parecen",
-      "han parecido"
+      "viajaba",
+      "ha viajado",
+      "viaja",
+      "viajará"
      ],
-     "a": 0,
-     "e": "描写当时的样子，用未完成过去时。"
+     "a": 2,
+     "e": "介绍剧情一般用现在时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "o": [
-      "prepara",
-      "preparaba",
-      "preparó",
-      "preparar"
-     ],
-     "a": 0,
-     "e": "介绍剧情用现在时，主语单数。"
-    },
-    {
-     "o": [
-      "he visto",
       "vi",
+      "he visto",
       "veía",
-      "veré"
+      "veo"
      ],
-     "a": 0,
-     "e": "este mes 还没结束 + ya，用现在完成时。"
+     "a": 2,
+     "e": "mientras 后是持续的背景动作。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "parecieron",
+      "han parecido",
+      "parecen",
+      "parecían"
+     ],
+     "a": 3,
+     "e": "描写当时的样子，用未完成过去时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "preparaba",
+      "prepara",
+      "preparar",
+      "preparó"
+     ],
+     "a": 1,
+     "e": "介绍剧情用现在时，主语单数。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "vi",
+      "veré",
+      "veía",
+      "he visto"
+     ],
+     "a": 3,
+     "e": "este mes 还没结束 + ya，用现在完成时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
       "tan",
+      "muy",
       "más",
-      "tanto",
-      "muy"
+      "tanto"
      ],
      "a": 0,
-     "e": "tan + 副词 + como：和……一样。"
+     "e": "tan + 副词 + como：和……一样。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "especial",
+      "especializar",
       "especialmente",
-      "especiales",
-      "especializar"
+      "especiales"
      ],
      "a": 0,
-     "e": "修饰名词 serie，用单数形容词。"
+     "e": "修饰名词 serie，用单数形容词。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -225,48 +321,72 @@
        "o": [
         "Su madre.",
         "Su prima.",
-        "Una amiga.",
-        "Su profesora."
+        "Su profesora.",
+        "Una amiga."
        ],
        "a": 1,
        "e": "原文：mi prima me recomendó…",
-       "ev": "mi prima me recomendó"
+       "ev": "mi prima me recomendó",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
       },
       {
        "s": "¿Por qué al principio no quería verla?",
        "o": [
-        "Porque era muy larga.",
         "Porque era histórica.",
-        "Porque estaba en coreano.",
-        "Porque no tenía tiempo."
+        "Porque no tenía tiempo.",
+        "Porque era muy larga.",
+        "Porque estaba en coreano."
        ],
-       "a": 1,
+       "a": 0,
        "e": "porque era una serie histórica。",
-       "ev": "porque era una serie histórica"
+       "ev": "porque era una serie histórica",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué ha hecho Marta desde entonces?",
        "o": [
+        "Ha abierto un restaurante.",
         "Ha viajado a Corea.",
         "Ha aprendido a cocinar platos coreanos.",
-        "Ha visto la serie diez veces.",
-        "Ha abierto un restaurante."
+        "Ha visto la serie diez veces."
        ],
-       "a": 1,
+       "a": 2,
        "e": "he aprendido a cocinar tres platos coreanos。",
-       "ev": "he aprendido a cocinar tres platos coreanos"
+       "ev": "he aprendido a cocinar tres platos coreanos",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Por qué le gusta el bibimbap?",
        "o": [
-        "Es picante y barato.",
-        "Es fácil y tiene muchos colores.",
         "Lo come el rey.",
-        "Lo prepara su prima."
+        "Lo prepara su prima.",
+        "Es picante y barato.",
+        "Es fácil y tiene muchos colores."
        ],
-       "a": 1,
+       "a": 3,
        "e": "porque es fácil y tiene muchos colores。",
-       "ev": "porque es fácil y tiene muchos colores"
+       "ev": "porque es fácil y tiene muchos colores",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       }
      ]
     },
@@ -283,38 +403,56 @@
       {
        "s": "¿En qué año salió la serie?",
        "o": [
-        "En 2023.",
         "En 2024.",
+        "En 2023.",
         "En 2025.",
         "En 2026."
        ],
        "a": 2,
        "e": "es una serie surcoreana de 2025。",
-       "ev": "de 2025"
+       "ev": "de 2025",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿Qué géneros mezcla la historia?",
        "o": [
+        "Acción y deporte.",
         "Terror y misterio.",
         "Comedia, romance y cocina.",
-        "Acción y deporte.",
         "Ciencia ficción y música."
        ],
-       "a": 1,
+       "a": 2,
        "e": "mezcla comedia, romance y cocina。",
-       "ev": "mezcla comedia, romance y cocina"
+       "ev": "mezcla comedia, romance y cocina",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
       },
       {
        "s": "¿Cómo era el rey?",
        "o": [
-        "Muy simpático.",
+        "Un gran cocinero.",
         "Muy joven y tímido.",
-        "Famoso por su mal carácter.",
-        "Un gran cocinero."
+        "Muy simpático.",
+        "Famoso por su mal carácter."
        ],
-       "a": 2,
+       "a": 3,
        "e": "un rey famoso por su mal carácter。",
-       "ev": "famoso por su mal carácter"
+       "ev": "famoso por su mal carácter",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "Según el texto, ¿qué les pasaba a muchos espectadores?",
@@ -326,7 +464,13 @@
        ],
        "a": 1,
        "e": "tenían hambre después de cada episodio。",
-       "ev": "tenían hambre después de cada episodio"
+       "ev": "tenían hambre después de cada episodio",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
       }
      ]
     }
@@ -469,5 +613,6 @@
    "再次做",
    "He vuelto a hacer kimchi."
   ]
- ]
+ ],
+ "ver": 2
 }

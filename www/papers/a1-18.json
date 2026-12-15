@@ -21,112 +21,172 @@
     {
      "s": "Zheng Yu ___ biología en la universidad.",
      "o": [
-      "estudia",
-      "estudio",
+      "estudias",
       "estudian",
-      "estudias"
+      "estudio",
+      "estudia"
      ],
-     "a": 0,
-     "e": "规则 -ar：ella estudia。"
+     "a": 3,
+     "e": "规则 -ar：ella estudia。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Ella ___ tres trabajos para pagar sus estudios.",
      "o": [
       "tiene",
-      "tene",
+      "tengo",
       "tienen",
-      "tengo"
+      "tene"
      ],
      "a": 0,
-     "e": "tener e→ie：tiene。"
+     "e": "tener e→ie：tiene。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Chen Yanzhou ___ un chico serio y tranquilo.",
      "o": [
+      "son",
       "es",
       "está",
-      "hay",
-      "son"
+      "hay"
      ],
-     "a": 0,
-     "e": "性格：ser。"
+     "a": 1,
+     "e": "性格：ser。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
     },
     {
      "s": "Hoy Zheng Yu ___ muy cansada.",
      "o": [
-      "está",
-      "es",
       "hay",
-      "son"
+      "está",
+      "son",
+      "es"
      ],
-     "a": 0,
-     "e": "状态：estar。"
+     "a": 1,
+     "e": "状态：estar。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
     },
     {
      "s": "En la universidad ___ un premio muy importante.",
      "o": [
-      "hay",
-      "está",
       "es",
-      "son"
+      "son",
+      "está",
+      "hay"
      ],
-     "a": 0,
-     "e": "引出新事物：hay。"
+     "a": 3,
+     "e": "引出新事物：hay。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "A los fans les ___ mucho la pareja.",
      "o": [
-      "gusta",
-      "gustan",
+      "gusto",
       "gustas",
-      "gusto"
+      "gustan",
+      "gusta"
      ],
-     "a": 0,
-     "e": "la pareja 单数 → gusta。"
+     "a": 3,
+     "e": "la pareja 单数 → gusta。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
     },
     {
      "s": "Zheng Yu ___ muy temprano todos los días.",
      "o": [
       "se levanta",
-      "levanta",
+      "me levanto",
       "se levantan",
-      "me levanto"
+      "levanta"
      ],
      "a": 0,
-     "e": "反身动词：se levanta。"
+     "e": "反身动词：se levanta。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "¿___ es el actor principal? —Dong Sicheng.",
      "o": [
-      "Quién",
-      "Qué",
       "Cuál",
-      "Cómo"
+      "Cómo",
+      "Quién",
+      "Qué"
      ],
-     "a": 0,
-     "e": "问人：quién。"
+     "a": 2,
+     "e": "问人：quién。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "s": "Esta noche ___ a ver dos episodios.",
      "o": [
+      "van",
       "voy",
-      "vas",
       "va",
-      "van"
+      "vas"
      ],
-     "a": 0,
-     "e": "yo → voy a + 原形。"
+     "a": 1,
+     "e": "yo → voy a + 原形。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Ellos no ___ ganar el premio los dos: solo hay uno.",
      "o": [
-      "pueden",
+      "podemos",
       "puede",
       "poden",
-      "podemos"
+      "pueden"
      ],
-     "a": 0,
-     "e": "poder o→ue：pueden。"
+     "a": 3,
+     "e": "poder o→ue：pueden。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     }
    ]
   },
@@ -145,82 +205,130 @@
     {
      "o": [
       "es",
-      "está",
       "se llama",
-      "hay"
-     ],
-     "a": 0,
-     "e": "Dong Sicheng 也就是 WinWin：es WinWin。"
-    },
-    {
-     "o": [
-      "es",
-      "está",
       "hay",
-      "son"
+      "está"
      ],
      "a": 0,
-     "e": "身份：es una estudiante。"
-    },
-    {
-     "o": [
-      "trabaja",
-      "trabajan",
-      "trabajo",
-      "trabajas"
-     ],
-     "a": 0,
-     "e": "ella → trabaja。"
-    },
-    {
-     "o": [
-      "se levanta",
-      "levanta",
-      "se levantan",
-      "me levanto"
-     ],
-     "a": 0,
-     "e": "反身：se levanta。"
-    },
-    {
-     "o": [
-      "Vuelve",
-      "Volve",
-      "Vuelvo",
-      "Vuelven"
-     ],
-     "a": 0,
-     "e": "volver o→ue：vuelve。"
+     "e": "Dong Sicheng 也就是 WinWin：es WinWin。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
       "son",
-      "están",
+      "está",
       "es",
       "hay"
      ],
-     "a": 0,
-     "e": "身份/关系：son rivales。"
+     "a": 2,
+     "e": "身份：es una estudiante。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "trabajan",
+      "trabajo",
+      "trabaja",
+      "trabajas"
+     ],
+     "a": 2,
+     "e": "ella → trabaja。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "me levanto",
+      "levanta",
+      "se levantan",
+      "se levanta"
+     ],
+     "a": 3,
+     "e": "反身：se levanta。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "Vuelvo",
+      "Vuelve",
+      "Vuelven",
+      "Volve"
+     ],
+     "a": 1,
+     "e": "volver o→ue：vuelve。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "es",
+      "hay",
+      "son",
+      "están"
+     ],
+     "a": 2,
+     "e": "身份/关系：son rivales。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
     },
     {
      "o": [
       "encanta",
-      "encantan",
       "encanto",
-      "encantas"
+      "encantas",
+      "encantan"
      ],
      "a": 0,
-     "e": "esta serie 单数 → encanta。"
+     "e": "esta serie 单数 → encanta。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
       "es",
+      "hay",
       "está",
-      "son",
-      "hay"
+      "son"
      ],
      "a": 0,
-     "e": "特点：es preciosa。"
+     "e": "特点：es preciosa。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -243,50 +351,74 @@
       {
        "s": "¿En qué plataforma está la serie?",
        "o": [
-        "En Youku.",
+        "En iQiyi.",
         "En Mango TV.",
-        "En Netflix.",
-        "En iQiyi."
+        "En Youku.",
+        "En Netflix."
        ],
        "a": 1,
        "e": "una serie juvenil de Mango TV。",
-       "ev": "una serie juvenil de Mango TV"
+       "ev": "una serie juvenil de Mango TV",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Qué estudia Zheng Yu?",
        "o": [
-        "Medicina.",
+        "Música.",
         "Biología.",
-        "Historia.",
-        "Música."
+        "Medicina.",
+        "Historia."
        ],
        "a": 1,
        "e": "estudia biología。",
-       "ev": "estudia biología"
+       "ev": "estudia biología",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Por qué tiene varios trabajos?",
        "o": [
-        "Porque le gusta trabajar.",
-        "Porque su familia tiene problemas de dinero.",
         "Para comprar ropa.",
+        "Porque su familia tiene problemas de dinero.",
+        "Porque le gusta trabajar.",
         "Para viajar."
        ],
        "a": 1,
        "e": "Su familia tiene problemas de dinero, por eso…",
-       "ev": "Su familia tiene problemas de dinero"
+       "ev": "Su familia tiene problemas de dinero",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Cómo es Chen Yanzhou al principio?",
        "o": [
-        "Inteligente pero muy cerrado.",
-        "Hablador y divertido.",
         "Perezoso.",
-        "Muy pobre."
+        "Hablador y divertido.",
+        "Muy pobre.",
+        "Inteligente pero muy cerrado."
        ],
-       "a": 0,
+       "a": 3,
        "e": "inteligente pero muy cerrado。",
-       "ev": "es un chico inteligente pero muy cerrado"
+       "ev": "es un chico inteligente pero muy cerrado",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
       }
      ]
     },
@@ -304,50 +436,74 @@
       {
        "s": "¿Qué días es el trabajo?",
        "o": [
-        "De lunes a viernes.",
         "Viernes, sábados y domingos.",
-        "Solo los domingos.",
-        "Todos los días."
+        "Todos los días.",
+        "De lunes a viernes.",
+        "Solo los domingos."
        ],
-       "a": 1,
+       "a": 0,
        "e": "viernes, sábados y domingos。",
-       "ev": "viernes, sábados y domingos"
+       "ev": "viernes, sábados y domingos",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       },
       {
        "s": "¿Cuántas horas trabaja cada día?",
        "o": [
-        "Dos.",
-        "Tres.",
         "Cuatro.",
-        "Ocho."
+        "Ocho.",
+        "Tres.",
+        "Dos."
        ],
-       "a": 2,
+       "a": 0,
        "e": "17:00 a 21:00 = 4 小时。",
-       "ev": "de 17:00 a 21:00"
+       "ev": "de 17:00 a 21:00",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué idiomas son necesarios?",
        "o": [
-        "Español e inglés.",
         "Solo español.",
         "Chino y coreano.",
+        "Español e inglés.",
         "Francés."
        ],
-       "a": 0,
+       "a": 2,
        "e": "Es necesario hablar español e inglés。",
-       "ev": "Es necesario hablar español e inglés"
+       "ev": "Es necesario hablar español e inglés",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       },
       {
        "s": "¿Hasta cuándo puedes enviar el currículum?",
        "o": [
-        "Hasta el 30 de enero.",
         "Hasta el 30 de junio.",
         "Hasta el viernes.",
+        "Hasta el 30 de enero.",
         "No hay fecha."
        ],
-       "a": 0,
+       "a": 2,
        "e": "antes del 30 de enero。",
-       "ev": "antes del 30 de enero"
+       "ev": "antes del 30 de enero",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       }
      ]
     }
@@ -486,5 +642,6 @@
    "简历",
    "Envía tu currículum."
   ]
- ]
+ ],
+ "ver": 2
 }

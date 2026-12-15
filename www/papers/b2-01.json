@@ -21,167 +21,257 @@
     {
      "s": "Los fans temían que el grupo se ___ tras el fin de su primer contrato.",
      "o": [
-      "separara",
       "separa",
+      "separara",
       "separará",
       "haya separado"
      ],
-     "a": 0,
-     "e": "主句过去时（temían）→ que + 虚拟式过去时。"
+     "a": 1,
+     "e": "主句过去时（temían）→ que + 虚拟式过去时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     },
     {
      "s": "Si no ___ sus carreras en solitario, quizá no habrían crecido tanto como artistas.",
      "o": [
-      "hubieran desarrollado",
+      "desarrollarían",
       "desarrollaran",
-      "han desarrollado",
-      "desarrollarían"
+      "hubieran desarrollado",
+      "han desarrollado"
      ],
-     "a": 0,
-     "e": "与过去事实相反：si + 虚拟式过去完成时。"
+     "a": 2,
+     "e": "与过去事实相反：si + 虚拟式过去完成时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
     },
     {
      "s": "Me alegró mucho que las cuatro ___ juntas al escenario en 2025.",
      "o": [
+      "volvían",
       "volvieran",
-      "vuelvan",
       "volverán",
-      "volvían"
+      "vuelvan"
      ],
-     "a": 0,
-     "e": "情感动词过去时 + 虚拟式过去时。"
+     "a": 1,
+     "e": "情感动词过去时 + 虚拟式过去时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Era imprescindible que la agencia ___ un acuerdo con cada miembro.",
      "o": [
       "alcanzara",
-      "alcanza",
+      "alcanzará",
       "alcanzó",
-      "alcanzará"
+      "alcanza"
      ],
      "a": 0,
-     "e": "无人称评价（过去）+ 虚拟式过去时。"
+     "e": "无人称评价（过去）+ 虚拟式过去时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "s": "Hablaba de la gira como si ___ el último capítulo de una etapa.",
      "o": [
+      "será",
       "fuera",
-      "es",
       "sea",
-      "será"
+      "es"
      ],
-     "a": 0,
-     "e": "como si + 虚拟式过去时。"
+     "a": 1,
+     "e": "como si + 虚拟式过去时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Ojalá ___ a verlas en Madrid; me quedé sin entradas.",
      "o": [
-      "hubiera ido",
-      "fuera",
       "iría",
+      "fuera",
+      "hubiera ido",
       "iba"
      ],
-     "a": 0,
-     "e": "对过去无法实现的遗憾：ojalá + 虚拟式过去完成时。"
+     "a": 2,
+     "e": "对过去无法实现的遗憾：ojalá + 虚拟式过去完成时。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
     },
     {
      "s": "No creía que Rosé ___ un éxito tan global con una sola canción.",
      "o": [
-      "tuviera",
+      "tenía",
       "tiene",
       "tendrá",
-      "tenía"
+      "tuviera"
      ],
-     "a": 0,
-     "e": "no creer（过去）+ 虚拟式过去时。"
+     "a": 3,
+     "e": "no creer（过去）+ 虚拟式过去时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
     },
     {
      "s": "Les pidieron que no ___ fotos durante el concierto.",
      "o": [
-      "hicieran",
-      "hacen",
       "harán",
-      "hicieron"
+      "hacen",
+      "hicieron",
+      "hicieran"
      ],
-     "a": 0,
-     "e": "pedir（过去）+ que + 虚拟式过去时。"
+     "a": 3,
+     "e": "pedir（过去）+ que + 虚拟式过去时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "s": "Aunque la gira ___ meses, las entradas se agotaron en minutos.",
      "o": [
+      "durará",
       "duraba",
-      "durara",
       "dure",
-      "durará"
+      "durara"
      ],
-     "a": 0,
-     "e": "这里陈述已知事实，用陈述式（过去）。"
+     "a": 1,
+     "e": "这里陈述已知事实，用陈述式（过去）。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Lamento que no ___ (nosotros) a tiempo para el primer concierto.",
      "o": [
-      "llegáramos",
       "llegamos",
       "llegaremos",
+      "llegáramos",
       "lleguemos"
      ],
-     "a": 0,
-     "e": "对过去事件表示遗憾：虚拟式过去时。"
+     "a": 2,
+     "e": "对过去事件表示遗憾：虚拟式过去时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Si las entradas ___ más baratas, habría ido a dos conciertos.",
      "o": [
-      "hubieran sido",
       "eran",
       "serían",
+      "hubieran sido",
       "fueron"
      ],
-     "a": 0,
-     "e": "与过去事实相反：si + 虚拟式过去完成时。"
+     "a": 2,
+     "e": "与过去事实相反：si + 虚拟式过去完成时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
     },
     {
      "s": "Buscaban a alguien que ___ coreano, inglés y tailandés.",
      "o": [
+      "hablaba",
       "hablara",
-      "habla",
       "hablará",
-      "hablaba"
+      "habla"
      ],
-     "a": 0,
-     "e": "先行词不确定（过去）：虚拟式过去时。"
+     "a": 1,
+     "e": "先行词不确定（过去）：虚拟式过去时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
     },
     {
      "s": "Me sorprendió que Jennie ___ su propia empresa tan joven.",
      "o": [
-      "hubiera fundado",
-      "ha fundado",
       "fundará",
-      "funda"
+      "funda",
+      "ha fundado",
+      "hubiera fundado"
      ],
-     "a": 0,
-     "e": "在“惊讶”之前已发生：虚拟式过去完成时。"
+     "a": 3,
+     "e": "在“惊讶”之前已发生：虚拟式过去完成时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
     },
     {
      "s": "Era lógico que muchos fans ___ preocupados.",
      "o": [
-      "estuvieran",
       "están",
       "estarán",
-      "estaban"
+      "estaban",
+      "estuvieran"
      ],
-     "a": 0,
-     "e": "无人称评价 + 虚拟式过去时。"
+     "a": 3,
+     "e": "无人称评价 + 虚拟式过去时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
     },
     {
      "s": "Nadie esperaba que la canción ___ tantas semanas en las listas.",
      "o": [
       "permaneciera",
+      "permaneció",
       "permanece",
-      "permanecerá",
-      "permaneció"
+      "permanecerá"
      ],
      "a": 0,
-     "e": "esperar que（过去）+ 虚拟式过去时。"
+     "e": "esperar que（过去）+ 虚拟式过去时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     }
    ]
   },
@@ -202,101 +292,161 @@
      "o": [
       "supusiera",
       "supone",
-      "supondrá",
-      "ha supuesto"
+      "ha supuesto",
+      "supondrá"
      ],
      "a": 0,
-     "e": "temían que + 虚拟式过去时。"
+     "e": "temían que + 虚拟式过去时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
     },
     {
      "o": [
       "firmara",
+      "firmaba",
       "firma",
-      "firmará",
-      "firmaba"
+      "firmará"
      ],
      "a": 0,
-     "e": "después de que + 虚拟式（过去语境用虚拟式过去时）。"
+     "e": "después de que + 虚拟式（过去语境用虚拟式过去时）。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
     },
     {
      "o": [
       "hubieran separado",
-      "separaron",
+      "separarían",
       "separan",
-      "separarían"
+      "separaron"
      ],
      "a": 0,
-     "e": "como si + 虚拟式过去完成时（好像从未分开过）。"
+     "e": "como si + 虚拟式过去完成时（好像从未分开过）。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
     },
     {
      "o": [
-      "hubieran",
-      "habían",
       "habrían",
-      "han"
+      "habían",
+      "han",
+      "hubieran"
      ],
-     "a": 0,
-     "e": "与过去事实相反的条件：si + 虚拟式过去完成时。"
+     "a": 3,
+     "e": "与过去事实相反的条件：si + 虚拟式过去完成时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
     },
     {
      "o": [
-      "habría tenido",
       "hubiera tenido",
+      "tenía",
       "tuvo",
-      "tenía"
+      "habría tenido"
      ],
-     "a": 0,
-     "e": "主句：条件完成时。"
+     "a": 3,
+     "e": "主句：条件完成时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
     },
     {
      "o": [
-      "reencontrara",
       "reencuentra",
-      "reencontrará",
-      "reencontró"
+      "reencontró",
+      "reencontrara",
+      "reencontrará"
      ],
-     "a": 0,
-     "e": "como si + 虚拟式过去时。"
+     "a": 2,
+     "e": "como si + 虚拟式过去时。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
     },
     {
      "o": [
+      "había",
       "hubiera",
       "habría",
-      "había",
       "haya"
      ],
-     "a": 0,
-     "e": "对过去的遗憾：ojalá + hubiera + 过去分词。"
+     "a": 1,
+     "e": "对过去的遗憾：ojalá + hubiera + 过去分词。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
     },
     {
      "o": [
       "sintiera",
-      "siento",
       "sentiré",
-      "sentía"
+      "sentía",
+      "siento"
      ],
      "a": 0,
-     "e": "para que（过去语境）+ 虚拟式过去时。"
+     "e": "para que（过去语境）+ 虚拟式过去时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
     },
     {
      "o": [
-      "hacer",
       "haga",
-      "hacemos",
-      "hiciera"
+      "hacer",
+      "hiciera",
+      "hacemos"
      ],
-     "a": 0,
-     "e": "significar + 原形（无具体主语）。"
+     "a": 1,
+     "e": "significar + 原形（无具体主语）。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
     },
     {
      "o": [
-      "siga",
       "sigue",
+      "siga",
       "seguirá",
       "siguió"
      ],
-     "a": 0,
-     "e": "respetar que + 虚拟式现在时（普遍道理）。"
+     "a": 1,
+     "e": "respetar que + 虚拟式现在时（普遍道理）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
     }
    ]
   },
@@ -319,50 +469,74 @@
       {
        "s": "¿Qué tenía de particular la gira «DEADLINE»?",
        "o": [
-        "Era gratuita.",
         "Estaba formada solo por conciertos en estadios.",
         "Era la primera gira del grupo.",
-        "Se celebró solo en Corea."
+        "Se celebró solo en Corea.",
+        "Era gratuita."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "la primera del grupo formada exclusivamente por conciertos en estadios"
+       "ev": "la primera del grupo formada exclusivamente por conciertos en estadios",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
       },
       {
        "s": "¿Qué logro se menciona en Los Ángeles?",
        "o": [
-        "Cantaron con Bruno Mars.",
-        "Llenaron dos noches seguidas el SoFi Stadium.",
         "Grabaron un documental.",
-        "Ganaron un Grammy."
+        "Ganaron un Grammy.",
+        "Cantaron con Bruno Mars.",
+        "Llenaron dos noches seguidas el SoFi Stadium."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第一段。",
-       "ev": "llenó dos noches seguidas el SoFi Stadium"
+       "ev": "llenó dos noches seguidas el SoFi Stadium",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
       },
       {
        "s": "¿Qué significa «vio la luz» en el segundo párrafo?",
        "o": [
-        "Se canceló.",
+        "Se retrasó.",
         "Se publicó.",
         "Se iluminó.",
-        "Se retrasó."
+        "Se canceló."
        ],
        "a": 1,
        "e": "ver la luz = 问世、发布。",
-       "ev": "vio la luz el mini álbum"
+       "ev": "vio la luz el mini álbum",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
       },
       {
        "s": "Según los analistas, ¿qué efecto tuvieron las carreras individuales?",
        "o": [
-        "Debilitaron al grupo.",
         "Fortalecieron al grupo.",
         "No tuvieron efecto.",
+        "Debilitaron al grupo.",
         "Provocaron la separación."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "no habían debilitado al grupo, sino que lo habían fortalecido"
+       "ev": "no habían debilitado al grupo, sino que lo habían fortalecido",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
       }
      ]
     },
@@ -379,50 +553,74 @@
       {
        "s": "¿Por qué son estratégicas las colaboraciones internacionales?",
        "o": [
-        "Porque son más baratas.",
         "Porque permiten llegar a nuevos públicos.",
+        "Porque son más baratas.",
         "Porque son obligatorias.",
         "Porque duran más."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第一段。",
-       "ev": "ambos acceden a públicos que de otro modo difícilmente habrían alcanzado"
+       "ev": "ambos acceden a públicos que de otro modo difícilmente habrían alcanzado",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
       },
       {
        "s": "¿En qué se inspiró «APT.»?",
        "o": [
         "En una película.",
-        "En un juego coreano.",
         "En una novela.",
-        "En un viaje."
+        "En un viaje.",
+        "En un juego coreano."
        ],
-       "a": 1,
+       "a": 3,
        "e": "第二段。",
-       "ev": "una canción inspirada en un juego de beber coreano"
+       "ev": "una canción inspirada en un juego de beber coreano",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
       },
       {
        "s": "La palabra «paradigmático» significa aquí…",
        "o": [
-        "raro",
-        "ejemplar, representativo",
+        "aburrido",
         "antiguo",
-        "aburrido"
+        "ejemplar, representativo",
+        "raro"
        ],
-       "a": 1,
+       "a": 2,
        "e": "paradigmático = 典型的、具有代表性的。",
-       "ev": "es paradigmático"
+       "ev": "es paradigmático",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué advierten algunos críticos?",
        "o": [
+        "Que Bruno Mars no canta bien.",
         "Que las colaboraciones son ilegales.",
         "Que el público podría cansarse si todas siguen la misma fórmula.",
-        "Que solo funcionan en Corea.",
-        "Que Bruno Mars no canta bien."
+        "Que solo funcionan en Corea."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第三段。",
-       "ev": "si todas las colaboraciones siguieran la misma fórmula, el público acabaría cansándose"
+       "ev": "si todas las colaboraciones siguieran la misma fórmula, el público acabaría cansándose",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       }
      ]
     },
@@ -439,50 +637,74 @@
       {
        "s": "Según los psicólogos, ¿de qué NO depende la estabilidad de un grupo?",
        "o": [
-        "De hacerlo todo juntos.",
-        "Del respeto.",
         "Del espacio individual.",
-        "De la comunicación."
+        "De la comunicación.",
+        "Del respeto.",
+        "De hacerlo todo juntos."
        ],
-       "a": 0,
+       "a": 3,
        "e": "第一段。",
-       "ev": "la estabilidad no depende de que sus miembros lo hagan todo juntos"
+       "ev": "la estabilidad no depende de que sus miembros lo hagan todo juntos",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
       },
       {
        "s": "¿Qué ocurre cuando alguien siente que el grupo le impide crecer?",
        "o": [
+        "Cambia de nombre.",
         "Se queda para siempre.",
         "Acaba marchándose.",
-        "Se convierte en líder.",
-        "Cambia de nombre."
+        "Se convierte en líder."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段引语。",
-       "ev": "tarde o temprano se marcha"
+       "ev": "tarde o temprano se marcha",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿Qué refuerza la relación, según la investigadora?",
        "o": [
+        "Ganar más dinero.",
         "Prohibir otros proyectos.",
         "Permitir explorar otros caminos y volver.",
-        "Trabajar más horas.",
-        "Ganar más dinero."
+        "Trabajar más horas."
        ],
-       "a": 1,
+       "a": 2,
        "e": "第二段。",
-       "ev": "si el grupo le permite explorar otros caminos y volver, la relación se refuerza"
+       "ev": "si el grupo le permite explorar otros caminos y volver, la relación se refuerza",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
       },
       {
        "s": "¿A qué otro ámbito aplica la idea?",
        "o": [
-        "A la economía.",
         "A las amistades.",
-        "A la política.",
-        "Al deporte profesional."
+        "Al deporte profesional.",
+        "A la economía.",
+        "A la política."
        ],
-       "a": 1,
+       "a": 0,
        "e": "第三段。",
-       "ev": "también puede aplicarse a las amistades"
+       "ev": "también puede aplicarse a las amistades",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
       }
      ]
     }
@@ -501,35 +723,44 @@
     "Con todo, los grupos que logran superar estas dificultades suelen desarrollar un vínculo muy especial. {4}"
    ],
    "options": [
-    "La experiencia de muchos artistas demuestra que no es tan sencillo como parece.",
-    "Si un miembro recibe mucha más atención que los demás, pueden surgir tensiones.",
     "Lo que a los dieciocho años era un sueño compartido puede convertirse, a los veinticinco, en una limitación.",
-    "Cualquier gesto o comentario se analiza en las redes y puede convertirse en polémica.",
     "Como explicó una cantante en una entrevista, «al final, somos familia, aunque no siempre estemos de acuerdo».",
+    "Los grupos de cuatro miembros son siempre los más populares.",
     "Las agencias nunca permiten que los miembros hablen con la prensa.",
-    "Los grupos de cuatro miembros son siempre los más populares."
+    "Si un miembro recibe mucha más atención que los demás, pueden surgir tensiones.",
+    "Cualquier gesto o comentario se analiza en las redes y puede convertirse en polémica.",
+    "La experiencia de muchos artistas demuestra que no es tan sencillo como parece."
    ],
    "items": [
     {
-     "a": 0,
+     "a": 6,
      "e": "总起：并不像看起来那么简单。"
     },
     {
-     "a": 1,
+     "a": 4,
      "e": "解释“主角问题”，并引出 Por eso。"
     },
     {
-     "a": 2,
+     "a": 0,
      "e": "与“兴趣随时间变化”呼应。"
     },
     {
-     "a": 3,
+     "a": 5,
      "e": "解释舆论压力。"
     },
     {
-     "a": 4,
+     "a": 1,
      "e": "与“特殊的纽带”呼应。"
     }
+   ],
+   "p": [
+    2,
+    4,
+    6,
+    5,
+    1,
+    3,
+    0
    ]
   },
   {
@@ -747,5 +978,6 @@
    "adj.",
    "内疚的；有罪的"
   ]
- ]
+ ],
+ "ver": 2
 }

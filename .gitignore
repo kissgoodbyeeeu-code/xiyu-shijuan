@@ -1,3 +1,8 @@
-node_modules/
-ios/
 .DS_Store
+desktop/dist
+desktop/icon.png
+desktop/node_modules
+desktop/www
+ios/
+node_modules
+node_modules/
