@@ -750,6 +750,42 @@
     "b2-04",
     "b2-10"
    ]
+  },
+  {
+   "id": "b2-07",
+   "no": 7,
+   "title": "CORTIS：一年之后会怎样？",
+   "theme": "男团",
+   "focus": "将来完成时与条件完成时",
+   "units": [
+    "b2-06",
+    "b2-02",
+    "b2-08"
+   ]
+  },
+  {
+   "id": "b2-08",
+   "no": 8,
+   "title": "IVE：张员瑛与“名气”的另一面",
+   "theme": "女团",
+   "focus": "时间从句中的虚拟式（进阶）：en cuanto, una vez que, hasta que, antes de que",
+   "units": [
+    "b2-03",
+    "b2-01",
+    "b2-09"
+   ]
+  },
+  {
+   "id": "b2-09",
+   "no": 9,
+   "title": "田曦薇：撕掉“甜妹”标签",
+   "theme": "明星",
+   "focus": "动词短语（perífrasis verbales）",
+   "units": [
+    "b2-09",
+    "b2-04",
+    "b2-10"
+   ]
   }
  ]
 }

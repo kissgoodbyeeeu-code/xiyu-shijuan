@@ -1,0 +1,101 @@
+from b2_1 import B2, E2
+from b1h import *
+
+# ================= B2-09 明星：田曦薇 =================
+B2('b2-09', 9, '田曦薇：撕掉“甜妹”标签', '明星', '动词短语（perífrasis verbales）', ['b2-09', 'b2-04', 'b2-10'], [
+  mc('Tian Xiwei ___ a actuar en series en la década de 2010.', ['empezó', 'dejó', 'acabó', 'volvió'], 'A', 'empezar a + 原形：开始做。'),
+  mc('Después de «逐玉», muchos espectadores ___ de verla solo como una actriz «dulce».', ['dejaron', 'empezaron', 'llegaron', 'volvieron'], 'A', 'dejar de + 原形：不再做。'),
+  mc('___ acabar de rodar una serie cuando anunció la siguiente.', ['Acababa de', 'Dejaba de', 'Volvía a', 'Llegaba a'], 'A', 'acabar de + 原形：刚刚做完。'),
+  mc('Me gustó tanto la serie que la ___ ver en vacaciones.', ['volví a', 'dejé de', 'acabé de', 'llegué de'], 'A', 'volver a + 原形：再次做。'),
+  mc('___ diez años trabajando como actriz.', ['Lleva', 'Tiene', 'Hace', 'Es'], 'A', 'llevar + 时间 + 副动词：已经持续做……'),
+  mc('Cuando vio el final, mi hermana ___ llorar.', ['se echó a', 'dejó de', 'acabó de', 'llegó a'], 'A', 'echarse a + 原形：突然开始（哭/笑）。'),
+  mc('La serie ___ batir varios récords de audiencia.', ['llegó a', 'dejó de', 'volvió de', 'se puso de'], 'A', 'llegar a + 原形：达到、甚至做到。'),
+  mc('___ estudiar para el examen, pero me distraje con la serie.', ['Tenía que', 'Acababa de', 'Dejaba de', 'Volvía de'], 'A', 'tener que + 原形：必须。'),
+  mc('Seguimos ___ los episodios aunque es muy tarde.', ['viendo', 'ver', 'visto', 'a ver'], 'A', 'seguir + 副动词：继续做。'),
+  mc('Con los años, el público ___ valorando su versatilidad.', ['fue', 'dejó', 'acabó de', 'llegó a'], 'A', 'ir + 副动词：逐渐（fue valorando）。'),
+  mc('Estaba ___ punto de apagar la tele cuando empezó la mejor escena.', ['a', 'de', 'en', 'por'], 'A', 'estar a punto de + 原形：正要。'),
+  mc('Mi madre ___ ver la serie por mí, y ahora es más fan que yo.', ['se puso a', 'dejó de', 'acabó de', 'tuvo de'], 'A', 'ponerse a + 原形：开始做（某事）。'),
+  mc('Poco a poco ___ ganando confianza en papeles más complejos.', ['fue', 'era', 'estaba a', 'dejó'], 'A', 'ir + 副动词：逐渐……'),
+  mc('No ___ dejar de pensar en el final de la serie.', ['puedo', 'debo de', 'suelo a', 'tengo'], 'A', 'poder + 原形。'),
+  mc('Esta serie ___ tener unos cuarenta episodios, creo.', ['debe de', 'tiene que de', 'suele de', 'deja de'], 'A', 'deber de + 原形：表推测（大概）。'),
+ ], ([
+  'Tian Xiwei nació en Chongqing en 1997 y estudió Interpretación en la Academia de Teatro de Shanghái. Muchos espectadores {0} conocerla con series juveniles como «如此可爱的我们» y, sobre todo, con «卿卿日常» (2022), donde interpretaba a una joven alegre y apasionada por la comida.',
+  'Durante años, el público la asoció con personajes dulces y simpáticos. Sin embargo, poco a poco {1} demostrando que podía hacer mucho más. En 2026 interpretó a una policía en la serie de suspense «低智商犯罪», a una carnicera de pueblo con una fuerza extraordinaria en «逐玉» y, en «嫁金钗», {2} interpretar a dos personajes opuestos al mismo tiempo.',
+  'Según varios medios chinos, ese año se convirtió en la única actriz cuyas series {3} superar un índice de popularidad de 10.000 puntos en las tres grandes plataformas del país. Muchos críticos {4} de hablar de ella como «la chica dulce» y {5} a describirla como una actriz versátil.',
+  'Mi amiga Lin {6} siguiendo su carrera desde «卿卿日常». Me contó que, cuando terminó «嫁金钗», {7} llorar porque no quería despedirse de los personajes. «{8} ver la serie desde el principio otra vez», me confesó. Yo le dije que primero {9} terminar los deberes.',
+ ], [
+  cq(['empezaron a', 'dejaron de', 'acabaron de', 'volvieron de'], 'A', 'empezar a + 原形。'),
+  cq(['fue', 'dejó', 'acabó', 'llegó'], 'A', 'ir + 副动词：逐渐证明（fue demostrando）。'),
+  cq(['llegó a', 'dejó de', 'acabó por no', 'volvió de'], 'A', 'llegar a + 原形：甚至做到。'),
+  cq(['lograron', 'dejaron', 'acabaron', 'volvieron'], 'A', 'lograr + 原形：成功做到。'),
+  cq(['dejaron', 'empezaron', 'llegaron', 'acabaron'], 'A', 'dejar de + 原形：不再。'),
+  cq(['empezaron', 'dejaron', 'acabaron', 'volvieron'], 'A', 'empezar a + 原形。'),
+  cq(['lleva', 'tiene', 'hace', 'es'], 'A', 'llevar + 副动词：一直在做。'),
+  cq(['se echó a', 'dejó de', 'acabó de', 'llegó de'], 'A', 'echarse a llorar：突然哭起来。'),
+  cq(['Voy a volver a', 'Acabo de dejar de', 'Dejo de volver', 'Llego de'], 'A', 'ir a + volver a + 原形：打算再看一遍。'),
+  cq(['tenía que', 'acababa de', 'dejaba de', 'volvía a'], 'A', 'tener que + 原形：必须。'),
+ ]), [
+  PASS('A', '戏剧学院', 'drama school stage rehearsal', [
+   'Nacida en 1997 en Chongqing, Tian Xiwei se formó en la Academia de Teatro de Shanghái, una de las escuelas de interpretación más prestigiosas de China. Sus primeros papeles importantes llegaron en series juveniles y comedias románticas.',
+   'Con «卿卿日常» (2022), una comedia de época, se ganó al gran público. En los años siguientes participó en producciones de géneros muy distintos: desde la fantasía de «子夜归» hasta el suspense policiaco de «低智商犯罪», estrenada en mayo de 2026.',
+   'Muchos analistas consideran que su principal mérito ha sido negarse a quedarse en un único tipo de personaje.'], [
+   rq('¿Dónde se formó Tian Xiwei?', ['En Pekín.', 'En la Academia de Teatro de Shanghái.', 'En Corea.', 'En Chongqing.'], 'B', '第一段。', 'se formó en la Academia de Teatro de Shanghái'),
+   rq('¿Con qué serie se ganó al gran público?', ['«逐玉».', '«卿卿日常».', '«嫁金钗».', '«子夜归».'], 'B', '第二段。', 'Con «卿卿日常» (2022), una comedia de época, se ganó al gran público'),
+   rq('¿Qué género es «低智商犯罪»?', ['Comedia romántica.', 'Suspense policiaco.', 'Fantasía.', 'Musical.'], 'B', '第二段。', 'el suspense policiaco de «低智商犯罪»'),
+   rq('¿Cuál ha sido su principal mérito, según los analistas?', ['Cantar bien.', 'Negarse a quedarse en un único tipo de personaje.', 'Trabajar en el extranjero.', 'Dirigir series.'], 'B', '第三段。', 'negarse a quedarse en un único tipo de personaje'),
+  ]),
+  PASS('B', '一人分饰两角', 'mirror reflection two faces actress', [
+   'En «嫁金钗», estrenada en octubre de 2026, Tian Xiwei interpreta a dos mujeres con el mismo rostro pero con vidas opuestas: una joven que ha sobrevivido en la pobreza y otra criada entre lujos y caprichos.',
+   'Interpretar a dos personajes en una misma producción es uno de los retos más exigentes para un actor. No basta con cambiar de vestuario: hay que modificar la forma de hablar, de caminar e incluso de mirar.',
+   'Los profesores de interpretación suelen recomendar a sus alumnos que construyan para cada personaje una «biografía» detallada, de modo que puedan entender sus reacciones desde dentro.'], [
+   rq('¿Qué tienen en común los dos personajes de «嫁金钗»?', ['La misma familia.', 'El mismo rostro.', 'La misma edad exacta.', 'El mismo trabajo.'], 'B', '第一段。', 'dos mujeres con el mismo rostro'),
+   rq('¿Por qué es exigente interpretar a dos personajes?', ['Porque hay que cambiar solo de ropa.', 'Porque hay que modificar la forma de hablar, caminar y mirar.', 'Porque se rueda más rápido.', 'Porque no hay guion.'], 'B', '第二段。', 'hay que modificar la forma de hablar, de caminar e incluso de mirar'),
+   rq('¿Qué recomiendan los profesores?', ['Improvisar siempre.', 'Construir una «biografía» detallada para cada personaje.', 'No leer el guion.', 'Copiar a otros actores.'], 'B', '第三段。', 'construyan para cada personaje una «biografía» detallada'),
+   rq('¿Qué significa «de modo que» en el último párrafo?', ['Aunque.', 'Para que / así.', 'Porque.', 'Antes de que.'], 'B', 'de modo que 表示目的或结果。', 'de modo que puedan entender sus reacciones'),
+  ]),
+  PASS('C', '标签与刻板印象', 'labels stickers stereotype concept', [
+   'En la industria del entretenimiento, las etiquetas pueden ser una ayuda y una trampa al mismo tiempo. Al principio de una carrera, una imagen clara permite que el público recuerde al artista; con el tiempo, sin embargo, puede limitar los papeles que se le ofrecen.',
+   'Romper con una etiqueta exige paciencia y riesgo. Muchos actores han tenido que aceptar papeles pequeños o arriesgados para demostrar que podían hacer algo distinto.',
+   'Los expertos en comunicación señalan que el público suele reaccionar con escepticismo al principio, pero termina aceptando el cambio cuando el trabajo es sólido.'], [
+   rq('¿Por qué una etiqueta puede ser una ayuda al principio?', ['Porque permite que el público recuerde al artista.', 'Porque da dinero.', 'Porque es obligatoria.', 'Porque es divertida.'], 'A', '第一段。', 'una imagen clara permite que el público recuerde al artista'),
+   rq('¿Por qué puede ser una trampa?', ['Porque limita los papeles ofrecidos.', 'Porque es cara.', 'Porque es ilegal.', 'Porque cambia cada año.'], 'A', '第一段。', 'puede limitar los papeles que se le ofrecen'),
+   rq('¿Qué exige romper con una etiqueta?', ['Suerte solamente.', 'Paciencia y riesgo.', 'Mucho dinero.', 'Cambiar de país.'], 'B', '第二段。', 'Romper con una etiqueta exige paciencia y riesgo'),
+   rq('¿Cómo suele reaccionar el público, según los expertos?', ['Con escepticismo al principio, pero acepta el cambio si el trabajo es sólido.', 'Siempre con entusiasmo.', 'Siempre lo rechaza.', 'Con indiferencia.'], 'A', '第三段。', 'termina aceptando el cambio cuando el trabajo es sólido'),
+  ]),
+ ], ([
+  'Desde pequeña, mi prima Carla estaba convencida de que no servía para el deporte. {0}',
+  'Hace dos años, una amiga la animó a probar el bádminton. {1}',
+  'Al principio no conseguía devolver ni una sola pelota. {2}',
+  'Poco a poco fue mejorando. {3}',
+  'Hoy lleva ya dos temporadas compitiendo con el equipo de su ciudad. {4}',
+ ], ['Siempre decía que era «la torpe de la familia» y evitaba cualquier actividad física.', 'Aunque al principio se negó, acabó aceptando ir a una clase de prueba.', 'Estuvo a punto de dejarlo varias veces, pero su entrenadora la convenció para seguir intentándolo.', 'Empezó a entrenar tres veces por semana y llegó a ganar su primer partido a los seis meses.', 'Ha dejado de llamarse torpe y dice que ahora la etiqueta que le gusta es «constante».', 'Nunca ha visto un partido de bádminton.', 'Su familia le prohibió hacer deporte.'],
+ [('A', '解释“深信自己不适合运动”。'), ('B', '与“朋友劝她试试”呼应：acabar + 副动词。'), ('C', '“一个球都接不住”→ 差点放弃。'), ('D', '逐渐进步：empezar a, llegar a。'), ('E', '现在：dejar de llamarse torpe。')]),
+ (['empezar a', 'dejar de', 'volver a', 'acabar de', 'llevar', 'seguir', 'ponerse a', 'estar a punto de', 'tener que', 'llegar a'], [
+  ('¡No te vayas! La película ___ empezar.', ['está a punto de']),
+  ('Mi padre ___ fumar hace cinco años.', ['dejó de']),
+  ('___ (nosotros) tres horas esperando el autobús.', ['Llevamos']),
+  ('Me encantó el libro; lo voy a ___ leer este verano.', ['volver a']),
+  ('Cuando vio el desorden, mi madre ___ gritar.', ['se puso a']),
+  ('Mañana ___ (yo) levantarme a las seis.', ['tengo que']),
+  ('Aunque estaba cansada, ___ trabajando.', ['siguió']),
+  ('Con mucho esfuerzo, ___ ser campeona nacional.', ['llegó a']),
+ ]),
+ ([
+  'Durante años, a Marta la conocían en su instituto como «la chica callada». Llevaba tres cursos sin participar en ninguna actividad fuera de clase y casi nunca levantaba la mano.',
+  'En primero de Bachillerato, su profesora de Literatura le propuso interpretar un papel en la obra de teatro del instituto. Marta estuvo a punto de decir que no, pero acabó aceptando. Empezó a ensayar todas las tardes y, poco a poco, fue perdiendo el miedo.',
+  'El día del estreno, el público se puso a aplaudir antes incluso de que terminara la obra. Desde entonces ha dejado de esconderse: este año va a volver a actuar y, además, se ha apuntado al club de debate.',
+  '<span style="float:right">（虚构人物）</span>'], [
+  ('¿Cómo conocían a Marta en su instituto?', 'Como «la chica callada».'),
+  ('¿Qué le propuso su profesora de Literatura?', 'Interpretar un papel en la obra de teatro del instituto.'),
+  ('¿Qué pasó el día del estreno?', 'El público se puso a aplaudir antes de que terminara la obra.'),
+  ('¿Qué va a hacer Marta este año?', 'Volver a actuar y participar en el club de debate.'),
+ ]),
+ E2('人们常常给别人(或自己)贴上“标签”,比如“害羞的人”“学霸”“不爱运动的人”。请写一篇短文,讲述你或你认识的人打破一个标签的经历,内容包括:<br>(1) 原来的标签是什么;<br>(2) 改变的过程;<br>(3) 你对“标签”的看法。<br>请至少使用五个不同的动词短语(empezar a, dejar de, volver a, llevar + 副动词, ir + 副动词, llegar a, estar a punto de…)。', 'Rompiendo etiquetas', '(tu nombre)'),
+ [PT('起始与中断', '1、2、6、12、16、20、21、22、46、48', 'empezar a / ponerse a / echarse a + 原形（开始）；dejar de + 原形（不再）。'),
+  PT('重复、完成与临近', '3、4、11、24、43、45、44', 'volver a（再次）；acabar de（刚刚）；estar a punto de（即将）。'),
+  PT('持续与渐进', '5、9、10、13、17、22、45、49', 'llevar + 时间 + 副动词（已持续）；seguir + 副动词（继续）；ir + 副动词（逐渐）。'),
+  PT('义务、推测与达成', '7、8、14、15、18、25、47、50', 'tener que（必须）；deber de（推测）；llegar a / lograr（甚至做到/成功做到）。')],
+ [['la interpretación', 'n.f.', '表演；口译'], ['apasionado, -a por', 'adj.', '热衷于……的'], ['asociar con', 'v.', '与……联系在一起'], ['opuesto, -a', 'adj.', '相反的'],
+  ['el índice', 'n.m.', '指数'], ['versátil', 'adj.', '多面的'], ['despedirse de', 'v.', '告别'], ['prestigioso, -a', 'adj.', '著名的，有声望的'],
+  ['ganarse al público', '短语', '赢得观众'], ['el mérito', 'n.m.', '功劳，优点'], ['el rostro', 'n.m.', '面孔'], ['el capricho', 'n.m.', '任性'],
+  ['la etiqueta', 'n.f.', '标签'], ['la trampa', 'n.f.', '陷阱'], ['arriesgado, -a', 'adj.', '冒险的'], ['torpe', 'adj.', '笨拙的']])
