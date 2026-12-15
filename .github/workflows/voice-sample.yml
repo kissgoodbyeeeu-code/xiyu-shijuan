@@ -1,0 +1,32 @@
+name: Voice samples
+on:
+  push:
+    branches: [main]
+    paths: ['tools/voice_sample.py', '.github/workflows/voice-sample.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q kokoro soundfile piper-tts
+          mkdir -p voices && cd voices
+          for v in es/es_ES/sharvard/medium/es_ES-sharvard-medium es/es_ES/davefx/medium/es_ES-davefx-medium es/es_ES/carlfm/x_low/es_ES-carlfm-x_low; do
+            n=$(basename $v); curl -sSL -o $n.onnx "https://huggingface.co/rhasspy/piper-voices/resolve/main/$v.onnx"; curl -sSL -o $n.onnx.json "https://huggingface.co/rhasspy/piper-voices/resolve/main/$v.onnx.json"; done
+          ls -la
+      - name: Generate
+        run: python tools/voice_sample.py "$RUNNER_TEMP/out"
+      - name: Publish
+        if: always()
+        run: |
+          cd "$RUNNER_TEMP/out" 2>/dev/null || mkdir -p "$RUNNER_TEMP/out" && cd "$RUNNER_TEMP/out"
+          git init -q -b samples && git add -A && git -c user.name=ci -c user.email=ci@local commit -qm samples --allow-empty
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" samples
