@@ -235,13 +235,13 @@ B2('b2-12', 12, 'NMIXX：从“奇怪”到“独特”', '女团', '让步与�
   cq(['Aun así', 'Por eso', 'Es decir', 'Por ejemplo'], 'A', '尽管如此：Aun así。'),
  ]), [
   PASS('A', '马德里演唱会场馆', 'madrid concert arena night', [
-   'La primera gira mundial de NMIXX, «EPISODE 1: ZERO FRONTIER», comenzó con dos conciertos con las entradas agotadas en el Inspire Arena de Incheon, los días 29 y 30 de noviembre de 2025.',
-   'La etapa europea se inauguró en Madrid el 17 de marzo de 2026, en el Palacio Vistalegre, y continuó por ciudades como Ámsterdam, París y Fráncfort. Después, el grupo viajó a Norteamérica y, en verano, a Asia.',
-   'En total, la gira sumó veintiún conciertos en diecisiete ciudades y concluyó, un año después de empezar, con tres conciertos de despedida en el mismo recinto de Incheon.'], [
-   rq('¿Dónde empezó la gira?', ['En Madrid.', 'En el Inspire Arena de Incheon.', 'En París.', 'En Tokio.'], 'B', '第一段。', 'en el Inspire Arena de Incheon'),
-   rq('¿Dónde se inauguró la etapa europea?', ['En Ámsterdam.', 'En Madrid.', 'En Fráncfort.', 'En Londres.'], 'B', '第二段。', 'La etapa europea se inauguró en Madrid el 17 de marzo de 2026'),
-   rq('¿Cuántos conciertos tuvo la gira en total?', ['17.', '21.', '29.', '30.'], 'B', '第三段。', 'la gira sumó veintiún conciertos en diecisiete ciudades'),
-   rq('¿Qué tiene de especial el final de la gira?', ['Fue gratuito.', 'Fue en el mismo recinto donde empezó.', 'Fue en España.', 'Fue online.'], 'B', '第三段。', 'en el mismo recinto de Incheon'),
+   'La primera gira mundial de NMIXX comenzó en Incheon, Corea del Sur, en noviembre de 2025, poco después de la publicación de su primer álbum completo.',
+   'La etapa europea se inauguró en Madrid el 17 de marzo de 2026. Para muchos fans españoles era la primera oportunidad de ver al grupo en directo, y las entradas se vendieron con rapidez.',
+   'En total, la gira sumó veintiún conciertos en diecisiete ciudades y concluyó, un año después de empezar, con tres conciertos de despedida en Incheon, del 27 al 29 de noviembre de 2026.'], [
+   rq('¿Dónde empezó la gira?', ['En Madrid.', 'En Incheon.', 'En París.', 'En Tokio.'], 'B', '第一段。', 'comenzó en Incheon'),
+   rq('¿Dónde se inauguró la etapa europea?', ['En Londres.', 'En Madrid.', 'En París.', 'En Berlín.'], 'B', '第二段。', 'La etapa europea se inauguró en Madrid el 17 de marzo de 2026'),
+   rq('¿Cuántos conciertos tuvo la gira en total?', ['17.', '21.', '27.', '29.'], 'B', '第三段。', 'la gira sumó veintiún conciertos en diecisiete ciudades'),
+   rq('¿Qué tiene de especial el final de la gira?', ['Fue gratuito.', 'Fue en la misma ciudad donde empezó.', 'Fue en España.', 'Fue online.'], 'B', '第三段。', 'con tres conciertos de despedida en Incheon'),
   ]),
   PASS('B', '混搭音乐', 'music genres mix colorful waves', [
    'Durante décadas, la mayoría de las canciones pop han seguido una estructura bastante fija: estrofa, estribillo, estrofa, estribillo y un puente final. Algunos artistas, en cambio, prefieren romper esas reglas.',

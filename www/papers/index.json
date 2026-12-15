@@ -822,6 +822,78 @@
     "b2-10",
     "b2-05"
    ]
+  },
+  {
+   "id": "b2-13",
+   "no": 13,
+   "title": "国剧出海：从零到五",
+   "theme": "国剧",
+   "focus": "被动语态：ser + 过去分词、se 被动句与无人称 se；正式语体",
+   "units": [
+    "b2-03",
+    "b2-07",
+    "b2-12"
+   ]
+  },
+  {
+   "id": "b2-14",
+   "no": 14,
+   "title": "ILLIT：从“磁铁”到 Billboard 200",
+   "theme": "女团",
+   "focus": "关系从句进阶：el que / el cual / quien / cuyo / lo cual / donde",
+   "units": [
+    "b1-11",
+    "b2-12",
+    "b2-08"
+   ]
+  },
+  {
+   "id": "b2-15",
+   "no": 15,
+   "title": "赵今麦：从童星到“时间循环”女主",
+   "theme": "明星",
+   "focus": "过去时态综合：简单过去 / 未完成 / 过去完成 / 时间表达 (llevar, hace, desde)",
+   "units": [
+    "b1-14",
+    "b1-10",
+    "b2-05"
+   ]
+  },
+  {
+   "id": "b2-16",
+   "no": 16,
+   "title": "BABYMONSTER：43 场的世界巡演",
+   "theme": "女团",
+   "focus": "观点、可能性与怀疑：creo que / no creo que / es probable que / quizá / a lo mejor",
+   "units": [
+    "b2-06",
+    "b2-10",
+    "b1-07"
+   ]
+  },
+  {
+   "id": "b2-17",
+   "no": 17,
+   "title": "从网漫到荧幕：韩剧的改编热潮",
+   "theme": "韩剧",
+   "focus": "论证连接词：dado que, puesto que, por consiguiente, de ahí que, así pues, en definitiva",
+   "units": [
+    "b2-04",
+    "b2-06",
+    "b2-13"
+   ]
+  },
+  {
+   "id": "b2-18",
+   "no": 18,
+   "title": "Rosé «APT.»：一首歌与 K-pop 的世界",
+   "theme": "女团",
+   "focus": "B2 综合复习：虚拟式、条件句、被动、间接引语、连接词",
+   "units": [
+    "b2-01",
+    "b2-10",
+    "b2-13"
+   ]
   }
  ]
 }

@@ -1,0 +1,750 @@
+{
+ "id": "b2-14",
+ "level": "B2",
+ "no": 14,
+ "title": "ILLIT：从“磁铁”到 Billboard 200",
+ "theme": "女团",
+ "focus": "关系从句进阶：el que / el cual / quien / cuyo / lo cual / donde",
+ "minutes": 90,
+ "units": [
+  "b1-11",
+  "b2-12",
+  "b2-08"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "ILLIT, ___ debutó en 2024, ha crecido muy rápido.",
+     "o": [
+      "que",
+      "cuyo",
+      "lo cual",
+      "donde"
+     ],
+     "a": 0,
+     "e": "非限定关系从句：que。"
+    },
+    {
+     "s": "Es un grupo ___ canciones se escuchan en todo el mundo.",
+     "o": [
+      "cuyas",
+      "cuyo",
+      "que",
+      "las cuales"
+     ],
+     "a": 0,
+     "e": "cuyo 与后面的名词（canciones）性数一致。"
+    },
+    {
+     "s": "Su álbum entró en el top 10 de Billboard, ___ sorprendió a muchos.",
+     "o": [
+      "lo cual",
+      "el cual",
+      "la cual",
+      "cual"
+     ],
+     "a": 0,
+     "e": "lo cual 指代整个前句。"
+    },
+    {
+     "s": "La ciudad en ___ empezó la gira japonesa era muy fría.",
+     "o": [
+      "la que",
+      "que",
+      "lo que",
+      "quien"
+     ],
+     "a": 0,
+     "e": "介词 + artículo + que。"
+    },
+    {
+     "s": "Las fans con ___ hablé en la cola venían de Valencia.",
+     "o": [
+      "las que",
+      "que",
+      "quienes que",
+      "lo que"
+     ],
+     "a": 0,
+     "e": "con + las que / quienes。"
+    },
+    {
+     "s": "___ quiera entradas tendrá que darse prisa.",
+     "o": [
+      "Quien",
+      "Que",
+      "Cual",
+      "Cuyo"
+     ],
+     "a": 0,
+     "e": "无先行词：Quien + 虚拟式 = 谁想……"
+    },
+    {
+     "s": "Esa es la razón por ___ empecé a estudiar japonés.",
+     "o": [
+      "la cual",
+      "el cual",
+      "lo cual",
+      "cual"
+     ],
+     "a": 0,
+     "e": "la razón → la cual。"
+    },
+    {
+     "s": "El concierto, ___ entradas se agotaron en minutos, fue un éxito.",
+     "o": [
+      "cuyas",
+      "cuyos",
+      "que sus",
+      "las cuales"
+     ],
+     "a": 0,
+     "e": "cuyas entradas。"
+    },
+    {
+     "s": "No entiendo ___ quieres decir.",
+     "o": [
+      "lo que",
+      "el que",
+      "que",
+      "cual"
+     ],
+     "a": 0,
+     "e": "lo que = 所……的事情。"
+    },
+    {
+     "s": "Seúl es la ciudad ___ nacieron dos de las integrantes.",
+     "o": [
+      "donde",
+      "que",
+      "cuya",
+      "la cual"
+     ],
+     "a": 0,
+     "e": "地点：donde = en la que。"
+    },
+    {
+     "s": "Las chicas, ___ estaban agotadas, siguieron sonriendo.",
+     "o": [
+      "quienes",
+      "cuyas",
+      "lo cual",
+      "las que que"
+     ],
+     "a": 0,
+     "e": "非限定从句中指人：quienes / las cuales。"
+    },
+    {
+     "s": "Fue mi prima ___ me descubrió al grupo.",
+     "o": [
+      "quien",
+      "cual",
+      "cuya",
+      "lo que"
+     ],
+     "a": 0,
+     "e": "强调句：Fue + 人 + quien / la que。"
+    },
+    {
+     "s": "El año ___ debutaron, ganaron varios premios de novatas.",
+     "o": [
+      "en que",
+      "cuyo",
+      "lo que",
+      "quien"
+     ],
+     "a": 0,
+     "e": "时间：en (el) que。"
+    },
+    {
+     "s": "Tengo una amiga ___ hermana trabaja en una agencia de Seúl.",
+     "o": [
+      "cuya",
+      "cuyo",
+      "que su",
+      "la cual"
+     ],
+     "a": 0,
+     "e": "cuya hermana。"
+    },
+    {
+     "s": "Busco una canción ___ me ayude a concentrarme.",
+     "o": [
+      "que",
+      "cuya",
+      "lo cual",
+      "donde"
+     ],
+     "a": 0,
+     "e": "先行词不确定：que + 虚拟式。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "ILLIT es un grupo femenino formado a través de un programa de supervivencia y {0} debut tuvo lugar en marzo de 2024 con la canción «Magnetic», {1} se convirtió rápidamente en un fenómeno viral. Fue una de esas canciones {2} pegadizo estribillo no puedes quitarte de la cabeza.",
+    "Desde entonces, el grupo ha consolidado su popularidad sobre todo en Japón, país en {3} su canción «It's Me» superó los cien millones de reproducciones. Además, ha recibido tres años seguidos un reconocimiento en los Japan Record Awards, {4} demuestra su éxito constante en ese mercado.",
+    "En octubre de 2026 publicaron «BREAK EVEN», un álbum con {5} alcanzaron el puesto número 6 del Billboard 200, la lista de álbumes más importante de Estados Unidos. Con ello se convirtieron en el séptimo grupo femenino de K-pop {6} logra entrar en el top 10 de esa lista.",
+    "Mi prima Ana, {7} vive en Osaka desde hace dos años, fue a uno de sus conciertos en Japón. Según me contó, lo {8} más le impresionó fue el público: «Había familias enteras, {9} cantaban todas las canciones en coreano y en japonés»."
+   ],
+   "items": [
+    {
+     "o": [
+      "cuyo",
+      "cuya",
+      "que",
+      "el cual"
+     ],
+     "a": 0,
+     "e": "cuyo debut（阳性单数）。"
+    },
+    {
+     "o": [
+      "que",
+      "cuya",
+      "lo cual",
+      "donde"
+     ],
+     "a": 0,
+     "e": "非限定关系从句指 «Magnetic»：que。"
+    },
+    {
+     "o": [
+      "cuyo",
+      "cuya",
+      "que",
+      "las que"
+     ],
+     "a": 0,
+     "e": "cuyo pegadizo estribillo（阳性）。"
+    },
+    {
+     "o": [
+      "el que",
+      "que",
+      "lo que",
+      "cuyo"
+     ],
+     "a": 0,
+     "e": "país en el que。"
+    },
+    {
+     "o": [
+      "lo cual",
+      "el cual",
+      "la cual",
+      "cuyo"
+     ],
+     "a": 0,
+     "e": "lo cual 指代前面整句。"
+    },
+    {
+     "o": [
+      "el que",
+      "lo que",
+      "que",
+      "cuyo"
+     ],
+     "a": 0,
+     "e": "un álbum con el que。"
+    },
+    {
+     "o": [
+      "que",
+      "cuyo",
+      "lo cual",
+      "donde"
+     ],
+     "a": 0,
+     "e": "el séptimo grupo que + 陈述式。"
+    },
+    {
+     "o": [
+      "que",
+      "cuya",
+      "lo que",
+      "cual"
+     ],
+     "a": 0,
+     "e": "非限定从句：que / quien。"
+    },
+    {
+     "o": [
+      "que",
+      "cual",
+      "quien",
+      "cuyo"
+     ],
+     "a": 0,
+     "e": "lo que = 所……的事。"
+    },
+    {
+     "o": [
+      "las cuales",
+      "cuyas",
+      "lo cual",
+      "cual"
+     ],
+     "a": 0,
+     "e": "非限定从句指 familias：las cuales / que。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "公告牌榜单",
+     "imgQuery": "music chart billboard ranking",
+     "body": [
+      "ILLIT debutó en marzo de 2024 con «Magnetic», una canción cuya coreografía se volvió viral en las redes sociales. Desde entonces, el grupo ha consolidado su popularidad, especialmente en Japón, donde su canción «It's Me» superó los cien millones de reproducciones.",
+      "El 26 de octubre de 2026, el grupo publicó «BREAK EVEN», con el cual alcanzó el puesto número 6 del Billboard 200. Se convirtió así en el séptimo grupo femenino de K-pop que entra en el top 10 de esa lista, lo cual confirmó su crecimiento internacional.",
+      "Además, ILLIT ha realizado una gira por Japón de once conciertos, durante la cual actuó en varias de las principales ciudades del país."
+     ],
+     "items": [
+      {
+       "s": "¿Con qué canción debutó ILLIT?",
+       "o": [
+        "«It's Me».",
+        "«Magnetic».",
+        "«BREAK EVEN».",
+        "No se dice."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "ILLIT debutó en marzo de 2024 con «Magnetic»"
+      },
+      {
+       "s": "¿Qué logró «It's Me» en Japón?",
+       "o": [
+        "Ganar un Grammy.",
+        "Superar los cien millones de reproducciones.",
+        "Ser la canción del año en EE. UU.",
+        "Nada especial."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "superó los cien millones de reproducciones"
+      },
+      {
+       "s": "¿Qué puesto alcanzó «BREAK EVEN» en el Billboard 200?",
+       "o": [
+        "El 1.",
+        "El 6.",
+        "El 7.",
+        "El 10."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "alcanzó el puesto número 6 del Billboard 200"
+      },
+      {
+       "s": "¿A qué se refiere «lo cual» en el segundo párrafo?",
+       "o": [
+        "Al álbum.",
+        "Al hecho de entrar en el top 10.",
+        "A Japón.",
+        "A la gira."
+       ],
+       "a": 1,
+       "e": "lo cual 指代前面整件事。",
+       "ev": "lo cual confirmó su crecimiento internacional"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "洗脑旋律",
+     "imgQuery": "catchy song earworm headphones",
+     "body": [
+      "¿Por qué hay canciones que no podemos quitarnos de la cabeza? Los científicos llaman a este fenómeno «gusano musical» (earworm). Según varios estudios, las canciones que lo provocan suelen tener un ritmo rápido, una melodía sencilla y algún intervalo inesperado, lo cual las hace fáciles de recordar y, al mismo tiempo, sorprendentes.",
+      "Las personas que escuchan mucha música o que tienen tendencia a pensar en muchas cosas a la vez son, al parecer, más propensas a sufrirlo.",
+      "Los investigadores, quienes han probado diferentes «remedios», recomiendan algo curioso: masticar chicle. Por lo visto, mover la mandíbula interfiere con la parte del cerebro con la que «cantamos» mentalmente."
+     ],
+     "items": [
+      {
+       "s": "¿Cómo llaman los científicos al fenómeno descrito?",
+       "o": [
+        "Eco musical.",
+        "Gusano musical.",
+        "Ruido mental.",
+        "Memoria auditiva."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "Los científicos llaman a este fenómeno «gusano musical»"
+      },
+      {
+       "s": "¿Qué características suelen tener esas canciones?",
+       "o": [
+        "Ritmo lento y letra larga.",
+        "Ritmo rápido, melodía sencilla y algún intervalo inesperado.",
+        "Solo instrumentos.",
+        "Mucha percusión."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "un ritmo rápido, una melodía sencilla y algún intervalo inesperado"
+      },
+      {
+       "s": "¿Quiénes son más propensos a sufrirlo?",
+       "o": [
+        "Los niños pequeños.",
+        "Las personas que escuchan mucha música.",
+        "Los que no escuchan música.",
+        "Los músicos profesionales únicamente."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "Las personas que escuchan mucha música"
+      },
+      {
+       "s": "¿Qué recomiendan los investigadores?",
+       "o": [
+        "Escuchar la canción entera.",
+        "Masticar chicle.",
+        "Dormir.",
+        "Cantar en voz alta."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "masticar chicle"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "日本演唱会人群",
+     "imgQuery": "japan concert crowd lightsticks",
+     "body": [
+      "Japón es el segundo mercado musical del mundo y uno de los más importantes para el K-pop. Muchos grupos coreanos lanzan allí canciones en japonés, gracias a las cuales consiguen conectar con un público local muy fiel.",
+      "A diferencia de otros países, donde el streaming domina, en Japón todavía se venden muchos CD físicos, lo cual hace que las ventas de álbumes sean especialmente altas.",
+      "Los fans japoneses, cuya disciplina en los conciertos es famosa, suelen llevar bastones de luz oficiales y respetar estrictamente las normas del recinto. Para los artistas, actuar ante un público así es una experiencia que, según cuentan muchos, no se olvida."
+     ],
+     "items": [
+      {
+       "s": "¿Qué lugar ocupa Japón entre los mercados musicales del mundo?",
+       "o": [
+        "El primero.",
+        "El segundo.",
+        "El tercero.",
+        "El quinto."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "Japón es el segundo mercado musical del mundo"
+      },
+      {
+       "s": "¿Por qué los grupos coreanos lanzan canciones en japonés?",
+       "o": [
+        "Para conectar con el público local.",
+        "Porque es obligatorio.",
+        "Porque es más barato.",
+        "Porque no hablan coreano."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "consiguen conectar con un público local muy fiel"
+      },
+      {
+       "s": "¿Qué diferencia a Japón de otros países?",
+       "o": [
+        "No escucha música.",
+        "Todavía se venden muchos CD físicos.",
+        "Solo usa la radio.",
+        "Prohíbe el streaming."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "en Japón todavía se venden muchos CD físicos"
+      },
+      {
+       "s": "¿Por qué son famosos los fans japoneses?",
+       "o": [
+        "Por su ruido.",
+        "Por su disciplina en los conciertos.",
+        "Por llegar tarde.",
+        "Por no comprar álbumes."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "cuya disciplina en los conciertos es famosa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Querida Ana: ¡Qué envidia me da que fueras al concierto de ILLIT en Osaka! {0}",
+    "Me hizo mucha gracia lo que me contaste de las familias que cantaban todas las canciones. {1}",
+    "Por cierto, la chica con la que fuiste, ¿es la compañera de piso de la que me hablaste? {2}",
+    "Aquí en Madrid estamos todas pendientes de si vendrán a Europa, lo cual no está nada claro. {3}",
+    "Te mando un abrazo enorme. {4} Tu prima, Laura."
+   ],
+   "options": [
+    "Cuéntame todo: lo que cantaron, lo que dijeron, lo que llevaban puesto…",
+    "Es justo lo que me imagino de Japón: un público que se lo sabe todo.",
+    "Si es así, salúdala de mi parte, que parece muy simpática.",
+    "Quien consiga entradas, si es que vienen, será la persona más afortunada del país.",
+    "Y cuando vuelvas en verano, tráeme la pulsera de la que me hablaste, ¿vale?",
+    "No me interesa nada lo que hagas en Japón.",
+    "El concierto en el que estuviste fue cancelado."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "与“羡慕你去了”呼应。"
+    },
+    {
+     "a": 1,
+     "e": "与“家庭跟唱”呼应。"
+    },
+    {
+     "a": 2,
+     "e": "与“同去的女生”呼应。"
+    },
+    {
+     "a": 3,
+     "e": "与“会不会来欧洲”呼应。"
+    },
+    {
+     "a": 4,
+     "e": "信的结尾，提出一个小请求。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "que",
+    "quien",
+    "cuyo",
+    "cuya",
+    "lo que",
+    "lo cual",
+    "donde",
+    "el que",
+    "la cual",
+    "cual"
+   ],
+   "items": [
+    {
+     "s": "El chico ___ padre es profesor vive al lado.",
+     "a": [
+      "cuyo"
+     ]
+    },
+    {
+     "s": "La tienda ___ compré el álbum ha cerrado.",
+     "a": [
+      "donde"
+     ]
+    },
+    {
+     "s": "Llegó tarde, ___ molestó a todos.",
+     "a": [
+      "lo cual"
+     ]
+    },
+    {
+     "s": "___ mucho abarca, poco aprieta.",
+     "a": [
+      "Quien"
+     ]
+    },
+    {
+     "s": "Dime ___ piensas de verdad.",
+     "a": [
+      "lo que"
+     ]
+    },
+    {
+     "s": "La profesora, ___ casa está en el centro, viene en bici.",
+     "a": [
+      "cuya"
+     ]
+    },
+    {
+     "s": "Esta es la razón por ___ no vine.",
+     "a": [
+      "la cual"
+     ]
+    },
+    {
+     "s": "El libro ___ me prestaste es buenísimo.",
+     "a": [
+      "que"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Marta tiene dieciocho años y vive en Bilbao. Empezó a escuchar K-pop gracias a una amiga cuyo hermano bailaba en un grupo de covers. Pronto se unió ella también, y hoy forma parte de un equipo de cinco chicas que versionan coreografías de grupos como ILLIT.",
+    "Cada sábado ensayan en un centro cívico donde el ayuntamiento les presta una sala. «Lo que más me gusta es que nos ayudamos entre todas», explica. El año pasado ganaron un concurso regional, lo cual les permitió actuar en un festival en Madrid.",
+    "Su próximo objetivo es grabar un vídeo en la playa de La Concha, en San Sebastián, ciudad en la que pasan los veranos dos de sus compañeras.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Gracias a quién empezó Marta a escuchar K-pop?",
+     "a": "Gracias a una amiga cuyo hermano bailaba en un grupo de covers."
+    },
+    {
+     "s": "¿Dónde ensaya el grupo?",
+     "a": "En un centro cívico donde el ayuntamiento les presta una sala."
+    },
+    {
+     "s": "¿Qué les permitió ganar el concurso regional?",
+     "a": "Actuar en un festival en Madrid."
+    },
+    {
+     "s": "¿Cuál es su próximo objetivo?",
+     "a": "Grabar un vídeo en la playa de La Concha, en San Sebastián."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "请介绍一个你喜欢的组合、艺人或作品,内容包括:<br>(1) 基本情况(出道、代表作等);<br>(2) 你喜欢的原因;<br>(3) 它对你的影响。<br>请至少使用五种不同的关系词(que, quien, cuyo/a, lo que, lo cual, el/la que, donde)。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Un artista cuya música me acompaña",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "cuyo / cuya",
+   "q": "2、8、14、16、18、45、48",
+   "r": "“其……”：与后面的名词性数一致，不与先行词一致。",
+   "l": []
+  },
+  {
+   "t": "lo que / lo cual",
+   "q": "3、9、20、24、44、46",
+   "r": "lo cual 只能指前面整句；lo que 还可以作无先行词的“所……的”。",
+   "l": []
+  },
+  {
+   "t": "介词 + el/la que / el/la cual",
+   "q": "4、5、7、13、19、21、49",
+   "r": "前有介词时一般要加冠词：con la que, por la cual。",
+   "l": []
+  },
+  {
+   "t": "quien / donde",
+   "q": "6、10、11、12、43、47",
+   "r": "quien 只指人；无先行词时表示“谁……”；donde 指地点。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el programa de supervivencia",
+   "n.m.",
+   "选秀节目"
+  ],
+  [
+   "tener lugar",
+   "短语",
+   "发生，举行"
+  ],
+  [
+   "pegadizo, -a",
+   "adj.",
+   "洗脑的，易记的"
+  ],
+  [
+   "consolidar",
+   "v.",
+   "巩固"
+  ],
+  [
+   "la reproducción",
+   "n.f.",
+   "播放次数"
+  ],
+  [
+   "el reconocimiento",
+   "n.m.",
+   "认可；奖项"
+  ],
+  [
+   "el puesto",
+   "n.m.",
+   "名次"
+  ],
+  [
+   "propenso, -a a",
+   "adj.",
+   "易于……的"
+  ],
+  [
+   "el intervalo",
+   "n.m.",
+   "音程；间隔"
+  ],
+  [
+   "masticar",
+   "v.",
+   "咀嚼"
+  ],
+  [
+   "la mandíbula",
+   "n.f.",
+   "下颌"
+  ],
+  [
+   "fiel",
+   "adj.",
+   "忠实的"
+  ],
+  [
+   "el bastón de luz",
+   "n.m.",
+   "应援棒"
+  ],
+  [
+   "el recinto",
+   "n.m.",
+   "场馆"
+  ],
+  [
+   "versionar",
+   "v.",
+   "翻跳，翻唱"
+  ],
+  [
+   "el centro cívico",
+   "n.m.",
+   "社区活动中心"
+  ]
+ ]
+}

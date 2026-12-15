@@ -1,0 +1,745 @@
+{
+ "id": "b2-16",
+ "level": "B2",
+ "no": 16,
+ "title": "BABYMONSTER：43 场的世界巡演",
+ "theme": "女团",
+ "focus": "观点、可能性与怀疑：creo que / no creo que / es probable que / quizá / a lo mejor",
+ "minutes": 90,
+ "units": [
+  "b2-06",
+  "b2-10",
+  "b1-07"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Creo que BABYMONSTER ___ a Europa el año que viene.",
+     "o": [
+      "vendrá",
+      "venga",
+      "viniera",
+      "haya venido"
+     ],
+     "a": 0,
+     "e": "肯定的 creer que + 陈述式。"
+    },
+    {
+     "s": "No creo que ___ entradas baratas.",
+     "o": [
+      "haya",
+      "hay",
+      "habrá",
+      "había"
+     ],
+     "a": 0,
+     "e": "否定的 creer que + 虚拟式。"
+    },
+    {
+     "s": "Es probable que la gira ___ hasta mayo de 2027.",
+     "o": [
+      "dure",
+      "dura",
+      "durará",
+      "durara"
+     ],
+     "a": 0,
+     "e": "es probable que + 虚拟式。"
+    },
+    {
+     "s": "A lo mejor ___ en Barcelona.",
+     "o": [
+      "actúan",
+      "actúen",
+      "actuaran",
+      "hayan actuado"
+     ],
+     "a": 0,
+     "e": "a lo mejor + 陈述式。"
+    },
+    {
+     "s": "Quizás ___ más conciertos si las entradas se agotan.",
+     "o": [
+      "añadan",
+      "añadieron",
+      "añadían",
+      "añadido"
+     ],
+     "a": 0,
+     "e": "quizá(s) 表示较大不确定 + 虚拟式（也可陈述式）。"
+    },
+    {
+     "s": "Puede que ya ___ la lista de ciudades.",
+     "o": [
+      "hayan publicado",
+      "han publicado",
+      "publicaban",
+      "publicarán"
+     ],
+     "a": 0,
+     "e": "puede que + 虚拟式现在完成时。"
+    },
+    {
+     "s": "Dudo que ___ tiempo para descansar durante la gira.",
+     "o": [
+      "tengan",
+      "tienen",
+      "tendrán",
+      "tuvieron"
+     ],
+     "a": 0,
+     "e": "dudar que + 虚拟式。"
+    },
+    {
+     "s": "Estoy segura de que el concierto ___ increíble.",
+     "o": [
+      "será",
+      "sea",
+      "fuera",
+      "haya sido"
+     ],
+     "a": 0,
+     "e": "estar seguro de que + 陈述式。"
+    },
+    {
+     "s": "No estoy segura de que ___ venir conmigo.",
+     "o": [
+      "puedas",
+      "puedes",
+      "podrás",
+      "podías"
+     ],
+     "a": 0,
+     "e": "否定 + 虚拟式。"
+    },
+    {
+     "s": "¿No crees que ___ demasiado caro?",
+     "o": [
+      "es",
+      "sea",
+      "fuera",
+      "haya sido"
+     ],
+     "a": 0,
+     "e": "否定疑问句寻求认同时常用陈述式。"
+    },
+    {
+     "s": "Me parece que ___ razón.",
+     "o": [
+      "tienes",
+      "tengas",
+      "tuvieras",
+      "hayas tenido"
+     ],
+     "a": 0,
+     "e": "me parece que + 陈述式。"
+    },
+    {
+     "s": "No me parece que ___ una buena idea.",
+     "o": [
+      "sea",
+      "es",
+      "será",
+      "era"
+     ],
+     "a": 0,
+     "e": "否定 + 虚拟式。"
+    },
+    {
+     "s": "Seguramente ___ un nuevo álbum antes del verano.",
+     "o": [
+      "sacarán",
+      "saquen",
+      "sacaran",
+      "hayan sacado"
+     ],
+     "a": 0,
+     "e": "seguramente + 陈述式。"
+    },
+    {
+     "s": "Es posible que no ___ a tiempo.",
+     "o": [
+      "lleguemos",
+      "llegamos",
+      "llegaremos",
+      "hemos llegado"
+     ],
+     "a": 0,
+     "e": "es posible que + 虚拟式。"
+    },
+    {
+     "s": "Tal vez ayer ___ demasiado tarde para comprar las entradas.",
+     "o": [
+      "era",
+      "sea",
+      "será",
+      "es"
+     ],
+     "a": 0,
+     "e": "对过去的推测，倾向于事实时可用陈述式。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "BABYMONSTER es un grupo femenino de YG Entertainment que debutó oficialmente en 2024. Su primera gira mundial, «HELLO MONSTERS», reunió a unas trescientas mil personas, y el 4 de mayo de 2026 el grupo lanzó su nuevo trabajo, «CHOOM». Muchos críticos creen que este {0} el año de su consolidación.",
+    "Su segunda gira empezó el 26 de junio de 2026 y, según el calendario anunciado, incluye cuarenta y tres conciertos en veintiséis ciudades hasta mayo de 2027. No creo que muchos grupos tan jóvenes {1} un calendario tan ambicioso.",
+    "Mi amigo Pablo está obsesionado con conseguir entradas. «Es probable que {2} en pocos minutos, así que me conectaré media hora antes», me dijo. Yo dudo que {3} suerte, porque la demanda es enorme, aunque a lo mejor {4} nuevas fechas si se agotan las primeras.",
+    "Su hermana, en cambio, piensa que {5} mejor verlas en un festival. «Puede que no {6} el mismo ambiente, pero seguramente {7} más barato», argumenta. Pablo no está seguro de que su hermana {8} razón.",
+    "Al final, quizá lo más sensato {9} esperar a que se publique la lista completa de ciudades antes de decidir nada."
+   ],
+   "items": [
+    {
+     "o": [
+      "será",
+      "sea",
+      "fuera",
+      "haya sido"
+     ],
+     "a": 0,
+     "e": "肯定的 creer que + 陈述式（将来时）。"
+    },
+    {
+     "o": [
+      "tengan",
+      "tienen",
+      "tendrán",
+      "tenían"
+     ],
+     "a": 0,
+     "e": "no creo que + 虚拟式。"
+    },
+    {
+     "o": [
+      "se agoten",
+      "se agotan",
+      "se agotarán",
+      "se agotaron"
+     ],
+     "a": 0,
+     "e": "es probable que + 虚拟式。"
+    },
+    {
+     "o": [
+      "tenga",
+      "tiene",
+      "tendrá",
+      "tenía"
+     ],
+     "a": 0,
+     "e": "dudo que + 虚拟式。"
+    },
+    {
+     "o": [
+      "añaden",
+      "añadan",
+      "añadieran",
+      "añadido"
+     ],
+     "a": 0,
+     "e": "a lo mejor + 陈述式。"
+    },
+    {
+     "o": [
+      "es",
+      "sea",
+      "fuera",
+      "haya sido"
+     ],
+     "a": 0,
+     "e": "piensa que（肯定）+ 陈述式。"
+    },
+    {
+     "o": [
+      "haya",
+      "hay",
+      "habrá",
+      "había"
+     ],
+     "a": 0,
+     "e": "puede que + 虚拟式。"
+    },
+    {
+     "o": [
+      "será",
+      "sea",
+      "fuera",
+      "haya sido"
+     ],
+     "a": 0,
+     "e": "seguramente + 陈述式。"
+    },
+    {
+     "o": [
+      "tenga",
+      "tiene",
+      "tendrá",
+      "tenía"
+     ],
+     "a": 0,
+     "e": "no estar seguro de que + 虚拟式。"
+    },
+    {
+     "o": [
+      "sea",
+      "es por",
+      "fuera",
+      "haya"
+     ],
+     "a": 0,
+     "e": "quizá 置于句首表示不确定：虚拟式。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "巡演地图",
+     "imgQuery": "world tour map pins cities",
+     "body": [
+      "BABYMONSTER, grupo de YG Entertainment que debutó oficialmente en 2024, realizó su primera gira mundial, «HELLO MONSTERS», ante unas trescientas mil personas.",
+      "En 2026 el grupo dio un paso más. El 4 de mayo lanzó «CHOOM» y, el 26 de junio, comenzó una nueva gira mundial que, según lo anunciado, constará de cuarenta y tres conciertos en veintiséis ciudades y se prolongará hasta mayo de 2027.",
+      "Para muchos analistas, es probable que esta gira determine si el grupo puede consolidarse como uno de los grandes nombres de su generación."
+     ],
+     "items": [
+      {
+       "s": "¿Cuántas personas asistieron aproximadamente a «HELLO MONSTERS»?",
+       "o": [
+        "Treinta mil.",
+        "Cien mil.",
+        "Trescientas mil.",
+        "Un millón."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "ante unas trescientas mil personas"
+      },
+      {
+       "s": "¿Cuándo comenzó la nueva gira?",
+       "o": [
+        "El 4 de mayo de 2026.",
+        "El 26 de junio de 2026.",
+        "En mayo de 2027.",
+        "En 2024."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "el 26 de junio, comenzó una nueva gira mundial"
+      },
+      {
+       "s": "¿Cuántas ciudades incluye la nueva gira?",
+       "o": [
+        "26.",
+        "43.",
+        "30.",
+        "12."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "cuarenta y tres conciertos en veintiséis ciudades"
+      },
+      {
+       "s": "¿Qué opinan muchos analistas?",
+       "o": [
+        "Que la gira será cancelada.",
+        "Que la gira puede determinar si el grupo se consolida.",
+        "Que el grupo se separará.",
+        "Que no habrá más álbumes."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "es probable que esta gira determine si el grupo puede consolidarse"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "抢票",
+     "imgQuery": "online ticket queue waiting screen",
+     "body": [
+      "Conseguir entradas para un concierto de K-pop se ha convertido en una auténtica prueba de paciencia. Cuando se abre la venta, decenas de miles de personas se conectan a la vez y la mayoría acaba en una larga cola virtual.",
+      "Algunos fans creen que conectarse desde varios dispositivos aumenta las posibilidades, aunque las empresas de venta advierten de que puede que el sistema lo detecte y bloquee la compra.",
+      "Los expertos recomiendan registrarse con antelación, tener los datos de pago preparados y, sobre todo, desconfiar de la reventa: es muy posible que las entradas que se ofrecen a precios desorbitados en las redes sean falsas."
+     ],
+     "items": [
+      {
+       "s": "¿Qué ocurre cuando se abre la venta?",
+       "o": [
+        "Hay pocas personas conectadas.",
+        "Decenas de miles se conectan a la vez.",
+        "Las entradas son gratis.",
+        "La web se cierra."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "decenas de miles de personas se conectan a la vez"
+      },
+      {
+       "s": "¿Qué advierten las empresas de venta?",
+       "o": [
+        "Que es obligatorio usar varios dispositivos.",
+        "Que el sistema puede detectar y bloquear la compra.",
+        "Que no hay cola virtual.",
+        "Que las entradas son ilimitadas."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "puede que el sistema lo detecte y bloquee la compra"
+      },
+      {
+       "s": "¿Qué recomiendan los expertos?",
+       "o": [
+        "Comprar siempre en reventa.",
+        "Registrarse con antelación y tener los datos de pago preparados.",
+        "Esperar al último día.",
+        "No registrarse."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "registrarse con antelación, tener los datos de pago preparados"
+      },
+      {
+       "s": "¿Por qué hay que desconfiar de la reventa?",
+       "o": [
+        "Porque es muy barata.",
+        "Porque es muy posible que las entradas sean falsas.",
+        "Porque es más rápida.",
+        "Porque es oficial."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "es muy posible que las entradas que se ofrecen a precios desorbitados en las redes sean falsas"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "舞蹈练习室深夜",
+     "imgQuery": "dance practice room night",
+     "body": [
+      "Los grupos que realizan giras largas necesitan una preparación física comparable a la de un deportista. Antes de salir de gira, los artistas suelen pasar meses ensayando varias horas al día, trabajando la resistencia y la respiración.",
+      "Durante la gira, el cansancio acumulado es uno de los mayores riesgos. Por eso, los equipos médicos que acompañan a los artistas insisten en que es fundamental dormir bien y respetar los días de descanso, aunque el calendario sea apretado.",
+      "«No creo que exista un truco mágico», explica un preparador físico con experiencia en giras. «Lo que funciona es la constancia y escuchar al cuerpo antes de que sea tarde»."
+     ],
+     "items": [
+      {
+       "s": "¿Con quién se compara la preparación de los artistas?",
+       "o": [
+        "Con la de un estudiante.",
+        "Con la de un deportista.",
+        "Con la de un cocinero.",
+        "Con la de un piloto."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "una preparación física comparable a la de un deportista"
+      },
+      {
+       "s": "¿Cuál es uno de los mayores riesgos durante la gira?",
+       "o": [
+        "El aburrimiento.",
+        "El cansancio acumulado.",
+        "El frío.",
+        "La comida."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "el cansancio acumulado es uno de los mayores riesgos"
+      },
+      {
+       "s": "¿En qué insisten los equipos médicos?",
+       "o": [
+        "En entrenar más.",
+        "En dormir bien y respetar los días de descanso.",
+        "En viajar en tren.",
+        "En comer menos."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "es fundamental dormir bien y respetar los días de descanso"
+      },
+      {
+       "s": "Según el preparador, ¿qué funciona?",
+       "o": [
+        "Un truco mágico.",
+        "La constancia y escuchar al cuerpo.",
+        "Entrenar solo antes de la gira.",
+        "Tomar café."
+       ],
+       "a": 1,
+       "e": "第三段引语。",
+       "ev": "Lo que funciona es la constancia y escuchar al cuerpo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Pablo: ¿Has visto que BABYMONSTER ha anunciado una nueva gira? {0}",
+    "Inés: Sí, pero no creo que vengan a España. {1}",
+    "Pablo: Bueno, a lo mejor añaden fechas más adelante. {2}",
+    "Inés: Puede ser, pero dudo que las entradas sean baratas. {3}",
+    "Pablo: Pues yo pienso intentarlo de todas formas. {4}"
+   ],
+   "options": [
+    "¡Creo que esta vez por fin podremos verlas en directo!",
+    "En la primera lista de ciudades no aparece ninguna española.",
+    "Con la otra gira pasó lo mismo y al final añadieron dos conciertos en Europa.",
+    "Y aunque lo fueran, es probable que se agoten en cinco minutos.",
+    "Si no lo consigo, por lo menos no me quedaré con la duda.",
+    "No me gusta nada la música en directo.",
+    "Estoy segura de que regalarán las entradas."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "开启话题：表达期待。"
+    },
+    {
+     "a": 1,
+     "e": "解释为什么认为不会来西班牙。"
+    },
+    {
+     "a": 2,
+     "e": "为“可能加场”提供依据。"
+    },
+    {
+     "a": 3,
+     "e": "在“票不便宜”基础上追加担忧。"
+    },
+    {
+     "a": 4,
+     "e": "坚持尝试的理由。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "creo",
+    "dudo",
+    "quizás",
+    "a lo mejor",
+    "es probable",
+    "seguramente",
+    "no estoy seguro",
+    "me parece",
+    "puede",
+    "tal vez"
+   ],
+   "items": [
+    {
+     "s": "___ que llueva mañana; el cielo está muy gris.",
+     "a": [
+      "Es probable"
+     ]
+    },
+    {
+     "s": "___ que tengas razón, pero no estoy convencido.",
+     "a": [
+      "Puede"
+     ]
+    },
+    {
+     "s": "___ que el examen será fácil, porque hemos estudiado mucho.",
+     "a": [
+      "Creo"
+     ]
+    },
+    {
+     "s": "___ que ella venga: siempre llega tarde.",
+     "a": [
+      "Dudo"
+     ]
+    },
+    {
+     "s": "___ vamos al cine esta noche, si nos apetece.",
+     "a": [
+      "A lo mejor"
+     ]
+    },
+    {
+     "s": "___ de que la tienda esté abierta el domingo.",
+     "a": [
+      "No estoy seguro"
+     ]
+    },
+    {
+     "s": "___ que es una idea estupenda.",
+     "a": [
+      "Me parece"
+     ]
+    },
+    {
+     "s": "Ya son las diez: ___ ha salido de casa.",
+     "a": [
+      "seguramente"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Héctor tiene veinte años y es fan de BABYMONSTER desde su debut. Cuando se anunció la nueva gira, revisó la lista de ciudades y vio que la más cercana a Granada, su ciudad, estaba a más de dos mil kilómetros.",
+    "Durante días dudó si merecía la pena ir. «Es probable que no vuelvan a Europa en años», pensaba. Finalmente, decidió ahorrar trabajando los fines de semana en una cafetería y comprar un billete de tren y avión combinado.",
+    "«No sé si lo haría otra vez, pero no creo que me arrepienta nunca», dice ahora. «A lo mejor la próxima vez vienen a España y me sale más barato».",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Qué descubrió Héctor al revisar la lista de ciudades?",
+     "a": "Que la ciudad más cercana a Granada estaba a más de dos mil kilómetros."
+    },
+    {
+     "s": "¿Por qué decidió ir finalmente?",
+     "a": "Porque pensaba que era probable que no volvieran a Europa en años."
+    },
+    {
+     "s": "¿Cómo consiguió el dinero?",
+     "a": "Ahorró trabajando los fines de semana en una cafetería."
+    },
+    {
+     "s": "¿Qué espera para la próxima vez?",
+     "a": "Que a lo mejor vienen a España y le sale más barato."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "你的朋友想花很多钱去外地/国外看一场演唱会,但他/她还没决定。请给他/她写一封邮件,内容包括:<br>(1) 你对这件事的看法;<br>(2) 可能遇到的问题和好处;<br>(3) 你的建议。<br>请至少使用三个表示观点的结构(creo que / no creo que / me parece que…)和三个表示可能性的结构(es probable que / puede que / a lo mejor / quizás…)。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Hola, …:",
+   "closing": "Un abrazo,<br>(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "肯定观点 vs 否定观点",
+   "q": "1、2、8、9、10、11、12、17、21、24、48、49",
+   "r": "肯定 creer / pensar / parecer / estar seguro + 陈述式；否定时 + 虚拟式（否定疑问句除外）。",
+   "l": []
+  },
+  {
+   "t": "可能性",
+   "q": "3、4、5、6、13、14、15、18、20、22、23、25、43、44、47、50",
+   "r": "es probable / posible que, puede que + 虚拟式；a lo mejor, seguramente + 陈述式；quizá(s), tal vez 两者皆可。",
+   "l": []
+  },
+  {
+   "t": "怀疑",
+   "q": "7、19、46",
+   "r": "dudar que + 虚拟式。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la consolidación",
+   "n.f.",
+   "巩固，站稳脚跟"
+  ],
+  [
+   "ambicioso, -a",
+   "adj.",
+   "雄心勃勃的"
+  ],
+  [
+   "agotarse",
+   "v.",
+   "售罄"
+  ],
+  [
+   "la demanda",
+   "n.f.",
+   "需求"
+  ],
+  [
+   "sensato, -a",
+   "adj.",
+   "明智的"
+  ],
+  [
+   "constar de",
+   "v.",
+   "由……组成"
+  ],
+  [
+   "prolongarse",
+   "v.",
+   "延续"
+  ],
+  [
+   "la cola virtual",
+   "n.f.",
+   "线上排队"
+  ],
+  [
+   "el dispositivo",
+   "n.m.",
+   "设备"
+  ],
+  [
+   "con antelación",
+   "短语",
+   "提前"
+  ],
+  [
+   "la reventa",
+   "n.f.",
+   "倒票，转售"
+  ],
+  [
+   "desorbitado, -a",
+   "adj.",
+   "离谱的"
+  ],
+  [
+   "acumulado, -a",
+   "adj.",
+   "累积的"
+  ],
+  [
+   "apretado, -a",
+   "adj.",
+   "紧凑的"
+  ],
+  [
+   "la constancia",
+   "n.f.",
+   "坚持"
+  ],
+  [
+   "arrepentirse",
+   "v.",
+   "后悔"
+  ]
+ ]
+}

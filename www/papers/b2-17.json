@@ -1,0 +1,745 @@
+{
+ "id": "b2-17",
+ "level": "B2",
+ "no": 17,
+ "title": "从网漫到荧幕：韩剧的改编热潮",
+ "theme": "韩剧",
+ "focus": "论证连接词：dado que, puesto que, por consiguiente, de ahí que, así pues, en definitiva",
+ "minutes": 90,
+ "units": [
+  "b2-04",
+  "b2-06",
+  "b2-13"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "___ los webtoons ya tienen millones de lectores, las productoras se arriesgan menos.",
+     "o": [
+      "Dado que",
+      "De ahí que",
+      "Por consiguiente",
+      "En definitiva"
+     ],
+     "a": 0,
+     "e": "dado que = 既然（原因，置于句首）。"
+    },
+    {
+     "s": "Muchos fans conocen la historia; ___, las expectativas son muy altas.",
+     "o": [
+      "por consiguiente",
+      "puesto que",
+      "dado que",
+      "aunque"
+     ],
+     "a": 0,
+     "e": "por consiguiente = 因此（结果）。"
+    },
+    {
+     "s": "El final de la serie fue distinto del del cómic, de ahí que muchos lectores ___.",
+     "o": [
+      "protestaran",
+      "protestaron",
+      "protestan",
+      "protestarán"
+     ],
+     "a": 0,
+     "e": "de ahí que + 虚拟式。"
+    },
+    {
+     "s": "___, la adaptación fue un éxito, a pesar de las críticas.",
+     "o": [
+      "En definitiva",
+      "Puesto que",
+      "Dado que",
+      "Ya que"
+     ],
+     "a": 0,
+     "e": "总结：en definitiva。"
+    },
+    {
+     "s": "No veré la segunda temporada, ___ no me gustó la primera.",
+     "o": [
+      "ya que",
+      "por consiguiente",
+      "de ahí que",
+      "así pues"
+     ],
+     "a": 0,
+     "e": "ya que = 因为。"
+    },
+    {
+     "s": "El presupuesto era limitado. ___, tuvieron que reducir los efectos especiales.",
+     "o": [
+      "Así pues",
+      "Puesto que",
+      "Dado que",
+      "Ya que"
+     ],
+     "a": 0,
+     "e": "结果：así pues。"
+    },
+    {
+     "s": "___ que el cómic es muy largo, la serie solo adapta la primera parte.",
+     "o": [
+      "Puesto",
+      "Dado",
+      "Ya",
+      "Así"
+     ],
+     "a": 0,
+     "e": "puesto que = 既然。"
+    },
+    {
+     "s": "Es una historia muy visual; ___ su éxito en la pantalla.",
+     "o": [
+      "de ahí",
+      "puesto que",
+      "ya que",
+      "dado"
+     ],
+     "a": 0,
+     "e": "de ahí + 名词：由此产生……"
+    },
+    {
+     "s": "Por un lado, la adaptación respeta la trama; ___, cambia la personalidad del protagonista.",
+     "o": [
+      "por otro",
+      "por eso",
+      "en definitiva",
+      "ya que"
+     ],
+     "a": 0,
+     "e": "por un lado… por otro…"
+    },
+    {
+     "s": "___ de lo que muchos pensaban, la serie no fue un fracaso.",
+     "o": [
+      "Al contrario",
+      "Por consiguiente",
+      "Así pues",
+      "Dado que"
+     ],
+     "a": 0,
+     "e": "与预期相反：al contrario de lo que…"
+    },
+    {
+     "s": "En primer lugar, analizaremos la trama; ___, los personajes.",
+     "o": [
+      "en segundo lugar",
+      "en definitiva",
+      "por consiguiente",
+      "puesto que"
+     ],
+     "a": 0,
+     "e": "列举：en segundo lugar。"
+    },
+    {
+     "s": "El cómic tiene escenas violentas; ___, la serie no es apta para menores.",
+     "o": [
+      "por lo tanto",
+      "puesto que",
+      "ya que",
+      "dado que"
+     ],
+     "a": 0,
+     "e": "结果：por lo tanto。"
+    },
+    {
+     "s": "Lo vio todo en un día, ___ estaba de vacaciones.",
+     "o": [
+      "porque",
+      "así que",
+      "por consiguiente",
+      "de ahí que"
+     ],
+     "a": 0,
+     "e": "原因：porque。"
+    },
+    {
+     "s": "No había leído el cómic, ___ no conocía el final.",
+     "o": [
+      "así que",
+      "porque",
+      "puesto que",
+      "dado que"
+     ],
+     "a": 0,
+     "e": "结果：así que。"
+    },
+    {
+     "s": "___ los lectores aprueban el reparto, la serie tendrá un buen comienzo.",
+     "o": [
+      "si",
+      "de ahí que",
+      "por consiguiente",
+      "así pues"
+     ],
+     "a": 0,
+     "e": "条件：si。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "En los últimos años, muchas de las series coreanas más vistas en el mundo se han basado en webtoons, es decir, cómics digitales pensados para leerse deslizando la pantalla del móvil. {0} estas historias ya han demostrado su popularidad entre millones de lectores, las productoras consideran que el riesgo de adaptarlas es menor.",
+    "Un buen ejemplo es «Teach You a Lesson», estrenada en Netflix en 2024 y basada en un webtoon. Otras adaptaciones conocidas son «Sweet Home» o «All of Us Are Dead», que llevaron el terror coreano a todo el mundo. {1}, el webtoon se ha convertido en una de las principales fuentes de historias para la televisión coreana.",
+    "Sin embargo, adaptar no es copiar. Los cómics suelen tener cientos de capítulos, {2} los guionistas deben elegir qué partes contar y cuáles eliminar. Además, lo que funciona en un dibujo no {3} funciona con actores reales, {4} muchas escenas se reescriben por completo.",
+    "Los lectores, por su parte, son un público exigente. Conocen bien a los personajes y tienen una imagen muy clara de ellos; {5}, cuando se anuncia el reparto, las redes se llenan de opiniones. Si los actores no se parecen a lo que imaginaban, las críticas llegan {6} antes del estreno.",
+    "{7}, una buena adaptación debe ser fiel al espíritu del original, {8} no necesariamente a cada detalle. {9}, el reto no es reproducir el cómic, sino convertirlo en una buena serie."
+   ],
+   "items": [
+    {
+     "o": [
+      "Dado que",
+      "De ahí que",
+      "Por consiguiente",
+      "Sin embargo"
+     ],
+     "a": 0,
+     "e": "原因：dado que。"
+    },
+    {
+     "o": [
+      "Por consiguiente",
+      "Puesto que",
+      "Ya que",
+      "Aunque"
+     ],
+     "a": 0,
+     "e": "结果：por consiguiente。"
+    },
+    {
+     "o": [
+      "por lo que",
+      "ya que",
+      "aunque",
+      "para que"
+     ],
+     "a": 0,
+     "e": "结果：por lo que。"
+    },
+    {
+     "o": [
+      "siempre",
+      "nunca",
+      "jamás",
+      "tampoco"
+     ],
+     "a": 0,
+     "e": "no siempre = 不一定。"
+    },
+    {
+     "o": [
+      "de modo que",
+      "puesto que",
+      "aunque",
+      "para que"
+     ],
+     "a": 0,
+     "e": "结果：de modo que。"
+    },
+    {
+     "o": [
+      "por eso",
+      "puesto que",
+      "aunque",
+      "para que"
+     ],
+     "a": 0,
+     "e": "结果：por eso。"
+    },
+    {
+     "o": [
+      "incluso",
+      "después",
+      "para",
+      "sin"
+     ],
+     "a": 0,
+     "e": "强调：incluso antes de = 甚至在……之前。"
+    },
+    {
+     "o": [
+      "En definitiva",
+      "Dado que",
+      "Puesto que",
+      "Aunque"
+     ],
+     "a": 0,
+     "e": "总结：en definitiva。"
+    },
+    {
+     "o": [
+      "aunque",
+      "porque",
+      "de ahí que",
+      "puesto que"
+     ],
+     "a": 0,
+     "e": "让步：aunque。"
+    },
+    {
+     "o": [
+      "Así pues",
+      "Dado que",
+      "Ya que",
+      "Aunque"
+     ],
+     "a": 0,
+     "e": "结论：así pues。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "手机看条漫",
+     "imgQuery": "reading webtoon smartphone scrolling",
+     "body": [
+      "El webtoon es un formato de cómic digital nacido en Corea del Sur a principios de los años 2000. A diferencia del cómic tradicional, se lee de arriba abajo, deslizando el dedo por la pantalla, y suele publicarse por capítulos semanales.",
+      "Dado que se lee en el móvil, el formato se adaptó perfectamente a la vida de los jóvenes, que lo consumen en el transporte o en los descansos. Por consiguiente, las plataformas de webtoon crecieron rápidamente y hoy tienen lectores en todo el mundo.",
+      "Con el tiempo, la industria audiovisual descubrió en ellos una fuente casi inagotable de historias. De ahí que hoy sea habitual que un webtoon de éxito se convierta en serie, película o incluso musical."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde nació el webtoon?",
+       "o": [
+        "En Japón.",
+        "En Corea del Sur.",
+        "En China.",
+        "En Estados Unidos."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "nacido en Corea del Sur"
+      },
+      {
+       "s": "¿Cómo se lee un webtoon?",
+       "o": [
+        "De izquierda a derecha.",
+        "De arriba abajo, deslizando el dedo.",
+        "Solo en papel.",
+        "En voz alta."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "se lee de arriba abajo, deslizando el dedo por la pantalla"
+      },
+      {
+       "s": "¿Por qué se adaptó bien a la vida de los jóvenes?",
+       "o": [
+        "Porque es gratis.",
+        "Porque se lee en el móvil.",
+        "Porque es corto.",
+        "Porque es en inglés."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "Dado que se lee en el móvil"
+      },
+      {
+       "s": "¿Qué expresa «De ahí que» en el último párrafo?",
+       "o": [
+        "Una causa.",
+        "Una consecuencia.",
+        "Una condición.",
+        "Una concesión."
+       ],
+       "a": 1,
+       "e": "de ahí que = 因此（+ 虚拟式）。",
+       "ev": "De ahí que hoy sea habitual"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "选角争议",
+     "imgQuery": "casting announcement debate fans",
+     "body": [
+      "Cuando una productora anuncia el reparto de una adaptación, los lectores del webtoon original suelen reaccionar de inmediato. Puesto que llevan años imaginando a los personajes, cualquier elección que no coincida con su idea puede generar polémica.",
+      "Algunas productoras han empezado a tener en cuenta esta reacción: publican primero fotos de prueba de vestuario y peinado para comprobar cómo responde el público. En algunos casos, incluso han modificado detalles del aspecto de los personajes tras las críticas.",
+      "No obstante, los directores advierten de que el parecido físico no lo es todo. «Un actor puede no parecerse al dibujo y, aun así, captar perfectamente el alma del personaje», afirma una directora de casting."
+     ],
+     "items": [
+      {
+       "s": "¿Por qué los lectores reaccionan con fuerza al reparto?",
+       "o": [
+        "Porque no les gusta la televisión.",
+        "Porque llevan años imaginando a los personajes.",
+        "Porque conocen a los actores.",
+        "Porque es obligatorio opinar."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "Puesto que llevan años imaginando a los personajes"
+      },
+      {
+       "s": "¿Qué hacen algunas productoras para comprobar la reacción del público?",
+       "o": [
+        "Cancelan la serie.",
+        "Publican fotos de prueba de vestuario y peinado.",
+        "Cambian el título.",
+        "No anuncian el reparto."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "publican primero fotos de prueba de vestuario y peinado"
+      },
+      {
+       "s": "¿Qué han hecho algunas tras las críticas?",
+       "o": [
+        "Modificar detalles del aspecto de los personajes.",
+        "Despedir al director.",
+        "Cerrar la plataforma.",
+        "Cambiar el idioma."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "han modificado detalles del aspecto de los personajes"
+      },
+      {
+       "s": "Según la directora de casting, ¿qué es lo más importante?",
+       "o": [
+        "El parecido físico.",
+        "Captar el alma del personaje.",
+        "La fama del actor.",
+        "La edad del actor."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "captar perfectamente el alma del personaje"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "编剧桌面",
+     "imgQuery": "screenwriter desk script notes",
+     "body": [
+      "Convertir un cómic de trescientos capítulos en una serie de doce o dieciséis episodios exige tomar decisiones difíciles. Los guionistas suelen empezar por identificar el conflicto central de la historia y eliminar las tramas secundarias que no lo refuerzan.",
+      "Además, el lenguaje visual cambia. En un webtoon, una página en blanco o un primer plano exagerado pueden transmitir mucho; en una serie, en cambio, esos recursos deben traducirse en actuación, música o movimientos de cámara.",
+      "Así pues, el guionista de una adaptación no es un simple copista, sino un autor que reinterpreta la obra. En definitiva, las mejores adaptaciones son las que consiguen que tanto los lectores como los nuevos espectadores sientan que la historia les pertenece."
+     ],
+     "items": [
+      {
+       "s": "¿Por dónde suelen empezar los guionistas?",
+       "o": [
+        "Por elegir a los actores.",
+        "Por identificar el conflicto central.",
+        "Por escribir el final.",
+        "Por diseñar el vestuario."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "identificar el conflicto central de la historia"
+      },
+      {
+       "s": "¿Qué hacen con las tramas secundarias que no refuerzan el conflicto?",
+       "o": [
+        "Las amplían.",
+        "Las eliminan.",
+        "Las convierten en películas.",
+        "Las dejan igual."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "eliminar las tramas secundarias que no lo refuerzan"
+      },
+      {
+       "s": "¿En qué deben traducirse los recursos visuales del cómic?",
+       "o": [
+        "En más diálogos.",
+        "En actuación, música o movimientos de cámara.",
+        "En subtítulos.",
+        "En anuncios."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "deben traducirse en actuación, música o movimientos de cámara"
+      },
+      {
+       "s": "Según el texto, ¿qué es el guionista de una adaptación?",
+       "o": [
+        "Un simple copista.",
+        "Un autor que reinterpreta la obra.",
+        "Un traductor.",
+        "Un actor."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "un autor que reinterpreta la obra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "En este ensayo analizaré por qué tantas series coreanas se basan en webtoons. {0}",
+    "En primer lugar, los webtoons ya cuentan con un público fiel. {1}",
+    "En segundo lugar, las historias de los webtoons suelen ser muy visuales y originales. {2}",
+    "No obstante, adaptar un cómic también tiene riesgos. {3}",
+    "En definitiva, el éxito de una adaptación depende de su capacidad de respetar el original y, al mismo tiempo, renovarlo. {4}"
+   ],
+   "options": [
+    "Para ello, me centraré en tres aspectos: el público, las historias y los riesgos.",
+    "Por consiguiente, la serie parte con una ventaja que una historia nueva no tiene.",
+    "De ahí que resulten tan atractivas para los directores que buscan algo diferente.",
+    "Dado que los lectores conocen bien la historia, cualquier cambio puede ser criticado.",
+    "Así pues, una buena adaptación no copia: reinterpreta.",
+    "Personalmente, prefiero leer novelas en papel.",
+    "Los webtoons no tienen lectores fuera de Corea."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "引言：说明论述结构。"
+    },
+    {
+     "a": 1,
+     "e": "与“已有忠实读者”构成因果。"
+    },
+    {
+     "a": 2,
+     "e": "与“故事很有画面感”构成因果。"
+    },
+    {
+     "a": 3,
+     "e": "解释风险。"
+    },
+    {
+     "a": 4,
+     "e": "最终结论。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "dado que",
+    "por consiguiente",
+    "de ahí que",
+    "así pues",
+    "en definitiva",
+    "por un lado",
+    "por otro",
+    "ya que",
+    "no obstante",
+    "sino"
+   ],
+   "items": [
+    {
+     "s": "___ hoy es festivo, el museo está cerrado.",
+     "a": [
+      "Dado que"
+     ]
+    },
+    {
+     "s": "Había mucho tráfico; ___, llegamos tarde.",
+     "a": [
+      "por consiguiente"
+     ]
+    },
+    {
+     "s": "No estudió nada, ___ suspendiera.",
+     "a": [
+      "de ahí que"
+     ]
+    },
+    {
+     "s": "Por un lado, me gusta vivir en la ciudad; ___, echo de menos el campo.",
+     "a": [
+      "por otro"
+     ]
+    },
+    {
+     "s": "El plan es arriesgado; ___, vale la pena intentarlo.",
+     "a": [
+      "no obstante"
+     ]
+    },
+    {
+     "s": "No fue un error del actor, ___ del guion.",
+     "a": [
+      "sino"
+     ]
+    },
+    {
+     "s": "Me quedo en casa, ___ estoy resfriado.",
+     "a": [
+      "ya que"
+     ]
+    },
+    {
+     "s": "___, fue un año difícil, pero aprendimos mucho.",
+     "a": [
+      "En definitiva"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Jimena tiene diecinueve años y lleva tres publicando su propio webtoon en una plataforma internacional. La historia, que mezcla fantasía y vida universitaria, empezó como un pasatiempo, pero poco a poco reunió a miles de lectores en español y en inglés.",
+    "Dado que trabaja sola, publica un capítulo cada dos semanas. «Dibujar en formato vertical es muy distinto: tienes que pensar en cómo el lector desliza la pantalla y dónde se va a sorprender», explica.",
+    "Hace unos meses, una pequeña productora le escribió para preguntarle si estaría interesada en adaptarlo a una serie corta. «Aún no hay nada firmado, así que prefiero no hacerme ilusiones», dice con una sonrisa.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Qué mezcla la historia de Jimena?",
+     "a": "Fantasía y vida universitaria."
+    },
+    {
+     "s": "¿Con qué frecuencia publica y por qué?",
+     "a": "Un capítulo cada dos semanas, porque trabaja sola."
+    },
+    {
+     "s": "¿Qué tiene de especial dibujar en formato vertical, según ella?",
+     "a": "Hay que pensar en cómo el lector desliza la pantalla y dónde se va a sorprender."
+    },
+    {
+     "s": "¿Por qué prefiere no hacerse ilusiones?",
+     "a": "Porque aún no hay nada firmado."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "有人说“改编作品永远比不上原作”。请写一篇议论文,表达你的观点,内容包括:<br>(1) 你的立场;<br>(2) 至少两个论据和一个例子;<br>(3) 结论。<br>请至少使用五个不同的论证连接词(dado que, por consiguiente, de ahí que, por un lado… por otro, no obstante, en definitiva…)。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "¿Puede una adaptación superar al original?",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "原因",
+   "q": "1、5、7、13、21、43、49",
+   "r": "dado que / puesto que / ya que / porque。dado que, puesto que 常置于句首。",
+   "l": []
+  },
+  {
+   "t": "结果",
+   "q": "2、3、6、8、12、14、17、18、20、22、44、45",
+   "r": "por consiguiente, por lo tanto, así que, de modo que, por eso；de ahí que + 虚拟式。",
+   "l": []
+  },
+  {
+   "t": "组织论证",
+   "q": "4、9、10、11、24、25、46、47、50",
+   "r": "por un lado… por otro; en primer lugar…; no obstante; así pues; en definitiva。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "deslizar",
+   "v.",
+   "滑动"
+  ],
+  [
+   "la productora",
+   "n.f.",
+   "制作公司"
+  ],
+  [
+   "arriesgarse",
+   "v.",
+   "冒险"
+  ],
+  [
+   "la trama secundaria",
+   "n.f.",
+   "支线情节"
+  ],
+  [
+   "el guionista",
+   "n.m.",
+   "编剧"
+  ],
+  [
+   "reescribir",
+   "v.",
+   "改写"
+  ],
+  [
+   "el reparto",
+   "n.m.",
+   "演员阵容"
+  ],
+  [
+   "fiel a",
+   "adj.",
+   "忠实于"
+  ],
+  [
+   "inagotable",
+   "adj.",
+   "取之不尽的"
+  ],
+  [
+   "la polémica",
+   "n.f.",
+   "争议"
+  ],
+  [
+   "la prueba de vestuario",
+   "n.f.",
+   "定妆照"
+  ],
+  [
+   "captar",
+   "v.",
+   "捕捉"
+  ],
+  [
+   "el primer plano",
+   "n.m.",
+   "特写"
+  ],
+  [
+   "el copista",
+   "n.m.",
+   "抄写员"
+  ],
+  [
+   "reinterpretar",
+   "v.",
+   "重新诠释"
+  ],
+  [
+   "hacerse ilusiones",
+   "短语",
+   "抱幻想"
+  ]
+ ]
+}

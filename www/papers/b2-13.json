@@ -1,0 +1,750 @@
+{
+ "id": "b2-13",
+ "level": "B2",
+ "no": 13,
+ "title": "国剧出海：从零到五",
+ "theme": "国剧",
+ "focus": "被动语态：ser + 过去分词、se 被动句与无人称 se；正式语体",
+ "minutes": 90,
+ "units": [
+  "b2-03",
+  "b2-07",
+  "b2-12"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "«Pursuit of Jade» ___ en Netflix el 6 de marzo de 2026.",
+     "o": [
+      "fue estrenada",
+      "estrenó",
+      "se estrenaron",
+      "fue estrenado por"
+     ],
+     "a": 0,
+     "e": "ser + 过去分词，与主语阴阳性一致（la serie）。"
+    },
+    {
+     "s": "En 2026 ___ cinco series chinas en el top 10 mundial de Netflix.",
+     "o": [
+      "se colocaron",
+      "se colocó",
+      "fueron colocado",
+      "colocaron se"
+     ],
+     "a": 0,
+     "e": "“自复”被动句：动词与复数主语一致。"
+    },
+    {
+     "s": "___ que el interés por las series chinas seguirá creciendo.",
+     "o": [
+      "Se espera",
+      "Se esperan",
+      "Es esperado",
+      "Esperan se"
+     ],
+     "a": 0,
+     "e": "无人称 se + que 从句：单数。"
+    },
+    {
+     "s": "Los subtítulos ___ a muchos idiomas.",
+     "o": [
+      "fueron traducidos",
+      "fue traducido",
+      "fueron traducidas",
+      "se tradujo"
+     ],
+     "a": 0,
+     "e": "los subtítulos（阳性复数）→ traducidos。"
+    },
+    {
+     "s": "En muchos países ___ series asiáticas cada vez más.",
+     "o": [
+      "se ven",
+      "se ve",
+      "son vista",
+      "ven se"
+     ],
+     "a": 0,
+     "e": "se + 第三人称复数（主语 series）。"
+    },
+    {
+     "s": "El récord ___ por «The Early Spring» en agosto.",
+     "o": [
+      "fue batido",
+      "se batió por",
+      "batió",
+      "fue batida"
+     ],
+     "a": 0,
+     "e": "有施事者时用 ser + 过去分词 + por；se 被动句一般不加 por。"
+    },
+    {
+     "s": "___ a los actores en el aeropuerto con pancartas.",
+     "o": [
+      "Se recibió",
+      "Se recibieron",
+      "Fue recibido",
+      "Recibió se"
+     ],
+     "a": 0,
+     "e": "无人称 se + a + 人：动词用单数。"
+    },
+    {
+     "s": "La noticia ___ publicada en varios medios internacionales.",
+     "o": [
+      "fue",
+      "se",
+      "estuvo",
+      "había"
+     ],
+     "a": 0,
+     "e": "ser + 过去分词（被动）。"
+    },
+    {
+     "s": "Cuando llegamos, las entradas ya ___ vendidas.",
+     "o": [
+      "estaban",
+      "fueron",
+      "se",
+      "eran"
+     ],
+     "a": 0,
+     "e": "estar + 过去分词：动作结果的状态。"
+    },
+    {
+     "s": "Según el informe, la serie ___ vista más de siete millones de veces.",
+     "o": [
+      "ha sido",
+      "ha estado",
+      "se ha",
+      "han sido"
+     ],
+     "a": 0,
+     "e": "现在完成时被动：ha sido + 过去分词。"
+    },
+    {
+     "s": "En el texto ___ que el éxito se debe a varios factores.",
+     "o": [
+      "se afirma",
+      "se afirman",
+      "es afirmado",
+      "afirma se"
+     ],
+     "a": 0,
+     "e": "学术语体中常见的无人称 se。"
+    },
+    {
+     "s": "Las series de época ___ por su vestuario y sus paisajes.",
+     "o": [
+      "son admiradas",
+      "son admirados",
+      "se admiran por",
+      "admiran"
+     ],
+     "a": 0,
+     "e": "series（阴性复数）→ admiradas。"
+    },
+    {
+     "s": "No ___ por qué algunas series triunfan y otras no.",
+     "o": [
+      "se sabe",
+      "se saben",
+      "es sabido",
+      "saben se"
+     ],
+     "a": 0,
+     "e": "无人称 se：单数。"
+    },
+    {
+     "s": "El acuerdo será ___ el próximo mes.",
+     "o": [
+      "firmado",
+      "firmando",
+      "firmar",
+      "firmada"
+     ],
+     "a": 0,
+     "e": "将来时被动：será + 过去分词（el acuerdo → firmado）。"
+    },
+    {
+     "s": "Esta serie ___ adaptada de una novela publicada en internet.",
+     "o": [
+      "fue",
+      "se",
+      "estaba",
+      "ha"
+     ],
+     "a": 0,
+     "e": "fue adaptada：被动。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "Durante años, las series chinas fueron consideradas un producto casi exclusivamente local. Sin embargo, 2026 {0} recordado como el año en que esa idea cambió. Según un artículo de la agencia Bloomberg, publicado en noviembre, en 2026 cinco series de China continental {1} entre las diez más vistas de la lista semanal de series de habla no inglesa de Netflix; el año anterior no lo había conseguido ninguna.",
+    "Una de ellas fue «Pursuit of Jade» (逐玉), protagonizada por Zhang Linghe y Tian Xiwei. La serie {2} el 6 de marzo en China y, ese mismo día, {3} en Netflix en más de 190 países y regiones. Pocos días después ya {4} en el top 10 de numerosos mercados asiáticos.",
+    "Pero el mayor éxito {5} por «The Early Spring» (早春晴朗), un drama romántico ambientado en una agencia de publicidad. En agosto, la serie {6} al número 2 de la lista mundial, la mejor posición alcanzada jamás por una serie de China continental, y {7} cerca de diez millones de visualizaciones mientras permaneció en el ranking.",
+    "Los expertos señalan que el éxito no {8} solo a las series históricas: entre los cinco títulos {9} también dramas urbanos y de ambiente laboral, lo que demuestra que la vida cotidiana de la China actual también interesa fuera del país."
+   ],
+   "items": [
+    {
+     "o": [
+      "será",
+      "fue",
+      "es",
+      "era"
+     ],
+     "a": 0,
+     "e": "将来时被动：será recordado。"
+    },
+    {
+     "o": [
+      "se colocaron",
+      "se colocó",
+      "colocaron",
+      "fueron colocado"
+     ],
+     "a": 0,
+     "e": "自复被动：主语复数。"
+    },
+    {
+     "o": [
+      "se estrenó",
+      "fue estrenado",
+      "estrenaron",
+      "se estrenaron"
+     ],
+     "a": 0,
+     "e": "la serie 单数 → se estrenó（不能用阳性 estrenado）。"
+    },
+    {
+     "o": [
+      "fue lanzada",
+      "fue lanzado",
+      "se lanzaron",
+      "lanzó"
+     ],
+     "a": 0,
+     "e": "la serie → lanzada。"
+    },
+    {
+     "o": [
+      "figuraba",
+      "figuraban",
+      "figuró por",
+      "era figurada"
+     ],
+     "a": 0,
+     "e": "主语 la serie：单数，背景描述用过去未完成时。"
+    },
+    {
+     "o": [
+      "fue logrado",
+      "fue lograda",
+      "se logró por",
+      "logró"
+     ],
+     "a": 0,
+     "e": "el mayor éxito（阳性）→ fue logrado por。"
+    },
+    {
+     "o": [
+      "subió",
+      "fue subida",
+      "se subieron",
+      "subieron"
+     ],
+     "a": 0,
+     "e": "主动语态：la serie subió al número 2。"
+    },
+    {
+     "o": [
+      "acumuló",
+      "fue acumulado",
+      "se acumularon",
+      "acumularon"
+     ],
+     "a": 0,
+     "e": "主动：la serie acumuló…"
+    },
+    {
+     "o": [
+      "se limita",
+      "se limitan",
+      "es limitada",
+      "limita"
+     ],
+     "a": 0,
+     "e": "el éxito no se limita a…"
+    },
+    {
+     "o": [
+      "se encuentran",
+      "se encuentra",
+      "son encontrado",
+      "encuentran se"
+     ],
+     "a": 0,
+     "e": "主语 dramas（复数）→ se encuentran。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "流媒体排行榜",
+     "imgQuery": "streaming ranking chart screen",
+     "body": [
+      "En noviembre de 2026, la agencia Bloomberg publicó un análisis titulado, en esencia, «Las series chinas empiezan a conquistar el mundo». Según los datos de Netflix citados en el artículo, cinco series de China continental habían entrado ese año en el top 10 semanal de series de habla no inglesa, frente a ninguna el año anterior.",
+      "La que obtuvo mejores resultados fue «The Early Spring», con unos 9,7 millones de visualizaciones durante sus cuatro semanas en la lista. Le siguieron «Jia Jin Chai» (嫁金钗), con unos 8 millones, y «Pursuit of Jade», con alrededor de 7 millones.",
+      "El artículo citaba además un estudio según el cual, en el tercer trimestre del año, los espectadores de los principales mercados asiáticos (sin contar China) dedicaban de media casi ocho horas al mes a ver series chinas."
+     ],
+     "items": [
+      {
+       "s": "¿Cuántas series chinas habían entrado en ese top 10 el año anterior?",
+       "o": [
+        "Ninguna.",
+        "Una.",
+        "Tres.",
+        "Cinco."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "frente a ninguna el año anterior"
+      },
+      {
+       "s": "¿Qué serie obtuvo los mejores resultados?",
+       "o": [
+        "«Pursuit of Jade».",
+        "«Jia Jin Chai».",
+        "«The Early Spring».",
+        "No se dice."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "La que obtuvo mejores resultados fue «The Early Spring»"
+      },
+      {
+       "s": "¿Cuántas visualizaciones aproximadas tuvo «Jia Jin Chai»?",
+       "o": [
+        "7 millones.",
+        "8 millones.",
+        "9,7 millones.",
+        "10 millones."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "con unos 8 millones"
+      },
+      {
+       "s": "¿Qué indicaba el estudio citado?",
+       "o": [
+        "Que en Asia se ven pocas series chinas.",
+        "Que los espectadores asiáticos dedicaban casi ocho horas al mes a series chinas.",
+        "Que las series chinas solo se ven en China.",
+        "Que Netflix dejará de emitirlas."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "dedicaban de media casi ocho horas al mes"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "古装与现代剧",
+     "imgQuery": "chinese costume drama modern city",
+     "body": [
+      "«Pursuit of Jade», estrenada el 6 de marzo de 2026, fue emitida simultáneamente en China y en Netflix en más de 190 países y regiones. Este lanzamiento global, según los analistas, redujo la piratería y permitió que el entusiasmo de los fans chinos y extranjeros creciera al mismo tiempo.",
+      "La serie fue especialmente bien recibida en Asia: alcanzó el número 1 en varios mercados del sudeste asiático y llegó al segundo puesto en Corea del Sur, algo que pocas series chinas habían logrado allí.",
+      "Unos meses más tarde, «The Early Spring», un drama urbano protagonizado por Jing Boran y Sun Qian, demostró que no solo los vestidos de época y los palacios atraen al público internacional: las historias de oficina y de amor en una gran ciudad también pueden cruzar fronteras."
+     ],
+     "items": [
+      {
+       "s": "¿Qué ventaja tuvo el lanzamiento simultáneo, según los analistas?",
+       "o": [
+        "Abarató la producción.",
+        "Redujo la piratería.",
+        "Aumentó el número de episodios.",
+        "Cambió el final."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "redujo la piratería"
+      },
+      {
+       "s": "¿Qué puesto alcanzó «Pursuit of Jade» en Corea del Sur?",
+       "o": [
+        "El primero.",
+        "El segundo.",
+        "El quinto.",
+        "El décimo."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "llegó al segundo puesto en Corea del Sur"
+      },
+      {
+       "s": "¿Qué tipo de serie es «The Early Spring»?",
+       "o": [
+        "Histórica.",
+        "Un drama urbano.",
+        "De terror.",
+        "De ciencia ficción."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "un drama urbano protagonizado por Jing Boran y Sun Qian"
+      },
+      {
+       "s": "¿Qué demostró «The Early Spring»?",
+       "o": [
+        "Que solo interesan las series de época.",
+        "Que las historias urbanas también pueden cruzar fronteras.",
+        "Que el público prefiere las películas.",
+        "Que las series largas no funcionan."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "también pueden cruzar fronteras"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "字幕翻译工作",
+     "imgQuery": "subtitle translator working laptop",
+     "body": [
+      "Detrás de cada serie que se ve en otro país hay un trabajo poco conocido: el de los traductores audiovisuales. Los subtítulos deben ser breves, ya que el espectador solo tiene unos segundos para leerlos, y al mismo tiempo deben transmitir el tono y el humor del original.",
+      "En las series chinas de época, el reto es aún mayor: los títulos nobiliarios, los proverbios y las referencias históricas no siempre tienen equivalente en otras lenguas. «A veces se pasan horas buscando la palabra exacta para una sola frase», explica una traductora.",
+      "Por eso, cada vez más plataformas cuentan con equipos especializados en cada idioma, ya que se ha comprobado que una buena traducción influye directamente en el éxito de una serie en el extranjero."
+     ],
+     "items": [
+      {
+       "s": "¿Por qué los subtítulos deben ser breves?",
+       "o": [
+        "Porque son caros.",
+        "Porque el espectador tiene poco tiempo para leerlos.",
+        "Porque lo exige la ley.",
+        "Porque los actores hablan poco."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "el espectador solo tiene unos segundos para leerlos"
+      },
+      {
+       "s": "¿Qué dificulta la traducción de las series de época?",
+       "o": [
+        "Los efectos especiales.",
+        "Los títulos, proverbios y referencias históricas.",
+        "La música.",
+        "La duración de los episodios."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "los títulos nobiliarios, los proverbios y las referencias históricas"
+      },
+      {
+       "s": "¿Qué significa «se pasan horas» en la cita?",
+       "o": [
+        "Alguien en general pasa horas (impersonal).",
+        "Las horas pasan solas.",
+        "Se pasea durante horas.",
+        "Se pierden las horas."
+       ],
+       "a": 0,
+       "e": "无人称 se。",
+       "ev": "A veces se pasan horas buscando la palabra exacta"
+      },
+      {
+       "s": "¿Qué se ha comprobado, según el texto?",
+       "o": [
+        "Que la traducción no importa.",
+        "Que una buena traducción influye en el éxito de una serie.",
+        "Que los espectadores prefieren el doblaje.",
+        "Que las series largas fracasan."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "una buena traducción influye directamente en el éxito"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Informe para la clase de Comunicación: «Las series chinas en el mundo». {0}",
+    "En primer lugar, se analizaron los datos de visualización publicados por la prensa internacional. {1}",
+    "En segundo lugar, se realizó una encuesta a cincuenta estudiantes de nuestro instituto. {2}",
+    "Además, se observó que el idioma no es un obstáculo tan grande como se pensaba. {3}",
+    "En conclusión, se puede afirmar que las series chinas han dejado de ser un fenómeno local. {4}"
+   ],
+   "options": [
+    "El objetivo de este trabajo es explicar por qué cada vez se ven más series chinas fuera de China.",
+    "Según estos datos, en 2026 cinco series chinas fueron incluidas en el top 10 mundial de Netflix.",
+    "De ellos, más de la mitad afirmó haber visto al menos una serie china el último año.",
+    "La mayoría de los encuestados declaró que los subtítulos les resultaban suficientes.",
+    "Se recomienda, por tanto, seguir estudiando este fenómeno en los próximos años.",
+    "Me encanta ver series en el sofá con mi gato.",
+    "Ninguna serie china ha sido vista nunca fuera de Asia."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "报告开头：说明目的。"
+    },
+    {
+     "a": 1,
+     "e": "与“分析了数据”呼应。"
+    },
+    {
+     "a": 2,
+     "e": "与“做了问卷调查”呼应。"
+    },
+    {
+     "a": 3,
+     "e": "与“语言不是障碍”呼应。"
+    },
+    {
+     "a": 4,
+     "e": "结论后的建议。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "se estrenó",
+    "fue elegida",
+    "se calcula",
+    "han sido traducidas",
+    "se vendieron",
+    "estaba",
+    "será",
+    "se dice",
+    "fueron",
+    "se habla"
+   ],
+   "items": [
+    {
+     "s": "___ que más de diez millones de personas vieron el final.",
+     "a": [
+      "Se calcula"
+     ]
+    },
+    {
+     "s": "La serie ___ el viernes por la noche.",
+     "a": [
+      "se estrenó"
+     ]
+    },
+    {
+     "s": "Las novelas originales ___ a varios idiomas.",
+     "a": [
+      "han sido traducidas"
+     ]
+    },
+    {
+     "s": "En pocos minutos ___ todas las entradas.",
+     "a": [
+      "se vendieron"
+     ]
+    },
+    {
+     "s": "La actriz ___ mejor intérprete del año.",
+     "a": [
+      "fue elegida"
+     ]
+    },
+    {
+     "s": "Cuando llegué, la puerta ya ___ cerrada.",
+     "a": [
+      "estaba"
+     ]
+    },
+    {
+     "s": "El nuevo episodio ___ emitido mañana.",
+     "a": [
+      "será"
+     ]
+    },
+    {
+     "s": "En este instituto ___ español, inglés y chino.",
+     "a": [
+      "se habla"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Rafael tiene diecinueve años, vive en Sevilla y estudia Traducción. Empezó a ver series chinas durante la pandemia, cuando un amigo le recomendó una comedia romántica. «Al principio me costaba leer los subtítulos tan rápido, pero me enganché», recuerda.",
+    "Hoy, además de estudiar chino en la universidad, colabora como voluntario con un grupo que subtitula vídeos cortos sobre la cultura china. «Se aprende muchísimo, porque cada frase te obliga a pensar en dos culturas a la vez», explica.",
+    "Su sueño es trabajar como traductor audiovisual. «Si las series chinas siguen siendo vistas en todo el mundo, se necesitarán muchos traductores», dice con una sonrisa.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Cuándo empezó Rafael a ver series chinas?",
+     "a": "Durante la pandemia, cuando un amigo le recomendó una comedia romántica."
+    },
+    {
+     "s": "¿Qué le costaba al principio?",
+     "a": "Leer los subtítulos tan rápido."
+    },
+    {
+     "s": "¿Qué hace como voluntario?",
+     "a": "Subtitula vídeos cortos sobre la cultura china con un grupo."
+    },
+    {
+     "s": "¿Por qué cree que se necesitarán muchos traductores?",
+     "a": "Porque las series chinas siguen siendo vistas en todo el mundo."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "请以“国剧在世界”为题写一篇简短的报告,内容包括:<br>(1) 一两个国剧出海的例子;<br>(2) 你认为成功的原因;<br>(3) 你的建议或展望。<br>请使用正式语体,至少使用三个被动句(ser + 过去分词 / se + 动词)和两个无人称 se 句。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Informe: las series chinas en el mundo",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "ser + 过去分词",
+   "q": "1、4、6、8、10、12、14、15、17、19、21",
+   "r": "过去分词与主语性数一致；施事者由 por 引出。",
+   "l": []
+  },
+  {
+   "t": "se 被动句",
+   "q": "2、5、18、20、24、25、44、45",
+   "r": "动词与主语（通常后置）性数一致；一般不加施事者。",
+   "l": []
+  },
+  {
+   "t": "无人称 se",
+   "q": "3、7、11、13、43、50",
+   "r": "无具体主语：se + 第三人称单数（se dice que…, se recibió a los actores）。",
+   "l": []
+  },
+  {
+   "t": "estar + 过去分词",
+   "q": "9、48",
+   "r": "表示动作完成后的状态。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "continental",
+   "adj.",
+   "大陆的"
+  ],
+  [
+   "la visualización",
+   "n.f.",
+   "观看次数"
+  ],
+  [
+   "figurar",
+   "v.",
+   "出现，位列"
+  ],
+  [
+   "de época",
+   "短语",
+   "古装的，年代的"
+  ],
+  [
+   "ambientado, -a",
+   "adj.",
+   "以……为背景的"
+  ],
+  [
+   "el trimestre",
+   "n.m.",
+   "季度"
+  ],
+  [
+   "de media",
+   "短语",
+   "平均"
+  ],
+  [
+   "simultáneamente",
+   "adv.",
+   "同时"
+  ],
+  [
+   "la piratería",
+   "n.f.",
+   "盗版"
+  ],
+  [
+   "cruzar fronteras",
+   "短语",
+   "跨越国界"
+  ],
+  [
+   "audiovisual",
+   "adj.",
+   "视听的"
+  ],
+  [
+   "nobiliario, -a",
+   "adj.",
+   "贵族的"
+  ],
+  [
+   "el proverbio",
+   "n.m.",
+   "谚语"
+  ],
+  [
+   "el obstáculo",
+   "n.m.",
+   "障碍"
+  ],
+  [
+   "el encuestado",
+   "n.m.",
+   "受访者"
+  ],
+  [
+   "engancharse",
+   "v.",
+   "上瘾，入迷"
+  ]
+ ]
+}
