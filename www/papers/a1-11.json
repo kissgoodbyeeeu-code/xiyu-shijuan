@@ -1,0 +1,483 @@
+{
+ "id": "a1-11",
+ "level": "A1",
+ "no": 11,
+ "title": "K-pop 舞蹈课",
+ "theme": "女团",
+ "focus": "数字、时间与名词",
+ "minutes": 50,
+ "units": [
+  "a1-02",
+  "a1-01",
+  "a1-07"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "La clase de baile es ___ martes.",
+     "o": [
+      "los",
+      "el",
+      "las",
+      "en"
+     ],
+     "a": 0,
+     "e": "每周二：los martes。"
+    },
+    {
+     "s": "—¿Qué hora es? —Son ___ cinco y media.",
+     "o": [
+      "las",
+      "los",
+      "la",
+      "el"
+     ],
+     "a": 0,
+     "e": "钟点用 las：son las cinco y media。"
+    },
+    {
+     "s": "—¿Qué hora es? —Es ___ una.",
+     "o": [
+      "la",
+      "las",
+      "el",
+      "una"
+     ],
+     "a": 0,
+     "e": "一点用单数：es la una。"
+    },
+    {
+     "s": "En la clase hay quince ___.",
+     "o": [
+      "estudiantes",
+      "estudiante",
+      "estudiantas",
+      "estudiantos"
+     ],
+     "a": 0,
+     "e": "复数：estudiantes。"
+    },
+    {
+     "s": "La clase cuesta veinte ___.",
+     "o": [
+      "euros",
+      "euro",
+      "euroes",
+      "euras"
+     ],
+     "a": 0,
+     "e": "复数 euros。"
+    },
+    {
+     "s": "Bailamos ___ canciones de ITZY y IVE.",
+     "o": [
+      "las",
+      "los",
+      "el",
+      "la"
+     ],
+     "a": 0,
+     "e": "canciones 阴性复数。"
+    },
+    {
+     "s": "Mi cumpleaños es el ___ de mayo.",
+     "o": [
+      "quince",
+      "quinceavo",
+      "quinto",
+      "quincena"
+     ],
+     "a": 0,
+     "e": "日期用基数词：el quince de mayo。"
+    },
+    {
+     "s": "Treinta y cinco más diez son ___.",
+     "o": [
+      "cuarenta y cinco",
+      "cincuenta",
+      "cuarenta",
+      "treinta y quince"
+     ],
+     "a": 0,
+     "e": "35 + 10 = 45。"
+    },
+    {
+     "s": "La profesora ___ muy bien.",
+     "o": [
+      "baila",
+      "bailan",
+      "bailo",
+      "bailas"
+     ],
+     "a": 0,
+     "e": "ella → baila。"
+    },
+    {
+     "s": "Necesito unos ___ nuevos para bailar.",
+     "o": [
+      "zapatos",
+      "zapatas",
+      "zapato",
+      "zapatoes"
+     ],
+     "a": 0,
+     "e": "zapatos 阳性复数。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "Me llamo Irene y tengo trece años. Los lunes y los miércoles voy a una clase de baile K-pop. La clase {0} a las seis y termina a {1} siete y media.",
+    "En mi clase hay doce chicas y tres {2}. La profesora se llama Ana y es muy simpática. Cada mes aprendemos {3} coreografía nueva.",
+    "Este mes bailamos una canción de IVE. Mis amigas y yo {4} mucho en casa. La clase cuesta treinta {5} al mes. El {6} 20 de junio hay un festival y todos los estudiantes vamos a bailar en el teatro. ¡Estoy muy {7}!"
+   ],
+   "items": [
+    {
+     "o": [
+      "empieza",
+      "empiezan",
+      "empezo",
+      "empezamos"
+     ],
+     "a": 0,
+     "e": "la clase → empieza。"
+    },
+    {
+     "o": [
+      "las",
+      "la",
+      "los",
+      "el"
+     ],
+     "a": 0,
+     "e": "a las siete y media。"
+    },
+    {
+     "o": [
+      "chicos",
+      "chico",
+      "chicas",
+      "chicoes"
+     ],
+     "a": 0,
+     "e": "tres + 复数 chicos。"
+    },
+    {
+     "o": [
+      "una",
+      "un",
+      "la",
+      "unas"
+     ],
+     "a": 0,
+     "e": "coreografía 阴性单数。"
+    },
+    {
+     "o": [
+      "practicamos",
+      "practican",
+      "practico",
+      "practicas"
+     ],
+     "a": 0,
+     "e": "mis amigas y yo = nosotras。"
+    },
+    {
+     "o": [
+      "euros",
+      "euro",
+      "euras",
+      "euroes"
+     ],
+     "a": 0,
+     "e": "复数 euros。"
+    },
+    {
+     "o": [
+      "día",
+      "mes",
+      "año",
+      "hora"
+     ],
+     "a": 0,
+     "e": "el día 20 de junio。"
+    },
+    {
+     "o": [
+      "emocionada",
+      "emocionado",
+      "emocionadas",
+      "emociona"
+     ],
+     "a": 0,
+     "e": "Irene 是女生 → emocionada。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "舞蹈课时间表",
+     "imgQuery": "dance class schedule",
+     "body": [
+      "Academia de baile «Estrella». Clases de K-pop para jóvenes de 12 a 18 años.",
+      "Nivel inicial: lunes y miércoles, de 17:00 a 18:30. Nivel medio: martes y jueves, de 18:00 a 19:30. Nivel avanzado: viernes, de 17:00 a 20:00.",
+      "Precio: 30 euros al mes (un día a la semana) o 50 euros al mes (dos días). El primer día es gratis."
+     ],
+     "items": [
+      {
+       "s": "¿Para quién son las clases?",
+       "o": [
+        "Para niños de 6 años.",
+        "Para jóvenes de 12 a 18 años.",
+        "Para adultos.",
+        "Para profesores."
+       ],
+       "a": 1,
+       "e": "para jóvenes de 12 a 18 años。",
+       "ev": "para jóvenes de 12 a 18 años"
+      },
+      {
+       "s": "¿Cuándo es el nivel medio?",
+       "o": [
+        "Lunes y miércoles.",
+        "Martes y jueves.",
+        "Los viernes.",
+        "Los sábados."
+       ],
+       "a": 1,
+       "e": "Nivel medio: martes y jueves。",
+       "ev": "Nivel medio: martes y jueves"
+      },
+      {
+       "s": "¿Cuántas horas dura la clase de nivel avanzado?",
+       "o": [
+        "Una hora.",
+        "Hora y media.",
+        "Dos horas.",
+        "Tres horas."
+       ],
+       "a": 3,
+       "e": "17:00 a 20:00 = 3 小时。",
+       "ev": "de 17:00 a 20:00"
+      },
+      {
+       "s": "¿Cuánto cuesta ir dos días a la semana?",
+       "o": [
+        "30 euros al mes.",
+        "50 euros al mes.",
+        "Es gratis.",
+        "20 euros."
+       ],
+       "a": 1,
+       "e": "50 euros al mes (dos días)。",
+       "ev": "50 euros al mes (dos días)"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "购物清单",
+     "imgQuery": "shopping list",
+     "body": [
+      "Lista de compras para el festival de baile:",
+      "Dos camisetas negras (12 euros cada una). Un pantalón blanco (20 euros). Unos zapatos de deporte (35 euros). Una gorra (8 euros).",
+      "Mi madre paga los zapatos y yo pago lo demás con mi dinero. ¡Tengo que ahorrar!",
+      "<span style=\"float:right\">（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Cuántas camisetas necesita?",
+       "o": [
+        "Una.",
+        "Dos.",
+        "Tres.",
+        "Cuatro."
+       ],
+       "a": 1,
+       "e": "Dos camisetas negras。",
+       "ev": "Dos camisetas negras"
+      },
+      {
+       "s": "¿De qué color es el pantalón?",
+       "o": [
+        "Negro.",
+        "Blanco.",
+        "Rojo.",
+        "Azul."
+       ],
+       "a": 1,
+       "e": "Un pantalón blanco。",
+       "ev": "Un pantalón blanco"
+      },
+      {
+       "s": "¿Cuánto cuestan las dos camisetas?",
+       "o": [
+        "12 euros.",
+        "20 euros.",
+        "24 euros.",
+        "35 euros."
+       ],
+       "a": 2,
+       "e": "12 × 2 = 24。",
+       "ev": "12 euros cada una"
+      },
+      {
+       "s": "¿Qué paga la madre?",
+       "o": [
+        "La gorra.",
+        "Las camisetas.",
+        "Los zapatos.",
+        "Todo."
+       ],
+       "a": 2,
+       "e": "Mi madre paga los zapatos。",
+       "ev": "Mi madre paga los zapatos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Hoy es {0}, el diez de octubre. Son las cuatro de la {1}.",
+    "Tengo clase de baile a las {2}. Antes tengo que comprar unos zapatos nuevos. Cuestan cuarenta {3}. Mi hermana dice: «¡Son muy {4}!». Pero yo tengo el dinero: ahorro cinco euros cada {5}."
+   ],
+   "words": [
+    "viernes",
+    "tarde",
+    "seis",
+    "euros",
+    "caros",
+    "semana"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍你一周的课外活动安排,内容包括:<br>(1) 你参加什么活动、在哪里;<br>(2) 星期几、几点到几点;<br>(3) 费用和你的感受。<br>请正确使用数字、钟点和星期。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Mi semana",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "钟点",
+   "q": "2、3、10、11、20、23",
+   "r": "es la una；son las dos/tres…；y media, y cuarto, menos cuarto。",
+   "l": []
+  },
+  {
+   "t": "星期与日期",
+   "q": "1、7、17、25",
+   "r": "los lunes（每周一）；el quince de mayo（日期用基数词）。",
+   "l": []
+  },
+  {
+   "t": "名词复数",
+   "q": "4、5、6、10、13、16",
+   "r": "元音结尾 +s，辅音结尾 +es：estudiantes, euros, zapatos。",
+   "l": []
+  },
+  {
+   "t": "数字",
+   "q": "8、15、24",
+   "r": "16–29 写成一个词（dieciséis…veintinueve）；31 以后用 y：treinta y cinco。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la academia",
+   "n.f.",
+   "培训学校",
+   "Voy a una academia de baile."
+  ],
+  [
+   "el nivel",
+   "n.m.",
+   "级别",
+   "Nivel inicial."
+  ],
+  [
+   "inicial",
+   "adj.",
+   "初级的",
+   "Es el nivel inicial."
+  ],
+  [
+   "avanzado, -a",
+   "adj.",
+   "高级的",
+   "Nivel avanzado."
+  ],
+  [
+   "al mes",
+   "短语",
+   "每月",
+   "Cuesta 30 euros al mes."
+  ],
+  [
+   "la camiseta",
+   "n.f.",
+   "T恤",
+   "Dos camisetas negras."
+  ],
+  [
+   "el pantalón",
+   "n.m.",
+   "裤子",
+   "Un pantalón blanco."
+  ],
+  [
+   "los zapatos de deporte",
+   "n.m.pl.",
+   "运动鞋",
+   "Necesito zapatos de deporte."
+  ],
+  [
+   "la gorra",
+   "n.f.",
+   "鸭舌帽",
+   "Una gorra de 8 euros."
+  ],
+  [
+   "lo demás",
+   "短语",
+   "其余的",
+   "Pago lo demás."
+  ],
+  [
+   "empezar",
+   "v.",
+   "开始",
+   "La clase empieza a las seis."
+  ],
+  [
+   "terminar",
+   "v.",
+   "结束",
+   "Termina a las siete y media."
+  ]
+ ]
+}
