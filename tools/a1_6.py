@@ -1,60 +1,61 @@
 from a1h import *
 
-# ---------- A1-16 国剧：想把你和时间藏起来（王安宇） ----------
-A1('a1-16', 16, '王安宇与《想把你和时间藏起来》', '国剧', '一般现在时：规则动词', ['a1-07', 'a1-10', 'a1-05'], [
-  mc('Ji Qinghe ___ relojes antiguos.', ['repara', 'reparo', 'reparan', 'reparas'], 'A', 'él → -ar 动词 -a。'),
-  mc('Yo ___ en una biblioteca los sábados.', ['trabajo', 'trabaja', 'trabajas', 'trabajamos'], 'A', 'yo → -o。'),
-  mc('¿Tú ___ novelas románticas?', ['lees', 'lee', 'leo', 'leen'], 'A', 'tú → -er 动词 -es。'),
-  mc('Nosotros ___ en Madrid.', ['vivimos', 'vivemos', 'viven', 'vivo'], 'A', 'nosotros -ir → -imos。'),
-  mc('Los actores ___ mucho antes del rodaje.', ['ensayan', 'ensaya', 'ensayamos', 'ensayo'], 'A', 'ellos → -an。'),
-  mc('Shen Qianzhan ___ series de televisión.', ['produce', 'produzca', 'producen', 'produzco'], 'A', 'producir 第三人称 produce。'),
-  mc('¿Vosotros ___ el chino?', ['comprendéis', 'comprenden', 'comprendemos', 'comprendes'], 'A', 'vosotros -er → -éis。'),
-  mc('Mi hermana y yo ___ la serie juntas.', ['vemos', 'ven', 'veis', 'veo'], 'A', 'nosotras → vemos。'),
-  mc('Él ___ correos a su jefe.', ['escribe', 'escriba', 'escribo', 'escriben'], 'A', 'él -ir → -e。'),
-  mc('¿Dónde ___ (ustedes)?', ['viven', 'vivís', 'vive', 'vivimos'], 'A', 'ustedes 用第三人称复数。'),
+# ---------- A1-16 国剧：早春晴朗 ----------
+A1('a1-16', 16, '《早春晴朗》特辑', '国剧', '一般现在时：规则动词', ['a1-07', 'a1-10', 'a1-05'], [
+  mc('Shang Zhitao ___ en una agencia de publicidad.', ['trabaja', 'trabajo', 'trabajan', 'trabajas'], 'A', 'ella → -ar 动词 -a。'),
+  mc('Yo ___ en el metro todos los días.', ['leo', 'lee', 'lees', 'leemos'], 'A', 'yo → -o。'),
+  mc('¿Tú ___ en Pekín?', ['vives', 'vive', 'vivo', 'viven'], 'A', 'tú → -ir 动词 -es。'),
+  mc('Nosotros ___ un anuncio nuevo.', ['diseñamos', 'diseñan', 'diseño', 'diseñáis'], 'A', 'nosotros → -amos。'),
+  mc('Los jefes ___ las ideas de los empleados.', ['escuchan', 'escucha', 'escuchamos', 'escucho'], 'A', 'ellos → -an。'),
+  mc('Luan Nian ___ mucho y habla poco.', ['observa', 'observan', 'observo', 'observas'], 'A', 'él → -a。'),
+  mc('¿Vosotros ___ café por la mañana?', ['bebéis', 'beben', 'bebemos', 'bebes'], 'A', 'vosotros -er → -éis。'),
+  mc('Mi compañera y yo ___ la comida juntas.', ['compartimos', 'comparten', 'compartemos', 'comparto'], 'A', 'nosotras -ir → -imos。'),
+  mc('Ella ___ correos a los clientes.', ['escribe', 'escriba', 'escribo', 'escriben'], 'A', 'ella -ir → -e。'),
+  mc('¿Dónde ___ (ustedes)?', ['trabajan', 'trabajáis', 'trabaja', 'trabajamos'], 'A', 'ustedes 用第三人称复数。'),
  ], ([
-  '«I Live in Your Time» (《想把你和时间藏起来》) es una serie romántica de iQiyi. Los protagonistas son Wang Anyu y Zhang Ruonan. La serie está basada en una novela de Bei Qing.',
-  'Wang Anyu es Ji Qinghe, un hombre tranquilo que {0} en el Museo del Palacio de Pekín. Él {1} relojes antiguos con mucho cuidado.',
-  'Zhang Ruonan es Shen Qianzhan, una productora de series. Ella {2} mucho y siempre {3} rápido. Cinco años después de conocerse, los dos se {4} otra vez por los derechos de una novela.',
-  'Yo {5} la novela original en chino. Mis amigas y yo {6} la serie con mucha ilusión. ¿Y tú? ¿{7} novelas chinas?',
+  '«Early Spring» (《早春晴朗》) es una serie china de 2026. Los protagonistas son Sun Qian y Jing Boran. La historia está basada en una novela.',
+  'Sun Qian es Shang Zhitao, una chica joven que {0} a Pekín para buscar trabajo. Ella {1} en una agencia de publicidad muy famosa.',
+  'Jing Boran es Luan Nian, su jefe. Él es un genio, pero {2} palabras muy duras. Shang Zhitao {3} mucho y no {4} nunca.',
+  'Poco a poco, los dos se {5} y se ayudan. Mis amigas y yo {6} la serie juntas los viernes. ¿Y tú? ¿{7} series de oficina?',
  ], [
-  cq(['trabaja', 'trabajan', 'trabajo', 'trabajas'], 'A', 'él → trabaja。'),
-  cq(['repara', 'reparan', 'reparo', 'reparamos'], 'A', 'él → repara。'),
-  cq(['trabaja', 'trabajan', 'trabajo', 'trabajas'], 'A', 'ella → trabaja。'),
-  cq(['camina', 'caminan', 'camino', 'caminas'], 'A', 'ella → camina。'),
-  cq(['encuentran', 'encuentra', 'encontran', 'encuentramos'], 'A', 'los dos → se encuentran（o→ue）。'),
-  cq(['leo', 'lee', 'lees', 'leemos'], 'A', 'yo → leo。'),
-  cq(['esperamos', 'esperan', 'espero', 'esperáis'], 'A', 'nosotras → esperamos。'),
-  cq(['Lees', 'Lee', 'Leo', 'Leen'], 'A', 'tú → lees。'),
+  cq(['llega', 'llegan', 'llego', 'llegas'], 'A', 'ella → llega。'),
+  cq(['entra', 'entran', 'entro', 'entramos'], 'A', 'entrar en = 进入（公司）；ella → entra。'),
+  cq(['usa', 'usan', 'uso', 'usas'], 'A', 'él → usa。'),
+  cq(['aprende', 'aprenden', 'aprendo', 'aprendes'], 'A', 'ella -er → aprende。'),
+  cq(['abandona', 'abandonan', 'abandono', 'abandonas'], 'A', 'no abandona nunca = 从不放弃。'),
+  cq(['comprenden', 'comprende', 'comprendemos', 'comprendo'], 'A', 'los dos → se comprenden。'),
+  cq(['miramos', 'miran', 'miro', 'miráis'], 'A', 'nosotras → miramos。'),
+  cq(['Miras', 'Mira', 'Miro', 'Miran'], 'A', 'tú → miras。'),
  ]), [
-  PASS('A', '古董钟表', 'antique clock repair workshop', [
-   '«I Live in Your Time» (《想把你和时间藏起来》) es una serie de iQiyi con Wang Anyu y Zhang Ruonan. Está basada en una novela de la escritora Bei Qing.',
-   'Él es un experto que repara relojes antiguos en el Museo del Palacio. Ella es una productora de cine y televisión. Ella vive muy deprisa; él vive despacio y con calma.',
-   'La historia habla del tiempo: los dos viven a dos velocidades diferentes, pero poco a poco se entienden.'], [
-   rq('¿En qué se basa la serie?', ['En una película.', 'En una novela de Bei Qing.', 'En un cómic coreano.', 'En una historia real.'], 'B', 'basada en una novela de … Bei Qing。', 'Está basada en una novela de la escritora Bei Qing'),
-   rq('¿Qué hace el protagonista?', ['Es actor.', 'Repara relojes antiguos.', 'Es productor.', 'Es profesor.'], 'B', 'repara relojes antiguos。', 'repara relojes antiguos en el Museo del Palacio'),
-   rq('¿Cómo vive la protagonista?', ['Muy deprisa.', 'Muy despacio.', 'Sin trabajo.', 'En el museo.'], 'A', 'Ella vive muy deprisa。', 'Ella vive muy deprisa'),
-   rq('¿De qué habla la historia?', ['Del tiempo.', 'De la comida.', 'De deportes.', 'De viajes espaciales.'], 'A', 'La historia habla del tiempo。', 'La historia habla del tiempo'),
+  PASS('A', '城市写字楼', 'office building city morning', [
+   '«Early Spring» (《早春晴朗》) es una de las series chinas más vistas de 2026. Los protagonistas son Sun Qian y Jing Boran.',
+   'Shang Zhitao es una chica que llega a Pekín sin experiencia. Entra en una agencia de publicidad muy importante. Su jefe, Luan Nian, es un hombre muy inteligente, pero tiene mal carácter.',
+   'Ella trabaja mucho y mejora cada día. La serie habla del trabajo, de los sueños de los jóvenes y del amor.'], [
+   rq('¿Cómo es la serie en 2026?', ['Una de las más vistas.', 'Muy aburrida.', 'Solo para niños.', 'Una película.'], 'A', 'una de las series chinas más vistas de 2026。', 'una de las series chinas más vistas de 2026'),
+   rq('¿Dónde trabaja Shang Zhitao?', ['En un hospital.', 'En una agencia de publicidad.', 'En una escuela.', 'En un restaurante.'], 'B', 'Entra en una agencia de publicidad。', 'Entra en una agencia de publicidad'),
+   rq('¿Cómo es Luan Nian?', ['Inteligente pero con mal carácter.', 'Tímido y simpático.', 'Perezoso.', 'Muy hablador.'], 'A', 'muy inteligente, pero tiene mal carácter。', 'es un hombre muy inteligente, pero tiene mal carácter'),
+   rq('¿De qué habla la serie?', ['De deportes.', 'Del trabajo, los sueños y el amor.', 'De historia antigua.', 'De animales.'], 'B', 'habla del trabajo, de los sueños de los jóvenes y del amor。', 'habla del trabajo, de los sueños de los jóvenes y del amor'),
   ]),
-  PASS('B', '钟表店广告', 'watch repair shop sign', [
-   'Relojería Martín — Desde 1975.',
-   'Reparamos relojes de pared, de bolsillo y de pulsera. Limpiamos y cambiamos pilas en diez minutos.',
-   'Abrimos de lunes a viernes de 10:00 a 14:00 y de 17:00 a 20:00. Los sábados abrimos solo por la mañana. Los domingos cerramos.',
-   'Calle Mayor, 25. Teléfono: 912 345 678.'], [
-   rq('¿Desde cuándo existe la relojería?', ['Desde 1957.', 'Desde 1975.', 'Desde 2005.', 'Desde 2025.'], 'B', 'Desde 1975。', 'Desde 1975'),
-   rq('¿Cuánto tiempo necesitan para cambiar una pila?', ['Diez minutos.', 'Una hora.', 'Un día.', 'Una semana.'], 'A', 'cambiamos pilas en diez minutos。', 'cambiamos pilas en diez minutos'),
-   rq('¿Cuándo abren los sábados?', ['Todo el día.', 'Solo por la mañana.', 'Solo por la tarde.', 'No abren.'], 'B', 'Los sábados abrimos solo por la mañana。', 'Los sábados abrimos solo por la mañana'),
-   rq('¿Qué día cierra la tienda?', ['El lunes.', 'El sábado.', 'El domingo.', 'El viernes.'], 'C', 'Los domingos cerramos。', 'Los domingos cerramos'),
+  PASS('B', '公司告示', 'office notice board', [
+   'Agencia Creativa Luna — Normas para los nuevos empleados:',
+   'Llegamos a la oficina a las nueve y terminamos a las seis. Comemos de dos a tres en el comedor del segundo piso.',
+   'Los lunes a las diez celebramos una reunión con todo el equipo. Cada viernes presentamos nuestras ideas a los clientes.',
+   'Usamos el ordenador solo para el trabajo. ¡Bienvenidos!',
+   '<span style="float:right">（虚构公司）</span>'], [
+   rq('¿A qué hora empiezan a trabajar?', ['A las ocho.', 'A las nueve.', 'A las diez.', 'A las seis.'], 'B', 'Llegamos a la oficina a las nueve。', 'Llegamos a la oficina a las nueve'),
+   rq('¿Dónde comen?', ['En un restaurante.', 'En el comedor del segundo piso.', 'En casa.', 'En la reunión.'], 'B', 'en el comedor del segundo piso。', 'en el comedor del segundo piso'),
+   rq('¿Cuándo es la reunión de equipo?', ['Los lunes a las diez.', 'Los viernes.', 'Todos los días.', 'Los domingos.'], 'A', 'Los lunes a las diez celebramos una reunión。', 'Los lunes a las diez celebramos una reunión'),
+   rq('¿Qué hacen los viernes?', ['Descansan.', 'Presentan ideas a los clientes.', 'Comen fuera.', 'Limpian la oficina.'], 'B', 'Cada viernes presentamos nuestras ideas a los clientes。', 'presentamos nuestras ideas a los clientes'),
   ]),
  ], ([
-  'Mi abuelo {0} en un pueblo pequeño. Por la mañana {1} el periódico y bebe café. Luego {2} por el parque con su perro.',
-  'Por la tarde él y mi abuela {3} la comida juntos. Mi abuelo también {4} relojes viejos: ¡es su gran pasión! Los domingos mi familia y yo {5} a verlos.',
- ], ['vive', 'lee', 'pasea', 'preparan', 'repara', 'viajamos']),
+  'Mi tía {0} en una agencia de diseño en Barcelona. Por la mañana {1} el correo y toma un café. Luego {2} carteles en el ordenador.',
+  'Al mediodía ella y sus compañeros {3} juntos en la oficina. Mi tía también {4} clases de dibujo los martes: ¡es su gran pasión! Los domingos mi familia y yo {5} a su casa.',
+ ], ['trabaja', 'lee', 'diseña', 'comen', 'enseña', 'viajamos']),
  E('请写一篇短文,介绍一位家人或你喜欢的剧中人物的工作和日常,内容包括:<br>(1) 他/她做什么工作、在哪里工作;<br>(2) 他/她每天做什么(至少四件事);<br>(3) 你对他/她的看法。<br>请使用 -ar、-er、-ir 规则动词。', 'Su trabajo y su día', '(tu nombre)'),
- [PT('一般现在时：规则动词', '1–10、11–18、27–32', '-ar: -o, -as, -a, -amos, -áis, -an；-er: -o, -es, -e, -emos, -éis, -en；-ir: -o, -es, -e, -imos, -ís, -en。', ['ustedes 用第三人称复数：viven']),
-  PT('个别不规则', '6、15', 'producir → produce；encontrar → encuentran（o→ue）。'),
-  PT('钟点与营业时间', '23–26', 'de 10:00 a 14:00；los domingos cerramos。')],
- [['el reloj', 'n.m.', '钟，表', 'Repara relojes antiguos.'], ['reparar', 'v.', '修理', 'Él repara relojes.'], ['con cuidado', '短语', '小心地', 'Trabaja con cuidado.'], ['el / la productor, -a', 'n.', '制片人', 'Es productora de series.'], ['los derechos', 'n.m.pl.', '版权', 'Los derechos de una novela.'], ['la ilusión', 'n.f.', '期待，憧憬', 'Esperamos con ilusión.'], ['deprisa', 'adv.', '匆忙地', 'Vive muy deprisa.'], ['despacio', 'adv.', '慢慢地', 'Vive despacio.'], ['la velocidad', 'n.f.', '速度', 'Dos velocidades diferentes.'], ['la pila', 'n.f.', '电池', 'Cambiamos pilas.'], ['abrir', 'v.', '开门', 'Abrimos a las diez.'], ['pasear', 'v.', '散步', 'Pasea por el parque.']])
+ [PT('一般现在时：规则动词', '1–10、11–18、27–32', '-ar: -o, -as, -a, -amos, -áis, -an；-er: -o, -es, -e, -emos, -éis, -en；-ir: -o, -es, -e, -imos, -ís, -en。', ['ustedes 用第三人称复数：trabajan']),
+  PT('相互动作 se', '16', 'se comprenden, se ayudan：两人“互相”。'),
+  PT('钟点与日程', '23–26', 'a las nueve；de dos a tres；los lunes a las diez。')],
+ [['la agencia de publicidad', 'n.f.', '广告公司', 'Trabaja en una agencia de publicidad.'], ['el jefe / la jefa', 'n.', '上司', 'Su jefe es muy serio.'], ['el genio', 'n.m.', '天才', 'Es un genio.'], ['duro, -a', 'adj.', '严厉的；硬的', 'Usa palabras duras.'], ['abandonar', 'v.', '放弃', 'No abandona nunca.'], ['la experiencia', 'n.f.', '经验', 'Llega sin experiencia.'], ['el carácter', 'n.m.', '性格，脾气', 'Tiene mal carácter.'], ['mejorar', 'v.', '进步，改善', 'Mejora cada día.'], ['el empleado', 'n.m.', '员工', 'Normas para los empleados.'], ['la reunión', 'n.f.', '会议', 'Celebramos una reunión.'], ['el cliente', 'n.m.', '客户', 'Presentamos ideas a los clientes.'], ['el cartel', 'n.m.', '海报', 'Diseña carteles.']])
 
 # ---------- A1-17 女团：aespa 粉丝的一天 ----------
 A1('a1-17', 17, 'aespa 粉丝的一天', '女团', '反身动词与日常作息', ['a1-12', 'a1-07', 'a1-11'], [
