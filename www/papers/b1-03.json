@@ -1,0 +1,758 @@
+{
+ "id": "b1-03",
+ "level": "B1",
+ "no": 3,
+ "title": "《Teach You a Lesson》：校园里的规则",
+ "theme": "韩剧",
+ "focus": "命令式：肯定、否定与代词位置",
+ "minutes": 90,
+ "units": [
+  "b1-07",
+  "b1-05",
+  "b1-09"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Por favor, ___ (tú) el móvil durante la clase.",
+     "o": [
+      "apaga",
+      "apagas",
+      "apague",
+      "apagues"
+     ],
+     "a": 0,
+     "e": "tú 的肯定命令式 = 第三人称单数现在时：apaga。"
+    },
+    {
+     "s": "No ___ (tú) en los pasillos.",
+     "o": [
+      "corras",
+      "corre",
+      "corres",
+      "corra"
+     ],
+     "a": 0,
+     "e": "否定命令式用虚拟式：no corras。"
+    },
+    {
+     "s": "Chicos, ___ los libros en la página 20.",
+     "o": [
+      "abrid",
+      "abrir",
+      "abrís",
+      "abráis"
+     ],
+     "a": 0,
+     "e": "vosotros 肯定命令式：原形去 -r 加 -d：abrid。"
+    },
+    {
+     "s": "Señor director, ___ (usted) asiento, por favor.",
+     "o": [
+      "tome",
+      "toma",
+      "tomas",
+      "tomad"
+     ],
+     "a": 0,
+     "e": "usted 命令式 = 虚拟式：tome。"
+    },
+    {
+     "s": "Si tienes un problema, ___ a un profesor.",
+     "o": [
+      "díselo",
+      "dísele",
+      "dilo se",
+      "se lo di"
+     ],
+     "a": 0,
+     "e": "肯定命令式代词后置并连写：díselo（se + lo）。"
+    },
+    {
+     "s": "No ___ (vosotros) eso en clase.",
+     "o": [
+      "hagáis",
+      "haced",
+      "hacéis",
+      "hagas"
+     ],
+     "a": 0,
+     "e": "vosotros 否定命令式：no hagáis。"
+    },
+    {
+     "s": "___ (tú) aquí ahora mismo.",
+     "o": [
+      "Ven",
+      "Vienes",
+      "Venga",
+      "Vengas"
+     ],
+     "a": 0,
+     "e": "venir 的 tú 命令式不规则：ven。"
+    },
+    {
+     "s": "___ (tú) la verdad, por favor.",
+     "o": [
+      "Di",
+      "Dice",
+      "Digas",
+      "Dices"
+     ],
+     "a": 0,
+     "e": "decir 的 tú 命令式：di。"
+    },
+    {
+     "s": "No ___ (tú) tarde otra vez.",
+     "o": [
+      "llegues",
+      "llegas",
+      "llega",
+      "llegue"
+     ],
+     "a": 0,
+     "e": "llegar 否定命令：no llegues（g → gu）。"
+    },
+    {
+     "s": "El libro es de Ana. No ___ lo des a nadie más.",
+     "o": [
+      "se",
+      "le",
+      "lo",
+      "te"
+     ],
+     "a": 0,
+     "e": "le/les 在 lo/la 前变 se：no se lo des。"
+    },
+    {
+     "s": "___ (ustedes) con atención, por favor.",
+     "o": [
+      "Escuchen",
+      "Escuchad",
+      "Escuchan",
+      "Escucha"
+     ],
+     "a": 0,
+     "e": "ustedes 命令式 = 虚拟式：escuchen。"
+    },
+    {
+     "s": "Levántate y ___ a clase.",
+     "o": [
+      "ve",
+      "vas",
+      "vayas",
+      "id"
+     ],
+     "a": 0,
+     "e": "ir 的 tú 命令式：ve。"
+    },
+    {
+     "s": "Pon la mochila en el suelo, no la ___ en la mesa.",
+     "o": [
+      "pongas",
+      "pon",
+      "pones",
+      "ponga"
+     ],
+     "a": 0,
+     "e": "否定命令：no la pongas。"
+    },
+    {
+     "s": "___ (nosotros) un descanso de cinco minutos.",
+     "o": [
+      "Hagamos",
+      "Hacemos",
+      "Haced",
+      "Hagan"
+     ],
+     "a": 0,
+     "e": "nosotros 命令式 = 虚拟式：hagamos（让我们……）。"
+    },
+    {
+     "s": "Sé amable con tus compañeros y no les ___.",
+     "o": [
+      "grites",
+      "gritas",
+      "grita",
+      "grite"
+     ],
+     "a": 0,
+     "e": "否定命令：no les grites。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "«Teach You a Lesson» es una serie coreana de Netflix de 2026, basada en un webtoon. Sus protagonistas son Kim Moo-yul, Lee Sung-min, Jin Ki-joo y Pyo Ji-hoon. Fue la serie coreana más vista de Netflix ese año.",
+    "La historia ocurre en un futuro en el que el respeto en los colegios ha desaparecido. Para {0} el orden, el gobierno crea un equipo especial de inspectores. Su líder es Na Hwa-jin, un hombre tranquilo pero muy decidido.",
+    "En el primer episodio, Na Hwa-jin llega a un instituto donde el hijo de un político poderoso hace lo que {1}. Nadie se atreve a {2} nada. Pero Na Hwa-jin entra en la clase y dice: «{3} el móvil y {4} al profesor. Y no {5} que tu padre te salve».",
+    "La serie mezcla acción, humor y temas sociales. Muchos profesores comentaron en las redes que les {6} ver una historia que habla de sus problemas reales.",
+    "Mi profesora de español la vio y nos dio un consejo divertido: «Si algún día no me escucháis, no {7} preocupéis: ¡{8} al inspector Na!». Toda la clase {9} a reír."
+   ],
+   "items": [
+    {
+     "o": [
+      "recuperar",
+      "recupera",
+      "recupere",
+      "recuperó"
+     ],
+     "a": 0,
+     "e": "para + 原形。"
+    },
+    {
+     "o": [
+      "quiere",
+      "quiera",
+      "querrá",
+      "quería"
+     ],
+     "a": 0,
+     "e": "“想干什么就干什么”：hace lo que quiere。"
+    },
+    {
+     "o": [
+      "decirle",
+      "decirse",
+      "diciéndole",
+      "dile"
+     ],
+     "a": 0,
+     "e": "atreverse a + 原形，代词后接：decirle。"
+    },
+    {
+     "o": [
+      "Guarda",
+      "Guardas",
+      "Guardes",
+      "Guardar"
+     ],
+     "a": 0,
+     "e": "tú 肯定命令：guarda。"
+    },
+    {
+     "o": [
+      "escucha",
+      "escuchas",
+      "escuches",
+      "escuchar"
+     ],
+     "a": 0,
+     "e": "tú 肯定命令：escucha。"
+    },
+    {
+     "o": [
+      "esperes",
+      "esperas",
+      "espera",
+      "esperar"
+     ],
+     "a": 0,
+     "e": "否定命令：no esperes。"
+    },
+    {
+     "o": [
+      "encantó",
+      "encanté",
+      "encantaron",
+      "encantaba"
+     ],
+     "a": 0,
+     "e": "ver una historia 作主语，单数：encantó。"
+    },
+    {
+     "o": [
+      "os",
+      "se",
+      "nos",
+      "les"
+     ],
+     "a": 0,
+     "e": "preocuparse 的 vosotros 形式：no os preocupéis。"
+    },
+    {
+     "o": [
+      "llamaré",
+      "llamad",
+      "llamaría",
+      "llame"
+     ],
+     "a": 0,
+     "e": "老师说“我会叫纳督察来”：将来时。"
+    },
+    {
+     "o": [
+      "se echó",
+      "echó",
+      "se echaba",
+      "echaría"
+     ],
+     "a": 0,
+     "e": "echarse a reír = 突然笑起来。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "学校走廊",
+     "imgQuery": "school hallway lockers",
+     "body": [
+      "Según Netflix, «Teach You a Lesson» fue la serie coreana nueva más vista de la plataforma en 2026. Está basada en un webtoon y fue creada por un equipo de tres guionistas y directores.",
+      "La serie cuenta la historia de un departamento especial que el gobierno crea para proteger a los profesores. Sus inspectores van de colegio en colegio para resolver casos difíciles: estudiantes violentos, padres que amenazan a los profesores o alumnos que difunden mentiras en internet.",
+      "El protagonista, Na Hwa-jin, es un antiguo miembro de las fuerzas especiales. No grita ni pierde la calma, pero siempre consigue que los demás le respeten."
+     ],
+     "items": [
+      {
+       "s": "¿En qué se basa la serie?",
+       "o": [
+        "En una novela.",
+        "En un webtoon.",
+        "En una historia real.",
+        "En una película."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "Está basada en un webtoon"
+      },
+      {
+       "s": "¿Para qué crea el gobierno el departamento especial?",
+       "o": [
+        "Para proteger a los profesores.",
+        "Para cerrar colegios.",
+        "Para vigilar a los padres.",
+        "Para organizar exámenes."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "para proteger a los profesores"
+      },
+      {
+       "s": "¿Cuál de estos casos NO se menciona?",
+       "o": [
+        "Estudiantes violentos.",
+        "Padres que amenazan.",
+        "Profesores que roban.",
+        "Mentiras en internet."
+       ],
+       "a": 2,
+       "e": "文中没有提到老师偷东西。",
+       "ev": "estudiantes violentos, padres que amenazan a los profesores o alumnos que difunden mentiras"
+      },
+      {
+       "s": "¿Cómo es Na Hwa-jin?",
+       "o": [
+        "Grita mucho.",
+        "Tranquilo pero consigue respeto.",
+        "Muy nervioso.",
+        "Débil."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "No grita ni pierde la calma, pero siempre consigue que los demás le respeten"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "学校规章",
+     "imgQuery": "school rules notice board",
+     "body": [
+      "Normas de convivencia del IES Miramar:",
+      "1. Llega puntual. Si llegas tarde, pide permiso antes de entrar. 2. No uses el móvil en clase; guárdalo en la mochila. 3. Respeta a tus compañeros: no insultes ni te rías de nadie.",
+      "4. Cuida el material del centro. Si rompes algo, comunícaselo al profesor. 5. Si ves un caso de acoso, no te quedes callado: cuéntaselo a un adulto de confianza o escribe al buzón anónimo.",
+      "6. Y lo más importante: pide ayuda cuando la necesites. ¡Estamos aquí para escucharte!",
+      "<span style=\"float:right\">（虚构学校）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué debes hacer si llegas tarde?",
+       "o": [
+        "Entrar sin hablar.",
+        "Pedir permiso antes de entrar.",
+        "Volver a casa.",
+        "Esperar fuera toda la clase."
+       ],
+       "a": 1,
+       "e": "第 1 条。",
+       "ev": "Si llegas tarde, pide permiso antes de entrar"
+      },
+      {
+       "s": "¿Dónde tienes que guardar el móvil?",
+       "o": [
+        "En la mesa.",
+        "En la mochila.",
+        "En el bolsillo.",
+        "En la secretaría."
+       ],
+       "a": 1,
+       "e": "第 2 条。",
+       "ev": "guárdalo en la mochila"
+      },
+      {
+       "s": "Si ves un caso de acoso, ¿qué puedes hacer?",
+       "o": [
+        "Quedarte callado.",
+        "Contárselo a un adulto o escribir al buzón anónimo.",
+        "Grabarlo con el móvil.",
+        "Irte a casa."
+       ],
+       "a": 1,
+       "e": "第 5 条。",
+       "ev": "cuéntaselo a un adulto de confianza o escribe al buzón anónimo"
+      },
+      {
+       "s": "Según las normas, ¿qué es lo más importante?",
+       "o": [
+        "Sacar buenas notas.",
+        "Pedir ayuda cuando la necesites.",
+        "Llegar pronto.",
+        "No romper nada."
+       ],
+       "a": 1,
+       "e": "第 6 条。",
+       "ev": "pide ayuda cuando la necesites"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "老师与学生",
+     "imgQuery": "teacher student classroom respect",
+     "body": [
+      "En los últimos años, muchos profesores en Corea y en otros países han denunciado que sufren estrés por la presión de algunos padres y alumnos. Por eso, varias asociaciones de docentes celebraron que una serie popular hablara de este tema.",
+      "Sin embargo, no todos están de acuerdo con la forma en que lo hace. Algunos críticos piensan que la serie es demasiado violenta y que los problemas de la escuela no se resuelven «dando lecciones» a la fuerza, sino con diálogo y apoyo psicológico.",
+      "Lo que nadie discute es que la serie ha abierto un debate importante: ¿cómo podemos conseguir que la escuela sea un lugar seguro y respetuoso para todos?"
+     ],
+     "items": [
+      {
+       "s": "¿Por qué celebraron la serie algunas asociaciones de profesores?",
+       "o": [
+        "Porque era gratis.",
+        "Porque hablaba de un problema que sufren los docentes.",
+        "Porque era muy corta.",
+        "Porque salían profesores reales."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "celebraron que una serie popular hablara de este tema"
+      },
+      {
+       "s": "¿Qué critican algunos expertos?",
+       "o": [
+        "Que es demasiado violenta.",
+        "Que es aburrida.",
+        "Que los actores son jóvenes.",
+        "Que no tiene humor."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "la serie es demasiado violenta"
+      },
+      {
+       "s": "Según esos críticos, ¿cómo deberían resolverse los problemas?",
+       "o": [
+        "Con castigos duros.",
+        "Con diálogo y apoyo psicológico.",
+        "Con más policía.",
+        "Cambiando de colegio."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "con diálogo y apoyo psicológico"
+      },
+      {
+       "s": "¿Cuál es la idea principal del último párrafo?",
+       "o": [
+        "La serie es mala.",
+        "La serie ha abierto un debate importante.",
+        "Los profesores deben dejar su trabajo.",
+        "Las escuelas son peligrosas."
+       ],
+       "a": 1,
+       "e": "最后一段。",
+       "ev": "la serie ha abierto un debate importante"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "¿Empiezas el curso en un instituto nuevo? Es normal estar nervioso. {0}",
+    "El primer día, preséntate a tus compañeros con una sonrisa. {1} A veces una sola frase basta para empezar una amistad.",
+    "Apúntate a alguna actividad extraescolar, como el club de teatro o el equipo de baloncesto. {2}",
+    "Si tienes dudas, no tengas miedo de preguntar. {3} Los profesores y los compañeros mayores suelen estar encantados de ayudar.",
+    "Y sobre todo, sé tú mismo. {4} Con el tiempo, encontrarás a las personas que te valoran tal como eres."
+   ],
+   "options": [
+    "Sigue estos consejos y verás qué rápido te adaptas.",
+    "No esperes a que los demás den el primer paso.",
+    "Allí conocerás a gente con tus mismas aficiones.",
+    "Nadie nace sabiéndolo todo.",
+    "No intentes cambiar para gustar a todo el mundo.",
+    "Los institutos nuevos siempre son mejores que los antiguos.",
+    "Compra todos los libros antes del verano."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "总起，引出下面的建议。"
+    },
+    {
+     "a": 1,
+     "e": "与“主动介绍自己”呼应。"
+    },
+    {
+     "a": 2,
+     "e": "解释参加课外活动的好处。"
+    },
+    {
+     "a": 3,
+     "e": "解释为什么不要怕问问题。"
+    },
+    {
+     "a": 4,
+     "e": "与“做你自己”呼应。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "venir",
+    "decir",
+    "poner",
+    "salir",
+    "hacer",
+    "tener",
+    "ir",
+    "ser",
+    "callarse",
+    "sentarse"
+   ],
+   "items": [
+    {
+     "s": "Marta, ___ los deberes antes de ver la tele.",
+     "a": [
+      "haz"
+     ]
+    },
+    {
+     "s": "Hijo, ___ paciencia con tu hermano pequeño.",
+     "a": [
+      "ten"
+     ]
+    },
+    {
+     "s": "Niños, ___ ahora mismo y escuchad.",
+     "a": [
+      "sentaos",
+      "callaos"
+     ]
+    },
+    {
+     "s": "Pablo, ___ buena persona y ayuda a tu amigo.",
+     "a": [
+      "sé"
+     ]
+    },
+    {
+     "s": "No ___ (tú) de casa sin las llaves.",
+     "a": [
+      "salgas"
+     ]
+    },
+    {
+     "s": "___ (tú) la mesa, que vamos a cenar.",
+     "a": [
+      "Pon"
+     ]
+    },
+    {
+     "s": "Si te preguntan, no les ___ (tú) nada.",
+     "a": [
+      "digas"
+     ]
+    },
+    {
+     "s": "___ (tú) a la secretaría y pide el formulario.",
+     "a": [
+      "Ve"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Querido Leo: Mañana empiezas en el instituto y sé que estás nervioso. Como soy tu hermana mayor, te doy algunos consejos.",
+    "Primero, no llegues tarde: el primer día es importante. Lleva siempre una botella de agua y algo de comer. Segundo, no tengas vergüenza de hablar con tus compañeros; la mayoría también está nerviosa.",
+    "Tercero, si alguien te molesta o te trata mal, no te calles: cuéntaselo a un profesor o a mí. Y por último, diviértete. Estos años pasan muy rápido. Te quiere, Sara.",
+    "<span style=\"float:right\">（虚构书信）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Por qué escribe Sara a Leo?",
+     "a": "Porque Leo empieza mañana en el instituto y está nervioso."
+    },
+    {
+     "s": "¿Qué debe llevar Leo siempre?",
+     "a": "Una botella de agua y algo de comer."
+    },
+    {
+     "s": "¿Por qué no debe tener vergüenza de hablar?",
+     "a": "Porque la mayoría de sus compañeros también está nerviosa."
+    },
+    {
+     "s": "¿Qué debe hacer si alguien le trata mal?",
+     "a": "Contárselo a un profesor o a su hermana."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "一位西班牙同学下学期要来你的学校交换学习。请给他/她写一封邮件,给出建议,内容包括:<br>(1) 学校的作息和规定;<br>(2) 至少四条建议(做什么、不要做什么);<br>(3) 欢迎他/她的话。<br>请使用肯定和否定命令式,并注意代词的位置。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Hola, Daniel:",
+   "closing": "¡Te esperamos!<br>(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "tú / vosotros 的肯定命令式",
+   "q": "1、3、7、8、12、19–20、43–50",
+   "r": "tú：第三人称单数现在时（habla）；vosotros：原形去 -r 加 -d（hablad）。不规则 tú：ven, di, haz, pon, sal, ten, ve, sé。",
+   "l": []
+  },
+  {
+   "t": "否定命令式与 usted(es)",
+   "q": "2、4、6、9、11、13、14、15、21",
+   "r": "否定命令及 usted/ustedes/nosotros 一律用虚拟式现在时：no corras, tome usted, escuchen, hagamos。",
+   "l": []
+  },
+  {
+   "t": "代词的位置",
+   "q": "5、10、15、18、23",
+   "r": "肯定命令代词后置连写（díselo, sentaos）；否定命令代词前置（no se lo des）；le/les + lo/la → se lo/la。",
+   "l": []
+  },
+  {
+   "t": "七选五：建议类文章",
+   "q": "38–42",
+   "r": "每条建议后通常跟原因或结果，注意代词和逻辑词。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el respeto",
+   "n.m.",
+   "尊重",
+   "El respeto ha desaparecido."
+  ],
+  [
+   "el orden",
+   "n.m.",
+   "秩序",
+   "Recuperar el orden."
+  ],
+  [
+   "el inspector",
+   "n.m.",
+   "督察",
+   "Un equipo de inspectores."
+  ],
+  [
+   "decidido, -a",
+   "adj.",
+   "果断的",
+   "Un hombre muy decidido."
+  ],
+  [
+   "atreverse a",
+   "v.",
+   "敢于",
+   "Nadie se atreve a decirle nada."
+  ],
+  [
+   "poderoso, -a",
+   "adj.",
+   "有权势的",
+   "Un político poderoso."
+  ],
+  [
+   "amenazar",
+   "v.",
+   "威胁",
+   "Padres que amenazan."
+  ],
+  [
+   "difundir",
+   "v.",
+   "传播",
+   "Difunden mentiras."
+  ],
+  [
+   "la convivencia",
+   "n.f.",
+   "共处",
+   "Normas de convivencia."
+  ],
+  [
+   "el acoso",
+   "n.m.",
+   "霸凌；骚扰",
+   "Un caso de acoso."
+  ],
+  [
+   "el buzón",
+   "n.m.",
+   "信箱",
+   "El buzón anónimo."
+  ],
+  [
+   "denunciar",
+   "v.",
+   "揭露；举报",
+   "Han denunciado el estrés."
+  ],
+  [
+   "el docente",
+   "n.m.",
+   "教师",
+   "Asociaciones de docentes."
+  ],
+  [
+   "adaptarse",
+   "v.",
+   "适应",
+   "Te adaptarás rápido."
+  ]
+ ]
+}

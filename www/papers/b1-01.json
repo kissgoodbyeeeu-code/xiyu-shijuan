@@ -1,0 +1,760 @@
+{
+ "id": "b1-01",
+ "level": "B1",
+ "no": 1,
+ "title": "BLACKPINK：DEADLINE 之后",
+ "theme": "女团",
+ "focus": "将来时：构成、不规则形式与“推测”用法",
+ "minutes": 90,
+ "units": [
+  "b1-01",
+  "b1-02",
+  "b1-06"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "El año que viene BLACKPINK ___ nuevas canciones, según los rumores.",
+     "o": [
+      "sacará",
+      "sacaría",
+      "saca",
+      "sacara"
+     ],
+     "a": 0,
+     "e": "对将来的预告用将来时：sacará。"
+    },
+    {
+     "s": "Si consigo entradas, ___ al concierto con mi hermana.",
+     "o": [
+      "iré",
+      "iría",
+      "voy a ir a",
+      "fuera"
+     ],
+     "a": 0,
+     "e": "真实条件句：si + 现在时，主句用将来时。"
+    },
+    {
+     "s": "¿Cuántos fans ___ en el estadio? Supongo que unos cincuenta mil.",
+     "o": [
+      "habrá",
+      "haberá",
+      "hayan",
+      "había"
+     ],
+     "a": 0,
+     "e": "haber 的将来时不规则：habrá；这里表示对现在的推测。"
+    },
+    {
+     "s": "Mañana te ___ todas las fotos del concierto.",
+     "o": [
+      "mandaré",
+      "mandaba",
+      "mandaría",
+      "mandé"
+     ],
+     "a": 0,
+     "e": "承诺未来的动作：mandaré。"
+    },
+    {
+     "s": "—¿Dónde está Lisa? —No sé, ___ en el camerino.",
+     "o": [
+      "estará",
+      "estaba",
+      "esté",
+      "estuvo"
+     ],
+     "a": 0,
+     "e": "将来时表示对现在的猜测：“大概在……”。"
+    },
+    {
+     "s": "Nosotros ___ que esperar dos horas para entrar.",
+     "o": [
+      "tendremos",
+      "teneremos",
+      "tendríamos",
+      "tenemos que"
+     ],
+     "a": 0,
+     "e": "tener 将来时不规则：tendr-。"
+    },
+    {
+     "s": "Cuando ___ el nuevo álbum, lo compraré.",
+     "o": [
+      "salga",
+      "saldrá",
+      "sale",
+      "salió"
+     ],
+     "a": 0,
+     "e": "cuando 引导将来的时间从句要用虚拟式现在时：cuando salga。"
+    },
+    {
+     "s": "Las chicas ___ en Tokio en enero.",
+     "o": [
+      "actuarán",
+      "actuaban",
+      "actúen",
+      "actuarían"
+     ],
+     "a": 0,
+     "e": "计划中的将来行为：actuarán。"
+    },
+    {
+     "s": "¿Qué ___ tú en mi lugar?",
+     "o": [
+      "harías",
+      "harás",
+      "hiciste",
+      "hacías"
+     ],
+     "a": 0,
+     "e": "假设“如果你是我”用条件式：harías。"
+    },
+    {
+     "s": "Te prometo que no ___ nada a nadie.",
+     "o": [
+      "diré",
+      "deciré",
+      "diría",
+      "dijera"
+     ],
+     "a": 0,
+     "e": "decir 将来时：diré。"
+    },
+    {
+     "s": "Jennie ___ veintinueve o treinta años, ¿no?",
+     "o": [
+      "tendrá",
+      "tiene que",
+      "tuviera",
+      "tenga"
+     ],
+     "a": 0,
+     "e": "对年龄的推测用将来时。"
+    },
+    {
+     "s": "Dentro de diez años, los fans todavía ___ sus canciones.",
+     "o": [
+      "recordarán",
+      "recordaron",
+      "recuerden",
+      "recordaban"
+     ],
+     "a": 0,
+     "e": "dentro de + 时间 → 将来时。"
+    },
+    {
+     "s": "—Mi madre dice que no puedo ir. —No te preocupes, ___ otra oportunidad.",
+     "o": [
+      "habrá",
+      "hay que",
+      "había",
+      "haya"
+     ],
+     "a": 0,
+     "e": "“会有机会的”：habrá。"
+    },
+    {
+     "s": "¿___ (vosotros) venir a mi casa a ver el directo?",
+     "o": [
+      "Podréis",
+      "Poderéis",
+      "Pudisteis",
+      "Podáis"
+     ],
+     "a": 0,
+     "e": "poder 将来时不规则：podr- + -éis。"
+    },
+    {
+     "s": "Creo que el EP ___ un éxito enorme.",
+     "o": [
+      "será",
+      "sea",
+      "fuera",
+      "sido"
+     ],
+     "a": 0,
+     "e": "creer que（肯定）+ 陈述式：será。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "En julio de 2025, BLACKPINK {0} su gira mundial «DEADLINE» con dos conciertos en el Goyang Stadium, en Corea. Era la primera gira del grupo desde «BORN PINK», que {1} en 2023.",
+    "Durante meses, las cuatro chicas viajaron por Norteamérica, Europa y Asia. En la página web del grupo, el último mensaje antes del final decía: «Nos {2} pronto. Os {3} de menos».",
+    "La gira {4} en enero de 2026 con conciertos en el Tokyo Dome y en el Kai Tak Stadium de Hong Kong. Y en febrero, el grupo publicó por fin su mini álbum «DEADLINE», su primer EP en más de tres años.",
+    "Mi amiga Clara, que es una gran Blink, ya tiene un plan: «El próximo verano {5} dinero y, si BLACKPINK vuelve a Europa, {6} a verlas. {7} la pancarta más grande del estadio». Yo le respondo que {8} que esperar a que anuncien las fechas. Pero ella está segura: «¡Ya {9}!»"
+   ],
+   "items": [
+    {
+     "o": [
+      "empezó",
+      "empezaba",
+      "empezará",
+      "empiece"
+     ],
+     "a": 0,
+     "e": "过去某个时间点开始的动作：简单过去时。"
+    },
+    {
+     "o": [
+      "terminó",
+      "terminará",
+      "termine",
+      "terminaría"
+     ],
+     "a": 0,
+     "e": "2023 年结束：简单过去时。"
+    },
+    {
+     "o": [
+      "veremos",
+      "vemos",
+      "veríamos",
+      "viéramos"
+     ],
+     "a": 0,
+     "e": "“我们很快会再见”：将来时。"
+    },
+    {
+     "o": [
+      "echaremos",
+      "echamos",
+      "echaríamos",
+      "echábamos"
+     ],
+     "a": 0,
+     "e": "echar de menos = 想念；对未来的预告。"
+    },
+    {
+     "o": [
+      "terminó",
+      "terminará",
+      "terminaba",
+      "termine"
+     ],
+     "a": 0,
+     "e": "叙述过去：terminó。"
+    },
+    {
+     "o": [
+      "ahorraré",
+      "ahorré",
+      "ahorraría",
+      "ahorre"
+     ],
+     "a": 0,
+     "e": "计划：将来时。"
+    },
+    {
+     "o": [
+      "iré",
+      "iría",
+      "fui",
+      "vaya"
+     ],
+     "a": 0,
+     "e": "si + 现在时 → 主句将来时。"
+    },
+    {
+     "o": [
+      "Haré",
+      "Haceré",
+      "Haría",
+      "Hice"
+     ],
+     "a": 0,
+     "e": "hacer 将来时不规则：haré。"
+    },
+    {
+     "o": [
+      "tendrá",
+      "tenía",
+      "tendría",
+      "tenga"
+     ],
+     "a": 0,
+     "e": "对她未来的提醒：tendrá que esperar。"
+    },
+    {
+     "o": [
+      "verás",
+      "ves",
+      "vieras",
+      "veas"
+     ],
+     "a": 0,
+     "e": "“走着瞧/你会看到的”：¡Ya verás!"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "体育场演唱会",
+     "imgQuery": "stadium concert pink lights",
+     "body": [
+      "La gira «DEADLINE» de BLACKPINK comenzó el 5 de julio de 2025 en el Goyang Stadium, cerca de Seúl. Fue la primera gira del grupo formada solo por conciertos en estadios.",
+      "En Los Ángeles, el grupo llenó dos noches seguidas el SoFi Stadium, algo que ninguna artista asiática femenina había conseguido antes. Después llegaron Europa y una larga etapa asiática con fechas en ciudades como Bangkok, Yakarta, Manila y Singapur.",
+      "Los últimos conciertos fueron en el Tokyo Dome y en el nuevo Kai Tak Stadium de Hong Kong, en enero de 2026. Un mes después, el 27 de febrero, el grupo publicó el mini álbum «DEADLINE»."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde empezó la gira?",
+       "o": [
+        "En Los Ángeles.",
+        "En el Goyang Stadium.",
+        "En Tokio.",
+        "En Hong Kong."
+       ],
+       "a": 1,
+       "e": "第一段：comenzó … en el Goyang Stadium。",
+       "ev": "comenzó el 5 de julio de 2025 en el Goyang Stadium"
+      },
+      {
+       "s": "¿Qué tenía de especial esta gira?",
+       "o": [
+        "Era la primera solo en estadios.",
+        "Era gratis.",
+        "Duró diez años.",
+        "Solo tenía un concierto."
+       ],
+       "a": 0,
+       "e": "la primera gira … solo por conciertos en estadios。",
+       "ev": "la primera gira del grupo formada solo por conciertos en estadios"
+      },
+      {
+       "s": "¿Qué consiguió el grupo en Los Ángeles?",
+       "o": [
+        "Cancelar un concierto.",
+        "Llenar dos noches seguidas el SoFi Stadium.",
+        "Grabar una película.",
+        "Ganar un premio."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "llenó dos noches seguidas el SoFi Stadium"
+      },
+      {
+       "s": "¿Cuándo salió el mini álbum «DEADLINE»?",
+       "o": [
+        "En julio de 2025.",
+        "En enero de 2026.",
+        "El 27 de febrero de 2026.",
+        "En 2023."
+       ],
+       "a": 2,
+       "e": "最后一段：el 27 de febrero。",
+       "ev": "el 27 de febrero, el grupo publicó el mini álbum"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "粉丝来信",
+     "imgQuery": "handwritten letter envelope",
+     "body": [
+      "Querida Rosé: Te escribo desde Valencia. Tengo diecisiete años y te sigo desde que tenía doce. Este verano por fin te vi en directo y todavía no me lo creo.",
+      "El año que viene empezaré la universidad. Estudiaré música, porque tú me enseñaste que nunca es tarde para perseguir un sueño. Aprenderé a tocar la guitarra como tú y, quién sabe, quizá algún día escribiré mis propias canciones.",
+      "Sé que nunca leerás esta carta, pero necesitaba escribirla. Gracias por todo. Te esperaremos siempre. Con cariño, Paula.",
+      "<span style=\"float:right\">（虚构书信）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Desde cuándo sigue Paula a Rosé?",
+       "o": [
+        "Desde hace un año.",
+        "Desde que tenía doce años.",
+        "Desde este verano.",
+        "Desde que nació."
+       ],
+       "a": 1,
+       "e": "te sigo desde que tenía doce。",
+       "ev": "te sigo desde que tenía doce"
+      },
+      {
+       "s": "¿Qué hará Paula el año que viene?",
+       "o": [
+        "Viajará a Corea.",
+        "Empezará la universidad.",
+        "Trabajará en una tienda.",
+        "Dará un concierto."
+       ],
+       "a": 1,
+       "e": "El año que viene empezaré la universidad。",
+       "ev": "El año que viene empezaré la universidad"
+      },
+      {
+       "s": "¿Por qué estudiará música?",
+       "o": [
+        "Porque sus padres quieren.",
+        "Porque Rosé le enseñó a perseguir sus sueños.",
+        "Porque es fácil.",
+        "Porque no tiene otra opción."
+       ],
+       "a": 1,
+       "e": "porque tú me enseñaste que nunca es tarde para perseguir un sueño。",
+       "ev": "porque tú me enseñaste que nunca es tarde para perseguir un sueño"
+      },
+      {
+       "s": "¿Qué piensa Paula sobre la carta?",
+       "o": [
+        "Que Rosé la contestará.",
+        "Que Rosé probablemente no la leerá.",
+        "Que la publicará en internet.",
+        "Que es demasiado larga."
+       ],
+       "a": 1,
+       "e": "Sé que nunca leerás esta carta。",
+       "ev": "Sé que nunca leerás esta carta"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "未来城市",
+     "imgQuery": "future city technology concert",
+     "body": [
+      "¿Cómo serán los conciertos del futuro? Muchos expertos creen que la tecnología cambiará la forma en que disfrutamos de la música en directo.",
+      "Según algunos estudios, dentro de diez años muchos fans verán los conciertos desde casa con gafas de realidad virtual y podrán «estar» en primera fila sin salir de su habitación. Otros piensan que las entradas serán digitales y que no habrá más colas.",
+      "Sin embargo, la mayoría de los fans no está de acuerdo. «Nada sustituirá la emoción de cantar con miles de personas a la vez», dice una joven en una encuesta. Probablemente el futuro mezclará las dos cosas."
+     ],
+     "items": [
+      {
+       "s": "¿De qué trata el texto?",
+       "o": [
+        "De la historia del K-pop.",
+        "De cómo serán los conciertos del futuro.",
+        "De cómo comprar entradas.",
+        "De un grupo nuevo."
+       ],
+       "a": 1,
+       "e": "第一段提出主题。",
+       "ev": "¿Cómo serán los conciertos del futuro?"
+      },
+      {
+       "s": "Según algunos estudios, ¿qué podrán hacer los fans dentro de diez años?",
+       "o": [
+        "Cantar en el escenario.",
+        "Ver los conciertos con gafas de realidad virtual.",
+        "Conocer a los artistas.",
+        "Entrar gratis."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "verán los conciertos desde casa con gafas de realidad virtual"
+      },
+      {
+       "s": "¿Qué opina la mayoría de los fans?",
+       "o": [
+        "Que la realidad virtual es mejor.",
+        "Que nada sustituirá la emoción del concierto en directo.",
+        "Que los conciertos son caros.",
+        "Que no les importa."
+       ],
+       "a": 1,
+       "e": "第三段引语。",
+       "ev": "Nada sustituirá la emoción de cantar con miles de personas a la vez"
+      },
+      {
+       "s": "¿Qué conclusión da el autor?",
+       "o": [
+        "El futuro mezclará las dos cosas.",
+        "Los conciertos desaparecerán.",
+        "Solo habrá conciertos virtuales.",
+        "Nadie irá a los estadios."
+       ],
+       "a": 0,
+       "e": "最后一句。",
+       "ev": "Probablemente el futuro mezclará las dos cosas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Ir a un concierto en un estadio es una experiencia increíble, pero también requiere organización. {0} Lo primero es comprar las entradas en la web oficial, nunca a revendedores.",
+    "El día del concierto, sal de casa con tiempo. {1} Además, lleva el móvil cargado y una batería externa. {2}",
+    "Dentro del estadio, bebe agua y no te olvides de comer algo. {3} Y cuando termine el concierto, no corras hacia la salida. {4} ¡Así el recuerdo será perfecto de principio a fin!"
+   ],
+   "options": [
+    "Aquí tienes algunos consejos para que todo salga bien.",
+    "Habrá mucha gente y las colas serán largas.",
+    "Las fotos y los vídeos consumen mucha energía.",
+    "Cantar y bailar durante tres horas cansa más de lo que crees.",
+    "Espera unos minutos y saldrás sin empujones.",
+    "Los artistas nunca firman autógrafos.",
+    "El precio de las entradas bajará el año que viene."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "总起句，引出后文的建议。"
+    },
+    {
+     "a": 1,
+     "e": "解释为什么要提前出门。"
+    },
+    {
+     "a": 2,
+     "e": "解释为什么要带充电宝。"
+    },
+    {
+     "a": 3,
+     "e": "解释为什么要喝水吃东西。"
+    },
+    {
+     "a": 4,
+     "e": "解释为什么不要急着往外冲。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "ser",
+    "tener",
+    "poder",
+    "salir",
+    "haber",
+    "venir",
+    "saber",
+    "hacer",
+    "decir",
+    "querer"
+   ],
+   "items": [
+    {
+     "s": "Si mañana hace buen tiempo, mis amigas ___ a mi casa a ensayar el baile.",
+     "a": [
+      "vendrán"
+     ]
+    },
+    {
+     "s": "No sé dónde está mi lightstick. ¿Lo ___ en tu mochila?",
+     "a": [
+      "tendrás"
+     ]
+    },
+    {
+     "s": "Dentro de unos años ___ más conciertos de K-pop en España.",
+     "a": [
+      "habrá"
+     ]
+    },
+    {
+     "s": "Os prometo que esta vez ___ la verdad.",
+     "a": [
+      "diré",
+      "diremos"
+     ]
+    },
+    {
+     "s": "Si estudio mucho, ___ ir al concierto como premio.",
+     "a": [
+      "podré"
+     ]
+    },
+    {
+     "s": "Mañana ___ (nosotros) de casa a las cinco para llegar a tiempo.",
+     "a": [
+      "saldremos"
+     ]
+    },
+    {
+     "s": "Cuando tenga dieciocho años, ___ lo que quiera con mi dinero.",
+     "a": [
+      "haré"
+     ]
+    },
+    {
+     "s": "Tranquila, pronto ___ (tú) la fecha del concierto.",
+     "a": [
+      "sabrás"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Me llamo Hugo y tengo dieciséis años. Hace tres meses descubrí a BLACKPINK por casualidad: mi prima puso «Pink Venom» en una fiesta y me quedé sin palabras. Desde entonces, escucho sus canciones todos los días.",
+    "Ahora tengo un plan. Este curso aprenderé coreano en una academia de mi barrio. Los sábados trabajaré en la panadería de mis tíos para ahorrar dinero. Y si todo sale bien, el verano que viene viajaré a Seúl con mi prima.",
+    "Mis padres dicen que estoy un poco loco, pero me apoyan. Mi madre incluso dice que vendrá conmigo a la academia para aprender también. ¡Será divertido!",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Cómo descubrió Hugo a BLACKPINK?",
+     "a": "Su prima puso una canción del grupo en una fiesta."
+    },
+    {
+     "s": "¿Dónde aprenderá coreano?",
+     "a": "En una academia de su barrio."
+    },
+    {
+     "s": "¿Para qué trabajará en la panadería?",
+     "a": "Para ahorrar dinero (para el viaje)."
+    },
+    {
+     "s": "¿Qué hará su madre?",
+     "a": "Irá con él a la academia para aprender coreano también."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "你的西班牙笔友问你未来一年的计划。请给他/她写一封邮件,内容包括:<br>(1) 你明年学习上的计划;<br>(2) 一个和你喜欢的歌手或剧有关的计划(比如看演唱会、学一种语言);<br>(3) 如果计划顺利,你会有什么感受。<br>请至少使用五个将来时动词,其中至少两个是不规则的(tener, hacer, poder, salir, decir…)。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Hola, Lucía:",
+   "closing": "Un abrazo,<br>(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "将来时的构成",
+   "q": "1、6、10、12、16–25、43–50",
+   "r": "原形 + -é, -ás, -á, -emos, -éis, -án；不规则词根：tendr-, podr-, saldr-, vendr-, habr-, sabr-, har-, dir-, querr-。",
+   "l": []
+  },
+  {
+   "t": "将来时表示推测",
+   "q": "3、5、11、44",
+   "r": "对现在的猜测：Estará en el camerino（大概在后台）；Tendrá treinta años。",
+   "l": []
+  },
+  {
+   "t": "si + 现在时，主句将来时",
+   "q": "2、22、47",
+   "r": "Si consigo entradas, iré al concierto。",
+   "l": []
+  },
+  {
+   "t": "cuando + 虚拟式现在时",
+   "q": "7、49",
+   "r": "Cuando salga el álbum, lo compraré（cuando 指将来时不能用将来时）。",
+   "l": []
+  },
+  {
+   "t": "七选五：解释句",
+   "q": "38–42",
+   "r": "找“建议—原因”的对应关系，注意代词与上下文的衔接。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la gira",
+   "n.f.",
+   "巡演",
+   "La gira empezó en julio."
+  ],
+  [
+   "el estadio",
+   "n.m.",
+   "体育场",
+   "Llenaron el estadio dos noches."
+  ],
+  [
+   "llenar",
+   "v.",
+   "填满；使满座",
+   "Llenó el SoFi Stadium."
+  ],
+  [
+   "echar de menos",
+   "短语",
+   "想念",
+   "Os echaremos de menos."
+  ],
+  [
+   "la pancarta",
+   "n.f.",
+   "应援横幅",
+   "Haré la pancarta más grande."
+  ],
+  [
+   "ahorrar",
+   "v.",
+   "存钱",
+   "Ahorraré dinero."
+  ],
+  [
+   "anunciar",
+   "v.",
+   "宣布",
+   "Anunciarán las fechas."
+  ],
+  [
+   "perseguir un sueño",
+   "短语",
+   "追逐梦想",
+   "Nunca es tarde para perseguir un sueño."
+  ],
+  [
+   "la realidad virtual",
+   "n.f.",
+   "虚拟现实",
+   "Gafas de realidad virtual."
+  ],
+  [
+   "sustituir",
+   "v.",
+   "替代",
+   "Nada sustituirá la emoción."
+  ],
+  [
+   "el revendedor",
+   "n.m.",
+   "黄牛",
+   "Nunca compres a revendedores."
+  ],
+  [
+   "el empujón",
+   "n.m.",
+   "推搡",
+   "Saldrás sin empujones."
+  ],
+  [
+   "por casualidad",
+   "短语",
+   "偶然",
+   "La descubrí por casualidad."
+  ],
+  [
+   "apoyar",
+   "v.",
+   "支持",
+   "Mis padres me apoyan."
+  ]
+ ]
+}

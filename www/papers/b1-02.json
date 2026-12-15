@@ -1,0 +1,762 @@
+{
+ "id": "b1-02",
+ "level": "B1",
+ "no": 2,
+ "title": "《嫁金钗》：如果是你，你会怎么做？",
+ "theme": "国剧",
+ "focus": "条件式：假设、建议与礼貌请求",
+ "minutes": 90,
+ "units": [
+  "b1-02",
+  "b1-01",
+  "b1-04"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Yo en su lugar no ___ con un desconocido.",
+     "o": [
+      "me casaría",
+      "me casaré",
+      "me caso",
+      "me casara"
+     ],
+     "a": 0,
+     "e": "“如果我是她”的假设：条件式。"
+    },
+    {
+     "s": "¿___ ayudarme con los deberes de español?",
+     "o": [
+      "Podrías",
+      "Podrás",
+      "Puedas",
+      "Pudiste"
+     ],
+     "a": 0,
+     "e": "礼貌请求：¿Podrías…?"
+    },
+    {
+     "s": "Me ___ conocer a Tian Xiwei algún día.",
+     "o": [
+      "encantaría",
+      "encantará",
+      "encante",
+      "encantaba"
+     ],
+     "a": 0,
+     "e": "愿望（委婉）：me encantaría + 原形。"
+    },
+    {
+     "s": "Deberías ___ la novela antes de ver la serie.",
+     "o": [
+      "leer",
+      "leas",
+      "leyendo",
+      "leído"
+     ],
+     "a": 0,
+     "e": "deberías + 原形 = 你应该。"
+    },
+    {
+     "s": "—¿Qué ___ tú con un millón de euros? —Viajaría por el mundo.",
+     "o": [
+      "harías",
+      "harás",
+      "hacías",
+      "hiciste"
+     ],
+     "a": 0,
+     "e": "假设性提问用条件式：harías。"
+    },
+    {
+     "s": "Dijo que ___ a las ocho, pero llegó a las diez.",
+     "o": [
+      "vendría",
+      "vendrá",
+      "viene",
+      "venga"
+     ],
+     "a": 0,
+     "e": "过去说的将来 → 条件式：vendría。"
+    },
+    {
+     "s": "Yo que tú, ___ una semana antes de decidir.",
+     "o": [
+      "esperaría",
+      "esperaré",
+      "espero",
+      "esperara"
+     ],
+     "a": 0,
+     "e": "Yo que tú = 要是我是你，后接条件式。"
+    },
+    {
+     "s": "¿Te ___ venir conmigo al estreno?",
+     "o": [
+      "importaría",
+      "importará",
+      "importe",
+      "importaba"
+     ],
+     "a": 0,
+     "e": "礼貌请求：¿Te importaría…?"
+    },
+    {
+     "s": "Con dos papeles a la vez, cualquier actriz ___ cansadísima.",
+     "o": [
+      "estaría",
+      "estará",
+      "esté",
+      "estuvo"
+     ],
+     "a": 0,
+     "e": "假设情况下的结果：条件式。"
+    },
+    {
+     "s": "Nosotros ___ más episodios, pero mañana hay clase.",
+     "o": [
+      "veríamos",
+      "veremos",
+      "vemos",
+      "viéramos"
+     ],
+     "a": 0,
+     "e": "“本来会多看几集”：条件式。"
+    },
+    {
+     "s": "¿Cuántos años ___ la protagonista en esa época? Tal vez dieciséis.",
+     "o": [
+      "tendría",
+      "tendrá",
+      "tenga",
+      "tiene"
+     ],
+     "a": 0,
+     "e": "对过去的推测用条件式：tendría。"
+    },
+    {
+     "s": "Me dijo que nunca ___ a nadie su secreto.",
+     "o": [
+      "contaría",
+      "contará",
+      "cuenta",
+      "cuente"
+     ],
+     "a": 0,
+     "e": "间接引语中过去的将来：contaría。"
+    },
+    {
+     "s": "Sería mejor que no ___ spoilers en el grupo.",
+     "o": [
+      "mandaras",
+      "mandarías",
+      "mandas",
+      "mandarás"
+     ],
+     "a": 0,
+     "e": "sería mejor que + 虚拟式过去时（了解即可）。"
+    },
+    {
+     "s": "¿___ (usted) decirme dónde está la taquilla?",
+     "o": [
+      "Podría",
+      "Podrá",
+      "Pueda",
+      "Pudo"
+     ],
+     "a": 0,
+     "e": "对 usted 的礼貌请求：¿Podría…?"
+    },
+    {
+     "s": "Yo ___ el final de otra manera.",
+     "o": [
+      "escribiría",
+      "escribirá",
+      "escriba",
+      "escribía"
+     ],
+     "a": 0,
+     "e": "表达个人假设：escribiría。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "«嫁金钗» es una serie histórica china que se estrenó el 16 de octubre de 2026 en CCTV-8 y en Youku, y que también {0} en Netflix. Está basada en una novela y sus protagonistas son Tian Xiwei y Yan An.",
+    "Tian Xiwei interpreta a dos personajes: una joven pobre que vive en la calle y una señorita de una familia noble. Las dos tienen exactamente la misma {1}.",
+    "La señorita no quiere casarse con Lu Zhuo, un joven heredero que está gravemente herido. Por eso su familia busca a otra chica para que {2} su lugar. La joven pobre acepta porque necesita dinero para su familia.",
+    "Al principio, Lu Zhuo no {3} en ella. Pero poco a poco descubren que juntos son más fuertes.",
+    "Después de ver los primeros episodios, le pregunté a mi amiga: «¿Tú qué {4} en su lugar?». Ella me contestó: «Yo nunca {5} con un desconocido, pero si mi familia lo {6}, quizá lo {7} también». Yo creo que yo {8} escapar. ¡Aunque entonces no {9} serie!"
+   ],
+   "items": [
+    {
+     "o": [
+      "está",
+      "es",
+      "hay",
+      "tiene"
+     ],
+     "a": 0,
+     "e": "在平台上：está en Netflix。"
+    },
+    {
+     "o": [
+      "cara",
+      "casa",
+      "edad",
+      "ropa"
+     ],
+     "a": 0,
+     "e": "“长得一模一样”：la misma cara。"
+    },
+    {
+     "o": [
+      "ocupe",
+      "ocupa",
+      "ocupará",
+      "ocuparía"
+     ],
+     "a": 0,
+     "e": "para que + 虚拟式：ocupe su lugar。"
+    },
+    {
+     "o": [
+      "confía",
+      "confiaría",
+      "confíe",
+      "confiaba en"
+     ],
+     "a": 0,
+     "e": "叙述剧情用现在时：no confía en ella。"
+    },
+    {
+     "o": [
+      "harías",
+      "harás",
+      "haces",
+      "hicieras"
+     ],
+     "a": 0,
+     "e": "假设提问：¿Tú qué harías?"
+    },
+    {
+     "o": [
+      "me casaría",
+      "me casaré",
+      "me caso",
+      "me casé"
+     ],
+     "a": 0,
+     "e": "假设：条件式。"
+    },
+    {
+     "o": [
+      "necesitara",
+      "necesita",
+      "necesitará",
+      "necesitaría"
+     ],
+     "a": 0,
+     "e": "si + 虚拟式过去时，主句条件式（B1 了解）。"
+    },
+    {
+     "o": [
+      "haría",
+      "hará",
+      "hago",
+      "hice"
+     ],
+     "a": 0,
+     "e": "与上一空对应：条件式。"
+    },
+    {
+     "o": [
+      "intentaría",
+      "intentaré",
+      "intento",
+      "intentara"
+     ],
+     "a": 0,
+     "e": "个人假设：intentaría。"
+    },
+    {
+     "o": [
+      "habría",
+      "habrá",
+      "hay",
+      "haya"
+     ],
+     "a": 0,
+     "e": "“那就不会有这部剧了”：no habría serie。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "古风婚礼",
+     "imgQuery": "traditional chinese wedding red",
+     "body": [
+      "«嫁金钗» llegó a la pantalla el 16 de octubre de 2026. Se emitió en CCTV-8 y en Youku, y se estrenó al mismo tiempo en Netflix para todo el mundo. Antes del estreno, más de cinco millones de personas ya la habían reservado en Youku y Weibo.",
+      "La protagonista, Tian Xiwei, interpreta dos papeles muy diferentes: una chica humilde, valiente e inteligente, y una joven noble, caprichosa y fría. Los fans dicen que es como ver a dos actrices distintas.",
+      "La serie está basada en una novela de la escritora Xiao Jiaren. El guionista es el mismo de otra serie muy famosa sobre la vida en palacio."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde se pudo ver la serie?",
+       "o": [
+        "Solo en la televisión.",
+        "En CCTV-8, Youku y Netflix.",
+        "Solo en Netflix.",
+        "En el cine."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "Se emitió en CCTV-8 y en Youku, y se estrenó al mismo tiempo en Netflix"
+      },
+      {
+       "s": "¿Qué pasó antes del estreno?",
+       "o": [
+        "Cambiaron a la actriz.",
+        "Más de cinco millones de personas la reservaron.",
+        "Se canceló un episodio.",
+        "Bajó el precio."
+       ],
+       "a": 1,
+       "e": "第一段最后一句。",
+       "ev": "más de cinco millones de personas ya la habían reservado"
+      },
+      {
+       "s": "¿Cómo es la joven noble?",
+       "o": [
+        "Humilde y valiente.",
+        "Caprichosa y fría.",
+        "Tímida y dulce.",
+        "Pobre y trabajadora."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "una joven noble, caprichosa y fría"
+      },
+      {
+       "s": "¿Qué dicen los fans sobre Tian Xiwei?",
+       "o": [
+        "Que parece dos actrices distintas.",
+        "Que no le gustan sus papeles.",
+        "Que es demasiado joven.",
+        "Que habla muy rápido."
+       ],
+       "a": 0,
+       "e": "es como ver a dos actrices distintas。",
+       "ev": "es como ver a dos actrices distintas"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "咨询专栏",
+     "imgQuery": "advice column magazine",
+     "body": [
+      "Consultorio juvenil — Pregunta de Marta (16 años): «Mi mejor amiga ha empezado a salir con un chico y ya no tiene tiempo para mí. Me siento sola. ¿Qué debería hacer?»",
+      "Respuesta: Querida Marta, es normal sentirse así. Yo, en tu lugar, hablaría con ella con sinceridad. No le haría reproches, sino que le explicaría cómo te sientes. También te recomendaría quedar con otras personas: podrías apuntarte a una actividad nueva, como un club de lectura o una clase de baile.",
+      "Recuerda: una amistad de verdad no desaparece por un cambio. Seguro que tu amiga te echa de menos más de lo que crees.",
+      "<span style=\"float:right\">（虚构专栏）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Cuál es el problema de Marta?",
+       "o": [
+        "Suspendió un examen.",
+        "Su mejor amiga no tiene tiempo para ella.",
+        "Discutió con sus padres.",
+        "No tiene dinero."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "ya no tiene tiempo para mí"
+      },
+      {
+       "s": "¿Qué haría la autora en el lugar de Marta?",
+       "o": [
+        "Dejaría de hablar con su amiga.",
+        "Hablaría con su amiga con sinceridad.",
+        "Se enfadaría con el chico.",
+        "Cambiaría de instituto."
+       ],
+       "a": 1,
+       "e": "Yo, en tu lugar, hablaría con ella con sinceridad。",
+       "ev": "hablaría con ella con sinceridad"
+      },
+      {
+       "s": "¿Qué NO le recomienda?",
+       "o": [
+        "Explicar cómo se siente.",
+        "Hacer reproches a su amiga.",
+        "Quedar con otras personas.",
+        "Apuntarse a una actividad nueva."
+       ],
+       "a": 1,
+       "e": "No le haría reproches。",
+       "ev": "No le haría reproches"
+      },
+      {
+       "s": "¿Qué idea transmite el final?",
+       "o": [
+        "Que las amistades duran poco.",
+        "Que una amistad verdadera no desaparece fácilmente.",
+        "Que Marta debe olvidar a su amiga.",
+        "Que los chicos son un problema."
+       ],
+       "a": 1,
+       "e": "最后一段。",
+       "ev": "una amistad de verdad no desaparece por un cambio"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "双胞胎",
+     "imgQuery": "twins identical portrait",
+     "body": [
+      "¿Te imaginas encontrarte con alguien exactamente igual a ti? Los científicos dicen que es más fácil de lo que parece. Según un estudio de un centro de investigación de Barcelona, muchas personas sin ninguna relación familiar tienen caras casi idénticas.",
+      "Los investigadores compararon fotos de 32 parejas de «dobles» con programas de reconocimiento facial. En la mitad de los casos, el ordenador no pudo distinguir a una persona de la otra. Algunas parejas, además, tenían otras cosas en común, como una altura o un peso parecidos.",
+      "Eso sí, ninguna de ellas tenía una historia tan dramática como la de las series. En la vida real, ¡nadie te pediría casarte en su lugar!"
+     ],
+     "items": [
+      {
+       "s": "¿Qué descubrió el estudio?",
+       "o": [
+        "Que los dobles son siempre familia.",
+        "Que muchas personas sin relación familiar tienen caras casi idénticas.",
+        "Que los gemelos no se parecen.",
+        "Que las fotos mienten."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "muchas personas sin ninguna relación familiar tienen caras casi idénticas"
+      },
+      {
+       "s": "¿Cuántas parejas estudiaron?",
+       "o": [
+        "12.",
+        "23.",
+        "32.",
+        "50."
+       ],
+       "a": 2,
+       "e": "32 parejas。",
+       "ev": "fotos de 32 parejas"
+      },
+      {
+       "s": "¿Qué pasó en la mitad de los casos?",
+       "o": [
+        "Las parejas se conocieron.",
+        "El ordenador no pudo distinguirlas.",
+        "Las fotos se perdieron.",
+        "Nadie se parecía."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "el ordenador no pudo distinguir a una persona de la otra"
+      },
+      {
+       "s": "¿Qué tono tiene la última frase?",
+       "o": [
+        "Triste.",
+        "Humorístico.",
+        "Enfadado.",
+        "Científico."
+       ],
+       "a": 1,
+       "e": "玩笑口吻结尾。",
+       "ev": "¡nadie te pediría casarte en su lugar!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Muchos estudiantes de español tienen miedo de hablar. {0} Aquí van algunas ideas para perder ese miedo.",
+    "Primero, yo empezaría con algo que te guste. {1} Por ejemplo, podrías ver una serie china con subtítulos en español y comentar los episodios con otros fans.",
+    "Segundo, no esperaría a hablar «perfecto». {2} Los errores son parte del aprendizaje.",
+    "Tercero, buscaría un compañero de intercambio. {3} Así los dos aprenderíais a la vez.",
+    "Por último, grabaría mi voz una vez a la semana. {4} ¡Te sorprenderías de lo mucho que se puede mejorar en un mes!"
+   ],
+   "options": [
+    "Les preocupa cometer errores o no entender a los demás.",
+    "Hablar de tus aficiones es mucho más fácil y divertido.",
+    "Nadie habla sin errores, ni siquiera los nativos.",
+    "Tú le ayudarías con el chino y él te ayudaría con el español.",
+    "Escuchar las grabaciones antiguas te mostraría tu progreso.",
+    "El español es la lengua más difícil del mundo.",
+    "Las academias de idiomas son muy caras en verano."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "说明“害怕”的原因。"
+    },
+    {
+     "a": 1,
+     "e": "解释为什么从喜欢的东西开始。"
+    },
+    {
+     "a": 2,
+     "e": "与“不要等完美”呼应。"
+    },
+    {
+     "a": 3,
+     "e": "解释语伴交换。"
+    },
+    {
+     "a": 4,
+     "e": "解释录音的作用。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "poder",
+    "gustar",
+    "deber",
+    "hacer",
+    "decir",
+    "tener",
+    "salir",
+    "venir",
+    "importar",
+    "saber"
+   ],
+   "items": [
+    {
+     "s": "Me ___ visitar Pekín y ver los palacios antiguos.",
+     "a": [
+      "gustaría"
+     ]
+    },
+    {
+     "s": "¿Te ___ prestarme tu libro de historia?",
+     "a": [
+      "importaría"
+     ]
+    },
+    {
+     "s": "Tú ___ descansar más; estás muy cansado.",
+     "a": [
+      "deberías"
+     ]
+    },
+    {
+     "s": "Sin la ayuda de mi madre, no ___ (yo) terminar el proyecto.",
+     "a": [
+      "podría"
+     ]
+    },
+    {
+     "s": "Mi hermano me prometió que ___ a mi fiesta.",
+     "a": [
+      "vendría"
+     ]
+    },
+    {
+     "s": "En tu lugar, yo no ___ nada a nadie.",
+     "a": [
+      "diría"
+     ]
+    },
+    {
+     "s": "¿Qué ___ (vosotros) si encontrarais una cartera en la calle?",
+     "a": [
+      "haríais"
+     ]
+    },
+    {
+     "s": "Sin móvil, no ___ (nosotros) cómo llegar al hotel.",
+     "a": [
+      "sabríamos"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Querido diario: Hoy he visto el último episodio de «嫁金钗» con mi abuela. A ella le encantan las series históricas, y a mí, Tian Xiwei. Así que es la serie perfecta para las dos.",
+    "Al terminar, mi abuela me preguntó qué haría yo si tuviera que cambiar mi vida por la de otra persona. Le dije que no lo haría, porque echaría de menos a mi familia. Ella se rio y me dijo que, a mi edad, ella habría dicho lo mismo.",
+    "Después me contó que, cuando era joven, quería ser actriz, pero sus padres no la dejaron. «Si volviera a tener veinte años, lo intentaría», me dijo. Creo que nunca había visto a mi abuela tan seria.",
+    "<span style=\"float:right\">（虚构日记）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Con quién vio el último episodio?",
+     "a": "Con su abuela."
+    },
+    {
+     "s": "¿Por qué es la serie perfecta para las dos?",
+     "a": "Porque a la abuela le gustan las series históricas y a ella Tian Xiwei."
+    },
+    {
+     "s": "¿Por qué no cambiaría su vida por la de otra persona?",
+     "a": "Porque echaría de menos a su familia."
+    },
+    {
+     "s": "¿Qué quería ser la abuela cuando era joven?",
+     "a": "Quería ser actriz."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "如果你有机会和你最喜欢的明星或剧中角色度过一天,你会做什么?请写一篇短文,内容包括:<br>(1) 你会选择谁,为什么;<br>(2) 你们会一起去哪里、做什么;<br>(3) 你会问他/她什么问题。<br>请至少使用六个条件式动词。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Si pudiera pasar un día con…",
+   "closing": "¡Sería un día inolvidable!"
+  }
+ ],
+ "points": [
+  {
+   "t": "条件式的构成",
+   "q": "全卷",
+   "r": "原形 + -ía, -ías, -ía, -íamos, -íais, -ían；不规则词根同将来时：tendr-, podr-, har-, dir-, vendr-, sabr-, habr-。",
+   "l": []
+  },
+  {
+   "t": "建议与礼貌",
+   "q": "2、4、7、8、14、44–45",
+   "r": "¿Podrías…? ¿Te importaría…? Deberías…；Yo que tú / Yo en tu lugar + 条件式。",
+   "l": []
+  },
+  {
+   "t": "愿望与假设",
+   "q": "1、3、5、9、15、20–25",
+   "r": "Me gustaría / encantaría + 原形；¿Qué harías…?",
+   "l": []
+  },
+  {
+   "t": "过去的将来与推测",
+   "q": "6、11、12、47",
+   "r": "Dijo que vendría；Tendría dieciséis años（对过去的推测）。",
+   "l": []
+  },
+  {
+   "t": "si + 虚拟式过去时（预习）",
+   "q": "22、49、阅读表达",
+   "r": "Si necesitara…, lo haría：与现在事实相反的假设，B1 后期重点。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "estrenarse",
+   "v.",
+   "首播，首映",
+   "Se estrenó el 16 de octubre."
+  ],
+  [
+   "emitir",
+   "v.",
+   "播出",
+   "Se emitió en CCTV-8."
+  ],
+  [
+   "interpretar",
+   "v.",
+   "饰演",
+   "Interpreta a dos personajes."
+  ],
+  [
+   "el heredero",
+   "n.m.",
+   "继承人；世子",
+   "Un joven heredero."
+  ],
+  [
+   "herido, -a",
+   "adj.",
+   "受伤的",
+   "Está gravemente herido."
+  ],
+  [
+   "ocupar el lugar de",
+   "短语",
+   "代替某人的位置",
+   "Ocupa su lugar."
+  ],
+  [
+   "confiar en",
+   "v.",
+   "信任",
+   "No confía en ella."
+  ],
+  [
+   "humilde",
+   "adj.",
+   "出身卑微的；谦逊的",
+   "Una chica humilde."
+  ],
+  [
+   "caprichoso, -a",
+   "adj.",
+   "任性的",
+   "Una joven caprichosa."
+  ],
+  [
+   "el reproche",
+   "n.m.",
+   "责备",
+   "No le haría reproches."
+  ],
+  [
+   "apuntarse a",
+   "v.",
+   "报名参加",
+   "Podrías apuntarte a un club."
+  ],
+  [
+   "distinguir",
+   "v.",
+   "区分",
+   "No pudo distinguirlas."
+  ],
+  [
+   "el intercambio",
+   "n.m.",
+   "交换",
+   "Un compañero de intercambio."
+  ],
+  [
+   "la grabación",
+   "n.f.",
+   "录音",
+   "Escucha tus grabaciones."
+  ]
+ ]
+}
