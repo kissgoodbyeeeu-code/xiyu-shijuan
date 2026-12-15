@@ -1241,18 +1241,33 @@ const SAY = (() => {
 })();
 
 /* which clips exist: built into the app (BASE) or published later (REM) */
-const AUD = { base: {}, rem: {}, url: new Map() };
+const AUD = { base: {}, idx: {}, rem: {}, url: new Map() };
 async function loadManifests() {
   try { const vj = await (await fetch('version.json')).json(); BOOT.built = { v: Math.max(vj.v || 0, BOOT.built?.v || 0), files: vj.files || {} }; } catch {}
   for (const [v] of VOICES) {
-    try { AUD.base[v] = new Set((await (await fetch(`audio/${v}/manifest.json`)).json()).keys); } catch { AUD.base[v] = new Set(); }
-    try { const t = BOOT.over?.files?.[`audio/${v}/manifest.json`] ? await KV.get('up', `audio/${v}/manifest.json`) : null; AUD.rem[v] = t ? new Set(JSON.parse(t).keys) : new Set(); } catch { AUD.rem[v] = new Set(); }
+    try { AUD.idx[v] = await (await fetch(`audio/${v}/index.json`)).json(); } catch { AUD.idx[v] = {}; }
+    AUD.base[v] = new Set(Object.keys(AUD.idx[v]));
+    try { AUD.rem[v] = new Set(JSON.parse(await getFile(`audio/${v}/manifest.json`)).keys); } catch { AUD.rem[v] = new Set(); }
   }
 }
 const clipPath = (v, k) => `audio/${v}/${k.slice(0, 2)}/${k}.m4a`;
-function clipUrlSync(k) { const v = S.set.voice; if (AUD.base[v]?.has(k)) return clipPath(v, k); return AUD.url.get(v + k) || null; }
+/* built-in clips live in 256 pack files per voice; a clip is a byte range of its pack */
+const SHARD = new Map();
+function shard(v, sh) {
+  const id = v + sh;
+  if (!SHARD.has(id)) { SHARD.set(id, fetch(`audio/${v}/${sh}.bin`).then(r => r.ok ? r.arrayBuffer() : Promise.reject(new Error('no pack')))); if (SHARD.size > 80) SHARD.delete(SHARD.keys().next().value); }
+  return SHARD.get(id);
+}
+async function baseUrl(v, k) {
+  const e = AUD.idx[v]?.[k]; if (!e) return null;
+  try { const buf = await shard(v, k.slice(0, 2)); const u = URL.createObjectURL(new Blob([buf.slice(e[0], e[0] + e[1])], { type: 'audio/mp4' })); AUD.url.set(v + k, u); return u; }
+  catch { SHARD.delete(v + k.slice(0, 2)); return null; }
+}
+const clipUrlSync = k => AUD.url.get(S.set.voice + k) || null;
+const warm = keys => { const v = S.set.voice; for (const k of keys) if (!AUD.url.has(v + k) && AUD.base[v]?.has(k)) baseUrl(v, k); };
 async function clipUrl(k) {
   const v = S.set.voice, u = clipUrlSync(k); if (u) return u;
+  if (AUD.base[v]?.has(k)) return baseUrl(v, k);
   if (!AUD.rem[v]?.has(k)) return null;
   let b = null; try { b = await KV.get('aud', v + k); } catch {}
   if (!b) { try { const r = await fetch(REPO_RAW + clipPath(v, k)); if (r.ok) { b = await r.blob(); KV.put('aud', v + k, b).catch(() => {}); } } catch {} }
@@ -1335,7 +1350,12 @@ function speakify(p) {
   }
 }
 let syT = 0;
-new MutationObserver(() => { if (syT) return; syT = requestAnimationFrame(() => { syT = 0; document.querySelectorAll('.say:not([data-sy])').forEach(speakify); }); }).observe(document.body, { childList: true, subtree: true });
+new MutationObserver(() => { if (syT) return; syT = requestAnimationFrame(() => {
+  syT = 0; const fresh = [...document.querySelectorAll('.say:not([data-sy])')]; fresh.forEach(speakify);
+  const ks = new Set(); fresh.forEach(p => p.querySelectorAll('.sn').forEach(e => ks.add(e.dataset.sk)));
+  document.querySelectorAll('[data-sayw]:not([data-wm])').forEach(b => { b.dataset.wm = 1; ks.add(SAY.key(b.dataset.sayw)); });
+  if (ks.size) setTimeout(() => warm(ks), 50);
+}); }).observe(document.body, { childList: true, subtree: true });
 function groupItems(g) {
   const out = []; let last = null;
   document.querySelectorAll(`[data-sg="${g}"]`).forEach(p => p.querySelectorAll('.sn').forEach(e => { const k = e.dataset.sk; if (last && last.k === k && last.p === p) return; last = { k, t: e.dataset.st, p }; out.push(last); }));
@@ -1401,7 +1421,7 @@ document.addEventListener('click', e => {
   if (e.target.closest('[data-uprestart]')) { if (P) { save(); } location.reload(); }
   if (e.target.closest('[data-upclose]')) $('#upb')?.remove();
   if (e.target.closest('#upnow')) checkUpdate(true);
-  const v = e.target.closest('[data-voice]'); if (v) { S.set.voice = v.dataset.voice; save(); AUD.url.clear(); document.querySelectorAll('[data-voice]').forEach(b => b.setAttribute('aria-pressed', b.dataset.voice === S.set.voice)); sayText('Hola, así sueno yo. ¿Te gusta mi voz?'); prefetchNew(); }
+  const v = e.target.closest('[data-voice]'); if (v) { S.set.voice = v.dataset.voice; save(); warm([...document.querySelectorAll('.sn')].map(e => e.dataset.sk)); document.querySelectorAll('[data-voice]').forEach(b => b.setAttribute('aria-pressed', b.dataset.voice === S.set.voice)); sayText('Hola, así sueno yo. ¿Te gusta mi voz?'); prefetchNew(); }
   const sp = e.target.closest('[data-spd2]'); if (sp) { S.set.spd = +sp.dataset.spd2; save(); document.querySelectorAll('[data-spd2]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.spd2 === S.set.spd)); sayText('Hola, así sueno yo. ¿Te gusta mi voz?'); }
 });
 let lastUpCheck = 0;

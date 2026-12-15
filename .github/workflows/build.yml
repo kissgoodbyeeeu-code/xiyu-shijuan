@@ -76,7 +76,7 @@ jobs:
       - name: Add audio
         run: |
           git clone -q --depth 1 -b audio "$REPO_URL" "$RUNNER_TEMP/audio"
-          for v in sharvard davefx carlfm; do cp -R "$RUNNER_TEMP/audio/$v/." www/audio/$v/; done
+          python3 tools/packaudio.py "$RUNNER_TEMP/audio" www/audio
           du -sh www/audio
       - uses: maxim-lobanov/setup-xcode@v1
         with: { xcode-version: latest-stable }
@@ -121,7 +121,7 @@ jobs:
       - name: Build installer
         run: |
           git clone -q --depth 1 -b audio "$REPO_URL" "$RUNNER_TEMP/audio"
-          for v in sharvard davefx carlfm; do cp -R "$RUNNER_TEMP/audio/$v/." www/audio/$v/; done
+          python tools/packaudio.py "$RUNNER_TEMP/audio" www/audio
           cd desktop && rm -rf www && cp -r ../www www && cp ../resources/icon.png icon.png
           node -e "const p=require('./package.json');p.version='1.7.${{ github.run_number }}';require('fs').writeFileSync('package.json',JSON.stringify(p,null,2))"
           npm install --no-audit --no-fund
