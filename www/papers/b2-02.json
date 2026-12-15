@@ -1,0 +1,746 @@
+{
+ "id": "b2-02",
+ "level": "B2",
+ "no": 2,
+ "title": "《藏海传》：复仇与隐忍",
+ "theme": "国剧",
+ "focus": "让步从句：aunque, por mucho que, a pesar de que, si bien",
+ "minutes": 90,
+ "units": [
+  "b2-04",
+  "b2-05",
+  "b2-10"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Aunque la serie ___ cuarenta episodios, la vi en dos semanas.",
+     "o": [
+      "tiene",
+      "tenga",
+      "tuviera",
+      "tendrá"
+     ],
+     "a": 0,
+     "e": "已知事实（剧确实有40集）：aunque + 陈述式。"
+    },
+    {
+     "s": "Aunque mañana ___ un examen, pienso ver el último episodio.",
+     "o": [
+      "tenga",
+      "tengo",
+      "tuve",
+      "tendré"
+     ],
+     "a": 0,
+     "e": "这里说话人淡化该信息（“就算有考试”）：aunque + 虚拟式。"
+    },
+    {
+     "s": "Por mucho que ___, no consigo entender la trama política.",
+     "o": [
+      "me esfuerce",
+      "me esfuerzo",
+      "me esforzaré",
+      "me esforcé"
+     ],
+     "a": 0,
+     "e": "por mucho que + 虚拟式（无论多么……）。"
+    },
+    {
+     "s": "A pesar de que el protagonista ___ venganza, nunca pierde el control.",
+     "o": [
+      "busca",
+      "busque",
+      "buscara",
+      "buscará"
+     ],
+     "a": 0,
+     "e": "a pesar de que + 陈述式（已知事实）。"
+    },
+    {
+     "s": "Si bien la historia es ficticia, ___ elementos de la arquitectura tradicional.",
+     "o": [
+      "incorpora",
+      "incorpore",
+      "incorporara",
+      "incorporaría"
+     ],
+     "a": 0,
+     "e": "si bien（虽然）+ 陈述式，主句陈述事实。"
+    },
+    {
+     "s": "Aunque me ___ un millón de euros, no te contaría el final.",
+     "o": [
+      "dieras",
+      "das",
+      "darás",
+      "des"
+     ],
+     "a": 0,
+     "e": "与现实相反的让步：aunque + 虚拟式过去时。"
+    },
+    {
+     "s": "Por más que lo ___, no encontraba la respuesta.",
+     "o": [
+      "intentara",
+      "intenta",
+      "intentará",
+      "intente"
+     ],
+     "a": 0,
+     "e": "过去语境：por más que + 虚拟式过去时（也可用陈述式表示事实）。"
+    },
+    {
+     "s": "Aun ___ cansado, siguió trabajando toda la noche.",
+     "o": [
+      "estando",
+      "estar",
+      "estado",
+      "esté"
+     ],
+     "a": 0,
+     "e": "aun + 副动词 = 即使……：aun estando cansado。"
+    },
+    {
+     "s": "Pese a ___ joven, la actriz mostró una gran madurez.",
+     "o": [
+      "ser",
+      "sea",
+      "fuera",
+      "es"
+     ],
+     "a": 0,
+     "e": "pese a + 原形（主语相同）。"
+    },
+    {
+     "s": "___ el final fue abierto, la mayoría de los espectadores quedó satisfecha.",
+     "o": [
+      "Aunque",
+      "Porque",
+      "Para que",
+      "Siempre que"
+     ],
+     "a": 0,
+     "e": "让步关系：Aunque…"
+    },
+    {
+     "s": "Le guste o no le ___, tendrá que aceptar la decisión.",
+     "o": [
+      "guste",
+      "gusta",
+      "gustará",
+      "gustó"
+     ],
+     "a": 0,
+     "e": "固定结构：le guste o no le guste。"
+    },
+    {
+     "s": "Aunque ___ de familia humilde, llegó a ser un experto respetado.",
+     "o": [
+      "venía",
+      "viniera ya",
+      "vendrá",
+      "venga"
+     ],
+     "a": 0,
+     "e": "叙述已知的过去事实：陈述式未完成过去时。"
+    },
+    {
+     "s": "No iré al estreno, ___ me inviten.",
+     "o": [
+      "aunque",
+      "porque",
+      "si",
+      "cuando"
+     ],
+     "a": 0,
+     "e": "即使邀请我：aunque + 虚拟式。"
+    },
+    {
+     "s": "Por muy difícil que ___, no pienso rendirme.",
+     "o": [
+      "sea",
+      "es",
+      "será",
+      "fue"
+     ],
+     "a": 0,
+     "e": "por muy + 形容词 + que + 虚拟式。"
+    },
+    {
+     "s": "Aunque lo ___ advertido, no le hizo caso.",
+     "o": [
+      "había",
+      "haya",
+      "habrá",
+      "habría"
+     ],
+     "a": 0,
+     "e": "已知的过去之前的事实：过去完成时（陈述式）。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "«藏海传» se estrenó el 18 de mayo de 2025 en CCTV-8 y en la plataforma Youku. Dirigida por Zheng Xiaolong y protagonizada por Xiao Zhan y Zhang Jingyi, la serie cuenta una historia original, {0} su ambientación recuerda a muchas novelas clásicas.",
+    "El protagonista es hijo de un experto en construcción que pierde a su familia cuando es solo un niño. Diez años después regresa a la capital con otro nombre, decidido a descubrir la verdad. {1} su objetivo es la venganza, no actúa de forma impulsiva: observa, calcula y espera.",
+    "Muchos espectadores destacaron esta contención. «Por mucho que {2} injusticias, nunca pierde la calma», escribió una usuaria en redes sociales. Otros, en cambio, opinaron que el ritmo era lento, {3} reconocieron que la trama mejoraba a partir de la mitad.",
+    "Mi padre, que no suele ver series, se enganchó desde el primer episodio. Aunque al principio no {4} quién era cada personaje, se hizo un esquema en un cuaderno. «Por más que {5} años viendo series históricas, nunca había visto una tan bien construida», me dijo.",
+    "Yo, aunque {6} las tramas de venganza, tengo que admitir que me emocionó. {7} el protagonista es frío por fuera, la serie muestra poco a poco sus dudas y su dolor. Y por muy {8} que fuera su objetivo, al final lo que más importa es {9} decide ser."
+   ],
+   "items": [
+    {
+     "o": [
+      "si bien",
+      "porque",
+      "para que",
+      "en cuanto"
+     ],
+     "a": 0,
+     "e": "让步：si bien = aunque（较正式）。"
+    },
+    {
+     "o": [
+      "Aunque",
+      "Porque",
+      "Como",
+      "Para"
+     ],
+     "a": 0,
+     "e": "让步：Aunque su objetivo es…"
+    },
+    {
+     "o": [
+      "sufra",
+      "sufre",
+      "sufrirá",
+      "sufría"
+     ],
+     "a": 0,
+     "e": "por mucho que + 虚拟式。"
+    },
+    {
+     "o": [
+      "aunque",
+      "porque",
+      "sino",
+      "pues"
+     ],
+     "a": 0,
+     "e": "让步连接两种看法。"
+    },
+    {
+     "o": [
+      "entendía",
+      "entienda",
+      "entenderá",
+      "entendiera ya"
+     ],
+     "a": 0,
+     "e": "过去的事实（确实不懂）：陈述式。"
+    },
+    {
+     "o": [
+      "lleve",
+      "llevo",
+      "llevaré",
+      "llevé"
+     ],
+     "a": 0,
+     "e": "por más que + 虚拟式（强调让步）。"
+    },
+    {
+     "o": [
+      "no soy muy fan de",
+      "no sea muy fan de",
+      "no seré muy fan de",
+      "no fui muy fan de"
+     ],
+     "a": 0,
+     "e": "陈述自己的真实情况：陈述式。"
+    },
+    {
+     "o": [
+      "Aunque",
+      "Porque",
+      "Para que",
+      "Ya que"
+     ],
+     "a": 0,
+     "e": "让步：虽然外表冷漠……"
+    },
+    {
+     "o": [
+      "ambicioso",
+      "ambiciosa",
+      "ambiciosos",
+      "ambición"
+     ],
+     "a": 0,
+     "e": "por muy + 形容词（阳性，修饰 objetivo）+ que。"
+    },
+    {
+     "o": [
+      "quién",
+      "qué",
+      "cuál",
+      "cómo"
+     ],
+     "a": 0,
+     "e": "“他决定成为什么样的人”：quién decide ser。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "古代建筑木构",
+     "imgQuery": "ancient chinese wooden architecture beams",
+     "body": [
+      "«藏海传» llegó a la televisión en mayo de 2025 y pronto se convirtió en una de las series chinas más comentadas del año. Una de sus particularidades es que no está basada en ninguna novela, algo poco habitual en un género dominado por las adaptaciones.",
+      "La serie mezcla intriga política, misterio y un interés especial por la arquitectura y la ingeniería tradicionales: el protagonista utiliza sus conocimientos de construcción para avanzar en sus planes.",
+      "Aunque algunos críticos consideraron que los primeros episodios eran demasiado densos, la mayoría coincidió en que la serie ofrecía una calidad de producción poco común."
+     ],
+     "items": [
+      {
+       "s": "¿Qué tiene de poco habitual la serie?",
+       "o": [
+        "Que es muy corta.",
+        "Que no es una adaptación de una novela.",
+        "Que se rodó en Europa.",
+        "Que no tiene protagonista."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "no está basada en ninguna novela, algo poco habitual"
+      },
+      {
+       "s": "¿Qué conocimientos utiliza el protagonista?",
+       "o": [
+        "De medicina.",
+        "De construcción.",
+        "De cocina.",
+        "De música."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "utiliza sus conocimientos de construcción"
+      },
+      {
+       "s": "¿Qué criticaron algunos?",
+       "o": [
+        "Que los primeros episodios eran densos.",
+        "Que la música era mala.",
+        "Que el final era feliz.",
+        "Que era demasiado corta."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "los primeros episodios eran demasiado densos"
+      },
+      {
+       "s": "¿Qué opinó la mayoría?",
+       "o": [
+        "Que era aburrida.",
+        "Que tenía una calidad de producción poco común.",
+        "Que era igual que otras.",
+        "Que no merecía la pena."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "ofrecía una calidad de producción poco común"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "复仇主题文学",
+     "imgQuery": "old books literature revenge theme",
+     "body": [
+      "Las historias de venganza han fascinado al público durante siglos. Desde «El conde de Montecristo» hasta las series actuales, el esquema se repite: alguien sufre una injusticia, desaparece y regresa transformado para reclamar lo que le pertenece.",
+      "Según una profesora de literatura, su atractivo reside en que permiten al espectador experimentar una justicia que en la vida real rara vez llega. «Aunque sepamos que la venganza no siempre es la respuesta correcta, disfrutamos viendo cómo el personaje recupera el control», explica.",
+      "Las versiones más interesantes, añade, son aquellas en las que el protagonista se pregunta si merece la pena convertirse en alguien distinto para conseguir su objetivo."
+     ],
+     "items": [
+      {
+       "s": "¿Qué esquema se repite en las historias de venganza?",
+       "o": [
+        "Un viaje feliz.",
+        "Injusticia, desaparición y regreso transformado.",
+        "Una boda.",
+        "Un concurso."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "alguien sufre una injusticia, desaparece y regresa transformado"
+      },
+      {
+       "s": "Según la profesora, ¿por qué atraen estas historias?",
+       "o": [
+        "Porque son cortas.",
+        "Porque muestran una justicia que rara vez llega en la vida real.",
+        "Porque son divertidas.",
+        "Porque tienen música."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "una justicia que en la vida real rara vez llega"
+      },
+      {
+       "s": "¿Qué expresa la frase «aunque sepamos que…»?",
+       "o": [
+        "Una condición.",
+        "Una concesión.",
+        "Una causa.",
+        "Una finalidad."
+       ],
+       "a": 1,
+       "e": "aunque 引导让步。",
+       "ev": "Aunque sepamos que la venganza no siempre es la respuesta correcta"
+      },
+      {
+       "s": "¿Cuáles son las versiones más interesantes?",
+       "o": [
+        "Las más violentas.",
+        "Aquellas en que el protagonista duda de su propio cambio.",
+        "Las más cortas.",
+        "Las que terminan mal."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "se pregunta si merece la pena convertirse en alguien distinto"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "耐心与等待",
+     "imgQuery": "patience hourglass waiting",
+     "body": [
+      "Vivimos en una época en la que todo parece inmediato: los mensajes llegan en segundos y las series se estrenan completas en un solo día. Por eso llama la atención que un personaje cuya principal virtud es la paciencia despierte tanta admiración.",
+      "Para algunos sociólogos, este fenómeno refleja un cansancio colectivo ante la prisa. «Por muy rápido que vaya el mundo, seguimos necesitando historias que nos recuerden el valor de esperar», señala uno de ellos.",
+      "Quizá por eso tantos jóvenes, acostumbrados a la inmediatez, terminan atrapados por relatos lentos que exigen atención y recompensan la constancia."
+     ],
+     "items": [
+      {
+       "s": "¿Qué caracteriza a nuestra época, según el texto?",
+       "o": [
+        "La lentitud.",
+        "La inmediatez.",
+        "El silencio.",
+        "La paciencia."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "todo parece inmediato"
+      },
+      {
+       "s": "¿Qué llama la atención?",
+       "o": [
+        "Que un personaje paciente despierte admiración.",
+        "Que las series sean largas.",
+        "Que los mensajes tarden.",
+        "Que nadie vea series."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "un personaje cuya principal virtud es la paciencia despierte tanta admiración"
+      },
+      {
+       "s": "¿Qué reflejaría este fenómeno para algunos sociólogos?",
+       "o": [
+        "Un cansancio colectivo ante la prisa.",
+        "Un interés por la historia.",
+        "Una moda pasajera.",
+        "Un problema económico."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "refleja un cansancio colectivo ante la prisa"
+      },
+      {
+       "s": "¿Qué hacen los relatos lentos, según el último párrafo?",
+       "o": [
+        "Aburren a todos.",
+        "Exigen atención y recompensan la constancia.",
+        "Se olvidan pronto.",
+        "Solo gustan a los mayores."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "exigen atención y recompensan la constancia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Ver una serie histórica china con subtítulos puede resultar complicado al principio. {0}",
+    "Lo primero es no agobiarse con los nombres. {1} Hacerse un pequeño esquema con los personajes principales ayuda mucho.",
+    "También conviene informarse un poco sobre la época en que se ambienta la historia. {2}",
+    "No te preocupes si al principio el ritmo te parece lento. {3}",
+    "Por último, comenta los episodios con otros espectadores. {4}"
+   ],
+   "options": [
+    "Sin embargo, con algunos trucos, la experiencia puede ser mucho más agradable.",
+    "Aunque al principio parezcan todos iguales, en pocos episodios los distinguirás sin problema.",
+    "Así entenderás mejor las costumbres, los cargos y las relaciones de poder.",
+    "Muchas de estas series dedican los primeros capítulos a presentar el mundo y sus reglas.",
+    "Por mucho que hayas entendido, siempre habrá alguien que haya visto un detalle que a ti se te escapó.",
+    "Las series históricas siempre tienen finales tristes.",
+    "Es mejor no ver nunca series con subtítulos."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "转折：用一些技巧会好很多。"
+    },
+    {
+     "a": 1,
+     "e": "与“别被名字吓到”呼应。"
+    },
+    {
+     "a": 2,
+     "e": "了解时代背景的好处。"
+    },
+    {
+     "a": 3,
+     "e": "解释为什么开头节奏慢。"
+    },
+    {
+     "a": 4,
+     "e": "与“和别人讨论”呼应。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "aunque",
+    "por mucho que",
+    "a pesar de",
+    "si bien",
+    "pese a que",
+    "aun",
+    "por muy",
+    "sin embargo",
+    "porque",
+    "para que"
+   ],
+   "items": [
+    {
+     "s": "___ llovía, salimos a correr.",
+     "a": [
+      "Aunque",
+      "Pese a que"
+     ]
+    },
+    {
+     "s": "___ insistas, no voy a cambiar de opinión.",
+     "a": [
+      "Por mucho que"
+     ]
+    },
+    {
+     "s": "Llegó a tiempo ___ el tráfico.",
+     "a": [
+      "a pesar de"
+     ]
+    },
+    {
+     "s": "___ el libro es largo, se lee muy rápido.",
+     "a": [
+      "Si bien"
+     ]
+    },
+    {
+     "s": "___ sabiendo la verdad, no dijo nada.",
+     "a": [
+      "Aun"
+     ]
+    },
+    {
+     "s": "___ tarde que llegues, te esperaré.",
+     "a": [
+      "Por muy"
+     ]
+    },
+    {
+     "s": "Estudió mucho; ___, suspendió el examen.",
+     "a": [
+      "sin embargo"
+     ]
+    },
+    {
+     "s": "Te lo explico otra vez ___ lo entiendas bien.",
+     "a": [
+      "para que"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Mi abuelo era carpintero y, aunque nunca estudió arquitectura, sabía construir muebles sin usar un solo clavo. Cuando vimos juntos «藏海传», se emocionó al reconocer en la pantalla técnicas que él había aprendido de su padre.",
+    "Me explicó que en la arquitectura tradicional china las piezas de madera encajan unas con otras, de modo que la estructura resiste incluso a los terremotos. «Por muy moderno que sea el mundo, este conocimiento no debería perderse», me dijo.",
+    "Desde entonces, los domingos me enseña a hacer pequeñas piezas. Aunque todavía me salen torcidas, él dice que lo importante es tener paciencia.",
+    "<span style=\"float:right\">（虚构故事）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Qué sabía hacer el abuelo?",
+     "a": "Construir muebles sin usar ningún clavo."
+    },
+    {
+     "s": "¿Por qué se emocionó viendo la serie?",
+     "a": "Porque reconoció técnicas que había aprendido de su padre."
+    },
+    {
+     "s": "¿Qué ventaja tienen las estructuras de madera tradicionales, según él?",
+     "a": "Resisten incluso a los terremotos."
+    },
+    {
+     "s": "¿Qué le enseña ahora los domingos?",
+     "a": "A hacer pequeñas piezas de madera."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "“复仇”是许多影视作品的主题。请写一篇短文,谈谈你对这类故事的看法,内容包括:<br>(1) 你看过的一部相关作品(简要介绍);<br>(2) 这类故事为什么吸引人;<br>(3) 你认为它们传达了什么价值观,是否值得肯定。<br>请至少使用四个让步结构(aunque, por mucho que, a pesar de que, si bien, por muy … que)。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Historias de venganza",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "aunque + 陈述式 / 虚拟式",
+   "q": "1、2、6、10、12、13、15、16、20、21、24",
+   "r": "陈述式：说话人确认的事实；虚拟式：假设、未知或说话人认为不重要的信息；虚拟式过去时：与现实相反。",
+   "l": []
+  },
+  {
+   "t": "por mucho que / por muy … que / por más que",
+   "q": "3、7、14、18、21、24、44、48",
+   "r": "“无论多么……”，通常接虚拟式。",
+   "l": []
+  },
+  {
+   "t": "其他让步结构",
+   "q": "4、5、8、9、11、16、45、47",
+   "r": "a pesar de que, si bien, pese a（+ 原形/名词）, aun + 副动词, le guste o no。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la ambientación",
+   "n.f.",
+   "背景设定"
+  ],
+  [
+   "la venganza",
+   "n.f.",
+   "复仇"
+  ],
+  [
+   "impulsivo, -a",
+   "adj.",
+   "冲动的"
+  ],
+  [
+   "la contención",
+   "n.f.",
+   "克制"
+  ],
+  [
+   "la injusticia",
+   "n.f.",
+   "不公"
+  ],
+  [
+   "engancharse",
+   "v.",
+   "入迷"
+  ],
+  [
+   "el esquema",
+   "n.m.",
+   "图表，纲要"
+  ],
+  [
+   "la particularidad",
+   "n.f.",
+   "特别之处"
+  ],
+  [
+   "la intriga",
+   "n.f.",
+   "阴谋，悬念"
+  ],
+  [
+   "denso, -a",
+   "adj.",
+   "密集的，难懂的"
+  ],
+  [
+   "residir en",
+   "v.",
+   "在于"
+  ],
+  [
+   "reclamar",
+   "v.",
+   "要求，索回"
+  ],
+  [
+   "la virtud",
+   "n.f.",
+   "美德"
+  ],
+  [
+   "la inmediatez",
+   "n.f.",
+   "即时性"
+  ],
+  [
+   "agobiarse",
+   "v.",
+   "感到压力，发愁"
+  ],
+  [
+   "encajar",
+   "v.",
+   "嵌合，契合"
+  ]
+ ]
+}

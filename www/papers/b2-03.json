@@ -1,0 +1,744 @@
+{
+ "id": "b2-03",
+ "level": "B2",
+ "no": 3,
+ "title": "aespa：虚拟与现实之间",
+ "theme": "女团",
+ "focus": "被动语态：ser + 过去分词 / 被动 se / estar + 过去分词",
+ "minutes": 90,
+ "units": [
+  "b2-07",
+  "b2-10",
+  "b2-06"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "El grupo ___ por SM Entertainment en 2020.",
+     "o": [
+      "fue creado",
+      "fue creada",
+      "se creó por",
+      "estaba creado"
+     ],
+     "a": 0,
+     "e": "ser + 过去分词，与主语（el grupo）性数一致：fue creado。"
+    },
+    {
+     "s": "Las entradas ___ en menos de una hora.",
+     "o": [
+      "fueron vendidas",
+      "fue vendida",
+      "fueron vendido",
+      "estaban vendiendo"
+     ],
+     "a": 0,
+     "e": "被动语态：分词与 las entradas 一致。"
+    },
+    {
+     "s": "En Corea ___ muchos álbumes físicos cada año.",
+     "o": [
+      "se venden",
+      "se vende",
+      "son vendido",
+      "venden se"
+     ],
+     "a": 0,
+     "e": "被动 se + 复数主语。"
+    },
+    {
+     "s": "Cuando llegamos, el escenario ya ___ montado.",
+     "o": [
+      "estaba",
+      "era",
+      "fue",
+      "había"
+     ],
+     "a": 0,
+     "e": "estar + 过去分词：表示结果状态。"
+    },
+    {
+     "s": "La gira ___ anunciada oficialmente en abril.",
+     "o": [
+      "fue",
+      "estuvo",
+      "se",
+      "era"
+     ],
+     "a": 0,
+     "e": "强调动作：ser + 过去分词。"
+    },
+    {
+     "s": "Los avatares ___ diseñados por un equipo de artistas digitales.",
+     "o": [
+      "fueron",
+      "estuvieron",
+      "se fueron",
+      "habían"
+     ],
+     "a": 0,
+     "e": "被动语态 + por 引出施事者。"
+    },
+    {
+     "s": "El concierto ___ por millones de personas en todo el mundo.",
+     "o": [
+      "fue visto",
+      "se vio por",
+      "estuvo visto",
+      "fue vista"
+     ],
+     "a": 0,
+     "e": "有施事者时多用 ser + 过去分词；se 被动一般不接 por。"
+    },
+    {
+     "s": "La puerta del recinto ___ cerrada cuando llegamos.",
+     "o": [
+      "ya estaba",
+      "ya era",
+      "ya fue",
+      "ya se"
+     ],
+     "a": 0,
+     "e": "状态：estaba cerrada。"
+    },
+    {
+     "s": "___ que el nuevo álbum tendrá diez canciones.",
+     "o": [
+      "Se rumorea",
+      "Es rumoreado",
+      "Está rumoreado",
+      "Se rumorean"
+     ],
+     "a": 0,
+     "e": "无人称 se：Se rumorea que…"
+    },
+    {
+     "s": "Las letras ___ escritas en coreano e inglés.",
+     "o": [
+      "están",
+      "son estado",
+      "se están",
+      "han siendo"
+     ],
+     "a": 0,
+     "e": "描述结果状态：están escritas。"
+    },
+    {
+     "s": "El récord ___ superado el año pasado.",
+     "o": [
+      "fue",
+      "era",
+      "estuvo",
+      "se fue"
+     ],
+     "a": 0,
+     "e": "具体时间的动作：fue superado。"
+    },
+    {
+     "s": "Los premios ___ entregados el próximo sábado.",
+     "o": [
+      "serán",
+      "estarán",
+      "fueron",
+      "son sido"
+     ],
+     "a": 0,
+     "e": "将来的被动：serán + 过去分词。"
+    },
+    {
+     "s": "Se ___ a las fans más jóvenes que vinieran acompañadas.",
+     "o": [
+      "pidió",
+      "pidieron",
+      "pedía a",
+      "pedido"
+     ],
+     "a": 0,
+     "e": "无人称 se + 第三人称单数，宾语是人（a las fans）。"
+    },
+    {
+     "s": "Este tipo de contenido ___ ser consumido con moderación.",
+     "o": [
+      "debe",
+      "deben",
+      "debido",
+      "es debido"
+     ],
+     "a": 0,
+     "e": "情态动词 + ser + 过去分词：debe ser consumido。"
+    },
+    {
+     "s": "El vídeo ha ___ visto más de cien millones de veces.",
+     "o": [
+      "sido",
+      "estado",
+      "siendo",
+      "ser"
+     ],
+     "a": 0,
+     "e": "现在完成时被动：ha sido visto。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "aespa {0} por SM Entertainment en noviembre de 2020 con un concepto innovador: cada miembro tiene un «doble» digital llamado «ae», que vive en un universo virtual. Al principio, la idea {1} con escepticismo por parte de algunos críticos, que la consideraban demasiado complicada.",
+    "Sin embargo, con el tiempo el grupo demostró que la música {2} por encima del concepto. Canciones como «Next Level», «Supernova» o «Whiplash» {3} millones de veces, y en 2025 el grupo {4} «Grupo del Año» en los premios Billboard Women in Music.",
+    "En mayo de 2026 {5} su segundo álbum completo, «LEMONADE», y poco después {6} los detalles de una gira mundial que comenzó en Seúl en agosto. Según su agencia, el espectáculo {7} pensado para mezclar la realidad física con efectos visuales digitales.",
+    "Hoy en día, el uso de avatares y personajes virtuales {8} cada vez más en la industria del entretenimiento. Algunos expertos advierten, no obstante, de que esta tecnología debe {9} con transparencia, para que el público sepa en todo momento qué es real y qué no."
+   ],
+   "items": [
+    {
+     "o": [
+      "fue creado",
+      "fue creada",
+      "se creó",
+      "estaba creado"
+     ],
+     "a": 0,
+     "e": "ser + 过去分词，与 aespa（grupo，阳性）一致。"
+    },
+    {
+     "o": [
+      "fue recibida",
+      "fue recibido",
+      "estaba recibida",
+      "se recibieron"
+     ],
+     "a": 0,
+     "e": "与 la idea 一致：fue recibida。"
+    },
+    {
+     "o": [
+      "estaba",
+      "era",
+      "fue",
+      "se"
+     ],
+     "a": 0,
+     "e": "estar por encima de = 高于（状态）。"
+    },
+    {
+     "o": [
+      "han sido reproducidas",
+      "han sido reproducido",
+      "han estado reproducidas",
+      "se ha reproducido"
+     ],
+     "a": 0,
+     "e": "现在完成时被动，分词与 canciones 一致。"
+    },
+    {
+     "o": [
+      "fue elegido",
+      "fue elegida",
+      "estuvo elegido",
+      "se eligieron"
+     ],
+     "a": 0,
+     "e": "与 el grupo 一致：fue elegido。"
+    },
+    {
+     "o": [
+      "se publicó",
+      "se publicaron",
+      "fue publicada",
+      "estaba publicado"
+     ],
+     "a": 0,
+     "e": "被动 se + 单数主语（su segundo álbum）。"
+    },
+    {
+     "o": [
+      "se anunciaron",
+      "se anunció",
+      "fue anunciado",
+      "estaban anunciado"
+     ],
+     "a": 0,
+     "e": "被动 se + 复数主语（los detalles）。"
+    },
+    {
+     "o": [
+      "está",
+      "es",
+      "fue",
+      "se"
+     ],
+     "a": 0,
+     "e": "estar pensado para = 旨在……（状态）。"
+    },
+    {
+     "o": [
+      "se extiende",
+      "se extienden",
+      "es extendida",
+      "está extendiendo"
+     ],
+     "a": 0,
+     "e": "extenderse（自复动词）：el uso se extiende。"
+    },
+    {
+     "o": [
+      "ser utilizada",
+      "ser utilizado",
+      "estar utilizada",
+      "utilizarse ya"
+     ],
+     "a": 0,
+     "e": "debe + ser + 过去分词，与 esta tecnología 一致。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "数字分身",
+     "imgQuery": "digital avatar hologram concert",
+     "body": [
+      "Desde su debut con «Black Mamba» en 2020, aespa ha sido presentado como un grupo que existe en dos mundos: el real y el virtual. Cada integrante —Karina, Giselle, Winter y Ningning— tiene un avatar, y la historia de ese universo ha sido desarrollada a través de vídeos, letras y actuaciones.",
+      "Al principio, el concepto fue recibido con cierta confusión. Con los años, sin embargo, ha sido valorado como una de las propuestas más originales del K-pop reciente.",
+      "En 2026, el grupo publicó «LEMONADE», su primer álbum completo en dos años, y emprendió una gira por Asia, América y Europa que se prolongará hasta febrero de 2027."
+     ],
+     "items": [
+      {
+       "s": "¿Qué caracteriza el concepto de aespa?",
+       "o": [
+        "Cantar solo en inglés.",
+        "Existir en un mundo real y otro virtual.",
+        "No tener coreografías.",
+        "Tener diez miembros."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "un grupo que existe en dos mundos"
+      },
+      {
+       "s": "¿Cómo fue recibido el concepto al principio?",
+       "o": [
+        "Con entusiasmo total.",
+        "Con cierta confusión.",
+        "Con indiferencia.",
+        "Con prohibiciones."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "fue recibido con cierta confusión"
+      },
+      {
+       "s": "¿Cómo ha sido valorado con los años?",
+       "o": [
+        "Como un error.",
+        "Como una de las propuestas más originales.",
+        "Como algo aburrido.",
+        "Como una copia."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "ha sido valorado como una de las propuestas más originales"
+      },
+      {
+       "s": "¿Hasta cuándo se prolongará la gira?",
+       "o": [
+        "Hasta diciembre de 2026.",
+        "Hasta febrero de 2027.",
+        "Hasta mayo de 2026.",
+        "No se dice."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "se prolongará hasta febrero de 2027"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "虚拟偶像",
+     "imgQuery": "virtual idol screen animation",
+     "body": [
+      "Los cantantes virtuales no son una novedad: desde hace más de una década, en Japón y China se organizan conciertos de personajes digitales que son proyectados en el escenario. Lo que ha cambiado es la tecnología, que permite crear figuras cada vez más realistas.",
+      "Estas figuras son diseñadas por equipos de ilustradores, programadores y músicos, y sus voces pueden ser generadas por ordenador o prestadas por cantantes reales. Para las empresas, tienen una ventaja evidente: no se cansan, no envejecen y no protagonizan escándalos.",
+      "Para muchos fans, sin embargo, lo que se busca en un artista es precisamente su humanidad: sus errores, sus emociones y su evolución. Por eso, los proyectos más exitosos suelen combinar lo virtual con personas reales."
+     ],
+     "items": [
+      {
+       "s": "¿Qué ha cambiado en el mundo de los cantantes virtuales?",
+       "o": [
+        "El público.",
+        "La tecnología.",
+        "Los precios.",
+        "Los países."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "Lo que ha cambiado es la tecnología"
+      },
+      {
+       "s": "¿Quién diseña estas figuras?",
+       "o": [
+        "Los fans.",
+        "Equipos de ilustradores, programadores y músicos.",
+        "Los cantantes reales.",
+        "Nadie."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "son diseñadas por equipos de ilustradores, programadores y músicos"
+      },
+      {
+       "s": "¿Qué ventaja tienen para las empresas?",
+       "o": [
+        "Son más baratas de vestir.",
+        "No se cansan, no envejecen y no protagonizan escándalos.",
+        "Hablan todos los idiomas.",
+        "No necesitan música."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "no se cansan, no envejecen y no protagonizan escándalos"
+      },
+      {
+       "s": "¿Qué buscan muchos fans en un artista?",
+       "o": [
+        "La perfección.",
+        "Su humanidad.",
+        "Su dinero.",
+        "Su tecnología."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "lo que se busca en un artista es precisamente su humanidad"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "深度伪造警示",
+     "imgQuery": "deepfake warning screen",
+     "body": [
+      "El desarrollo de la inteligencia artificial ha hecho posible que se creen vídeos en los que una persona parece decir o hacer cosas que nunca ha dicho ni hecho. Estos contenidos, conocidos como «deepfakes», han sido utilizados en ocasiones para difundir noticias falsas o para dañar la imagen de famosos.",
+      "En varios países ya se han aprobado leyes que obligan a indicar claramente cuándo un contenido ha sido generado por inteligencia artificial. Además, muchas plataformas han desarrollado herramientas para detectarlos.",
+      "Los expertos recomiendan a los usuarios desconfiar de los vídeos sorprendentes que no son publicados por fuentes oficiales y comprobar siempre su origen antes de compartirlos."
+     ],
+     "items": [
+      {
+       "s": "¿Qué son los «deepfakes»?",
+       "o": [
+        "Videojuegos.",
+        "Vídeos falsos en los que alguien parece decir o hacer cosas que no ha hecho.",
+        "Canciones antiguas.",
+        "Fotos de conciertos."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "vídeos en los que una persona parece decir o hacer cosas que nunca ha dicho ni hecho"
+      },
+      {
+       "s": "¿Para qué han sido utilizados en ocasiones?",
+       "o": [
+        "Para enseñar idiomas.",
+        "Para difundir noticias falsas o dañar la imagen de famosos.",
+        "Para vender entradas.",
+        "Para ayudar a los artistas."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "para difundir noticias falsas o para dañar la imagen de famosos"
+      },
+      {
+       "s": "¿Qué obligan algunas leyes?",
+       "o": [
+        "A prohibir la IA.",
+        "A indicar cuándo un contenido ha sido generado por IA.",
+        "A pagar más impuestos.",
+        "A borrar todas las redes."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "indicar claramente cuándo un contenido ha sido generado por inteligencia artificial"
+      },
+      {
+       "s": "¿Qué recomiendan los expertos?",
+       "o": [
+        "Compartir todo rápidamente.",
+        "Comprobar el origen antes de compartir.",
+        "No usar internet.",
+        "Creer en todo lo que se ve."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "comprobar siempre su origen antes de compartirlos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Detrás de cada vídeo musical de K-pop se esconde un enorme trabajo técnico. {0}",
+    "Antes del rodaje, se escribe un guion y se dibujan todas las escenas. {1}",
+    "Durante la grabación, cada coreografía es repetida decenas de veces desde distintos ángulos. {2}",
+    "Después llega la posproducción. {3}",
+    "Finalmente, el vídeo es revisado por la agencia antes de ser publicado. {4}"
+   ],
+   "options": [
+    "Muchas personas desconocen cuántos profesionales participan en él.",
+    "Así, el equipo sabe exactamente qué planos se necesitarán cada día.",
+    "Por eso una sola escena puede llevar una jornada completa de trabajo.",
+    "Es en esta fase cuando se añaden los efectos digitales y se corrige el color.",
+    "Solo entonces se fija la fecha de estreno y se anuncia a los fans.",
+    "Los vídeos musicales siempre se graban en un solo día.",
+    "Los fans no pueden ver los vídeos en internet."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "总起：很多人不知道有多少专业人员参与。"
+    },
+    {
+     "a": 1,
+     "e": "解释分镜的作用。"
+    },
+    {
+     "a": 2,
+     "e": "解释为什么一个场景要拍一整天。"
+    },
+    {
+     "a": 3,
+     "e": "后期制作的内容。"
+    },
+    {
+     "a": 4,
+     "e": "审核之后才确定上线日期。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "ser",
+    "estar",
+    "se",
+    "por",
+    "fue",
+    "fueron",
+    "han sido",
+    "serán",
+    "estaba",
+    "es"
+   ],
+   "items": [
+    {
+     "s": "Los resultados ___ publicados mañana en la web.",
+     "a": [
+      "serán"
+     ]
+    },
+    {
+     "s": "El libro ___ escrito por una autora argentina en 1990.",
+     "a": [
+      "fue"
+     ]
+    },
+    {
+     "s": "Cuando llegué, la tienda ya ___ cerrada.",
+     "a": [
+      "estaba"
+     ]
+    },
+    {
+     "s": "Aquí ___ habla español y catalán.",
+     "a": [
+      "se"
+     ]
+    },
+    {
+     "s": "Las fotos ___ tomadas por un fotógrafo profesional.",
+     "a": [
+      "fueron"
+     ]
+    },
+    {
+     "s": "Este cuadro fue pintado ___ Picasso.",
+     "a": [
+      "por"
+     ]
+    },
+    {
+     "s": "Hasta ahora, tres de las canciones ___ traducidas al chino.",
+     "a": [
+      "han sido"
+     ]
+    },
+    {
+     "s": "El museo ___ visitado cada año por miles de turistas.",
+     "a": [
+      "es"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Este año, el club de K-pop de nuestro instituto fue invitado a participar en una feria de tecnología. Nuestro proyecto consistía en crear un avatar digital que pudiera bailar la coreografía de una canción de aespa.",
+    "El diseño fue realizado por dos compañeras de Bachillerato artístico, y los movimientos fueron capturados con la cámara de un móvil mientras yo bailaba. Lo más difícil fue que el avatar no pareciera un robot: los primeros intentos fueron recibidos con muchas risas.",
+    "Al final, el proyecto fue premiado con una mención especial por su creatividad. Lo mejor, sin embargo, fue descubrir cuántas personas se necesitan para que algo «virtual» parezca vivo.",
+    "<span style=\"float:right\">（虚构经历）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿A qué fue invitado el club de K-pop?",
+     "a": "A participar en una feria de tecnología."
+    },
+    {
+     "s": "¿En qué consistía el proyecto?",
+     "a": "En crear un avatar digital que pudiera bailar una coreografía de aespa."
+    },
+    {
+     "s": "¿Qué fue lo más difícil?",
+     "a": "Que el avatar no pareciera un robot."
+    },
+    {
+     "s": "¿Qué consiguió el proyecto al final?",
+     "a": "Una mención especial por su creatividad."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "越来越多的娱乐内容由虚拟形象或人工智能参与制作。请写一篇短文,谈谈你的看法,内容包括:<br>(1) 你接触过的虚拟偶像或 AI 内容;<br>(2) 这种技术的优点和风险;<br>(3) 你认为应该如何规范或使用它。<br>请至少使用四处被动结构(ser + 过去分词 / 被动 se / estar + 过去分词)。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Lo real y lo virtual",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "ser + 过去分词",
+   "q": "1、2、5、6、7、11、12、14、15、16、17、19、20、24",
+   "r": "强调动作的被动语态，分词与主语性数一致；施事者用 por 引出：fue creado por SM。",
+   "l": []
+  },
+  {
+   "t": "被动 se 与无人称 se",
+   "q": "3、9、13、21、22、23",
+   "r": "口语中更常用：se venden álbumes；无人称：se rumorea que, se pidió a las fans…",
+   "l": []
+  },
+  {
+   "t": "estar + 过去分词",
+   "q": "4、8、10、18、43",
+   "r": "表示动作完成后的状态：estaba montado, está pensado para。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "innovador, -a",
+   "adj.",
+   "创新的"
+  ],
+  [
+   "el escepticismo",
+   "n.m.",
+   "怀疑态度"
+  ],
+  [
+   "por encima de",
+   "短语",
+   "高于"
+  ],
+  [
+   "reproducir",
+   "v.",
+   "播放；复制"
+  ],
+  [
+   "el espectáculo",
+   "n.m.",
+   "演出"
+  ],
+  [
+   "emprender",
+   "v.",
+   "开始，着手"
+  ],
+  [
+   "prolongarse",
+   "v.",
+   "延续"
+  ],
+  [
+   "proyectar",
+   "v.",
+   "投影"
+  ],
+  [
+   "envejecer",
+   "v.",
+   "变老"
+  ],
+  [
+   "el escándalo",
+   "n.m.",
+   "丑闻"
+  ],
+  [
+   "la humanidad",
+   "n.f.",
+   "人性；人类"
+  ],
+  [
+   "dañar",
+   "v.",
+   "损害"
+  ],
+  [
+   "aprobar una ley",
+   "短语",
+   "通过法律"
+  ],
+  [
+   "detectar",
+   "v.",
+   "检测"
+  ],
+  [
+   "desconfiar de",
+   "v.",
+   "不信任"
+  ],
+  [
+   "la posproducción",
+   "n.f.",
+   "后期制作"
+  ]
+ ]
+}

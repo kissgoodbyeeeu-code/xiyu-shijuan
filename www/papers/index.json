@@ -678,5 +678,78 @@
    ]
   }
  ],
- "B2": []
+ "B2": [
+  {
+   "id": "b2-01",
+   "no": 1,
+   "title": "BLACKPINK：个人与团体之间",
+   "theme": "女团",
+   "focus": "虚拟式过去时与过去完成时",
+   "units": [
+    "b2-01",
+    "b2-02",
+    "b2-10"
+   ]
+  },
+  {
+   "id": "b2-02",
+   "no": 2,
+   "title": "《藏海传》：复仇与隐忍",
+   "theme": "国剧",
+   "focus": "让步从句：aunque, por mucho que, a pesar de que, si bien",
+   "units": [
+    "b2-04",
+    "b2-05",
+    "b2-10"
+   ]
+  },
+  {
+   "id": "b2-03",
+   "no": 3,
+   "title": "aespa：虚拟与现实之间",
+   "theme": "女团",
+   "focus": "被动语态：ser + 过去分词 / 被动 se / estar + 过去分词",
+   "units": [
+    "b2-07",
+    "b2-10",
+    "b2-06"
+   ]
+  },
+  {
+   "id": "b2-04",
+   "no": 4,
+   "title": "《鱿鱼游戏》之后：韩剧如何改变世界",
+   "theme": "韩剧",
+   "focus": "话语标记与正式写作",
+   "units": [
+    "b2-10",
+    "b2-07",
+    "b2-05"
+   ]
+  },
+  {
+   "id": "b2-05",
+   "no": 5,
+   "title": "侯明昊与《入青云》：一部仙侠剧的诞生",
+   "theme": "明星",
+   "focus": "转述引语进阶：时态、指示词与命令的转换",
+   "units": [
+    "b2-08",
+    "b2-10",
+    "b2-01"
+   ]
+  },
+  {
+   "id": "b2-06",
+   "no": 6,
+   "title": "LE SSERAFIM：“我无所畏惧”",
+   "theme": "女团",
+   "focus": "原因与目的从句：como, puesto que, dado que, a fin de que, con el objetivo de",
+   "units": [
+    "b2-05",
+    "b2-04",
+    "b2-10"
+   ]
+  }
+ ]
 }
