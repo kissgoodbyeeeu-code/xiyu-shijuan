@@ -604,6 +604,42 @@
     "b1-10",
     "b1-08"
    ]
+  },
+  {
+   "id": "b1-13",
+   "no": 13,
+   "title": "ITZY：“舞台女王”的 TUNNEL VISION",
+   "theme": "女团",
+   "focus": "关系从句进阶：lo que, el/la que, donde, cuyo",
+   "units": [
+    "b1-08",
+    "b1-07",
+    "b1-01"
+   ]
+  },
+  {
+   "id": "b1-14",
+   "no": 14,
+   "title": "张凌赫：从《少女大人》到《逐玉》",
+   "theme": "明星",
+   "focus": "评价句中的虚拟式：me parece…que, es increíble que, me sorprende que",
+   "units": [
+    "b1-05",
+    "b1-04",
+    "b1-06"
+   ]
+  },
+  {
+   "id": "b1-15",
+   "no": 15,
+   "title": "ILLIT：《BREAK EVEN》冲进 Billboard 200 前十",
+   "theme": "女团",
+   "focus": "让步与目的：aunque, a pesar de que, para que, sin que",
+   "units": [
+    "b1-04",
+    "b1-05",
+    "b1-03"
+   ]
   }
  ],
  "B2": []

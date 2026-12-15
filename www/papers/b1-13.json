@@ -1,0 +1,756 @@
+{
+ "id": "b1-13",
+ "level": "B1",
+ "no": 13,
+ "title": "ITZY：“舞台女王”的 TUNNEL VISION",
+ "theme": "女团",
+ "focus": "关系从句进阶：lo que, el/la que, donde, cuyo",
+ "minutes": 90,
+ "units": [
+  "b1-08",
+  "b1-07",
+  "b1-01"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "ITZY es un grupo ___ actuaciones son famosas en todo el mundo.",
+     "o": [
+      "cuyas",
+      "cuyos",
+      "que sus",
+      "quien"
+     ],
+     "a": 0,
+     "e": "cuyo 与后面的名词（actuaciones）性数一致：cuyas。"
+    },
+    {
+     "s": "El estadio ___ empezó la gira está en Seúl.",
+     "o": [
+      "donde",
+      "que",
+      "quien",
+      "cuyo"
+     ],
+     "a": 0,
+     "e": "地点：donde = en el que。"
+    },
+    {
+     "s": "___ más me gusta de ITZY es su energía.",
+     "o": [
+      "Lo que",
+      "El que",
+      "Que",
+      "Cual"
+     ],
+     "a": 0,
+     "e": "中性 lo que 作主语。"
+    },
+    {
+     "s": "Yeji es la miembro ___ más admiro.",
+     "o": [
+      "a la que",
+      "que la",
+      "cuya",
+      "donde"
+     ],
+     "a": 0,
+     "e": "admirar a alguien：a la que / a quien。"
+    },
+    {
+     "s": "Los países ___ visitaron son muchísimos.",
+     "o": [
+      "que",
+      "quienes",
+      "cuyos",
+      "donde"
+     ],
+     "a": 0,
+     "e": "指物 que（visitar 的宾语）。"
+    },
+    {
+     "s": "Esa es la canción con ___ ganaron su primer premio.",
+     "o": [
+      "la que",
+      "que",
+      "lo que",
+      "cuya"
+     ],
+     "a": 0,
+     "e": "介词 + la que。"
+    },
+    {
+     "s": "Tengo una amiga ___ hermano trabaja en JYP.",
+     "o": [
+      "cuyo",
+      "cuya",
+      "que su",
+      "quien"
+     ],
+     "a": 0,
+     "e": "cuyo + hermano（阳性单数）。"
+    },
+    {
+     "s": "No entiendo ___ quieres decir.",
+     "o": [
+      "lo que",
+      "que",
+      "el que",
+      "cual"
+     ],
+     "a": 0,
+     "e": "“你想说的”：lo que。"
+    },
+    {
+     "s": "El día ___ las conocí fue el más feliz de mi vida.",
+     "o": [
+      "en que",
+      "donde",
+      "cuyo",
+      "quien"
+     ],
+     "a": 0,
+     "e": "时间：en que / que。"
+    },
+    {
+     "s": "Las fans, ___ llevaban horas esperando, gritaron al verlas.",
+     "o": [
+      "que",
+      "cuyas",
+      "lo que",
+      "donde"
+     ],
+     "a": 0,
+     "e": "非限定从句指人：que / quienes。"
+    },
+    {
+     "s": "Ellas cantaron en Londres, ___ fue un sueño para muchos fans europeos.",
+     "o": [
+      "lo que",
+      "que",
+      "la que",
+      "cual"
+     ],
+     "a": 0,
+     "e": "指代前面整件事：lo que。"
+    },
+    {
+     "s": "El escenario sobre ___ bailaron era enorme.",
+     "o": [
+      "el que",
+      "que",
+      "lo que",
+      "quien"
+     ],
+     "a": 0,
+     "e": "介词 sobre + el que。"
+    },
+    {
+     "s": "Chaeryeong, ___ debut en solitario fue en noviembre, es muy talentosa.",
+     "o": [
+      "cuyo",
+      "cuya",
+      "que su",
+      "la que"
+     ],
+     "a": 0,
+     "e": "cuyo + debut（阳性）。"
+    },
+    {
+     "s": "Todo ___ necesitas para el concierto está en esta lista.",
+     "o": [
+      "lo que",
+      "que",
+      "el que",
+      "cuanto que"
+     ],
+     "a": 0,
+     "e": "todo lo que。"
+    },
+    {
+     "s": "___ quiera comprar entradas debe registrarse antes.",
+     "o": [
+      "Quien",
+      "Que",
+      "Lo que",
+      "Cuyo"
+     ],
+     "a": 0,
+     "e": "泛指的人：Quien。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "ITZY es un grupo de chicas de JYP Entertainment {0} miembros son Yeji, Lia, Ryujin, Chaeryeong y Yuna. Por la fuerza de sus coreografías, en Corea las llaman «las reinas de la actuación».",
+    "En noviembre de 2025 publicaron el mini álbum «TUNNEL VISION», con el {1} también dieron nombre a su tercera gira mundial. La gira comenzó en febrero de 2026 en el Jamsil Indoor Stadium de Seúl, {2} el grupo dio tres conciertos seguidos.",
+    "Después viajaron a Australia y Nueva Zelanda, y más tarde a varias ciudades asiáticas. En septiembre actuaron en Londres, {3} emocionó a muchos fans europeos, y el último concierto fue en Singapur, a principios de octubre.",
+    "Además, en junio fueron cabezas de cartel del festival Mawazine, en Rabat (Marruecos), {4} demostró que su público es realmente internacional.",
+    "Mi prima, {5} habitación está llena de pósteres de ITZY, fue a uno de los conciertos de Asia. Me dijo que {6} más le impresionó fue la energía de las chicas: «Bailaban como si fuera el primer día». Lo único {7} no le gustó fue la cola, {8} duró casi cinco horas. Ahora está ahorrando para el próximo concierto, {9} fecha todavía no se sabe."
+   ],
+   "items": [
+    {
+     "o": [
+      "cuyos",
+      "cuyas",
+      "que sus",
+      "los que"
+     ],
+     "a": 0,
+     "e": "cuyo + miembros（阳性复数）。"
+    },
+    {
+     "o": [
+      "que",
+      "cual",
+      "quien",
+      "lo que"
+     ],
+     "a": 0,
+     "e": "con el que：el 已给出。"
+    },
+    {
+     "o": [
+      "donde",
+      "que",
+      "cuyo",
+      "quien"
+     ],
+     "a": 0,
+     "e": "地点：donde。"
+    },
+    {
+     "o": [
+      "lo que",
+      "que",
+      "la que",
+      "cuyo"
+     ],
+     "a": 0,
+     "e": "指代“在伦敦演出”这件事：lo que。"
+    },
+    {
+     "o": [
+      "lo que",
+      "que",
+      "el que",
+      "cuyo"
+     ],
+     "a": 0,
+     "e": "指代前面整件事：lo que。"
+    },
+    {
+     "o": [
+      "cuya",
+      "cuyo",
+      "que su",
+      "la que"
+     ],
+     "a": 0,
+     "e": "cuya + habitación（阴性）。"
+    },
+    {
+     "o": [
+      "lo que",
+      "que",
+      "el que",
+      "quien"
+     ],
+     "a": 0,
+     "e": "lo que más le impresionó。"
+    },
+    {
+     "o": [
+      "que",
+      "lo que",
+      "cual",
+      "cuyo"
+     ],
+     "a": 0,
+     "e": "Lo único que…"
+    },
+    {
+     "o": [
+      "que",
+      "lo que",
+      "donde",
+      "cuya"
+     ],
+     "a": 0,
+     "e": "非限定从句修饰 la cola：que。"
+    },
+    {
+     "o": [
+      "cuya",
+      "cuyo",
+      "que su",
+      "la que"
+     ],
+     "a": 0,
+     "e": "cuya + fecha（阴性）。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "舞蹈练习室",
+     "imgQuery": "dance practice room mirror",
+     "body": [
+      "ITZY debutó en 2019 con la canción «DALLA DALLA» y ese mismo año ganó varios premios a mejor artista nuevo. Desde entonces ha publicado tres álbumes de estudio y más de diez mini álbumes.",
+      "Lo que más destaca la crítica es su forma de actuar en directo: coreografías difíciles, mucha energía y una voz estable incluso mientras bailan. Por eso, muchos medios coreanos las llaman «reinas de la actuación».",
+      "Su tercera gira mundial, «TUNNEL VISION», que empezó en Seúl en febrero de 2026, terminó en Singapur en octubre. Poco después, Chaeryeong anunció su debut como solista."
+     ],
+     "items": [
+      {
+       "s": "¿Con qué canción debutó ITZY?",
+       "o": [
+        "«DALLA DALLA».",
+        "«TUNNEL VISION».",
+        "«Motto».",
+        "«LOVE DIVE»."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "debutó en 2019 con la canción «DALLA DALLA»"
+      },
+      {
+       "s": "¿Qué destaca la crítica?",
+       "o": [
+        "Sus vídeos.",
+        "Su forma de actuar en directo.",
+        "Sus letras.",
+        "Su ropa."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "Lo que más destaca la crítica es su forma de actuar en directo"
+      },
+      {
+       "s": "¿Dónde terminó la gira «TUNNEL VISION»?",
+       "o": [
+        "En Seúl.",
+        "En Londres.",
+        "En Singapur.",
+        "En Rabat."
+       ],
+       "a": 2,
+       "e": "第三段。",
+       "ev": "terminó en Singapur en octubre"
+      },
+      {
+       "s": "¿Qué anunció Chaeryeong?",
+       "o": [
+        "Que dejaba el grupo.",
+        "Su debut como solista.",
+        "Una película.",
+        "Un libro."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "Chaeryeong anunció su debut como solista"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "摩洛哥音乐节",
+     "imgQuery": "morocco festival stage night",
+     "body": [
+      "Mawazine es un gran festival de música que se celebra cada año en Rabat, la capital de Marruecos. Por su escenario han pasado artistas de todo el mundo, desde estrellas del pop hasta cantantes árabes tradicionales.",
+      "En junio de 2026, ITZY fue uno de los grupos principales del festival. Para muchos espectadores, que nunca habían visto un concierto de K-pop, fue una auténtica sorpresa.",
+      "Para muchos medios, su presencia en el festival demostró que el K-pop ya tiene un público importante en el norte de África, algo que pocos esperaban hace unos años."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde se celebra Mawazine?",
+       "o": [
+        "En Casablanca.",
+        "En Rabat.",
+        "En Madrid.",
+        "En El Cairo."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "se celebra cada año en Rabat"
+      },
+      {
+       "s": "¿Qué tipo de artistas actúan allí?",
+       "o": [
+        "Solo cantantes árabes.",
+        "Artistas de todo el mundo.",
+        "Solo grupos de K-pop.",
+        "Solo DJ."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "han pasado artistas de todo el mundo"
+      },
+      {
+       "s": "¿Qué fue el concierto para muchos espectadores?",
+       "o": [
+        "Una decepción.",
+        "Una auténtica sorpresa.",
+        "Algo normal.",
+        "Un concierto aburrido."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "fue una auténtica sorpresa"
+      },
+      {
+       "s": "Según muchos medios, ¿qué demostró su presencia en el festival?",
+       "o": [
+        "Que el K-pop tiene un público importante en el norte de África.",
+        "Que el festival era pequeño.",
+        "Que ITZY vive en Marruecos.",
+        "Que el K-pop no interesa a nadie."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "el K-pop ya tiene un público importante en el norte de África"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "自信",
+     "imgQuery": "confident girl mirror smile",
+     "body": [
+      "Desde su debut, ITZY ha cantado muchas canciones cuyo mensaje es el mismo: quererse a uno mismo tal como es. Para muchas adolescentes, este mensaje ha sido muy importante.",
+      "Según una psicóloga, lo que necesitan los jóvenes no es escuchar que son perfectos, sino aprender a aceptar sus defectos. «Las canciones que hablan de autoestima ayudan, pero lo que de verdad cambia las cosas es el apoyo de las personas con las que convives», explica.",
+      "Por eso recomienda a los padres que escuchen la música que gusta a sus hijos: puede ser una buena forma de empezar una conversación."
+     ],
+     "items": [
+      {
+       "s": "¿Cuál es el mensaje de muchas canciones de ITZY?",
+       "o": [
+        "Ser famoso.",
+        "Quererse a uno mismo tal como es.",
+        "Ganar dinero.",
+        "Estudiar mucho."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "quererse a uno mismo tal como es"
+      },
+      {
+       "s": "Según la psicóloga, ¿qué necesitan los jóvenes?",
+       "o": [
+        "Escuchar que son perfectos.",
+        "Aprender a aceptar sus defectos.",
+        "Más canciones.",
+        "Menos amigos."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "aprender a aceptar sus defectos"
+      },
+      {
+       "s": "¿Qué es lo que de verdad cambia las cosas?",
+       "o": [
+        "Las canciones.",
+        "El apoyo de las personas cercanas.",
+        "Los conciertos.",
+        "Las redes sociales."
+       ],
+       "a": 1,
+       "e": "第二段引语。",
+       "ev": "el apoyo de las personas con las que convives"
+      },
+      {
+       "s": "¿Qué recomienda a los padres?",
+       "o": [
+        "Prohibir la música.",
+        "Escuchar la música que gusta a sus hijos.",
+        "Comprar entradas.",
+        "Aprender a bailar."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "recomienda a los padres que escuchen la música que gusta a sus hijos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Si quieres aprender coreografías de K-pop, no hace falta que vayas a una academia cara. {0}",
+    "Primero, elige una canción cuyo ritmo no sea demasiado rápido. {1}",
+    "Después, busca un vídeo de práctica en el que se vea a las artistas de espaldas o en espejo. {2}",
+    "Divide la coreografía en partes pequeñas y repite cada una hasta que te salga sin pensar. {3}",
+    "Por último, grábate. {4} ¡Y sobre todo, diviértete!"
+   ],
+   "options": [
+    "Lo que necesitas es paciencia, un espejo y un poco de espacio.",
+    "Las canciones lentas son las que mejor funcionan para empezar.",
+    "Así podrás copiar los movimientos sin confundir la derecha y la izquierda.",
+    "Lo que parece imposible el primer día será fácil en una semana.",
+    "Verte en vídeo es la mejor forma de descubrir lo que tienes que mejorar.",
+    "Las academias de baile cierran en verano.",
+    "ITZY nunca ha publicado vídeos de práctica."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "总起：不需要贵的舞蹈学校，需要的是……"
+    },
+    {
+     "a": 1,
+     "e": "解释为什么选慢节奏的歌。"
+    },
+    {
+     "a": 2,
+     "e": "镜像视频的好处。"
+    },
+    {
+     "a": 3,
+     "e": "与“分段重复”呼应。"
+    },
+    {
+     "a": 4,
+     "e": "录像的作用。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "que",
+    "quien",
+    "donde",
+    "lo que",
+    "cuyo",
+    "cuya",
+    "el que",
+    "la que",
+    "los que",
+    "cuyos"
+   ],
+   "items": [
+    {
+     "s": "La chica ___ madre es profesora se sienta a mi lado.",
+     "a": [
+      "cuya"
+     ]
+    },
+    {
+     "s": "Es el parque ___ ensayamos los sábados.",
+     "a": [
+      "donde"
+     ]
+    },
+    {
+     "s": "No sé ___ pasó ayer en clase.",
+     "a": [
+      "lo que"
+     ]
+    },
+    {
+     "s": "El cantante ___ canciones escucho siempre es de Corea.",
+     "a": [
+      "cuyas"
+     ]
+    },
+    {
+     "s": "El chico con ___ hablaste es mi primo.",
+     "a": [
+      "el que",
+      "quien"
+     ]
+    },
+    {
+     "s": "Los libros ___ me prestaste son muy interesantes.",
+     "a": [
+      "que"
+     ]
+    },
+    {
+     "s": "Es una escritora ___ libro me cambió la vida.",
+     "a": [
+      "cuyo"
+     ]
+    },
+    {
+     "s": "Esa es la razón por ___ no vine.",
+     "a": [
+      "la que"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Laura tiene dieciséis años y es la capitana de un grupo de baile K-pop de su instituto. El grupo, cuyo nombre es «MIDNIGHT», tiene seis miembros y ensaya tres tardes a la semana en el gimnasio del centro.",
+    "Este año participaron en un concurso nacional donde tenían que bailar una canción de ITZY. Lo que más les costó fue sincronizar los movimientos: cada una tenía un ritmo diferente. Pero la profesora de educación física, a la que pidieron ayuda, les enseñó a contar los tiempos en voz alta.",
+    "Al final quedaron segundas. «Lo importante no fue el premio, sino lo que aprendimos juntas», dice Laura.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Cuántos miembros tiene el grupo de Laura?",
+     "a": "Seis."
+    },
+    {
+     "s": "¿Dónde ensaya el grupo?",
+     "a": "En el gimnasio del instituto."
+    },
+    {
+     "s": "¿Qué fue lo más difícil para ellas?",
+     "a": "Sincronizar los movimientos."
+    },
+    {
+     "s": "¿Qué fue lo importante para Laura?",
+     "a": "Lo que aprendieron juntas, no el premio."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "请写一篇短文,介绍一个对你很重要的地方(比如练舞的地方、家附近的咖啡馆、学校的某个角落),内容包括:<br>(1) 这个地方在哪里,是什么样子;<br>(2) 你在那里做什么、和谁一起;<br>(3) 它为什么对你重要。<br>请至少使用五个关系代词,其中包括 lo que、donde 和 cuyo/cuya。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Un lugar especial para mí",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "cuyo / cuya / cuyos / cuyas",
+   "q": "1、7、13、16、21、25、43、46、49",
+   "r": "表示所属“……的”，与后面被拥有的名词性数一致：un grupo cuyas actuaciones…",
+   "l": []
+  },
+  {
+   "t": "lo que",
+   "q": "3、8、11、14、19、20、22、23、45",
+   "r": "中性关系代词，指代事物或整句：Lo que más me gusta es…；…, lo que emocionó a muchos fans。",
+   "l": []
+  },
+  {
+   "t": "介词 + 冠词 + que / donde",
+   "q": "2、4、6、9、12、18、44、47、50",
+   "r": "con el que, sobre el que, a la que, por la que；地点 donde。",
+   "l": []
+  },
+  {
+   "t": "quien 泛指",
+   "q": "15",
+   "r": "Quien quiera… = 任何想……的人。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la actuación",
+   "n.f.",
+   "表演，舞台",
+   "Sus actuaciones son famosas."
+  ],
+  [
+   "seguido, -a",
+   "adj.",
+   "连续的",
+   "Tres conciertos seguidos."
+  ],
+  [
+   "el cabeza de cartel",
+   "n.m.",
+   "压轴艺人",
+   "Fueron cabezas de cartel."
+  ],
+  [
+   "la cola",
+   "n.f.",
+   "排队的队伍",
+   "La cola duró cinco horas."
+  ],
+  [
+   "estable",
+   "adj.",
+   "稳定的",
+   "Una voz estable."
+  ],
+  [
+   "el / la solista",
+   "n.",
+   "独唱歌手，solo 歌手",
+   "Su debut como solista."
+  ],
+  [
+   "auténtico, -a",
+   "adj.",
+   "真正的",
+   "Fue una auténtica sorpresa."
+  ],
+  [
+   "la autoestima",
+   "n.f.",
+   "自尊，自信",
+   "Canciones sobre autoestima."
+  ],
+  [
+   "el defecto",
+   "n.m.",
+   "缺点",
+   "Aceptar sus defectos."
+  ],
+  [
+   "convivir",
+   "v.",
+   "共同生活",
+   "Las personas con las que convives."
+  ],
+  [
+   "de espaldas",
+   "短语",
+   "背对着",
+   "Se ve a las artistas de espaldas."
+  ],
+  [
+   "sincronizar",
+   "v.",
+   "同步",
+   "Sincronizar los movimientos."
+  ],
+  [
+   "la capitana",
+   "n.f.",
+   "队长",
+   "Es la capitana del grupo."
+  ],
+  [
+   "costar",
+   "v.",
+   "难以……；花费",
+   "Lo que más les costó…"
+  ]
+ ]
+}
