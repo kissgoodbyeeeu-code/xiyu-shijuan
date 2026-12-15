@@ -1,0 +1,751 @@
+{
+ "id": "b1-07",
+ "level": "B1",
+ "no": 7,
+ "title": "aespa：《LEMONADE》与 SYNK 巡演",
+ "theme": "女团",
+ "focus": "无人称 se 与被动 se",
+ "minutes": 90,
+ "units": [
+  "b1-09",
+  "b1-01",
+  "b1-07"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "En Corea ___ mucho K-pop en la radio.",
+     "o": [
+      "se escucha",
+      "se escuchan",
+      "escucha se",
+      "se escuchamos"
+     ],
+     "a": 0,
+     "e": "被动 se + 单数主语（K-pop）：se escucha。"
+    },
+    {
+     "s": "Las entradas ___ en mayo por internet.",
+     "o": [
+      "se vendieron",
+      "se vendió",
+      "vendieron se",
+      "se vendían a"
+     ],
+     "a": 0,
+     "e": "被动 se + 复数主语 las entradas：se vendieron。"
+    },
+    {
+     "s": "¿Cómo ___ «aespa»? ¿Con «e» o con «æ»?",
+     "o": [
+      "se escribe",
+      "se escriben",
+      "escribe se",
+      "se escribo"
+     ],
+     "a": 0,
+     "e": "无人称/被动：se escribe。"
+    },
+    {
+     "s": "En los conciertos no ___ entrar con comida.",
+     "o": [
+      "se puede",
+      "se pueden",
+      "puede se",
+      "se podemos"
+     ],
+     "a": 0,
+     "e": "无人称 se + 第三人称单数：se puede + 原形。"
+    },
+    {
+     "s": "Desde el escenario ___ a miles de fans con lightsticks.",
+     "o": [
+      "se veía",
+      "se veían",
+      "veían se",
+      "se vemos"
+     ],
+     "a": 0,
+     "e": "人作宾语（a miles de fans）时用无人称单数：se veía a…"
+    },
+    {
+     "s": "___ que el nuevo álbum tendrá diez canciones.",
+     "o": [
+      "Se dice",
+      "Se dicen",
+      "Dice se",
+      "Se decimos"
+     ],
+     "a": 0,
+     "e": "“据说”：Se dice que…"
+    },
+    {
+     "s": "En esta tienda ___ álbumes de K-pop.",
+     "o": [
+      "se venden",
+      "se vende",
+      "venden se",
+      "se vendemos"
+     ],
+     "a": 0,
+     "e": "复数主语：se venden álbumes。"
+    },
+    {
+     "s": "Aquí ___ muy bien: el sonido es perfecto.",
+     "o": [
+      "se oye",
+      "se oyen",
+      "oye se",
+      "se oímos"
+     ],
+     "a": 0,
+     "e": "无人称：se oye bien。"
+    },
+    {
+     "s": "El tour ___ en Seúl y terminará en París.",
+     "o": [
+      "empezará",
+      "se empezarán",
+      "se empiezan",
+      "empezarán"
+     ],
+     "a": 0,
+     "e": "这里 el tour 是主语，主动语态：empezará。"
+    },
+    {
+     "s": "En España ___ a cenar muy tarde.",
+     "o": [
+      "se suele",
+      "se suelen",
+      "suelen se",
+      "se solemos"
+     ],
+     "a": 0,
+     "e": "无人称 se + soler：se suele cenar。"
+    },
+    {
+     "s": "Las letras de las canciones ___ en coreano e inglés.",
+     "o": [
+      "se escribieron",
+      "se escribió",
+      "escribieron se",
+      "se escribía"
+     ],
+     "a": 0,
+     "e": "复数主语 las letras：se escribieron。"
+    },
+    {
+     "s": "Cuando ___ bien, se aprende rápido.",
+     "o": [
+      "se estudia",
+      "se estudian",
+      "estudia se",
+      "se estudiamos"
+     ],
+     "a": 0,
+     "e": "无人称：cuando se estudia bien。"
+    },
+    {
+     "s": "—¿Se puede hacer fotos? —No, aquí no ___.",
+     "o": [
+      "se permite",
+      "se permiten",
+      "permite se",
+      "se permitimos"
+     ],
+     "a": 0,
+     "e": "无人称：no se permite。"
+    },
+    {
+     "s": "En el festival ___ más de cien mil personas.",
+     "o": [
+      "se reunieron",
+      "se reunió",
+      "reunieron se",
+      "se reunía"
+     ],
+     "a": 0,
+     "e": "reunirse 是自复动词，主语 personas 复数。"
+    },
+    {
+     "s": "Este producto ___ en Corea.",
+     "o": [
+      "se fabrica",
+      "se fabrican",
+      "fabrica se",
+      "se fabricamos"
+     ],
+     "a": 0,
+     "e": "被动 se + 单数主语。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "aespa es un grupo de cuatro chicas de SM Entertainment: Karina, Giselle, Winter y Ningning. El 29 de mayo de 2026 {0} su segundo álbum completo, «LEMONADE», con diez canciones. Era su primer álbum completo en dos años, después de «Armageddon».",
+    "Poco antes, {1} los detalles de su nueva gira mundial, «SYNK : COMPLæXITY». Al principio solo {2} una parte del nombre: «SYNK : ____æ____». En las redes {3} muchas teorías sobre las letras que faltaban.",
+    "La gira empezó el 7 de agosto en Seúl y {4} que termine el 2 de febrero de 2027 en París, después de pasar por Asia, América y Europa. Antes de la gira, el grupo actuó por primera vez en un festival: Lollapalooza, en Chicago.",
+    "En mi ciudad, la noticia {5} con mucha emoción. En el instituto no {6} de otra cosa durante una semana. Mi amiga Irene dice que en su casa ya {7} «LEMONADE» a todas horas, y que hasta su abuela {8} la coreografía. Yo solo espero que algún día {9} entradas para un concierto suyo en España."
+   ],
+   "items": [
+    {
+     "o": [
+      "publicaron",
+      "se publicaron",
+      "publicó se",
+      "publicaban"
+     ],
+     "a": 0,
+     "e": "主语 aespa（她们）主动发布：publicaron。"
+    },
+    {
+     "o": [
+      "se anunciaron",
+      "se anunció",
+      "anunciaron se",
+      "se anunciaba"
+     ],
+     "a": 0,
+     "e": "被动 se + 复数主语 los detalles。"
+    },
+    {
+     "o": [
+      "se reveló",
+      "se revelaron",
+      "reveló se",
+      "se revelamos"
+     ],
+     "a": 0,
+     "e": "被动 se + 单数主语 una parte。"
+    },
+    {
+     "o": [
+      "se compartieron",
+      "se compartió",
+      "compartió se",
+      "se compartimos"
+     ],
+     "a": 0,
+     "e": "被动 se + 复数主语 muchas teorías。"
+    },
+    {
+     "o": [
+      "se espera",
+      "se esperan",
+      "espera se",
+      "se esperamos"
+     ],
+     "a": 0,
+     "e": "无人称 se espera que…（预计）。"
+    },
+    {
+     "o": [
+      "se recibió",
+      "se recibieron",
+      "recibió se",
+      "se recibían"
+     ],
+     "a": 0,
+     "e": "被动 se + 单数主语 la noticia。"
+    },
+    {
+     "o": [
+      "se habló",
+      "se hablaron",
+      "habló se",
+      "se hablamos"
+     ],
+     "a": 0,
+     "e": "无人称：no se habló de otra cosa。"
+    },
+    {
+     "o": [
+      "se escucha",
+      "se escuchan",
+      "escucha se",
+      "se escuchamos"
+     ],
+     "a": 0,
+     "e": "被动 se + 单数主语 «LEMONADE»。"
+    },
+    {
+     "o": [
+      "se sabe",
+      "se saben",
+      "sabe se",
+      "se sabemos"
+     ],
+     "a": 0,
+     "e": "saberse algo = 背熟：su abuela se sabe la coreografía。"
+    },
+    {
+     "o": [
+      "se pongan a la venta",
+      "se pone a la venta",
+      "pongan se",
+      "se ponemos"
+     ],
+     "a": 0,
+     "e": "esperar que + 虚拟式；主语 entradas 复数。"
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "柠檬与舞台",
+     "imgQuery": "lemon yellow stage concert",
+     "body": [
+      "«LEMONADE», el segundo álbum completo de aespa, salió el 29 de mayo de 2026. Contiene diez canciones y, según la prensa, tiene un sonido más seguro y maduro que sus trabajos anteriores.",
+      "El grupo llegó a este álbum después de una etapa de grandes éxitos: el mini álbum «Whiplash», el single «Dirty Work» y el mini álbum «Rich Man». En 2025, además, fue elegido «Grupo del Año» en los premios Billboard Women in Music.",
+      "Desde su debut en 2020 con «Black Mamba», aespa se ha distinguido por un concepto original que mezcla el mundo real con un universo virtual."
+     ],
+     "items": [
+      {
+       "s": "¿Cuántas canciones tiene «LEMONADE»?",
+       "o": [
+        "Seis.",
+        "Ocho.",
+        "Diez.",
+        "Doce."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "Contiene diez canciones"
+      },
+      {
+       "s": "Según la prensa, ¿cómo es el sonido del álbum?",
+       "o": [
+        "Más infantil.",
+        "Más seguro y maduro.",
+        "Igual que antes.",
+        "Muy triste."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "tiene un sonido más seguro y maduro"
+      },
+      {
+       "s": "¿Qué premio ganó el grupo en 2025?",
+       "o": [
+        "Mejor Canción en los Grammy.",
+        "Grupo del Año en Billboard Women in Music.",
+        "Mejor Actriz.",
+        "Mejor Vídeo del Año."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "fue elegido «Grupo del Año»"
+      },
+      {
+       "s": "¿Por qué se ha distinguido aespa desde su debut?",
+       "o": [
+        "Por cantar solo en inglés.",
+        "Por un concepto que mezcla lo real y lo virtual.",
+        "Por no bailar.",
+        "Por tener diez miembros."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "un concepto original que mezcla el mundo real con un universo virtual"
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "音乐节",
+     "imgQuery": "music festival crowd summer",
+     "body": [
+      "Lollapalooza es uno de los festivales de música más famosos de Estados Unidos. Se celebra cada verano en el Grant Park de Chicago y en él se presentan artistas de pop, rock, rap y música electrónica.",
+      "En los últimos años se han visto cada vez más grupos de K-pop en su cartel. En 2026, aespa actuó en el festival el 2 de agosto: fue la primera vez que el grupo participó en un festival de este tipo.",
+      "Para muchos espectadores que no conocían a aespa, fue una sorpresa. En las redes se publicaron miles de comentarios positivos sobre su espectáculo, sus visuales y su energía en el escenario."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde se celebra Lollapalooza?",
+       "o": [
+        "En Nueva York.",
+        "En el Grant Park de Chicago.",
+        "En Los Ángeles.",
+        "En Seúl."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "Se celebra cada verano en el Grant Park de Chicago"
+      },
+      {
+       "s": "¿Qué ha cambiado en los últimos años?",
+       "o": [
+        "Hay más grupos de K-pop.",
+        "Ya no hay rock.",
+        "Es gratis.",
+        "Se celebra en invierno."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "se han visto cada vez más grupos de K-pop en su cartel"
+      },
+      {
+       "s": "¿Qué tuvo de especial la actuación de aespa?",
+       "o": [
+        "Fue su primer festival de este tipo.",
+        "Fue su último concierto.",
+        "Cantaron con BTS.",
+        "Fue en Corea."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "fue la primera vez que el grupo participó en un festival"
+      },
+      {
+       "s": "¿Cómo reaccionó el público en las redes?",
+       "o": [
+        "Muy mal.",
+        "Con miles de comentarios positivos.",
+        "Nadie habló del concierto.",
+        "Pidieron que se cancelara."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "se publicaron miles de comentarios positivos"
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "虚拟形象",
+     "imgQuery": "avatar digital twin hologram",
+     "body": [
+      "En el universo de aespa, cada miembro tiene un avatar llamado «ae». Al principio, muchas personas no entendían bien el concepto: ¿cómo se puede tener un «yo» digital?",
+      "Hoy esta idea ya no parece tan extraña. Se calcula que millones de personas usan avatares en videojuegos, redes sociales o reuniones virtuales. En muchas aplicaciones se puede elegir la ropa, la cara y hasta la voz del avatar.",
+      "Algunos expertos advierten de que no se debe confundir la identidad digital con la real. «Se puede jugar con un avatar, pero no se debe olvidar quién eres fuera de la pantalla», explica un psicólogo."
+     ],
+     "items": [
+      {
+       "s": "¿Qué es «ae» en el universo de aespa?",
+       "o": [
+        "Una canción.",
+        "Un avatar de cada miembro.",
+        "Un premio.",
+        "Una ciudad."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "cada miembro tiene un avatar llamado «ae»"
+      },
+      {
+       "s": "¿Qué pensaban muchas personas al principio?",
+       "o": [
+        "Que el concepto era fácil.",
+        "Que no entendían bien el concepto.",
+        "Que era aburrido.",
+        "Que era real."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "muchas personas no entendían bien el concepto"
+      },
+      {
+       "s": "¿Qué se puede elegir en muchas aplicaciones?",
+       "o": [
+        "El precio.",
+        "La ropa, la cara y la voz del avatar.",
+        "El país.",
+        "La edad real."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "se puede elegir la ropa, la cara y hasta la voz del avatar"
+      },
+      {
+       "s": "¿Qué advierten algunos expertos?",
+       "o": [
+        "Que los avatares son peligrosos.",
+        "Que no se debe confundir la identidad digital con la real.",
+        "Que hay que dejar los videojuegos.",
+        "Que los avatares son caros."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "no se debe confundir la identidad digital con la real"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "¿Cómo se prepara una gira mundial de K-pop? Mucha gente piensa que solo se trata de cantar y bailar. {0}",
+    "Primero, se elige el repertorio. {1} Normalmente se mezclan éxitos antiguos con canciones del nuevo álbum.",
+    "Después se diseña el escenario. {2} Por eso cada detalle se revisa muchas veces antes del primer concierto.",
+    "Mientras tanto, se ensaya durante meses. {3}",
+    "Por último, se organiza el viaje de todo el equipo: técnicos, bailarines, maquilladores y cocineros. {4} ¡Es casi como mover una pequeña ciudad!"
+   ],
+   "options": [
+    "Sin embargo, detrás de cada concierto se esconde un trabajo enorme.",
+    "Se decide qué canciones se van a interpretar y en qué orden.",
+    "Las luces, las pantallas y los efectos se coordinan con la música al segundo.",
+    "Se practican las coreografías hasta que salen perfectas.",
+    "En algunas giras viajan más de cien personas.",
+    "Las entradas se venden siempre en un minuto.",
+    "Se dice que el K-pop nació en Japón."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "与“很多人以为只是唱跳”形成转折。"
+    },
+    {
+     "a": 1,
+     "e": "解释“选曲目”。"
+    },
+    {
+     "a": 2,
+     "e": "解释舞台设计的复杂性，引出 Por eso。"
+    },
+    {
+     "a": 3,
+     "e": "与“排练几个月”呼应。"
+    },
+    {
+     "a": 4,
+     "e": "与“像移动一座小城市”呼应。"
+    }
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "hablar",
+    "vender",
+    "poder",
+    "necesitar",
+    "decir",
+    "buscar",
+    "alquilar",
+    "prohibir",
+    "abrir",
+    "celebrar"
+   ],
+   "items": [
+    {
+     "s": "En esta tienda ___ camisetas de todos los grupos.",
+     "a": [
+      "se venden"
+     ]
+    },
+    {
+     "s": "___ camarero con experiencia. Llamar al 600 123 456.",
+     "a": [
+      "Se busca",
+      "Se necesita"
+     ]
+    },
+    {
+     "s": "En Latinoamérica ___ español y portugués, principalmente.",
+     "a": [
+      "se hablan"
+     ]
+    },
+    {
+     "s": "___ piso cerca de la universidad. Precio razonable.",
+     "a": [
+      "Se alquila"
+     ]
+    },
+    {
+     "s": "En el museo ___ hacer fotos con flash.",
+     "a": [
+      "se prohíbe"
+     ]
+    },
+    {
+     "s": "¿Cómo ___ «gracias» en coreano?",
+     "a": [
+      "se dice"
+     ]
+    },
+    {
+     "s": "Las puertas del estadio ___ a las seis de la tarde.",
+     "a": [
+      "se abren",
+      "se abrirán",
+      "se abrieron"
+     ]
+    },
+    {
+     "s": "En España, el Año Nuevo ___ con doce uvas.",
+     "a": [
+      "se celebra"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Este verano trabajé como voluntaria en un festival de música en Barcelona. Mi trabajo era informar al público: dónde se compraba la comida, dónde se recargaban los móviles y por dónde se salía en caso de emergencia.",
+    "Lo más difícil fue el primer día. Se esperaban 30.000 personas, pero llegaron casi 40.000 y las colas eran enormes. Aprendí que en un festival se necesita mucha paciencia y una buena sonrisa.",
+    "Como recompensa, los voluntarios podíamos ver gratis los conciertos de la noche. ¡Así se descubren grupos nuevos!",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Cuál era el trabajo de la narradora?",
+     "a": "Informar al público."
+    },
+    {
+     "s": "¿Cuántas personas se esperaban el primer día?",
+     "a": "Unas 30.000 personas."
+    },
+    {
+     "s": "¿Qué aprendió en el festival?",
+     "a": "Que se necesita mucha paciencia y una buena sonrisa."
+    },
+    {
+     "s": "¿Qué podían hacer gratis los voluntarios?",
+     "a": "Ver los conciertos de la noche."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "你的学校要举办一场 K-pop 主题的文化节,你负责写一份西班牙语介绍。请写一篇短文,内容包括:<br>(1) 活动的时间、地点;<br>(2) 活动中可以做什么(至少四项);<br>(3) 需要注意的规定。<br>请至少使用五处无人称 se 或被动 se 结构(se puede, se venden, no se permite…)。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Festival de cultura coreana",
+   "closing": "¡Os esperamos!"
+  }
+ ],
+ "points": [
+  {
+   "t": "被动 se",
+   "q": "1、2、7、11、15、17–21、24、43–45",
+   "r": "se + 第三人称动词，动词与“主语”（被做的事物）数一致：se vende una casa / se venden casas。",
+   "l": []
+  },
+  {
+   "t": "无人称 se",
+   "q": "3、4、5、6、8、10、12、13、22、23、47–49",
+   "r": "se + 第三人称单数，没有主语：se puede, se dice que, se espera que, no se permite；人作宾语时用 se + 单数 + a（se veía a miles de fans）。",
+   "l": []
+  },
+  {
+   "t": "se 的其他用法",
+   "q": "9、14、25",
+   "r": "注意区分：自复动词 reunirse；saberse algo（背熟）；主动语态 el tour empezará。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el repertorio",
+   "n.m.",
+   "曲目单",
+   "Se elige el repertorio."
+  ],
+  [
+   "revelar",
+   "v.",
+   "透露",
+   "Se reveló una parte del nombre."
+  ],
+  [
+   "la teoría",
+   "n.f.",
+   "猜测，理论",
+   "Se compartieron muchas teorías."
+  ],
+  [
+   "el cartel",
+   "n.m.",
+   "海报；演出阵容",
+   "En el cartel del festival."
+  ],
+  [
+   "maduro, -a",
+   "adj.",
+   "成熟的",
+   "Un sonido más maduro."
+  ],
+  [
+   "distinguirse",
+   "v.",
+   "以……著称",
+   "Se ha distinguido por su concepto."
+  ],
+  [
+   "el espectáculo",
+   "n.m.",
+   "表演",
+   "Un espectáculo increíble."
+  ],
+  [
+   "advertir",
+   "v.",
+   "警告，提醒",
+   "Los expertos advierten."
+  ],
+  [
+   "la identidad",
+   "n.f.",
+   "身份",
+   "La identidad digital."
+  ],
+  [
+   "ensayar",
+   "v.",
+   "排练",
+   "Se ensaya durante meses."
+  ],
+  [
+   "coordinar",
+   "v.",
+   "协调",
+   "Se coordinan con la música."
+  ],
+  [
+   "el voluntario",
+   "n.m.",
+   "志愿者",
+   "Trabajé como voluntaria."
+  ],
+  [
+   "recargar",
+   "v.",
+   "充电",
+   "Dónde se recargan los móviles."
+  ],
+  [
+   "la recompensa",
+   "n.f.",
+   "回报",
+   "Como recompensa…"
+  ]
+ ]
+}
