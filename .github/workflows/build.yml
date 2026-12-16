@@ -83,18 +83,30 @@ jobs:
         with: { xcode-version: latest-stable }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - name: Build unsigned IPA
-        timeout-minutes: 45
+      - name: Prepare iOS project
         run: |
-          exec > >(tee -a "$RUNNER_TEMP/build.log") 2>&1
-          set -o pipefail
           npm install
           if [ ! -d ios ]; then npx cap add ios; fi
           npx cap sync ios
           ICON=$(find ios/App/App/Assets.xcassets/AppIcon.appiconset -name '*.png' | head -1); if [ -n "$ICON" ]; then cp resources/icon.png "$ICON"; fi
+          ls ios/App; du -sh ios/App/App/public
+      - name: Resolve Swift packages
+        timeout-minutes: 12
+        run: |
           cd ios/App
           if [ -d App.xcworkspace ]; then TARGET="-workspace App.xcworkspace"; else TARGET="-project App.xcodeproj"; fi
-          xcodebuild $TARGET -scheme App -configuration Release -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/App.xcarchive" archive CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" -skipPackagePluginValidation -skipMacroValidation | grep -vE '^\s*(cd |export |/Applications|builtin-|    )' | cut -c1-240
+          xcodebuild $TARGET -scheme App -resolvePackageDependencies -scmProvider system -clonedSourcePackagesDirPath "$RUNNER_TEMP/spm" 2>&1 | tail -n 40
+      - name: Build unsigned IPA
+        timeout-minutes: 40
+        run: |
+          cd ios/App
+          if [ -d App.xcworkspace ]; then TARGET="-workspace App.xcworkspace"; else TARGET="-project App.xcodeproj"; fi
+          xcodebuild $TARGET -scheme App -configuration Release -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/App.xcarchive" archive \
+            -scmProvider system -clonedSourcePackagesDirPath "$RUNNER_TEMP/spm" -disableAutomaticPackageResolution \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" > "$RUNNER_TEMP/build.log" 2>&1 &
+          XB=$!
+          while kill -0 $XB 2>/dev/null; do sleep 60; echo "--- $(date +%T) $(wc -l < "$RUNNER_TEMP/build.log") lines"; tail -n 3 "$RUNNER_TEMP/build.log" | cut -c1-200; done
+          wait $XB; RC=$?; tail -n 25 "$RUNNER_TEMP/build.log" | cut -c1-240; [ $RC -eq 0 ] || exit $RC
           mkdir -p "$RUNNER_TEMP/Payload" && cp -R "$RUNNER_TEMP/App.xcarchive/Products/Applications/App.app" "$RUNNER_TEMP/Payload/"
           cd "$RUNNER_TEMP" && zip -qry XiyuShijuan.ipa Payload && ls -la XiyuShijuan.ipa
       - name: Publish IPA
