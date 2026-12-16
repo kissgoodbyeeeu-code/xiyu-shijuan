@@ -1,14 +1,15 @@
 {
  "id": "a1-16",
  "level": "A1",
- "no": 16,
+ "no": 9,
  "title": "《早春晴朗》特辑",
  "theme": "国剧",
  "focus": "一般现在时：规则动词",
  "minutes": 50,
  "units": [
   "a1-07",
-  "a1-10",
+  "a1-13",
+  "a1-06",
   "a1-05"
  ],
  "sections": [
@@ -199,7 +200,7 @@
     "«Early Spring» (《早春晴朗》) es una serie china de 2026. Los protagonistas son Sun Qian y Jing Boran. La historia está basada en una novela.",
     "Sun Qian es Shang Zhitao, una chica joven que {0} a Pekín para buscar trabajo. Ella {1} en una agencia de publicidad muy famosa.",
     "Jing Boran es Luan Nian, su jefe. Él es un genio, pero {2} palabras muy duras. Shang Zhitao {3} mucho y no {4} nunca.",
-    "Poco a poco, los dos se {5} y se ayudan. Mis amigas y yo {6} la serie juntas los viernes. ¿Y tú? ¿{7} series de oficina?"
+    "Poco a poco, los dos {5} juntos y forman un buen equipo. Mis amigas y yo {6} la serie juntas los viernes. ¿Y tú? ¿{7} series de oficina?"
    ],
    "items": [
     {
@@ -284,13 +285,13 @@
     },
     {
      "o": [
-      "comprende",
-      "comprenden",
-      "comprendemos",
-      "comprendo"
+      "trabaja",
+      "trabajan",
+      "trabajamos",
+      "trabajo"
      ],
      "a": 1,
-     "e": "los dos → se comprenden。",
+     "e": "los dos = ellos → trabajan。",
      "p": [
       1,
       0,
@@ -548,9 +549,9 @@
    ]
   },
   {
-   "t": "相互动作 se",
+   "t": "复数主语",
    "q": "16",
-   "r": "se comprenden, se ayudan：两人“互相”。",
+   "r": "los dos, mi madre y yo 等复数主语：动词用复数（trabajan, miramos）。",
    "l": []
   },
   {
@@ -634,5 +635,7 @@
    "Diseña carteles."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 3,
+ "li": 3
 }

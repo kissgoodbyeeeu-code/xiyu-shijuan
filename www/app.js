@@ -115,7 +115,7 @@ async function route() {
   const [v, arg] = (location.hash.slice(1) || 'home').split('/');
   leavePaper();
   document.body.classList.toggle('inpaper', v === 'paper');
-  const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt' || v === 'wu') ? 'learn' : v === 'wall' ? 'settings' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
+  const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt' || v === 'wu' || v === 'les') ? 'learn' : v === 'wall' ? 'settings' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
   document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.t === tv));
   $('#tind').style.transform = `translateX(${tn * 100}%)`;
   scrollTo(0, 0);
@@ -125,6 +125,7 @@ async function route() {
     else if (v === 'unit') await vUnit(arg);
     else if (v === 'vt') await vVocabTheme(arg);
     else if (v === 'wu') await vWordUnit(arg);
+    else if (v === 'les') await vLesson(arg);
     else if (v === 'wrong') await vWrong();
     else if (v === 'words') vWords();
     else if (v === 'settings') vSettings();
@@ -148,7 +149,7 @@ const I = {
   plug: '<path d="M9 2v6M15 2v6M7 8h10v4a5 5 0 0 1-10 0zM12 17v5"/>', spark: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/>',
   plus: '<path d="M12 5v14M5 12h14"/>', book: '<path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5zM13 4h5.5c.8 0 1.5.7 1.5 1.5v13c0 .8-.7 1.5-1.5 1.5H13z"/>',
   bookmark: '<path d="M6.5 3h11c.8 0 1.5.7 1.5 1.5V21l-7-4.2L5 21V4.5C5 3.7 5.7 3 6.5 3z"/>', star: '<path d="M12 3.2l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.6l-5.2 2.8 1-5.9L3.5 9.4l5.9-.8z"/>',
-  x: '<path d="M6 6l12 12M18 6L6 18"/>', chev: '<path d="M9 18l6-6-6-6"/>', crop: '<path d="M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14"/>', layers: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>', sync: '<path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.5 4.5L20 16M20 20v-4h-4"/>', down: '<path d="M6 9l6 6 6-6"/>'
+  x: '<path d="M6 6l12 12M18 6L6 18"/>', edit: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>', chev: '<path d="M9 18l6-6-6-6"/>', crop: '<path d="M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14"/>', layers: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>', sync: '<path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.5 4.5L20 16M20 20v-4h-4"/>', down: '<path d="M6 9l6 6 6-6"/>'
 };
 const ic = (n, cls = 'i') => `<svg class="${cls}" viewBox="0 0 24 24">${I[n]}</svg>`;
 const hap = (s = 'LIGHT') => { try { window.Capacitor?.Plugins?.Haptics?.impact({ style: s }); } catch {} };
@@ -235,8 +236,12 @@ async function swapIn(el, html, dir) {
   await new Promise(r => setTimeout(r, 160));
   el.innerHTML = html; el.classList.remove('sw-out-l', 'sw-out-r'); void el.offsetWidth; el.classList.add(dir > 0 ? 'sw-in-l' : 'sw-in-r');
 }
+const pName = p => p.les ? `第${CNN[p.les]}单元 · 第 ${p.li} 张` : `第 ${p.no} 卷`;
+const pNo = p => p.les ? `${p.les}-${p.li}` : pad2(p.no);
 async function shelfHtml(lv) {
   const idx = await getIndex(), list = (idx[lv] || []).map(p => ({ ...p, level: lv }));
+  const ld = await getLearn(lv);
+  if (ld.course) return courseShelf(lv, list, ld.course);
   const books = [];
   for (let i = 1; i <= PER; i++) {
     const p = list.find(x => x.no === i), no = pad2(i);
@@ -251,6 +256,23 @@ async function shelfHtml(lv) {
   const done = list.filter(p => S.rec[p.id]?.done).length;
   return `<div class="sec-h"><h2>${lv} 练习册</h2><span>已出 ${list.length} / ${PER} · 完成 ${done}</span></div><div class="shelf">${books.join('')}</div>`;
 }
+async function bookHtml(p, lv, i) {
+  const r = S.rec[p.id];
+  let foot;
+  if (r?.done && r.sc) foot = `<span class="score">${r.sc.tot}</span><span class="stx">${ic('check')}已完成</span>`;
+  else if (r && Object.keys(r.ans || {}).length) { const n = index(await getPaper(p.id)).K.length, a = Object.values(r.ans).filter(v => v !== '' && v != null).length; foot = `<div class="bar" style="--w:${a / n * 100}%"></div><span class="stx">${ic('clock')}进行中 ${a}/${n}</span>`; }
+  else { const need = (p.units || []).filter(u => !learned(u)).length; foot = `<span class="stx">${need ? `${ic('book')}建议先学 ${need} 个语法` : '未开始'}</span>`; }
+  return `<button class="book" style="--c:var(--${lv});--n:${i}" data-open="${esc(p.id)}"><span class="th">${esc(p.theme)}</span><span class="no">${pNo(p)}</span><h3>${esc(p.title)}</h3><span class="fc2">${esc(p.focus || '')}</span>${foot}</button>`;
+}
+async function courseShelf(lv, list, course) {
+  const done = list.filter(p => S.rec[p.id]?.done).length; let i = 0, out = '';
+  for (const c of course) {
+    const ps = c.p.map(id => list.find(p => p.id === id)).filter(Boolean), dn = ps.filter(p => S.rec[p.id]?.done).length;
+    const books = []; for (const p of ps) books.push(await bookHtml(p, lv, ++i));
+    out += `<button class="lesh" data-les="${lv}-${c.n}"><b>第${CNN[c.n]}单元</b><span>${esc(c.title)} · ${esc(c.zh)}</span><em>${dn}/${ps.length}</em>${ic('chev')}</button><div class="shelf">${books.join('')}</div>`;
+  }
+  return `<div class="sec-h"><h2>${lv} 单元试卷</h2><span>学完一个单元，做这个单元的 3 张卷 · 完成 ${done}/${list.length}</span></div>${out}`;
+}
 async function vHome() {
   const idx = await getIndex(), lv = S.lv; setLv(lv);
   const all = LV.flatMap(l => (idx[l] || []).map(p => ({ ...p, level: l })));
@@ -258,13 +280,14 @@ async function vHome() {
   const avg = doneAll.length ? Math.round(doneAll.reduce((a, r) => a + r.sc.tot, 0) / doneAll.length) : 0;
   const now = new Date(), h = now.getHours(), greet = h < 12 ? ['早上好', '¡Buenos días!'] : h < 19 ? ['下午好', '¡Buenas tardes!'] : ['晚上好', '¡Buenas noches!'];
   const doy = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 864e5), ph = PHR[doy % PHR.length];
+  await getWords(lv);
   const ld = await getLearn(lv), nu = ld.units.find(u => !learned(u.id)), ln = ld.units.filter(u => learned(u.id)).length;
   let hp = all.find(p => p.id === S.last && !S.rec[p.id]?.done) || all.find(p => p.level === lv && !S.rec[p.id]?.done) || all.find(p => !S.rec[p.id]?.done), hero;
   if (hp) {
     const n = index(await getPaper(hp.id)).K.length, r = S.rec[hp.id], a = r ? Object.values(r.ans || {}).filter(v => v !== '' && v != null).length : 0, f = a / n;
     const need = (hp.units || []).filter(u => !learned(u)).length;
     hero = `<button class="hero press" style="--lv:var(--${hp.level})" data-open="${esc(hp.id)}">
-      <div class="hp"><small>${ic(a ? 'clock' : 'spark')}${a ? '上次做到这里' : '下一张推荐'}</small><h3>${hp.level} 第 ${hp.no} 卷<br>${esc(hp.title)}</h3><p>${need && !a ? `考前建议先学 ${need} 个知识点` : esc(hp.focus || '')}</p><span class="go">${ic('play')}${a ? '继续作答' : '开始作答'}</span></div>
+      <div class="hp"><small>${ic(a ? 'clock' : 'spark')}${a ? '上次做到这里' : '下一张推荐'}</small><h3>${hp.level} ${pName(hp)}<br>${esc(hp.title)}</h3><p>${need && !a ? `考前建议先学 ${need} 个语法点` : esc(hp.focus || '')}</p><span class="go">${ic('play')}${a ? '继续作答' : '开始作答'}</span></div>
       <div class="hstack"><span></span><span></span><div class="ring"><svg viewBox="0 0 84 84"><circle class="bgc" cx="42" cy="42" r="36"/><circle class="fgc" cx="42" cy="42" r="36" data-f="${f}"/></svg><b>${Math.round(f * 100)}%</b></div></div></button>`;
   } else hero = `<div class="hero"><div class="hp"><small>${ic('check')}全部完成</small><h3>已出的卷子都做完啦</h3><p>新卷子上线后会出现在书架上</p></div></div>`;
   const kc = {};
@@ -275,7 +298,9 @@ async function vHome() {
   <div class="wrapc">
     <div class="st" style="--i:1">${hero}</div>
     <div class="bento">
-      <button class="glass bt b-learn st press" style="--i:2" data-go="#learn"><span class="bi" style="background:var(--lv)">${ic('book')}</span><b>${nu ? esc(nu.title) : '本级知识点已学完'}</b><small>${nu ? '下一课 · ' : ''}${lv} 已掌握 ${ln}/${ld.units.length}</small><i style="--w:${ln / ld.units.length * 100}%"></i></button>
+      ${ld.course ? (() => { const st = ld.course.map(c => lesStat(lv, c)), k = st.findIndex(x => !x.done), c = ld.course[k], dn = st.filter(x => x.done).length;
+        return `<button class="glass bt b-learn st press" style="--i:2" data-go="${c ? `#les/${lv}-${c.n}` : '#learn'}"><span class="bi" style="background:var(--lv)">${ic('book')}</span><b>${c ? `第${CNN[c.n]}单元 · ${esc(c.title)}` : `${lv} 全部学完`}</b><small>${c ? `学到这里 · ${Math.round(st[k].f * 100)}% · ` : ''}${lv} 单元 ${dn}/${ld.course.length}</small><i style="--w:${dn / ld.course.length * 100}%"></i></button>`; })()
+      : `<button class="glass bt b-learn st press" style="--i:2" data-go="#learn"><span class="bi" style="background:var(--lv)">${ic('book')}</span><b>${nu ? esc(nu.title) : '本级知识点已学完'}</b><small>${nu ? '下一课 · ' : ''}${lv} 已掌握 ${ln}/${ld.units.length}</small><i style="--w:${ln / ld.units.length * 100}%"></i></button>`}
       <div class="glass bt b-streak st" style="--i:3"><span class="bi" style="background:#ff7a1a">${ic('flame')}</span><b data-count="${streak()}">0</b><small>连续天数</small></div>
       <div class="glass bt b-avg st" style="--i:4"><span class="bi" style="background:#8b5cf6">${ic('spark')}</span><b data-count="${avg}">0</b><small>平均分 · 完成 ${doneAll.length}</small></div>
       <button class="glass bt b-wrong st press" style="--i:5" data-go="#wrong"><span class="bi" style="background:var(--red)">${ic('bookmark')}</span><b data-count="${Object.keys(S.wrong).length}">0</b><small>${weak.length ? '最弱：' + esc(weak[0][0]) : '错题'}</small></button>
@@ -320,9 +345,64 @@ async function learnDyn(lv) {
   <div class="sec-h"><h2>主题词汇</h2><span>${wn} 个词</span></div>
   <div class="vgrid">${d.vocab.map((t, i) => { const c = t.w.filter((_, j) => S.words[`L|${lv}|${i}|${j}`]).length; return `<button class="vcard press" style="--h:${i * 47}" data-vt="${lv}-${i}"><b>${esc(t.th)}</b><span>${t.w.length} 个词</span><i style="--w:${c / t.w.length * 100}%"></i><small>${c ? `已收藏 ${c}` : '点开学习'}</small></button>`; }).join('')}</div>`;
 }
+/* ---------- course (单元) ---------- */
+const wuOk = (lv, n) => (S.wu[`${lv}-${n}`]?.best || 0) >= 80;
+function lesStat(lv, c) {
+  const g = c.g.filter(learned).length, p = c.p.filter(id => S.rec[id]?.done).length, t = wuOk(lv, c.n);
+  return { g, p, t, done: t && g === c.g.length && p === c.p.length, f: ((t ? 1 : 0) + g / c.g.length + p / c.p.length) / 3 };
+}
+async function lessonOf(kind, id) {
+  for (const lv of LV) { const d = await getLearn(lv); const c = d.course?.find(c => (kind === 'g' ? c.g : c.p).includes(id)); if (c) return { lv, c }; }
+  return null;
+}
+async function courseDyn(lv, d) {
+  const wd = await getWords(lv);
+  const C = d.course, st = C.map(c => lesStat(lv, c)), n = st.filter(x => x.done).length, nx = C.find((c, i) => !st[i].done);
+  const wn = d.vocab.reduce((a, t) => a + t.w.length, 0);
+  return `<div class="glass lprog"><div class="ring sm"><svg viewBox="0 0 84 84"><circle class="bgc" cx="42" cy="42" r="36"/><circle class="fgc" cx="42" cy="42" r="36" data-f="${n / C.length}"/></svg><b>${n}<small>/${C.length}</small></b></div>
+    <div class="lp-t"><b>${lv} ${LVN[lv]}</b><span>${esc(wd?.intro || '每个单元：课文 → 单词 → 语法 → 单元试卷')}</span>${nx ? `<button class="sbtn pri" data-les="${lv}-${nx.n}">${ic('play')}${n || st.some(x => x.f > 0) ? '继续' : '开始'}：第${CNN[nx.n]}单元</button>` : `<span style="color:var(--green)">${ic('check')} ${lv} 全部学完！</span>`}</div></div>
+  <div class="sec-h"><h2>单元</h2><span>课文 · 语法 · 3 张试卷</span></div>
+  <div class="lesl">${C.map((c, i) => { const s2 = st[i], cur = nx && nx.n === c.n;
+    return `<button class="glass lesc press${s2.done ? ' ok' : ''}${cur ? ' cur' : ''}" data-les="${lv}-${c.n}" style="--i:${i}">
+      <span class="wnum"><small>Unidad</small><b>${c.n}</b></span>
+      <span class="lsc"><em>第${CNN[c.n]}单元${cur ? ' · 学到这里' : ''}</em><b>${esc(c.title)}</b><i>${esc(c.zh)}</i>
+        <span class="lsteps"><span class="${s2.t ? 'on' : ''}">${ic(s2.t ? 'check' : 'book')}课文</span><span class="${s2.g === c.g.length ? 'on' : ''}">${ic(s2.g === c.g.length ? 'check' : 'layers')}语法 ${s2.g}/${c.g.length}</span><span class="${s2.p === c.p.length ? 'on' : ''}">${ic(s2.p === c.p.length ? 'check' : 'edit')}试卷 ${s2.p}/${c.p.length}</span></span>
+        <i class="lbar" style="--w:${s2.f * 100}%"></i></span>${s2.done ? `<span class="wok">${ic('check')}</span>` : ic('chev')}</button>`; }).join('')}</div>
+  <div class="sec-h"><h2>拓展词汇</h2><span>${wn} 个词，按主题</span></div>
+  <div class="vgrid">${d.vocab.map((t, i) => { const c = t.w.filter((_, j) => S.words[`L|${lv}|${i}|${j}`]).length; return `<button class="vcard press" style="--h:${i * 47}" data-vt="${lv}-${i}"><b>${esc(t.th)}</b><span>${t.w.length} 个词</span><i style="--w:${c / t.w.length * 100}%"></i><small>${c ? `已收藏 ${c}` : '点开学习'}</small></button>`; }).join('')}</div>`;
+}
+async function vLesson(key) {
+  const [lv, n] = key.split('-'); setLv(lv);
+  const d = await getLearn(lv), C = d.course || [], i = C.findIndex(c => c.n === +n), c = C[i];
+  if (!c) { location.hash = '#learn'; return; }
+  const wd = await getWords(lv), wu = wd?.units.find(u => u.n === c.n), st = lesStat(lv, c), best = S.wu[`${lv}-${c.n}`]?.best;
+  const idx = await getIndex(), ps = c.p.map(id => (idx[lv] || []).find(p => p.id === id)).filter(Boolean).map(p => ({ ...p, level: lv }));
+  const books = []; for (const [j, p] of ps.entries()) books.push(await bookHtml(p, lv, j + 1));
+  const gs = c.g.map(id => d.units.find(u => u.id === id)).filter(Boolean);
+  const prev = C[i - 1], next = C[i + 1];
+  app.innerHTML = `<div class="view">
+  <header class="top"><div class="row"><button class="back" data-go="#learn" aria-label="返回">${ic('back')}</button><span class="chip">${lv}</span><h1>第${CNN[c.n]}单元</h1></div></header>
+  <div class="wrapc">
+    <div class="uhero st"><em>Unidad ${c.n} · ${st.done ? '已学完' : Math.round(st.f * 100) + '%'}</em><h2>${esc(c.title)}</h2><i>${esc(c.zh)}</i></div>
+    <div class="sec-h"><h2><span class="stepn">1</span>课文与单词</h2><span>读课文 → 记单词 → 自测 80 分过关</span></div>
+    ${wu ? `<button class="glass wunit press${st.t ? ' ok' : ''} st" data-wu="${lv}-${c.n}" style="--i:1"><span class="wnum"><small>Texto</small><b>${wu.texts.length}</b></span><span class="wt2"><em>${wu.texts.map(t => esc((t.t.split('·')[1] || t.t).trim())).join(' / ')}</em><b>${esc(wu.title)}</b><span class="wm">${unitWords(wu).length} 个词${best != null ? ` · 自测 ${best} 分` : ''}</span></span>${st.t ? `<span class="wok">${ic('check')}</span>` : ic('chev')}</button>` : '<div class="glass empty2"><b>课文编写中</b></div>'}
+    <div class="sec-h"><h2><span class="stepn">2</span>语法</h2><span>小测通过即掌握 · ${st.g}/${gs.length}</span></div>
+    <div class="glass list st" style="--i:2">${gs.map(u => `<button class="row rowbtn" data-unit="${u.id}"><span class="ic" style="background:${learned(u.id) ? 'var(--green)' : 'var(--lv)'}">${ic(learned(u.id) ? 'check' : 'layers')}</span><span class="lb">${esc(u.title)}<small>${esc(u.es)}${learned(u.id) ? ' · 已掌握' : ''}</small></span>${ic('chev')}</button>`).join('')}</div>
+    <div class="sec-h"><h2><span class="stepn">3</span>单元试卷</h2><span>完成 ${st.p}/${ps.length}</span></div>
+    <div class="shelf st" style="--i:3">${books.join('')}</div>
+    <div class="unav">${prev ? `<button class="sbtn" data-les="${lv}-${prev.n}">${ic('back')}第${CNN[prev.n]}单元</button>` : '<span></span>'}${next ? `<button class="sbtn" data-les="${lv}-${next.n}">第${CNN[next.n]}单元${ic('chev')}</button>` : ''}</div>
+  </div></div>`;
+}
 async function vLearn() {
   const lv = S.lv; setLv(lv);
   S.ltab ??= 'k';
+  const d0 = await getLearn(lv);
+  if (d0.course) {
+    app.innerHTML = `<div class="view"><header class="ph"><div class="tt"><small>Aprender</small><h1>学习</h1></div></header><div class="wrapc">
+    <div class="st" style="--i:1">${lvSeg(lv, 'data-llv')}</div>
+    <div id="ldyn" class="st" style="--i:2">${await learnTabHtml(lv)}</div></div></div>`;
+    ringGo(); return;
+  }
   app.innerHTML = `<div class="view"><header class="ph"><div class="tt"><small>Aprender</small><h1>学习</h1></div></header><div class="wrapc">
   <div class="seg2 glass st" id="ltab" style="--n:2;--x:${S.ltab === 'w' ? 1 : 0}"><span class="ind"></span><button data-ltab="k" aria-pressed="${S.ltab !== 'w'}">知识点</button><button data-ltab="w" aria-pressed="${S.ltab === 'w'}">课文单词</button></div>
   <div class="st" style="--i:1">${lvSeg(lv, 'data-llv')}</div>
@@ -331,11 +411,12 @@ async function vLearn() {
 }
 async function switchLearnLv(l) {
   const old = LV.indexOf(S.lv); if (l === S.lv) return;
+  if (!!(await getLearn(l)).course !== !!(await getLearn(S.lv)).course) { S.lv = l; save(); setLv(l); hap(); return vLearn(); }
   S.lv = l; save(); setLv(l); hap();
   slideLv(document.querySelector('.lvseg'), l, 'data-llv');
   await swapIn($('#ldyn'), await learnTabHtml(l), LV.indexOf(l) - old); ringGo();
 }
-const learnTabHtml = lv => S.ltab === 'w' ? wordsDyn(lv) : learnDyn(lv);
+const learnTabHtml = async lv => { const d = await getLearn(lv); return d.course ? courseDyn(lv, d) : S.ltab === 'w' ? wordsDyn(lv) : learnDyn(lv); };
 async function switchLTab(t) {
   if (S.ltab === t) return; const dir = t === 'w' ? 1 : -1; S.ltab = t; save(); hap();
   const sg = $('#ltab'); sg.style.setProperty('--x', t === 'w' ? 1 : 0); sg.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.ltab === t));
@@ -344,7 +425,17 @@ async function switchLTab(t) {
 
 /* ---------- textbook vocabulary (课文单词) ---------- */
 const WC = {};
-const getWords = async lv => { if (lv in WC) return WC[lv]; try { WC[lv] = JSON.parse(await getFile(`words/${lv.toLowerCase()}.json`)); } catch { WC[lv] = null; } return WC[lv]; };
+const getWords = async lv => {
+  if (lv in WC) return WC[lv];
+  try { WC[lv] = JSON.parse(await getFile(`words/${lv.toLowerCase()}.json`)); } catch { WC[lv] = null; }
+  const v = WC[lv]?.ver || 1; S.wuv ??= {};
+  if (WC[lv] && (S.wuv[lv] || 1) !== v) { // texts were rewritten: keep starred words, retire old index-based keys and lesson scores
+    for (const k of Object.keys(S.words)) if (k.startsWith(`U|${lv}|`)) { S.words['X' + k + '|' + (S.wuv[lv] || 1)] = S.words[k]; delete S.words[k]; }
+    for (const k of Object.keys(S.wu)) if (k.startsWith(lv + '-')) delete S.wu[k];
+    S.wuv[lv] = v; save();
+  }
+  return WC[lv];
+};
 const CNN = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二', '十三', '十四', '十五', '十六'];
 S.wu ??= {};
 const uKey = (lv, n, t, j) => `U|${lv}|${n}|${t}|${j}`;
@@ -367,8 +458,9 @@ async function vWordUnit(key) {
   const i = d.units.findIndex(u => u.n === +n), u = d.units[i], prev = d.units[i - 1], next = d.units[i + 1];
   const all = unitWords(u).every(x => S.words[uKey(lv, u.n, x.ti, x.j)]), st = S.wu[`${lv}-${u.n}`];
   WQ = null;
+  const backTo = (await getLearn(lv)).course ? `#les/${lv}-${u.n}` : '#learn';
   app.innerHTML = `<div class="view">
-  <header class="top"><div class="row"><button class="back" data-go="#learn" aria-label="返回">${ic('back')}</button><span class="chip">${lv}</span><h1>第${CNN[u.n]}单元</h1><button class="kbtn" data-trz aria-pressed="${!!S.trz}">${S.trz ? '隐藏中文' : '显示中文'}</button></div></header>
+  <header class="top"><div class="row"><button class="back" data-go="${backTo}" aria-label="返回">${ic('back')}</button><span class="chip">${lv}</span><h1>第${CNN[u.n]}单元 · 课文</h1><button class="kbtn" data-trz aria-pressed="${!!S.trz}">${S.trz ? '隐藏中文' : '显示中文'}</button></div></header>
   <div class="wrapc${S.trz ? ' trz' : ''}" id="wuw">
     <div class="uhero st"><em>Unidad ${u.n} · ${unitWords(u).length} 个词</em><h2>${esc(u.title)}</h2><i>${esc(u.zh)}</i></div>
     ${u.texts.map((t, ti) => `
@@ -427,14 +519,15 @@ async function vUnit(id) {
   const { d, u, i } = await unitById(id); setLv(d.level);
   const pps = await papersFor(id), prev = d.units[i - 1], next = d.units[i + 1];
   uq = S.learn[id]?.ans ? { ...S.learn[id].ans } : {};
+  const lo = await lessonOf('g', id);
   app.innerHTML = `<div class="view">
-  <header class="top"><div class="row"><button class="back" data-go="#learn" aria-label="返回">${ic('back')}</button><span class="chip">${d.level}</span><h1>知识点 ${i + 1} / ${d.units.length}</h1>${learned(id) ? `<span class="kbtn" style="color:var(--green);background:light-dark(#eafaf1,#173023)">${ic('check')} 已掌握</span>` : ''}</div></header>
+  <header class="top"><div class="row"><button class="back" data-go="${lo ? `#les/${lo.lv}-${lo.c.n}` : '#learn'}" aria-label="返回">${ic('back')}</button><span class="chip">${d.level}</span><h1>${lo ? `第${CNN[lo.c.n]}单元 · 语法` : `知识点 ${i + 1} / ${d.units.length}`}</h1>${learned(id) ? `<span class="kbtn" style="color:var(--green);background:light-dark(#eafaf1,#173023)">${ic('check')} 已掌握</span>` : ''}</div></header>
   <div class="wrapc">
     <div class="uhero st"><em>${esc(u.cat)}</em><h2>${esc(u.title)}</h2><i>${esc(u.es)}</i><div class="usum"><b>一句话总结</b>${esc(u.sum)}</div></div>
     <div class="glass ubody st" style="--i:1">${u.body.map(renderBlock).join('')}</div>
     <div class="sec-h"><h2>小测</h2><span id="uqs"></span></div>
     <div id="uq">${u.q.map((q, j) => uqHtml(u, q, j)).join('')}</div>
-    ${pps.length ? `<div class="sec-h"><h2>考这个知识点的卷子</h2></div><div class="glass list">${pps.map(p => `<button class="row rowbtn" data-open="${esc(p.id)}"><span class="ic" style="background:var(--${p.level})">${ic('book')}</span><span class="lb">${p.level} 第 ${p.no} 卷 · ${esc(p.title)}<small>${S.rec[p.id]?.done ? '已完成 · ' + S.rec[p.id].sc.tot + ' 分' : '去做卷子检验一下'}</small></span>${ic('chev')}</button>`).join('')}</div>` : ''}
+    ${pps.length ? `<div class="sec-h"><h2>考这个知识点的卷子</h2></div><div class="glass list">${pps.map(p => `<button class="row rowbtn" data-open="${esc(p.id)}"><span class="ic" style="background:var(--${p.level})">${ic('book')}</span><span class="lb">${p.level} ${pName(p)} · ${esc(p.title)}<small>${S.rec[p.id]?.done ? '已完成 · ' + S.rec[p.id].sc.tot + ' 分' : '去做卷子检验一下'}</small></span>${ic('chev')}</button>`).join('')}</div>` : ''}
     <button class="bigbtn${learned(id) ? ' done' : ''}" data-ldone="${id}">${learned(id) ? ic('check') + ' 已掌握（点一下取消）' : ic('check') + ' 学完了，标记为掌握'}</button>
     <div class="unav">${prev ? `<button class="sbtn" data-unit="${prev.id}">${ic('back')}${esc(prev.title)}</button>` : '<span></span>'}${next ? `<button class="sbtn" data-unit="${next.id}">${esc(next.title)}${ic('chev')}</button>` : ''}</div>
   </div></div>`;
@@ -487,7 +580,7 @@ async function vWrong() {
   app.innerHTML = `<div class="view"><header class="ph"><div class="tt"><small>Mis errores</small><h1>错题本</h1></div><div class="streak" style="color:var(--red)">${ic('bookmark')}<span data-count="${rows.length}">0</span></div></header><div class="wrapc">
   ${rows.length ? `<div class="filt">${keys.map(k => `<button data-wk="${esc(k)}" aria-pressed="${k === wk}">${esc(k)}<em>${k === '全部' ? rows.length : cnt[k]}</em></button>`).join('')}</div>` : ''}
   ${rows.length ? show.map(({ e, p, o, r, x, kp }, i) => `<div class="glass item st" style="--i:${Math.min(i, 8)};--c:var(--${p.level})" data-row="${esc(p.id + '|' + o.k)}">
-    <div class="src"><span><span class="tg">${p.level}</span>　第 ${p.no} 卷 · 第 ${o.num} 题 · ${esc(o.s.title)}</span><b>${esc(kp)}</b></div>
+    <div class="src"><span><span class="tg">${p.level}</span>　${pName(p)} · 第 ${o.num} 题 · ${esc(o.s.title)}</span><b>${esc(kp)}</b></div>
     <div class="mini">${qShort(o)}</div>
     <div class="ans"><span class="y">${ic('x')}你的 ${esc(yourTxt(o, r))}</span><span class="r">${ic('check')}正确 ${esc(rightTxt(o))}</span></div>
     ${x || o.q.e ? `<details><summary>${ic('down')}看讲解</summary><p>${esc(x?.t || o.q.e)}</p></details>` : ''}
@@ -785,7 +878,7 @@ async function openPaper(id) {
   app.innerHTML = `
   <header class="top"><div class="row">
     <button class="back" id="back" aria-label="返回">${ic('back')}</button><span class="chip">${P.level}</span>
-    <h1>第 ${P.no} 卷 · ${esc(P.title)}</h1><span class="timer" id="timer"></span><button class="kbtn" id="openkd">考点·词汇</button>
+    <h1>${pName(P)} · ${esc(P.title)}</h1><span class="timer" id="timer"></span><button class="kbtn" id="openkd">考点·词汇</button>
   </div></header>
   <main id="desk"><div id="book"></div></main>
   <div class="zm"><button id="zin" aria-label="放大">+</button><button class="z0" id="z0" aria-label="适应宽度">适应</button><button id="zout" aria-label="缩小">−</button></div>
@@ -847,7 +940,7 @@ function head(s, si) {
 }
 function blocks() {
   const B = [];
-  B.push(`<h1 class="ti">西班牙语试题</h1><p class="sub">(${P.level} 水平 · 第 ${P.no} 卷 · ${esc(P.title)}　满分 ${total()} 分　考试时间 ${P.minutes || 60} 分钟)</p>`);
+  B.push(`<h1 class="ti">西班牙语试题</h1><p class="sub">(${P.level} 水平 · ${pName(P)} · ${esc(P.title)}　满分 ${total()} 分　考试时间 ${P.minutes || 60} 分钟)</p>`);
   P.sections.forEach((s, si) => {
     let H = head(s, si); const h = () => { const x = H; H = ''; return x; };
     const ks = K.filter(o => o.si === si).map(o => o.k);
@@ -1130,6 +1223,7 @@ document.addEventListener('click', async e => {
   if ((el = c('[data-llv]'))) return switchLearnLv(el.dataset.llv);
   if ((el = c('[data-ltab]'))) return switchLTab(el.dataset.ltab);
   if ((el = c('[data-wu]'))) { hap(); location.hash = '#wu/' + el.dataset.wu; return; }
+  if ((el = c('[data-les]'))) { hap(); location.hash = '#les/' + el.dataset.les; return; }
   if ((el = c('[data-ustar]'))) { hap(); await toggleUStar(el.dataset.ustar); el.setAttribute('aria-pressed', !!S.words[el.dataset.ustar]); return; }
   if ((el = c('[data-uall]'))) { hapOk(); const [lv, n] = el.dataset.uall.split('-'), u = (await getWords(lv)).units.find(x => x.n === +n); for (const x of unitWords(u)) await toggleUStar(uKey(lv, u.n, x.ti, x.j), true); document.querySelectorAll('[data-ustar]').forEach(b => b.setAttribute('aria-pressed', 'true')); el.classList.add('done'); el.innerHTML = ic('star') + ' 本单元单词已全部加入生词本'; return; }
   if ((el = c('[data-trz]'))) { hap(); S.trz = !S.trz; save(); $('#wuw')?.classList.toggle('trz', S.trz); el.setAttribute('aria-pressed', S.trz); el.textContent = S.trz ? '隐藏中文' : '显示中文'; return; }

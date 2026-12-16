@@ -1,7 +1,7 @@
 {
  "id": "a1-14",
  "level": "A1",
- "no": 14,
+ "no": 6,
  "title": "侯明昊与《入青云》",
  "theme": "明星",
  "focus": "ser vs estar 入门",
@@ -9,6 +9,7 @@
  "units": [
   "a1-06",
   "a1-05",
+  "a1-03",
   "a1-04"
  ],
  "sections": [
@@ -634,5 +635,7 @@
    "Te espero a las ocho."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 2,
+ "li": 3
 }

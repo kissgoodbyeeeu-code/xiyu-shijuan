@@ -1,7 +1,7 @@
 {
  "id": "a1-12",
  "level": "A1",
- "no": 12,
+ "no": 2,
  "title": "《藏海传》特辑",
  "theme": "国剧",
  "focus": "人称代词与 ser",
@@ -9,7 +9,7 @@
  "units": [
   "a1-04",
   "a1-02",
-  "a1-03"
+  "a1-01"
  ],
  "sections": [
   {
@@ -196,9 +196,9 @@
    "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
    "pts": 2,
    "text": [
-    "«The Legend of Zang Hai» (《藏海传》) {0} una serie china de 2025. La serie {1} en el canal CCTV-8 y en la plataforma Youku.",
+    "«The Legend of Zang Hai» (《藏海传》) {0} una serie china de 2025. La serie {1} muy popular en China.",
     "El protagonista {2} Cang Hai. Él es hijo de un experto en arquitectura. Cuando {3} niño, su familia sufre una gran tragedia. Diez años después, él vuelve a la capital con otro nombre.",
-    "Cang Hai es una persona muy inteligente y {4} mucho de construcción. Los actores principales {5} Xiao Zhan y Zhang Jingyi.",
+    "Cang Hai {4} una persona muy inteligente y un experto en construcción. Los actores principales {5} Xiao Zhan y Zhang Jingyi.",
     "Mi madre y yo {6} grandes fans de la serie. Ella dice: «Xiao Zhan {7} un actor fantástico»."
    ],
    "items": [
@@ -220,13 +220,13 @@
     },
     {
      "o": [
+      "eres",
+      "soy",
       "es",
-      "son",
-      "está",
-      "hay"
+      "son"
      ],
      "a": 2,
-     "e": "在哪个平台：está en。",
+     "e": "la serie（单数）→ es。",
      "p": [
       1,
       3,
@@ -268,13 +268,13 @@
     },
     {
      "o": [
-      "sabe",
-      "saben",
-      "sé",
-      "sabes"
+      "es",
+      "soy",
+      "eres",
+      "son"
      ],
      "a": 0,
-     "e": "saber de = 懂；él → sabe。",
+     "e": "Cang Hai（él）→ es。",
      "p": [
       0,
       3,
@@ -637,5 +637,7 @@
    "Es tímido."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 1,
+ "li": 2
 }

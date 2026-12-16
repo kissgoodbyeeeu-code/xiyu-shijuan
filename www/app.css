@@ -873,3 +873,33 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 #upb button[data-upclose]{background:none;color:var(--mute);padding:0 6px}
 #upb button svg{width:16px;height:16px}
 @media (min-width:1000px){#sayb{left:calc(50% + var(--side) / 2);bottom:28px}.inpaper #sayb{left:50%}}
+/* v1.8 course (单元) */
+.lesh{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:10px;width:100%;margin:22px 0 10px;padding:0 2px}
+.lesh b{font:800 15px var(--ui);color:var(--lv)}
+.lesh span{flex:1;min-width:0;font-size:13.5px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lesh em{font-style:normal;font-size:12.5px;font-weight:700;color:var(--mute);background:color-mix(in srgb,var(--ink) 7%,transparent);border-radius:999px;padding:2px 9px}
+.lesh svg{width:16px;height:16px;color:var(--mute)}
+.lesl{display:grid;gap:12px}
+.lesc{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:14px;padding:14px 14px 14px 12px;border-radius:22px;position:relative}
+.lesc.cur{box-shadow:0 0 0 2px var(--lv),0 10px 30px -12px var(--lv)!important}
+.lesc .lsc{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.lesc .lsc em{font-style:normal;font-size:12px;font-weight:700;color:var(--lv)}
+.lesc .lsc b{font:800 17px/1.25 var(--ui)}
+.lesc .lsc>i{font-style:normal;font-size:13px;color:var(--mute)}
+.lsteps{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.lsteps span{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:600;color:var(--mute);background:color-mix(in srgb,var(--ink) 6%,transparent);border-radius:999px;padding:3px 8px 3px 6px}
+.lsteps span svg{width:13px;height:13px}
+.lsteps span.on{color:var(--green);background:color-mix(in srgb,var(--green) 14%,transparent)}
+.lbar{display:block;height:4px;border-radius:2px;margin-top:9px;background:color-mix(in srgb,var(--ink) 8%,transparent);position:relative;overflow:hidden}
+.lbar::after{content:"";position:absolute;inset:0;width:var(--w);background:var(--lv);border-radius:2px}
+.lesc.ok .lbar::after{background:var(--green)}
+.lesc .wnum{flex:none}
+.stepn{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--lv);color:#fff;font:800 13px var(--ui);margin-right:8px;vertical-align:2px}
+@media (min-width:1000px){.lesl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lesc .wnum{flex:none;width:56px;height:64px;border-radius:16px;display:grid;place-content:center;text-align:center;color:#fff;background:linear-gradient(160deg,color-mix(in srgb,var(--lv) 88%,#fff),var(--lv));box-shadow:0 6px 16px color-mix(in srgb,var(--lv) 30%,transparent)}
+.lesc .wnum small{font-size:10px;font-weight:600;opacity:.85;letter-spacing:.04em}
+.lesc .wnum b{font-size:26px;font-weight:800;line-height:1}
+.lesc.ok .wnum{background:linear-gradient(160deg,color-mix(in srgb,var(--green) 85%,#fff),var(--green))}
+.lesc .wok,.lesc>svg{flex:none}
+.wrapc>.wunit{width:100%;display:flex}
+.row .ic svg,.rowbtn .ic svg{color:#fff;stroke:#fff;width:17px;height:17px;opacity:1}

@@ -1,15 +1,16 @@
 {
  "id": "a1-11",
  "level": "A1",
- "no": 11,
+ "no": 7,
  "title": "K-pop 舞蹈课",
  "theme": "女团",
  "focus": "数字、时间与名词",
  "minutes": 50,
  "units": [
-  "a1-02",
-  "a1-01",
-  "a1-07"
+  "a1-07",
+  "a1-13",
+  "a1-06",
+  "a1-05"
  ],
  "sections": [
   {
@@ -203,13 +204,13 @@
    "items": [
     {
      "o": [
-      "empiezan",
-      "empieza",
-      "empezo",
-      "empezamos"
+      "son",
+      "es",
+      "está",
+      "hay"
      ],
      "a": 1,
-     "e": "la clase → empieza。",
+     "e": "活动的时间用 ser：la clase es a las seis。",
      "p": [
       1,
       0,
@@ -539,13 +540,13 @@
  "points": [
   {
    "t": "钟点",
-   "q": "2、3、10、11、20、23",
+   "q": "2、3、10、11、22、25",
    "r": "es la una；son las dos/tres…；y media, y cuarto, menos cuarto。",
    "l": []
   },
   {
    "t": "星期与日期",
-   "q": "1、7、17、25",
+   "q": "1、7、17、27",
    "r": "los lunes（每周一）；el quince de mayo（日期用基数词）。",
    "l": []
   },
@@ -557,7 +558,7 @@
   },
   {
    "t": "数字",
-   "q": "8、15、24",
+   "q": "8、15、26",
    "r": "16–29 写成一个词（dieciséis…veintinueve）；31 以后用 y：treinta y cinco。",
    "l": []
   }
@@ -636,5 +637,7 @@
    "Termina a las siete y media."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 3,
+ "li": 1
 }

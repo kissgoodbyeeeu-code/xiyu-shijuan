@@ -1,15 +1,16 @@
 {
  "id": "a1-03",
  "level": "A1",
- "no": 3,
+ "no": 13,
  "title": "Rosé 与《APT.》特辑",
  "theme": "女团",
  "focus": "gustar 类动词",
  "minutes": 50,
  "units": [
+  "a1-11",
   "a1-09",
-  "a1-07",
-  "a1-03"
+  "a1-10",
+  "a1-08"
  ],
  "sections": [
   {
@@ -631,5 +632,7 @@
    "A casi todos les gusta."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 5,
+ "li": 1
 }

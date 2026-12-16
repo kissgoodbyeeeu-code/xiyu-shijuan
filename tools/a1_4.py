@@ -72,7 +72,7 @@ A1('a1-11', 11, 'K-pop 舞蹈课', '女团', '数字、时间与名词', ['a1-02
   'En mi clase hay doce chicas y tres {2}. La profesora se llama Ana y es muy simpática. Cada mes aprendemos {3} coreografía nueva.',
   'Este mes bailamos una canción de IVE. Mis amigas y yo {4} mucho en casa. La clase cuesta treinta {5} al mes. El {6} 20 de junio hay un festival y todos los estudiantes vamos a bailar en el teatro. ¡Estoy muy {7}!',
  ], [
-  cq(['empieza', 'empiezan', 'empezo', 'empezamos'], 'A', 'la clase → empieza。'),
+  cq(['es', 'son', 'está', 'hay'], 'A', '活动的时间用 ser：la clase es a las seis。'),
   cq(['las', 'la', 'los', 'el'], 'A', 'a las siete y media。'),
   cq(['chicos', 'chico', 'chicas', 'chicoes'], 'A', 'tres + 复数 chicos。'),
   cq(['una', 'un', 'la', 'unas'], 'A', 'coreografía 阴性单数。'),

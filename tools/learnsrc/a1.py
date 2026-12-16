@@ -124,6 +124,21 @@ unit('a1-12', '反身动词与日常作息', 'Verbos reflexivos', '动词',
   {'s': '¿Cómo ___ llamas?', 'o': ['se', 'te', 'me', 'tu'], 'a': 1, 'e': 'tú → te llamas。'},
   {'s': 'Ella ___ a las doce. (acostarse)', 'o': ['se acosta', 'se acuesta', 'acuesta', 'se acuestan'], 'a': 1, 'e': 'o→ue，第三人称单数。'}])
 
+unit('a1-13', '数字、日期与时间', 'Números, fechas y la hora', '基础',
+ '数字 0–100 有固定规律：16–29 连写（dieciséis, veintiuno），31 起用 y 连接（treinta y uno）。问时间用 ¿Qué hora es?，一点用 Es la una，其余用 Son las…；日期用“el + 数字 + de + 月份”。',
+ [{'h': '数字'},
+  {'t': [['数字', '写法', '规律'], ['0–15', 'cero, uno, dos … diez, once, doce, trece, catorce, quince', '要单独记'], ['16–29', 'dieciséis, diecisiete … veintiuno, veintidós', '连写成一个词'], ['30–99', 'treinta y uno, cuarenta y cinco, noventa y nueve', '十位 + y + 个位'], ['100', 'cien', '正好一百用 cien']]},
+  {'p': 'uno 在阳性名词前变成 un，在阴性名词前变成 una：un euro, una canción, veintiún años。'},
+  {'h': '几点了？'},
+  {'ex': [['¿Qué hora es? — Es la una.', '一点（单数 es la）'], ['Son las dos y diez.', '两点十分'], ['Son las cuatro y media.', '四点半'], ['Son las ocho menos cuarto.', '差一刻八点（7:45）'], ['La clase es a las nueve.', '“在几点”用 a las']]},
+  {'h': '星期、月份与日期'},
+  {'p': '星期：lunes, martes, miércoles, jueves, viernes, sábado, domingo（小写）。el lunes = 这周一；los lunes = 每周一。月份：enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre。'},
+  {'ex': [['Hoy es el quince de mayo.', '今天是五月十五日'], ['Mi cumpleaños es el uno de octubre.', '我的生日是十月一日'], ['Los sábados hay clase de baile.', '每周六有舞蹈课']]},
+  {'tip': '日期用基数词：el dos de enero（不是 segundo）。年龄是固定说法：Tengo quince años.（tener 的变位到第四单元再系统学）'}],
+ [{'s': '45 的西语是？', 'o': ['cuarenta cinco', 'cuarenta y cinco', 'cuarentaicinco', 'cuatro y cinco'], 'a': 1, 'e': '31 以后：十位 + y + 个位。'},
+  {'s': '1:00 怎么说？', 'o': ['Son las una.', 'Es la una.', 'Es las una.', 'Son la una.'], 'a': 1, 'e': '一点是单数：Es la una。'},
+  {'s': '“每周二”是？', 'o': ['el martes', 'los martes', 'la martes', 'martes los'], 'a': 1, 'e': 'los + 星期 = 每周的那一天。'}])
+
 V = [
  {'th': '自我介绍与国家', 'w': [['llamarse', 'v.', '名叫', 'Me llamo Ana.'], ['el país', 'n.m.', '国家', 'Corea es un país pequeño.'], ['la nacionalidad', 'n.f.', '国籍', '¿Cuál es tu nacionalidad?'], ['coreano, -a', 'adj.', '韩国的', 'Me gusta la comida coreana.'], ['chino, -a', 'adj.', '中国的', 'Soy china.'], ['tailandés, -a', 'adj.', '泰国的', 'Lisa es tailandesa.'], ['japonés, -a', 'adj.', '日本的', 'Tengo un amigo japonés.'], ['la edad', 'n.f.', '年龄', '¿Qué edad tienes?'], ['el / la estudiante', 'n.', '学生', 'Soy estudiante de español.'], ['encantado, -a', 'adj.', '幸会', '¡Encantada!']]},
  {'th': '家庭与朋友', 'w': [['los padres', 'n.m.pl.', '父母', 'Mis padres viven en Pekín.'], ['el hermano / la hermana', 'n.', '兄弟 / 姐妹', 'Tengo una hermana mayor.'], ['mayor', 'adj.', '年长的', 'Mi hermano mayor tiene 25 años.'], ['menor', 'adj.', '年幼的', 'Jungkook es el menor del grupo.'], ['el primo / la prima', 'n.', '表/堂兄弟姐妹', 'Voy con mi prima.'], ['el / la amigo, -a', 'n.', '朋友', 'Es mi mejor amiga.'], ['el / la novio, -a', 'n.', '男/女朋友', '¿Tienes novio?'], ['el miembro', 'n.m.', '成员', 'El grupo tiene cuatro miembros.'], ['juntos, -as', 'adj.', '一起', 'Vivimos juntos.'], ['la familia', 'n.f.', '家庭', 'Mi familia es grande.']]},

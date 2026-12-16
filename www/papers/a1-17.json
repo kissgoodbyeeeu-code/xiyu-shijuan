@@ -8,8 +8,9 @@
  "minutes": 50,
  "units": [
   "a1-12",
-  "a1-07",
-  "a1-11"
+  "a1-11",
+  "a1-09",
+  "a1-10"
  ],
  "sections": [
   {
@@ -633,5 +634,7 @@
    "El horario de Hugo."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 6,
+ "li": 2
 }

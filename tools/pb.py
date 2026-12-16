@@ -56,12 +56,32 @@ def save(id, level, no, title, theme, focus, units, sections, points, vocab, min
     shuffle_paper(p, remap_explain=False)
     json.dump(p, open(old, 'w'), ensure_ascii=False, indent=1)
 
+def course():
+    try: return json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'course.json')))
+    except FileNotFoundError: return {}
+
 def index():
+    """Build papers/index.json. Papers in course.json get their place from it: no (order), les (unit), li (1-3), units (grammar)."""
+    C = course(); pos = {}
+    for lv, us in C.items():
+        k = 0
+        for u in us:
+            for j, pid in enumerate(u['p']):
+                k += 1; pos[pid] = dict(no=k, les=u['n'], li=j + 1, units=[g for uu in us[:us.index(u) + 1] for g in uu['g']][-4:])
     idx = {'A1': [], 'A2': [], 'B1': [], 'B2': []}
     for f in sorted(glob.glob(OUT + '/*.json')):
         if f.endswith('index.json'): continue
         p = json.load(open(f))
-        idx[p['level']].append({'id': p['id'], 'no': p['no'], 'title': p['title'], 'theme': p['theme'], 'focus': p['focus'], 'units': p.get('units', [])})
+        if p['id'] in pos:
+            c = pos[p['id']]; ch = False
+            for key in ('no', 'les', 'li'):
+                if p.get(key) != c[key]: p[key] = c[key]; ch = True
+            u = c['units'][::-1]
+            if p.get('units') != u: p['units'] = u; ch = True
+            if ch: json.dump(p, open(f, 'w'), ensure_ascii=False, indent=1)
+        e = {'id': p['id'], 'no': p['no'], 'title': p['title'], 'theme': p['theme'], 'focus': p['focus'], 'units': p.get('units', [])}
+        if 'les' in p: e['les'] = p['les']; e['li'] = p['li']
+        idx[p['level']].append(e)
     for k in idx: idx[k].sort(key=lambda x: x['no'])
     json.dump(idx, open(OUT + '/index.json', 'w'), ensure_ascii=False, indent=1)
     return {k: len(v) for k, v in idx.items()}

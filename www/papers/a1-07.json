@@ -1,15 +1,16 @@
 {
  "id": "a1-07",
  "level": "A1",
- "no": 7,
+ "no": 11,
  "title": "《爱情怎么翻译？》特辑",
  "theme": "韩剧",
  "focus": "疑问词",
  "minutes": 50,
  "units": [
   "a1-10",
-  "a1-04",
-  "a1-07"
+  "a1-08",
+  "a1-07",
+  "a1-13"
  ],
  "sections": [
   {
@@ -632,5 +633,7 @@
    "Yo contesto: seis meses."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 4,
+ "li": 2
 }

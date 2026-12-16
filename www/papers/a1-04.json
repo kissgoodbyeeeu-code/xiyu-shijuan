@@ -1,15 +1,16 @@
 {
  "id": "a1-04",
  "level": "A1",
- "no": 4,
+ "no": 16,
  "title": "BTS 成员的一天",
  "theme": "男团",
  "focus": "反身动词与日常作息",
  "minutes": 50,
  "units": [
   "a1-12",
-  "a1-07",
-  "a1-08"
+  "a1-11",
+  "a1-09",
+  "a1-10"
  ],
  "sections": [
   {
@@ -638,5 +639,7 @@
    "Le gusta dibujar."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 6,
+ "li": 1
 }

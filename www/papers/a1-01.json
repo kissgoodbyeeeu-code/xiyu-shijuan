@@ -9,7 +9,7 @@
  "units": [
   "a1-04",
   "a1-02",
-  "a1-03"
+  "a1-01"
  ],
  "sections": [
   {
@@ -636,5 +636,7 @@
    "Su pasión es el fútbol."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 1,
+ "li": 1
 }

@@ -72,7 +72,7 @@ A1('a1-02', 2, '《KPop 猎魔女团》特辑', '韩剧', '一般现在时：规
   mc('¿Vosotras ___ español en clase?', ['habláis', 'hablan', 'hablamos', 'hablas'], 'A', 'vosotras → -áis。'),
   mc('La película ___ en Netflix.', ['está', 'es', 'hay', 'son'], 'A', '位置/在哪里能看：está en Netflix。'),
   mc('Mi hermana ___ cartas a sus amigas.', ['escribe', 'escribes', 'escriben', 'escribo'], 'A', 'ella → -e。'),
-  mc('—¿Te gusta la película? —Sí, me ___ mucho.', ['gusta', 'gustan', 'gusto', 'gustas'], 'A', 'la película 单数 → gusta。'),
+  mc('¿___ (tú) la película en el cine o en casa?', ['Miras', 'Mira', 'Miro', 'Miran'], 'A', 'tú → -ar 动词 -as：miras。'),
  ], ([
   '«KPop Demon Hunters» es una película de animación de Netflix. {0} de 2025. En la película, tres chicas, Rumi, Mira y Zoey, {1} en un grupo de K-pop que se llama HUNTR/X.',
   'Pero las chicas tienen un secreto: de día cantan y por la noche {2} contra demonios. Sus canciones son muy importantes, porque su música {3} a las personas.',

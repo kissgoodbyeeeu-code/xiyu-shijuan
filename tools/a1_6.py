@@ -16,14 +16,14 @@ A1('a1-16', 16, '《早春晴朗》特辑', '国剧', '一般现在时：规则�
   '«Early Spring» (《早春晴朗》) es una serie china de 2026. Los protagonistas son Sun Qian y Jing Boran. La historia está basada en una novela.',
   'Sun Qian es Shang Zhitao, una chica joven que {0} a Pekín para buscar trabajo. Ella {1} en una agencia de publicidad muy famosa.',
   'Jing Boran es Luan Nian, su jefe. Él es un genio, pero {2} palabras muy duras. Shang Zhitao {3} mucho y no {4} nunca.',
-  'Poco a poco, los dos se {5} y se ayudan. Mis amigas y yo {6} la serie juntas los viernes. ¿Y tú? ¿{7} series de oficina?',
+  'Poco a poco, los dos {5} juntos y forman un buen equipo. Mis amigas y yo {6} la serie juntas los viernes. ¿Y tú? ¿{7} series de oficina?',
  ], [
   cq(['llega', 'llegan', 'llego', 'llegas'], 'A', 'ella → llega。'),
   cq(['entra', 'entran', 'entro', 'entramos'], 'A', 'entrar en = 进入（公司）；ella → entra。'),
   cq(['usa', 'usan', 'uso', 'usas'], 'A', 'él → usa。'),
   cq(['aprende', 'aprenden', 'aprendo', 'aprendes'], 'A', 'ella -er → aprende。'),
   cq(['abandona', 'abandonan', 'abandono', 'abandonas'], 'A', 'no abandona nunca = 从不放弃。'),
-  cq(['comprenden', 'comprende', 'comprendemos', 'comprendo'], 'A', 'los dos → se comprenden。'),
+  cq(['trabajan', 'trabaja', 'trabajamos', 'trabajo'], 'A', 'los dos = ellos → trabajan。'),
   cq(['miramos', 'miran', 'miro', 'miráis'], 'A', 'nosotras → miramos。'),
   cq(['Miras', 'Mira', 'Miro', 'Miran'], 'A', 'tú → miras。'),
  ]), [
@@ -53,7 +53,7 @@ A1('a1-16', 16, '《早春晴朗》特辑', '国剧', '一般现在时：规则�
  ], ['trabaja', 'lee', 'diseña', 'comen', 'enseña', 'viajamos']),
  E('请写一篇短文,介绍一位家人或你喜欢的剧中人物的工作和日常,内容包括:<br>(1) 他/她做什么工作、在哪里工作;<br>(2) 他/她每天做什么(至少四件事);<br>(3) 你对他/她的看法。<br>请使用 -ar、-er、-ir 规则动词。', 'Su trabajo y su día', '(tu nombre)'),
  [PT('一般现在时：规则动词', '1–10、11–18、27–32', '-ar: -o, -as, -a, -amos, -áis, -an；-er: -o, -es, -e, -emos, -éis, -en；-ir: -o, -es, -e, -imos, -ís, -en。', ['ustedes 用第三人称复数：trabajan']),
-  PT('相互动作 se', '16', 'se comprenden, se ayudan：两人“互相”。'),
+  PT('复数主语', '16', 'los dos, mi madre y yo 等复数主语：动词用复数（trabajan, miramos）。'),
   PT('钟点与日程', '23–26', 'a las nueve；de dos a tres；los lunes a las diez。')],
  [['la agencia de publicidad', 'n.f.', '广告公司', 'Trabaja en una agencia de publicidad.'], ['el jefe / la jefa', 'n.', '上司', 'Su jefe es muy serio.'], ['el genio', 'n.m.', '天才', 'Es un genio.'], ['duro, -a', 'adj.', '严厉的；硬的', 'Usa palabras duras.'], ['abandonar', 'v.', '放弃', 'No abandona nunca.'], ['la experiencia', 'n.f.', '经验', 'Llega sin experiencia.'], ['el carácter', 'n.m.', '性格，脾气', 'Tiene mal carácter.'], ['mejorar', 'v.', '进步，改善', 'Mejora cada día.'], ['el empleado', 'n.m.', '员工', 'Normas para los empleados.'], ['la reunión', 'n.f.', '会议', 'Celebramos una reunión.'], ['el cliente', 'n.m.', '客户', 'Presentamos ideas a los clientes.'], ['el cartel', 'n.m.', '海报', 'Diseña carteles.']])
 

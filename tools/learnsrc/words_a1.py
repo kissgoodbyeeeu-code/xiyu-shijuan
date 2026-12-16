@@ -1,148 +1,165 @@
 import json
+# A1 课文：每单元只用到本单元为止学过的语法（见 gen/course.json）
 U = []
 def unit(title, zh, *texts): U.append({'n': len(U) + 1, 'title': title, 'zh': zh, 'texts': list(texts)})
 def T(t, zh, paras, words): return {'t': t, 'zh': zh, 'p': paras, 'w': words}
 
+# 第一单元：名词与冠词、人称代词与 ser（me llamo 作为固定说法）
 unit('Hola, soy Mei', '你好，我是梅',
  T('Texto A · Me presento', '课文 A · 自我介绍', [
-  ['¡Hola! Me llamo Mei. Soy china, de Shanghái, pero ahora vivo en Madrid con mi familia.', '你好！我叫梅。我是中国人，来自上海，但现在和家人住在马德里。'],
-  ['Tengo quince años y soy estudiante. Hablo chino, inglés y un poco de español. Mi español no es muy bueno, pero estudio mucho todos los días.', '我十五岁，是学生。我会说中文、英语和一点西班牙语。我的西班牙语不太好，但我每天都很努力学习。'],
-  ['Me gusta mucho la música y el baile. ¡Encantada!', '我非常喜欢音乐和舞蹈。很高兴认识你！'],
+  ['¡Hola! Me llamo Mei. Soy china, de Shanghái. Soy estudiante de secundaria.', '你好！我叫梅。我是中国人，来自上海。我是一名中学生。'],
+  ['Él es Tao, mi hermano. Es un chico simpático. Nosotros somos de China, y Madrid es nuestra nueva ciudad.', '他是涛，我的弟弟。他是个可爱的男孩。我们来自中国，马德里是我们的新城市。'],
+  ['Mi canción favorita es «Love Dive», de IVE. ¿Y tú? ¿Quién eres?', '我最喜欢的歌是 IVE 的《Love Dive》。你呢？你是谁？'],
  ], [
-  ['hola', 'interj.', '你好'], ['llamarse', 'v.', '名叫'], ['chino, -a', 'adj./n.', '中国的；中国人；中文'], ['ahora', 'adv.', '现在'],
-  ['vivir', 'v.', '居住，生活'], ['la familia', 'n.f.', '家庭；家人'], ['tener … años', '短语', '……岁'], ['el / la estudiante', 'n.', '学生'],
-  ['hablar', 'v.', '说（语言）'], ['un poco de', '短语', '一点儿'], ['todos los días', '短语', '每天'], ['encantado, -a', 'adj.', '很高兴认识你'],
+  ['hola', 'interj.', '你好'], ['me llamo …', '短语', '我叫……'], ['chino, -a', 'adj./n.', '中国的；中国人'], ['el / la estudiante', 'n.', '学生'],
+  ['la secundaria', 'n.f.', '中学'], ['el hermano', 'n.m.', '兄弟'], ['el chico', 'n.m.', '男孩'], ['simpático, -a', 'adj.', '亲切的，讨人喜欢的'],
+  ['nuestro, -a', 'adj.', '我们的'], ['la ciudad', 'n.f.', '城市'], ['nuevo, -a', 'adj.', '新的'], ['la canción', 'n.f.', '歌曲'],
+  ['favorito, -a', 'adj.', '最喜欢的'], ['¿quién?', 'pron.', '谁'],
  ]),
  T('Texto B · Una nueva amiga', '课文 B · 一个新朋友', [
-  ['Lucía: Hola, ¿eres nueva? Yo soy Lucía. ¿Cómo te llamas?', '露西亚：你好，你是新来的吗？我是露西亚。你叫什么名字？'],
-  ['Mei: Me llamo Mei. Mucho gusto.', '梅：我叫梅。很高兴认识你。'],
-  ['Lucía: ¿De dónde eres, Mei?', '露西亚：梅，你是哪里人？'],
-  ['Mei: Soy de China. ¿Y tú?', '梅：我来自中国。你呢？'],
-  ['Lucía: Soy de aquí, de Madrid. Oye, ¿te gusta el K-pop? Tu mochila tiene una foto de un grupo.', '露西亚：我是这里人，马德里的。哎，你喜欢 K-pop 吗？你的书包上有一个组合的照片。'],
-  ['Mei: ¡Sí! Me encanta. ¿Y a ti?', '梅：是的！我超爱。你呢？'],
-  ['Lucía: ¡A mí también! Somos amigas, ¿vale?', '露西亚：我也是！那我们是朋友了，好吗？'],
+  ['Lucía: Hola, ¿eres nueva?', '露西亚：你好，你是新来的吗？'],
+  ['Mei: Sí, soy Mei. Soy de China.', '梅：是的，我是梅。我来自中国。'],
+  ['Lucía: Yo soy Lucía, y él es Leo. Somos compañeros de clase.', '露西亚：我是露西亚，他是莱奥。我们是同班同学。'],
+  ['Leo: ¡Hola, Mei! ¿Eres de Pekín?', '莱奥：你好，梅！你是北京人吗？'],
+  ['Mei: No, soy de Shanghái. ¡Encantada!', '梅：不，我是上海人。很高兴认识你们！'],
+  ['Lucía: ¡Encantada! Mira, ella es la profesora Ruiz. Es la profesora de Español.', '露西亚：很高兴认识你！看，她是鲁伊斯老师，是西班牙语老师。'],
  ], [
-  ['nuevo, -a', 'adj.', '新的'], ['¿cómo te llamas?', '短语', '你叫什么名字？'], ['mucho gusto', '短语', '很高兴认识你'], ['¿de dónde eres?', '短语', '你是哪里人？'],
-  ['aquí', 'adv.', '这里'], ['oye', 'interj.', '喂，哎（引起注意）'], ['gustar', 'v.', '使喜欢'], ['la mochila', 'n.f.', '书包，双肩包'],
-  ['la foto', 'n.f.', '照片'], ['el grupo', 'n.m.', '组合；小组'], ['encantar', 'v.', '使非常喜欢'], ['también', 'adv.', '也'], ['¿vale?', '短语', '好吗？行吗？'],
+  ['nuevo, -a', 'adj.', '新来的'], ['sí', 'adv.', '是的'], ['no', 'adv.', '不，不是'], ['el compañero / la compañera', 'n.', '同学，同伴'],
+  ['la clase', 'n.f.', '班级；课'], ['ser de …', '短语', '来自……'], ['encantado, -a', 'adj.', '很高兴认识你'], ['mira', 'interj.', '你看'],
+  ['el profesor / la profesora', 'n.', '老师'], ['el español', 'n.m.', '西班牙语'],
  ]))
 
-unit('Mi familia', '我的家庭',
- T('Texto A · La familia de Mei', '课文 A · 梅的家庭', [
-  ['En mi familia somos cuatro: mi padre, mi madre, mi hermano pequeño y yo.', '我家有四口人：爸爸、妈妈、弟弟和我。'],
-  ['Mi padre se llama Wei. Es ingeniero y trabaja en una empresa en Madrid. Es alto y muy simpático. Mi madre se llama Lin. Es profesora de chino. Tiene el pelo largo y negro.', '我爸爸叫伟。他是工程师，在马德里的一家公司工作。他个子高，人很和善。我妈妈叫琳。她是中文老师。她留着黑色长发。'],
-  ['Mi hermano se llama Tao y tiene ocho años. Es muy divertido, pero un poco travieso. Mis abuelos viven en Shanghái. Los echo mucho de menos.', '我弟弟叫涛，八岁。他很有趣，但有点调皮。我的爷爷奶奶住在上海。我很想念他们。'],
+# 第二单元：形容词一致、estar 与 hay、ser vs estar
+unit('Mi familia y mi casa', '我的家人和我的家',
+ T('Texto A · Mi familia', '课文 A · 我的家人', [
+  ['Mi familia es pequeña: somos cuatro. Mi padre es alto y simpático. Es ingeniero.', '我家人不多：我们一共四个人。我爸爸个子高，人很好。他是工程师。'],
+  ['Mi madre es profesora de chino. Es muy divertida y un poco seria en clase.', '我妈妈是中文老师。她非常有趣，上课时有一点严肃。'],
+  ['Tao es mi hermano pequeño. Es un chico listo, pero hoy está enfermo y está en la cama.', '涛是我弟弟。他是个聪明的男孩，但今天他生病了，躺在床上。'],
+  ['Mis abuelos están en Shanghái. Son mayores, pero están muy bien.', '我的爷爷奶奶在上海。他们年纪大了，但身体很好。'],
  ], [
-  ['el padre', 'n.m.', '父亲'], ['la madre', 'n.f.', '母亲'], ['el hermano pequeño', 'n.m.', '弟弟'], ['el ingeniero', 'n.m.', '工程师'],
-  ['trabajar', 'v.', '工作'], ['la empresa', 'n.f.', '公司'], ['alto, -a', 'adj.', '高的'], ['simpático, -a', 'adj.', '和善的，讨人喜欢的'],
-  ['la profesora', 'n.f.', '女老师'], ['el pelo', 'n.m.', '头发'], ['largo, -a', 'adj.', '长的'], ['divertido, -a', 'adj.', '有趣的'],
-  ['travieso, -a', 'adj.', '调皮的'], ['los abuelos', 'n.m.pl.', '祖父母'], ['echar de menos', '短语', '想念'],
+  ['pequeño, -a', 'adj.', '小的'], ['el padre', 'n.m.', '父亲'], ['alto, -a', 'adj.', '高的'], ['el ingeniero / la ingeniera', 'n.', '工程师'],
+  ['la madre', 'n.f.', '母亲'], ['divertido, -a', 'adj.', '有趣的'], ['serio, -a', 'adj.', '严肃的'], ['listo, -a', 'adj.', '（ser）聪明的'],
+  ['enfermo, -a', 'adj.', '生病的'], ['la cama', 'n.f.', '床'], ['los abuelos', 'n.m.pl.', '祖父母'], ['mayor', 'adj.', '年纪大的'],
+  ['bien', 'adv.', '好'], ['hoy', 'adv.', '今天'],
  ]),
- T('Texto B · Fotos en el móvil', '课文 B · 手机里的照片', [
-  ['Lucía: ¿Quién es este chico de la foto?', '露西亚：照片上这个男孩是谁？'],
-  ['Mei: Es mi primo Jun. Vive en Pekín. Tiene diecisiete años y es muy guapo, ¿verdad?', '梅：是我表哥俊。他住在北京。他十七岁，很帅，对吧？'],
-  ['Lucía: ¡Sí! ¿Y esta señora mayor?', '露西亚：是啊！那这位老太太呢？'],
-  ['Mei: Es mi abuela. Cocina muy bien. Su plato favorito son los dumplings.', '梅：是我奶奶。她做饭很好吃。她最喜欢的菜是饺子。'],
-  ['Lucía: ¡Qué bonita familia! Yo tengo una hermana mayor y un perro. Se llama Coco.', '露西亚：多好的一家人！我有一个姐姐和一只狗。它叫可可。'],
+ T('Texto B · Mi casa en Madrid', '课文 B · 我在马德里的家', [
+  ['Nuestra casa está en el centro de Madrid, cerca de un parque. Es un piso moderno y luminoso.', '我们家在马德里市中心，离一个公园很近。是一套现代又明亮的公寓。'],
+  ['En el piso hay tres habitaciones, un salón grande, una cocina y un baño.', '公寓里有三个房间、一个大客厅、一个厨房和一个卫生间。'],
+  ['Mi habitación es pequeña, pero es muy bonita. Hay una cama, una mesa y muchas fotos de IVE.', '我的房间很小，但很漂亮。里面有一张床、一张桌子，还有很多 IVE 的照片。'],
+  ['¡Mi ordenador está en la mesa y mis libros están en el suelo!', '我的电脑在桌子上，我的书在地上！'],
  ], [
-  ['¿quién?', 'pron.', '谁'], ['el chico', 'n.m.', '男孩'], ['el primo', 'n.m.', '堂/表兄弟'], ['guapo, -a', 'adj.', '好看的，帅的'],
-  ['¿verdad?', '短语', '对吧？'], ['la señora', 'n.f.', '女士，太太'], ['mayor', 'adj.', '年长的；年纪大的'], ['la abuela', 'n.f.', '祖母'],
-  ['cocinar', 'v.', '做饭'], ['el plato', 'n.m.', '菜；盘子'], ['favorito, -a', 'adj.', '最喜欢的'], ['la hermana mayor', 'n.f.', '姐姐'], ['el perro', 'n.m.', '狗'],
+  ['el centro', 'n.m.', '市中心'], ['cerca de', '短语', '在……附近'], ['el parque', 'n.m.', '公园'], ['el piso', 'n.m.', '公寓'],
+  ['moderno, -a', 'adj.', '现代的'], ['luminoso, -a', 'adj.', '明亮的'], ['la habitación', 'n.f.', '房间'], ['el salón', 'n.m.', '客厅'],
+  ['la cocina', 'n.f.', '厨房'], ['el baño', 'n.m.', '卫生间'], ['bonito, -a', 'adj.', '漂亮的'], ['la mesa', 'n.f.', '桌子'],
+  ['la foto', 'n.f.', '照片'], ['el ordenador', 'n.m.', '电脑'], ['el libro', 'n.m.', '书'], ['el suelo', 'n.m.', '地面'],
  ]))
 
-unit('Mi día', '我的一天',
- T('Texto A · Un día normal', '课文 A · 普通的一天', [
-  ['Me levanto a las siete. Me ducho, me visto y desayuno con mi familia. Normalmente tomo leche y pan con tomate.', '我七点起床。我洗澡、穿衣服，然后和家人一起吃早饭。我通常喝牛奶，吃番茄面包。'],
-  ['Voy al instituto en metro. Las clases empiezan a las ocho y media y terminan a las tres.', '我坐地铁去学校。课八点半开始，三点结束。'],
-  ['Por la tarde hago los deberes y practico baile. Ceno a las nueve, como muchos españoles. Después veo un episodio de una serie y me acuesto a las once.', '下午我写作业、练舞。我九点吃晚饭，和很多西班牙人一样。之后我看一集剧，十一点上床睡觉。'],
+# 第三单元：数字与时间、规则动词现在时
+unit('En el instituto', '在学校',
+ T('Texto A · Mi horario', '课文 A · 我的课表', [
+  ['Mi instituto se llama IES Cervantes. Las clases son de lunes a viernes, de las ocho y media a las tres.', '我的中学叫塞万提斯中学。周一到周五上课，从八点半到三点。'],
+  ['Los lunes estudio Matemáticas, Historia y Español. Mi clase favorita es Música: cantamos y practicamos con la guitarra.', '每周一我学数学、历史和西班牙语。我最喜欢音乐课：我们唱歌，还练吉他。'],
+  ['A las once y cuarto hay un descanso de treinta minutos. Lucía y yo comemos un bocadillo en el patio y hablamos de series.', '十一点一刻有三十分钟的课间休息。我和露西亚在操场上吃三明治，聊电视剧。'],
+  ['Por la tarde, en casa, escribo los deberes y leo un poco.', '下午在家里，我写作业，再读一会儿书。'],
  ], [
-  ['levantarse', 'v.', '起床'], ['ducharse', 'v.', '洗澡，淋浴'], ['vestirse', 'v.', '穿衣服'], ['desayunar', 'v.', '吃早饭'],
-  ['normalmente', 'adv.', '通常'], ['la leche', 'n.f.', '牛奶'], ['el pan', 'n.m.', '面包'], ['el metro', 'n.m.', '地铁'],
-  ['empezar', 'v.', '开始'], ['terminar', 'v.', '结束'], ['los deberes', 'n.m.pl.', '作业'], ['practicar', 'v.', '练习'],
-  ['cenar', 'v.', '吃晚饭'], ['el episodio', 'n.m.', '（剧的）一集'], ['acostarse', 'v.', '上床睡觉'],
+  ['el instituto', 'n.m.', '中学'], ['de lunes a viernes', '短语', '从周一到周五'], ['estudiar', 'v.', '学习'], ['las Matemáticas', 'n.f.pl.', '数学'],
+  ['la Historia', 'n.f.', '历史'], ['cantar', 'v.', '唱歌'], ['practicar', 'v.', '练习'], ['la guitarra', 'n.f.', '吉他'],
+  ['el descanso', 'n.m.', '休息'], ['el minuto', 'n.m.', '分钟'], ['comer', 'v.', '吃'], ['el bocadillo', 'n.m.', '三明治'],
+  ['el patio', 'n.m.', '操场，院子'], ['hablar', 'v.', '说，聊'], ['escribir', 'v.', '写'], ['los deberes', 'n.m.pl.', '作业'], ['leer', 'v.', '读'],
  ]),
  T('Texto B · ¿Qué hora es?', '课文 B · 几点了？', [
+  ['Mei: Leo, ¿qué hora es?', '梅：莱奥，几点了？'],
+  ['Leo: Son las nueve menos diez.', '莱奥：差十分九点。'],
+  ['Mei: ¡Uf! El examen de Inglés es a las nueve.', '梅：哎呀！英语考试九点开始。'],
+  ['Leo: Tranquila. Tú estudias mucho.', '莱奥：别紧张。你学得很认真。'],
+  ['Mei: Sí, pero necesito repasar los números. Treinta, cuarenta, cincuenta…', '梅：是啊，可是我得复习一下数字。三十、四十、五十……'],
+  ['Leo: ¡Mei, el examen es de Inglés, no de Matemáticas!', '莱奥：梅，考的是英语，不是数学！'],
+  ['Mei: ¡Es verdad!', '梅：真的哎！'],
+ ], [
+  ['¿qué hora es?', '短语', '几点了？'], ['menos', 'adv.', '差（几分）'], ['el examen', 'n.m.', '考试'], ['el Inglés', 'n.m.', '英语（课）'],
+  ['tranquilo, -a', 'adj.', '平静的；别着急'], ['necesitar', 'v.', '需要'], ['repasar', 'v.', '复习'], ['el número', 'n.m.', '数字'],
+  ['treinta', 'num.', '三十'], ['cuarenta', 'num.', '四十'], ['cincuenta', 'num.', '五十'], ['la verdad', 'n.f.', '真相；真的'],
+ ]))
+
+# 第四单元：不规则与词根变化动词、疑问词
+unit('Mi barrio', '我住的街区',
+ T('Texto A · Lavapiés', '课文 A · 拉瓦皮耶斯', [
+  ['Vivo en Lavapiés, un barrio muy internacional. Aquí hay gente de muchos países.', '我住在拉瓦皮耶斯，一个非常国际化的街区。这里有来自很多国家的人。'],
+  ['Cerca de mi casa hay un mercado, una biblioteca y una tienda de K-pop. Los sábados voy al mercado con mi madre. Ella quiere comprar fruta fresca y yo quiero ver los álbumes nuevos.', '我家附近有一个市场、一个图书馆和一家 K-pop 小店。每周六我和妈妈去市场。她想买新鲜水果，我想去看新出的专辑。'],
+  ['Mi hermano Tao juega al fútbol en el parque. Tiene muchos amigos en el barrio.', '我弟弟涛在公园踢足球。他在街区里有很多朋友。'],
+  ['Por la noche salgo con Lucía. Vamos a una heladería pequeña. ¡Siempre pido helado de chocolate!', '晚上我和露西亚出去。我们去一家小冰淇淋店。我总是点巧克力冰淇淋！'],
+ ], [
+  ['el barrio', 'n.m.', '街区'], ['internacional', 'adj.', '国际的'], ['la gente', 'n.f.', '人们'], ['el país', 'n.m.', '国家'],
+  ['el mercado', 'n.m.', '市场'], ['la biblioteca', 'n.f.', '图书馆'], ['la tienda', 'n.f.', '商店'], ['ir', 'v.', '去（voy, vas, va…）'],
+  ['querer', 'v.', '想要（e→ie）'], ['comprar', 'v.', '买'], ['la fruta', 'n.f.', '水果'], ['fresco, -a', 'adj.', '新鲜的'],
+  ['jugar al fútbol', '短语', '踢足球（u→ue）'], ['tener', 'v.', '有（tengo, tienes…）'], ['salir', 'v.', '出去（salgo）'], ['la heladería', 'n.f.', '冰淇淋店'],
+  ['pedir', 'v.', '点（餐）（e→i）'], ['el helado', 'n.m.', '冰淇淋'],
+ ]),
+ T('Texto B · ¿Dónde está la biblioteca?', '课文 B · 图书馆在哪儿？', [
+  ['Turista: Perdona, ¿dónde está la biblioteca?', '游客：打扰一下，图书馆在哪儿？'],
+  ['Mei: Está en la calle Argumosa. ¿Quiere ir ahora?', '梅：在阿尔古莫萨街。您现在要去吗？'],
+  ['Turista: Sí. ¿Está lejos? ¿Cómo voy?', '游客：是的。远吗？我怎么走？'],
+  ['Mei: No, está cerca. Usted sigue todo recto y gira a la derecha. Son cinco minutos.', '梅：不远，很近。您一直往前走，然后右转。五分钟就到。'],
+  ['Turista: ¿Y a qué hora cierra?', '游客：那它几点关门？'],
+  ['Mei: Cierra a las nueve.', '梅：九点关门。'],
+  ['Turista: ¡Muchas gracias!', '游客：非常感谢！'],
+  ['Mei: ¡De nada!', '梅：不客气！'],
+ ], [
+  ['perdona', 'interj.', '打扰一下'], ['¿dónde?', 'adv.', '在哪里'], ['la calle', 'n.f.', '街道'], ['¿cómo?', 'adv.', '怎么'],
+  ['lejos', 'adv.', '远'], ['seguir todo recto', '短语', '一直往前走（e→i）'], ['girar', 'v.', '转弯'], ['a la derecha', '短语', '向右'],
+  ['¿a qué hora?', '短语', '几点'], ['cerrar', 'v.', '关门（e→ie）'], ['muchas gracias', '短语', '非常感谢'], ['de nada', '短语', '不客气'],
+ ]))
+
+# 第五单元：gustar 类动词、近将来与情态（ir a / tener que / poder / querer）
+unit('Música y planes', '音乐和计划',
+ T('Texto A · Me encanta el K-pop', '课文 A · 我超爱 K-pop', [
+  ['Me encanta el K-pop. Mi grupo favorito es IVE y me gustan mucho sus coreografías. A Lucía le gusta más LE SSERAFIM.', '我超爱 K-pop。我最喜欢的组合是 IVE，我很喜欢她们的编舞。露西亚更喜欢 LE SSERAFIM。'],
+  ['A mis padres no les gusta mucho el K-pop: prefieren la música clásica. A Tao tampoco le gusta: ¡él prefiere los videojuegos!', '我爸妈不太喜欢 K-pop：他们更喜欢古典音乐。涛也不喜欢：他更喜欢电子游戏！'],
+  ['A Leo y a mí nos interesan las series coreanas. Nos encanta ver un episodio juntos después de clase.', '莱奥和我都对韩剧感兴趣。我们很喜欢放学后一起看一集。'],
+ ], [
+  ['encantar', 'v.', '非常喜欢'], ['el grupo', 'n.m.', '组合'], ['gustar', 'v.', '喜欢'], ['la coreografía', 'n.f.', '编舞'],
+  ['más', 'adv.', '更'], ['preferir', 'v.', '更喜欢（e→ie）'], ['la música clásica', 'n.f.', '古典音乐'], ['tampoco', 'adv.', '也不'],
+  ['el videojuego', 'n.m.', '电子游戏'], ['interesar', 'v.', '使感兴趣'], ['la serie', 'n.f.', '电视剧'], ['el episodio', 'n.m.', '一集'],
+  ['juntos, -as', 'adj.', '一起'], ['después de', '短语', '在……之后'],
+ ]),
+ T('Texto B · El plan del sábado', '课文 B · 周六的计划', [
+  ['Lucía: Mei, ¿qué vas a hacer el sábado?', '露西亚：梅，你周六打算做什么？'],
+  ['Mei: Voy a ir al concierto de NMIXX con Leo. ¿Quieres venir?', '梅：我要和莱奥去看 NMIXX 的演唱会。你想一起来吗？'],
+  ['Lucía: ¡Sí! Pero primero tengo que estudiar para el examen.', '露西亚：想！不过我得先准备考试。'],
+  ['Mei: Podemos estudiar juntas el viernes.', '梅：我们可以周五一起学习。'],
+  ['Lucía: ¡Buena idea! ¿Dónde quedamos?', '露西亚：好主意！我们在哪儿碰头？'],
+  ['Mei: A las seis, en la puerta del metro. Leo va a llevar las entradas.', '梅：六点，在地铁站门口。莱奥会带票。'],
+  ['Lucía: ¡Va a ser genial!', '露西亚：一定会超棒的！'],
+ ], [
+  ['ir a + infinitivo', '短语', '打算做……'], ['el concierto', 'n.m.', '演唱会'], ['venir', 'v.', '来'], ['primero', 'adv.', '首先'],
+  ['tener que + infinitivo', '短语', '必须做……'], ['poder', 'v.', '能，可以（o→ue）'], ['la idea', 'n.f.', '主意'], ['quedar', 'v.', '约见面'],
+  ['la puerta', 'n.f.', '门'], ['el metro', 'n.m.', '地铁'], ['llevar', 'v.', '带'], ['la entrada', 'n.f.', '门票'], ['genial', 'adj.', '棒极了'],
+ ]))
+
+# 第六单元：反身动词与日常作息、A1 复习
+unit('Mi día', '我的一天',
+ T('Texto A · Un día normal', '课文 A · 普通的一天', [
+  ['Me despierto a las siete, pero me levanto a las siete y cuarto. Me ducho, me visto y desayuno con mi familia.', '我七点醒，但七点一刻才起床。我洗澡、穿衣服，然后和家人一起吃早饭。'],
+  ['Voy al instituto en metro. Las clases terminan a las tres. Por la tarde hago los deberes y practico baile.', '我坐地铁去学校。三点放学。下午我写作业、练舞。'],
+  ['Ceno a las nueve, como muchos españoles. Después me lavo los dientes, leo un poco y me acuesto a las once.', '我九点吃晚饭，和很多西班牙人一样。然后刷牙，看一会儿书，十一点上床睡觉。'],
+ ], [
+  ['despertarse', 'v.', '醒来（e→ie）'], ['levantarse', 'v.', '起床'], ['ducharse', 'v.', '洗澡，淋浴'], ['vestirse', 'v.', '穿衣服（e→i）'],
+  ['desayunar', 'v.', '吃早饭'], ['en metro', '短语', '坐地铁'], ['terminar', 'v.', '结束'], ['hacer los deberes', '短语', '做作业'],
+  ['el baile', 'n.m.', '舞蹈'], ['cenar', 'v.', '吃晚饭'], ['como', 'conj.', '像……一样'], ['lavarse los dientes', '短语', '刷牙'],
+  ['acostarse', 'v.', '上床睡觉（o→ue）'],
+ ]),
+ T('Texto B · ¡Date prisa, Tao!', '课文 B · 快点，涛！', [
   ['Tao: Mamá, ¿qué hora es?', '涛：妈妈，几点了？'],
-  ['Madre: Son las ocho menos cuarto. ¡Date prisa, Tao!', '妈妈：七点四十五了。快点，涛！'],
+  ['Madre: Son las ocho menos cuarto. ¡Date prisa, Tao!', '妈妈：差一刻八点。快点，涛！'],
   ['Tao: Pero tengo sueño…', '涛：可是我好困……'],
-  ['Madre: Claro, ayer te acostaste muy tarde. Venga, tu hermana ya está lista.', '妈妈：当然了，你昨天睡得太晚了。快点，你姐姐已经准备好了。'],
+  ['Madre: Claro, siempre te acuestas muy tarde. Venga, tu hermana ya está lista.', '妈妈：当然了，你总是睡得太晚。快点，你姐姐已经准备好了。'],
   ['Mei: Tao, te espero en la puerta. ¡Dos minutos!', '梅：涛，我在门口等你。两分钟！'],
+  ['Tao: ¡Ya voy! Me peino y me pongo los zapatos.', '涛：来了！我梳一下头，穿上鞋。'],
  ], [
-  ['¿qué hora es?', '短语', '几点了？'], ['menos cuarto', '短语', '差一刻'], ['darse prisa', '短语', '赶快'], ['tener sueño', '短语', '困'],
-  ['claro', 'interj.', '当然'], ['tarde', 'adv.', '晚'], ['venga', 'interj.', '来吧，快点'], ['listo, -a', 'adj.', '准备好的'],
-  ['esperar', 'v.', '等待'], ['la puerta', 'n.f.', '门'], ['el minuto', 'n.m.', '分钟'],
+  ['darse prisa', '短语', '赶快'], ['tener sueño', '短语', '困'], ['claro', 'interj.', '当然'], ['tarde', 'adv.', '晚'],
+  ['venga', 'interj.', '来吧，快点'], ['listo, -a', 'adj.', '（estar）准备好的'], ['esperar', 'v.', '等待'], ['ya voy', '短语', '马上来'],
+  ['peinarse', 'v.', '梳头'], ['ponerse', 'v.', '穿上（me pongo）'], ['los zapatos', 'n.m.pl.', '鞋子'],
  ]))
 
-unit('En el instituto', '在学校',
- T('Texto A · Mi clase', '课文 A · 我的班级', [
-  ['Mi instituto es grande y moderno. Tiene una biblioteca, un gimnasio y un patio con árboles.', '我的学校又大又现代。有图书馆、体育馆和种着树的操场。'],
-  ['En mi clase hay veinticinco alumnos. Mi tutora se llama Carmen y enseña Lengua. Es muy paciente conmigo porque soy extranjera.', '我们班有二十五个学生。我的班主任叫卡门，教语文。因为我是外国人，她对我很有耐心。'],
-  ['Mi asignatura favorita es Matemáticas, porque es fácil para mí. La más difícil es Historia: ¡hay muchas palabras nuevas!', '我最喜欢的科目是数学，因为对我来说很简单。最难的是历史：有好多生词！'],
- ], [
-  ['el instituto', 'n.m.', '中学'], ['moderno, -a', 'adj.', '现代的'], ['la biblioteca', 'n.f.', '图书馆'], ['el gimnasio', 'n.m.', '体育馆，健身房'],
-  ['el patio', 'n.m.', '院子，操场'], ['el árbol', 'n.m.', '树'], ['el alumno', 'n.m.', '学生'], ['la tutora', 'n.f.', '女班主任'],
-  ['enseñar', 'v.', '教'], ['paciente', 'adj.', '有耐心的'], ['extranjero, -a', 'adj./n.', '外国的；外国人'], ['la asignatura', 'n.f.', '科目'],
-  ['fácil', 'adj.', '容易的'], ['difícil', 'adj.', '难的'], ['la palabra', 'n.f.', '单词，词'],
- ]),
- T('Texto B · En el recreo', '课文 B · 课间休息', [
-  ['Lucía: Mei, ¿tienes hambre? Yo tengo un bocadillo de queso. ¿Quieres la mitad?', '露西亚：梅，你饿吗？我有一个奶酪三明治。你要一半吗？'],
-  ['Mei: ¡Gracias! Yo tengo galletas chinas. Toma, son de té verde.', '梅：谢谢！我有中国饼干。给你，是绿茶味的。'],
-  ['Lucía: Mmm, ¡están riquísimas! Oye, ¿vienes esta tarde a la biblioteca? Tenemos examen de inglés el jueves.', '露西亚：嗯，太好吃了！对了，你今天下午来图书馆吗？我们周四有英语考试。'],
-  ['Mei: Vale. Yo te ayudo con el inglés y tú me ayudas con la Historia.', '梅：好啊。我帮你学英语，你帮我学历史。'],
- ], [
-  ['el recreo', 'n.m.', '课间休息'], ['tener hambre', '短语', '饿'], ['el bocadillo', 'n.m.', '西班牙式三明治'], ['el queso', 'n.m.', '奶酪'],
-  ['la mitad', 'n.f.', '一半'], ['la galleta', 'n.f.', '饼干'], ['toma', 'interj.', '给你'], ['el té verde', 'n.m.', '绿茶'],
-  ['riquísimo, -a', 'adj.', '非常好吃的'], ['el examen', 'n.m.', '考试'], ['el jueves', 'n.m.', '星期四'], ['ayudar', 'v.', '帮助'],
- ]))
-
-unit('Música y series', '音乐和剧',
- T('Texto A · Lucía y el K-pop', '课文 A · 露西亚和 K-pop', [
-  ['Lucía escucha K-pop todos los días: en el autobús, en casa y antes de dormir. Su grupo favorito es de chicas y tiene muchas canciones famosas.', '露西亚每天都听 K-pop：在公交车上、在家里、睡觉前。她最喜欢的是一个女团，有很多有名的歌。'],
-  ['Los sábados, Lucía y Mei van a una academia de baile. Aprenden coreografías y graban vídeos para sus amigos.', '每周六，露西亚和梅去一家舞蹈学校。她们学编舞，录视频给朋友们看。'],
-  ['El sueño de Lucía es ir a un concierto en Seúl. Por eso estudia un poco de coreano en una aplicación.', '露西亚的梦想是去首尔看演唱会。所以她在一个应用上学一点韩语。'],
- ], [
-  ['escuchar', 'v.', '听'], ['el autobús', 'n.m.', '公交车'], ['antes de', 'prep.', '在……之前'], ['dormir', 'v.', '睡觉'],
-  ['la canción', 'n.f.', '歌曲'], ['famoso, -a', 'adj.', '有名的'], ['la academia', 'n.f.', '培训学校'], ['aprender', 'v.', '学习，学会'],
-  ['la coreografía', 'n.f.', '编舞，舞蹈动作'], ['grabar', 'v.', '录制'], ['el sueño', 'n.m.', '梦想；睡意'], ['el concierto', 'n.m.', '演唱会'],
-  ['por eso', '短语', '所以'], ['la aplicación', 'n.f.', '应用程序'],
- ]),
- T('Texto B · Una serie china', '课文 B · 一部中国剧', [
-  ['Mei: Lucía, ¿quieres ver una serie china conmigo? Tiene subtítulos en español.', '梅：露西亚，你想和我一起看一部中国剧吗？有西班牙语字幕。'],
-  ['Lucía: ¿De qué trata?', '露西亚：讲的是什么？'],
-  ['Mei: Es una historia de amor en la antigua China. Los trajes son preciosos y la música es muy bonita.', '梅：是一个发生在古代中国的爱情故事。服装很漂亮，音乐也很好听。'],
-  ['Lucía: ¿Cuántos episodios tiene?', '露西亚：一共多少集？'],
-  ['Mei: Cuarenta.', '梅：四十集。'],
-  ['Lucía: ¡¿Cuarenta?! Bueno… vale, pero solo uno hoy.', '露西亚：四十集？！好吧……行，但今天只看一集。'],
- ], [
-  ['conmigo', 'pron.', '和我一起'], ['los subtítulos', 'n.m.pl.', '字幕'], ['tratar de', 'v.', '关于，讲的是'], ['la historia de amor', 'n.f.', '爱情故事'],
-  ['antiguo, -a', 'adj.', '古代的；古老的'], ['el traje', 'n.m.', '服装'], ['precioso, -a', 'adj.', '漂亮的'], ['bonito, -a', 'adj.', '好看的，好听的'],
-  ['¿cuántos?', 'adj.', '多少'], ['bueno', 'interj.', '好吧'], ['solo', 'adv.', '只'], ['hoy', 'adv.', '今天'],
- ]))
-
-unit('La ciudad y la comida', '城市和美食',
- T('Texto A · Mi barrio', '课文 A · 我的街区', [
-  ['Vivo en un barrio tranquilo cerca del centro de Madrid. En mi calle hay una panadería, una farmacia y un supermercado.', '我住在马德里市中心附近一个安静的街区。我住的街上有一家面包店、一家药店和一家超市。'],
-  ['Al lado de mi casa hay un parque muy grande. Los domingos mucha gente pasea allí con sus perros.', '我家旁边有一个很大的公园。每到周日，很多人带着狗在那里散步。'],
-  ['Lo que más me gusta de mi barrio es la plaza: por la tarde los niños juegan y los mayores toman café en las terrazas.', '我最喜欢街区里的广场：下午孩子们在那儿玩，老人们在露天座位喝咖啡。'],
- ], [
-  ['el barrio', 'n.m.', '街区'], ['tranquilo, -a', 'adj.', '安静的'], ['cerca de', 'prep.', '在……附近'], ['el centro', 'n.m.', '市中心；中心'],
-  ['la calle', 'n.f.', '街道'], ['la panadería', 'n.f.', '面包店'], ['la farmacia', 'n.f.', '药店'], ['el supermercado', 'n.m.', '超市'],
-  ['al lado de', 'prep.', '在……旁边'], ['el parque', 'n.m.', '公园'], ['pasear', 'v.', '散步'], ['la plaza', 'n.f.', '广场'],
-  ['jugar', 'v.', '玩'], ['la terraza', 'n.f.', '露天座位；露台'],
- ]),
- T('Texto B · En la cafetería', '课文 B · 在咖啡馆', [
-  ['Camarero: Buenas tardes, chicas. ¿Qué queréis tomar?', '服务员：下午好，姑娘们。你们想点什么？'],
-  ['Lucía: Para mí, un chocolate con churros, por favor.', '露西亚：我要一份热巧克力配油条，谢谢。'],
-  ['Mei: Yo quiero un zumo de naranja y una tostada.', '梅：我要一杯橙汁和一片烤面包。'],
-  ['Camarero: Muy bien. ¿Algo más?', '服务员：好的。还要别的吗？'],
-  ['Mei: No, gracias. ¿Cuánto es?', '梅：不用了，谢谢。一共多少钱？'],
-  ['Camarero: Son siete euros con cincuenta.', '服务员：七欧五十。'],
-  ['Lucía: Hoy pago yo, Mei. ¡Bienvenida a Madrid!', '露西亚：今天我请，梅。欢迎来到马德里！'],
- ], [
-  ['el camarero', 'n.m.', '服务员'], ['buenas tardes', '短语', '下午好'], ['tomar', 'v.', '吃，喝；拿'], ['el chocolate', 'n.m.', '热巧克力；巧克力'],
-  ['los churros', 'n.m.pl.', '西班牙油条'], ['por favor', '短语', '请'], ['el zumo de naranja', 'n.m.', '橙汁'], ['la tostada', 'n.f.', '烤面包片'],
-  ['¿algo más?', '短语', '还要别的吗？'], ['¿cuánto es?', '短语', '多少钱？'], ['el euro', 'n.m.', '欧元'], ['pagar', 'v.', '付钱'], ['bienvenido, -a', 'adj.', '欢迎'],
- ]))
-
-json.dump({'level': 'A1', 'intro': '跟着来马德里上学的中国女孩梅，一起认识新朋友、家人、学校和城市。', 'units': U}, open('/home/claude/examen/www/words/a1.json', 'w'), ensure_ascii=False)
-print(len(U), sum(len(t['w']) for u in U for t in u['texts']))
+json.dump({'level': 'A1', 'ver': 2, 'intro': '跟着来马德里上学的中国女孩梅，从自我介绍开始，一课一课学完 A1：每课先读课文、记单词、学语法，再做三张单元试卷。', 'units': U}, open('/home/claude/examen/www/words/a1.json', 'w'), ensure_ascii=False)
+print('A1 words', sum(len(t['w']) for u in U for t in u['texts']))

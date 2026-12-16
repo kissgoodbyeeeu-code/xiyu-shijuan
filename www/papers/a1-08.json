@@ -1,15 +1,16 @@
 {
  "id": "a1-08",
  "level": "A1",
- "no": 8,
+ "no": 5,
  "title": "Lisa 与泰国特辑",
  "theme": "女团",
  "focus": "estar 与 hay",
  "minutes": 50,
  "units": [
-  "a1-05",
   "a1-06",
-  "a1-03"
+  "a1-05",
+  "a1-03",
+  "a1-04"
  ],
  "sections": [
   {
@@ -636,5 +637,7 @@
    "Está a cinco minutos a pie."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 2,
+ "li": 2
 }

@@ -1,15 +1,16 @@
 {
  "id": "a1-05",
  "level": "A1",
- "no": 5,
+ "no": 12,
  "title": "《难哄》特辑",
  "theme": "国剧",
  "focus": "ser 与 estar 入门",
  "minutes": 50,
  "units": [
-  "a1-06",
-  "a1-05",
-  "a1-04"
+  "a1-10",
+  "a1-08",
+  "a1-07",
+  "a1-13"
  ],
  "sections": [
   {
@@ -630,5 +631,7 @@
    "Está en el segundo piso."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 4,
+ "li": 3
 }

@@ -1,14 +1,15 @@
 {
  "id": "a1-10",
  "level": "A1",
- "no": 10,
+ "no": 4,
  "title": "《飞到我心上》特辑",
  "theme": "国剧",
  "focus": "形容词的性数一致",
  "minutes": 50,
  "units": [
+  "a1-06",
+  "a1-05",
   "a1-03",
-  "a1-02",
   "a1-04"
  ],
  "sections": [
@@ -633,5 +634,7 @@
    "Escenas en el cielo."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 2,
+ "li": 1
 }

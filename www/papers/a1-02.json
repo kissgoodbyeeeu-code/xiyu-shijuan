@@ -1,15 +1,16 @@
 {
  "id": "a1-02",
  "level": "A1",
- "no": 2,
+ "no": 8,
  "title": "《KPop 猎魔女团》特辑",
  "theme": "韩剧",
  "focus": "一般现在时：规则动词",
  "minutes": 50,
  "units": [
   "a1-07",
-  "a1-02",
-  "a1-09"
+  "a1-13",
+  "a1-06",
+  "a1-05"
  ],
  "sections": [
   {
@@ -172,15 +173,15 @@
      ]
     },
     {
-     "s": "—¿Te gusta la película? —Sí, me ___ mucho.",
+     "s": "¿___ (tú) la película en el cine o en casa?",
      "o": [
-      "gusta",
-      "gusto",
-      "gustas",
-      "gustan"
+      "Miras",
+      "Miro",
+      "Miran",
+      "Mira"
      ],
      "a": 0,
-     "e": "la película 单数 → gusta。",
+     "e": "tú → -ar 动词 -as：miras。",
      "p": [
       0,
       2,
@@ -635,5 +636,7 @@
    "Mi hermano prefiere los dibujos animados."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 3,
+ "li": 2
 }
