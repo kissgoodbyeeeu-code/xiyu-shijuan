@@ -1,15 +1,16 @@
 {
  "id": "b2-02",
  "level": "B2",
- "no": 2,
+ "no": 7,
  "title": "《藏海传》：复仇与隐忍",
  "theme": "国剧",
  "focus": "让步从句：aunque, por mucho que, a pesar de que, si bien",
  "minutes": 90,
  "units": [
+  "b2-08",
   "b2-04",
-  "b2-05",
-  "b2-10"
+  "b2-13",
+  "b2-06"
  ],
  "sections": [
   {
@@ -974,5 +975,7 @@
    "嵌合，契合"
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 3,
+ "li": 1
 }

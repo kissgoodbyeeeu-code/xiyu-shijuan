@@ -1,15 +1,16 @@
 {
  "id": "b2-06",
  "level": "B2",
- "no": 6,
+ "no": 12,
  "title": "LE SSERAFIM：“我无所畏惧”",
  "theme": "女团",
  "focus": "原因与目的从句：como, puesto que, dado que, a fin de que, con el objetivo de",
  "minutes": 90,
  "units": [
+  "b2-09",
   "b2-05",
-  "b2-04",
-  "b2-10"
+  "b2-03",
+  "b2-08"
  ],
  "sections": [
   {
@@ -975,5 +976,7 @@
    "心率"
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 4,
+ "li": 3
 }

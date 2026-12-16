@@ -6,6 +6,8 @@ unit('b2-01', '过去虚拟式', 'Pretérito imperfecto de subjuntivo', '时态'
  '从简单过去时 ellos 形式出发，去掉 -ron，加 -ra, -ras, -ra, -ramos, -rais, -ran（另有 -se 形式）。主句是过去时或条件式时，从句虚拟式用它。',
  [{'t': [['原形', 'ellos 过去时', '过去虚拟式 yo'], ['hablar', 'hablaron', 'hablara'], ['tener', 'tuvieron', 'tuviera'], ['ser / ir', 'fueron', 'fuera'], ['hacer', 'hicieron', 'hiciera'], ['decir', 'dijeron', 'dijera']]},
   {'ex': [['Quería que vinieras al concierto.', '我（当时）想让你来演唱会。'], ['Me gustaría que sacaran un álbum completo.', '我希望他们出一张正规专辑。'], ['Bailaba como si nadie la mirara.', '她跳舞仿佛没人在看。']]},
+  {'h': '愿望与遗憾'},
+  {'ex': [['Ojalá estuvieras aquí.', '要是你在这儿就好了（与现在相反）'], ['Ojalá hubiera estudiado más.', '要是我当时多学点就好了（对过去的遗憾，虚拟式过去完成时）'], ['Me habría gustado que vinieras.', '我本来希望你能来']]},
   {'tip': 'nosotros 形式要加重音：habláramos, tuviéramos。como si 后面永远接过去虚拟式。'}],
  [{'s': 'Le pedí que me ___ la verdad. (decir)', 'o': ['diga', 'dijera', 'decía', 'dijo'], 'a': 1, 'e': '主句过去时，从句过去虚拟式。'},
   {'s': 'tener 的过去虚拟式 nosotros：', 'o': ['tuviéramos', 'tenéramos', 'tuvieramos', 'tengamos'], 'a': 0, 'e': '带重音 tuviéramos。'},
@@ -39,6 +41,8 @@ unit('b2-04', '让步：aunque', 'Concesivas', '语法',
 unit('b2-05', '目的与原因从句', 'Finales y causales', '语法',
  'para que / a fin de que + 虚拟式（目的，主语不同）；porque, como, ya que, puesto que + 陈述式（原因）。',
  [{'t': [['类别', '连接词', '例句'], ['目的', 'para que + subj.', 'Lo explico para que lo entiendas.'], ['目的（同主语）', 'para + inf.', 'Estudio para entender.'], ['原因（句首）', 'como', 'Como no había entradas, lo vimos online.'], ['原因（正式）', 'ya que / puesto que', 'Ya que estás aquí, ayúdame.']]},
+  {'h': '表示结果：de ahí que + 虚拟式'},
+  {'p': 'de ahí que = “因此、所以”，引出前面原因带来的结果，后面用虚拟式：Ensayan diez horas al día; de ahí que sus actuaciones sean tan precisas. 同义的 por eso、por lo tanto 后面用陈述式。'},
   {'tip': 'como 表原因只能放句首；放句中用 porque。no porque… 接虚拟式：No lo digo porque sea tu bias.'}],
  [{'s': 'Te lo mando ___ lo escuches.', 'o': ['porque', 'para que', 'como', 'ya que'], 'a': 1, 'e': '目的 + 虚拟式。'},
   {'s': '___ no tenía dinero, no fui.', 'o': ['Porque', 'Como', 'Para que', 'Aunque'], 'a': 1, 'e': '句首原因用 como。'}])
@@ -78,6 +82,36 @@ unit('b2-10', '话语标记与正式写作', 'Marcadores del discurso', '写作'
   {'tip': '议论文结构：观点 → 两三个论据（各带例子）→ 反方观点 → 结论。'}],
  [{'s': '表示“然而”的是：', 'o': ['Además', 'Sin embargo', 'Por ejemplo', 'En primer lugar'], 'a': 1, 'e': 'Sin embargo = 然而。'},
   {'s': '表示“因此”的是：', 'o': ['Por lo tanto', 'No obstante', 'Asimismo', 'En cambio'], 'a': 0, 'e': 'Por lo tanto = 因此。'}])
+
+unit('b2-11', '关系从句进阶', 'Relativos (III)', '语法',
+ 'el cual / la cual / los cuales / las cuales 多用于正式语体和介词后；lo cual 只能指代前面整句；cuyo 与后面的名词一致；非限定从句（有逗号）指人可用 quien。',
+ [{'t': [['结构', '用法', '例句'], ['介词 + el cual', '正式，常用于较长介词', 'El escenario sobre el cual actuaron era enorme.'], ['lo cual / lo que', '指代前面整句', 'Llegó tarde, lo cual molestó a todos.'], ['cuyo, -a, -os, -as', '“其……”，与后面的名词一致', 'Un grupo cuyas fans son muy fieles.'], ['quien（非限定）', '有逗号时指人', 'Mi prima, quien vive en Osaka, vino ayer.']]},
+  {'h': 'el que 还是 el cual？'},
+  {'p': '两者在介词后常可互换：la razón por la que / por la cual。但 lo cual 不能用于开头泛指：Lo que quiero es… 不能说 Lo cual quiero。'},
+  {'tip': '没有先行词、泛指“谁……”时只能用 quien 或 el que：Quien mucho abarca, poco aprieta.'}],
+ [{'s': 'Llegó tarde, ___ molestó a todos.', 'o': ['el cual', 'lo cual', 'la cual', 'cual'], 'a': 1, 'e': 'lo cual 指代前面整句。'},
+  {'s': 'Es una cantante ___ voz es inconfundible.', 'o': ['cuyo', 'cuya', 'que su', 'la cual'], 'a': 1, 'e': 'cuya 与 voz（阴性单数）一致。'},
+  {'s': 'Esa es la razón por ___ no vine.', 'o': ['el cual', 'la cual', 'lo cual', 'cual'], 'a': 1, 'e': 'razón 阴性 → la cual。'}])
+
+unit('b2-12', '过去时态综合与时间表达', 'Los pasados y el tiempo', '时态',
+ '简单过去时讲完整的事件，未完成过去时讲背景和习惯，过去完成时讲“过去的过去”。表示持续多久：hace + 时间 + que、llevar + 时间 + 副动词、desde (que)。',
+ [{'t': [['时态', '用法', '例句'], ['简单过去时', '完整、一次性的事件', 'Debutó en 2019.'], ['未完成过去时', '背景、描写、习惯', 'De niña soñaba con ser actriz.'], ['过去完成时', '另一个过去动作之前', 'Cuando la conocí, ya había rodado diez series.']]},
+  {'h': '持续时间'},
+  {'ex': [['Hace tres años que estudio español.', '我学西语三年了'], ['Llevo tres años estudiando español.', '同上（llevar + 时间 + 副动词）'], ['Estudio español desde 2023.', '从 2023 年起'], ['Hacía dos años que no la veía.', '过去语境：那时已经两年没见她了'], ['Cuando la conocí, llevaba diez años actuando.', '我认识她时，她已经演了十年戏']]},
+  {'tip': '过去语境里要把 hace / llevo 换成 hacía / llevaba。'}],
+ [{'s': 'Cuando llegué, la película ya ___.', 'o': ['empezó', 'había empezado', 'empezaba', 'ha empezado'], 'a': 1, 'e': '先于“我到达” → 过去完成时。'},
+  {'s': '___ dos horas esperando cuando por fin abrieron.', 'o': ['Llevaba', 'Llevo', 'Hace', 'Desde'], 'a': 0, 'e': '过去语境：llevaba + 时间 + 副动词。'},
+  {'s': 'De pequeña, ___ ir al cine con mi abuela.', 'o': ['solía', 'solí', 'había solido', 'suelo'], 'a': 0, 'e': '过去的习惯：soler 的未完成过去时。'}])
+
+unit('b2-13', '观点、可能性与怀疑', 'Opinión, probabilidad y duda', '语法',
+ '肯定的看法（creo que, pienso que, me parece que, estoy seguro de que）+ 陈述式；否定的看法和怀疑（no creo que, dudo que, no estoy seguro de que）+ 虚拟式。可能性：a lo mejor + 陈述式，es probable / puede que + 虚拟式，quizá 两者都行。',
+ [{'t': [['表达', '语气', '例句'], ['creo / pienso que', '陈述式', 'Creo que vendrán a Europa.'], ['no creo / no pienso que', '虚拟式', 'No creo que vengan a Europa.'], ['dudo que', '虚拟式', 'Dudo que haya entradas.'], ['estoy seguro de que', '陈述式', 'Estoy seguro de que será un éxito.'], ['no estoy seguro de que', '虚拟式', 'No estoy seguro de que sea buena idea.']]},
+  {'h': '例外：否定疑问句'},
+  {'p': '用否定疑问句寻求对方认同时，常用陈述式：¿No crees que es demasiado caro?（我觉得太贵了，你说是不是？）'},
+  {'tip': '对过去的怀疑用虚拟式现在完成时或过去时：No creo que lo haya visto. / No creía que fuera verdad.'}],
+ [{'s': 'No creo que ___ fácil conseguir entradas.', 'o': ['es', 'sea', 'será', 'era'], 'a': 1, 'e': '否定看法 + 虚拟式。'},
+  {'s': 'Estoy segura de que ___ un concierto increíble.', 'o': ['será', 'sea', 'fuera', 'haya sido'], 'a': 0, 'e': '肯定看法 + 陈述式。'},
+  {'s': 'A lo mejor ___ nuevas fechas.', 'o': ['añadan', 'añaden', 'añadieran', 'añadido'], 'a': 1, 'e': 'a lo mejor + 陈述式。'}])
 
 V = [
  {'th': '社会与媒体', 'w': [['la fama', 'n.f.', '名气', 'La fama tiene un precio.'], ['la presión', 'n.f.', '压力', 'Sufren mucha presión.'], ['la privacidad', 'n.f.', '隐私', 'Respetemos su privacidad.'], ['el rumor', 'n.m.', '传闻', 'Es solo un rumor.'], ['desmentir', 'v.', '辟谣', 'La agencia lo desmintió.'], ['el fenómeno', 'n.m.', '现象', 'El K-pop es un fenómeno global.'], ['influir en', 'v.', '影响', 'Influye en los jóvenes.'], ['la tendencia', 'n.f.', '趋势', 'Es tendencia en redes.'], ['el impacto', 'n.m.', '影响，冲击', 'Tuvo un gran impacto.'], ['difundir', 'v.', '传播', 'Se difundió muy rápido.']]},

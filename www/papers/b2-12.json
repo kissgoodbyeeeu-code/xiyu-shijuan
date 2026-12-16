@@ -1,15 +1,16 @@
 {
  "id": "b2-12",
  "level": "B2",
- "no": 12,
+ "no": 8,
  "title": "NMIXX：从“奇怪”到“独特”",
  "theme": "女团",
  "focus": "让步与对比：aunque, sin embargo, mientras que, en cambio, a pesar de",
  "minutes": 90,
  "units": [
+  "b2-08",
   "b2-04",
-  "b2-10",
-  "b2-05"
+  "b2-13",
+  "b2-06"
  ],
  "sections": [
   {
@@ -981,5 +982,7 @@
    "袖手旁观，抱着胳膊"
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 3,
+ "li": 2
 }

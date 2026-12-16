@@ -1,15 +1,16 @@
 {
  "id": "b2-16",
  "level": "B2",
- "no": 16,
+ "no": 6,
  "title": "BABYMONSTER：43 场的世界巡演",
  "theme": "女团",
  "focus": "观点、可能性与怀疑：creo que / no creo que / es probable que / quizá / a lo mejor",
  "minutes": 90,
  "units": [
+  "b2-13",
   "b2-06",
-  "b2-10",
-  "b1-07"
+  "b2-12",
+  "b2-02"
  ],
  "sections": [
   {
@@ -973,5 +974,7 @@
    "后悔"
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 2,
+ "li": 3
 }

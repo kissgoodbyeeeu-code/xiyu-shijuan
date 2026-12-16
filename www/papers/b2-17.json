@@ -7,9 +7,10 @@
  "focus": "论证连接词：dado que, puesto que, por consiguiente, de ahí que, así pues, en definitiva",
  "minutes": 90,
  "units": [
-  "b2-04",
-  "b2-06",
-  "b2-13"
+  "b2-11",
+  "b2-10",
+  "b2-07",
+  "b2-09"
  ],
  "sections": [
   {
@@ -973,5 +974,7 @@
    "抱幻想"
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 6,
+ "li": 2
 }

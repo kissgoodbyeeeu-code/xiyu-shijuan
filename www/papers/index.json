@@ -811,148 +811,181 @@
  ],
  "B2": [
   {
-   "id": "b2-01",
+   "id": "b2-11",
    "no": 1,
+   "title": "《苦尽柑来遇见你》：一生的故事",
+   "theme": "韩剧",
+   "focus": "虚拟式过去时：愿望、遗憾与 como si",
+   "units": [
+    "b2-12",
+    "b2-02",
+    "b2-01"
+   ],
+   "les": 1,
+   "li": 1
+  },
+  {
+   "id": "b2-01",
+   "no": 2,
    "title": "BLACKPINK：个人与团体之间",
    "theme": "女团",
    "focus": "虚拟式过去时与过去完成时",
    "units": [
-    "b2-01",
+    "b2-12",
     "b2-02",
-    "b2-10"
-   ]
+    "b2-01"
+   ],
+   "les": 1,
+   "li": 2
+  },
+  {
+   "id": "b2-15",
+   "no": 3,
+   "title": "赵今麦：从童星到“时间循环”女主",
+   "theme": "明星",
+   "focus": "过去时态综合：简单过去 / 未完成 / 过去完成 / 时间表达 (llevar, hace, desde)",
+   "units": [
+    "b2-12",
+    "b2-02",
+    "b2-01"
+   ],
+   "les": 1,
+   "li": 3
+  },
+  {
+   "id": "b2-10",
+   "no": 4,
+   "title": "ITZY：“舞台女王”的选择",
+   "theme": "女团",
+   "focus": "条件句：真实、可能与不可能（含混合条件句）",
+   "units": [
+    "b2-13",
+    "b2-06",
+    "b2-12",
+    "b2-02"
+   ],
+   "les": 2,
+   "li": 1
+  },
+  {
+   "id": "b2-07",
+   "no": 5,
+   "title": "CORTIS：一年之后会怎样？",
+   "theme": "男团",
+   "focus": "将来完成时与条件完成时",
+   "units": [
+    "b2-13",
+    "b2-06",
+    "b2-12",
+    "b2-02"
+   ],
+   "les": 2,
+   "li": 2
+  },
+  {
+   "id": "b2-16",
+   "no": 6,
+   "title": "BABYMONSTER：43 场的世界巡演",
+   "theme": "女团",
+   "focus": "观点、可能性与怀疑：creo que / no creo que / es probable que / quizá / a lo mejor",
+   "units": [
+    "b2-13",
+    "b2-06",
+    "b2-12",
+    "b2-02"
+   ],
+   "les": 2,
+   "li": 3
   },
   {
    "id": "b2-02",
-   "no": 2,
+   "no": 7,
    "title": "《藏海传》：复仇与隐忍",
    "theme": "国剧",
    "focus": "让步从句：aunque, por mucho que, a pesar de que, si bien",
    "units": [
+    "b2-08",
     "b2-04",
-    "b2-05",
-    "b2-10"
-   ]
-  },
-  {
-   "id": "b2-03",
-   "no": 3,
-   "title": "aespa：虚拟与现实之间",
-   "theme": "女团",
-   "focus": "被动语态：ser + 过去分词 / 被动 se / estar + 过去分词",
-   "units": [
-    "b2-07",
-    "b2-10",
+    "b2-13",
     "b2-06"
-   ]
+   ],
+   "les": 3,
+   "li": 1
   },
   {
-   "id": "b2-04",
-   "no": 4,
-   "title": "《鱿鱼游戏》之后：韩剧如何改变世界",
-   "theme": "韩剧",
-   "focus": "话语标记与正式写作",
+   "id": "b2-12",
+   "no": 8,
+   "title": "NMIXX：从“奇怪”到“独特”",
+   "theme": "女团",
+   "focus": "让步与对比：aunque, sin embargo, mientras que, en cambio, a pesar de",
    "units": [
-    "b2-10",
-    "b2-07",
-    "b2-05"
-   ]
+    "b2-08",
+    "b2-04",
+    "b2-13",
+    "b2-06"
+   ],
+   "les": 3,
+   "li": 2
   },
   {
    "id": "b2-05",
-   "no": 5,
+   "no": 9,
    "title": "侯明昊与《入青云》：一部仙侠剧的诞生",
    "theme": "明星",
    "focus": "转述引语进阶：时态、指示词与命令的转换",
    "units": [
     "b2-08",
-    "b2-10",
-    "b2-01"
-   ]
-  },
-  {
-   "id": "b2-06",
-   "no": 6,
-   "title": "LE SSERAFIM：“我无所畏惧”",
-   "theme": "女团",
-   "focus": "原因与目的从句：como, puesto que, dado que, a fin de que, con el objetivo de",
-   "units": [
-    "b2-05",
     "b2-04",
-    "b2-10"
-   ]
-  },
-  {
-   "id": "b2-07",
-   "no": 7,
-   "title": "CORTIS：一年之后会怎样？",
-   "theme": "男团",
-   "focus": "将来完成时与条件完成时",
-   "units": [
-    "b2-06",
-    "b2-02",
-    "b2-08"
-   ]
+    "b2-13",
+    "b2-06"
+   ],
+   "les": 3,
+   "li": 3
   },
   {
    "id": "b2-08",
-   "no": 8,
+   "no": 10,
    "title": "IVE：张员瑛与“名气”的另一面",
    "theme": "女团",
    "focus": "时间从句中的虚拟式（进阶）：en cuanto, una vez que, hasta que, antes de que",
    "units": [
+    "b2-09",
+    "b2-05",
     "b2-03",
-    "b2-01",
-    "b2-09"
-   ]
+    "b2-08"
+   ],
+   "les": 4,
+   "li": 1
   },
   {
    "id": "b2-09",
-   "no": 9,
+   "no": 11,
    "title": "田曦薇：撕掉“甜妹”标签",
    "theme": "明星",
    "focus": "动词短语（perífrasis verbales）",
    "units": [
     "b2-09",
-    "b2-04",
-    "b2-10"
-   ]
-  },
-  {
-   "id": "b2-10",
-   "no": 10,
-   "title": "ITZY：“舞台女王”的选择",
-   "theme": "女团",
-   "focus": "条件句：真实、可能与不可能（含混合条件句）",
-   "units": [
-    "b2-02",
-    "b2-01",
-    "b2-06"
-   ]
-  },
-  {
-   "id": "b2-11",
-   "no": 11,
-   "title": "《苦尽柑来遇见你》：一生的故事",
-   "theme": "韩剧",
-   "focus": "虚拟式过去时：愿望、遗憾与 como si",
-   "units": [
-    "b2-01",
-    "b2-02",
+    "b2-05",
+    "b2-03",
     "b2-08"
-   ]
+   ],
+   "les": 4,
+   "li": 2
   },
   {
-   "id": "b2-12",
+   "id": "b2-06",
    "no": 12,
-   "title": "NMIXX：从“奇怪”到“独特”",
+   "title": "LE SSERAFIM：“我无所畏惧”",
    "theme": "女团",
-   "focus": "让步与对比：aunque, sin embargo, mientras que, en cambio, a pesar de",
+   "focus": "原因与目的从句：como, puesto que, dado que, a fin de que, con el objetivo de",
    "units": [
-    "b2-04",
-    "b2-10",
-    "b2-05"
-   ]
+    "b2-09",
+    "b2-05",
+    "b2-03",
+    "b2-08"
+   ],
+   "les": 4,
+   "li": 3
   },
   {
    "id": "b2-13",
@@ -961,46 +994,58 @@
    "theme": "国剧",
    "focus": "被动语态：ser + 过去分词、se 被动句与无人称 se；正式语体",
    "units": [
-    "b2-03",
+    "b2-10",
     "b2-07",
-    "b2-12"
-   ]
+    "b2-09",
+    "b2-05"
+   ],
+   "les": 5,
+   "li": 1
+  },
+  {
+   "id": "b2-03",
+   "no": 14,
+   "title": "aespa：虚拟与现实之间",
+   "theme": "女团",
+   "focus": "被动语态：ser + 过去分词 / 被动 se / estar + 过去分词",
+   "units": [
+    "b2-10",
+    "b2-07",
+    "b2-09",
+    "b2-05"
+   ],
+   "les": 5,
+   "li": 2
+  },
+  {
+   "id": "b2-04",
+   "no": 15,
+   "title": "《鱿鱼游戏》之后：韩剧如何改变世界",
+   "theme": "韩剧",
+   "focus": "话语标记与正式写作",
+   "units": [
+    "b2-10",
+    "b2-07",
+    "b2-09",
+    "b2-05"
+   ],
+   "les": 5,
+   "li": 3
   },
   {
    "id": "b2-14",
-   "no": 14,
+   "no": 16,
    "title": "ILLIT：从“磁铁”到 Billboard 200",
    "theme": "女团",
    "focus": "关系从句进阶：el que / el cual / quien / cuyo / lo cual / donde",
    "units": [
-    "b1-11",
-    "b2-12",
-    "b2-08"
-   ]
-  },
-  {
-   "id": "b2-15",
-   "no": 15,
-   "title": "赵今麦：从童星到“时间循环”女主",
-   "theme": "明星",
-   "focus": "过去时态综合：简单过去 / 未完成 / 过去完成 / 时间表达 (llevar, hace, desde)",
-   "units": [
-    "b1-14",
-    "b1-10",
-    "b2-05"
-   ]
-  },
-  {
-   "id": "b2-16",
-   "no": 16,
-   "title": "BABYMONSTER：43 场的世界巡演",
-   "theme": "女团",
-   "focus": "观点、可能性与怀疑：creo que / no creo que / es probable que / quizá / a lo mejor",
-   "units": [
-    "b2-06",
+    "b2-11",
     "b2-10",
-    "b1-07"
-   ]
+    "b2-07",
+    "b2-09"
+   ],
+   "les": 6,
+   "li": 1
   },
   {
    "id": "b2-17",
@@ -1009,10 +1054,13 @@
    "theme": "韩剧",
    "focus": "论证连接词：dado que, puesto que, por consiguiente, de ahí que, así pues, en definitiva",
    "units": [
-    "b2-04",
-    "b2-06",
-    "b2-13"
-   ]
+    "b2-11",
+    "b2-10",
+    "b2-07",
+    "b2-09"
+   ],
+   "les": 6,
+   "li": 2
   },
   {
    "id": "b2-18",
@@ -1021,10 +1069,13 @@
    "theme": "女团",
    "focus": "B2 综合复习：虚拟式、条件句、被动、间接引语、连接词",
    "units": [
-    "b2-01",
+    "b2-11",
     "b2-10",
-    "b2-13"
-   ]
+    "b2-07",
+    "b2-09"
+   ],
+   "les": 6,
+   "li": 3
   }
  ]
 }
