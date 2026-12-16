@@ -66,7 +66,8 @@ jobs:
 
   ios:
     needs: web
-    runs-on: macos-15-intel
+    runs-on: macos-15
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: Use built web files
@@ -83,6 +84,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Build unsigned IPA
+        timeout-minutes: 45
         run: |
           exec > >(tee -a "$RUNNER_TEMP/build.log") 2>&1
           set -o pipefail
@@ -92,7 +94,7 @@ jobs:
           ICON=$(find ios/App/App/Assets.xcassets/AppIcon.appiconset -name '*.png' | head -1); if [ -n "$ICON" ]; then cp resources/icon.png "$ICON"; fi
           cd ios/App
           if [ -d App.xcworkspace ]; then TARGET="-workspace App.xcworkspace"; else TARGET="-project App.xcodeproj"; fi
-          xcodebuild $TARGET -scheme App -configuration Release -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/App.xcarchive" archive CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" -quiet
+          xcodebuild $TARGET -scheme App -configuration Release -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/App.xcarchive" archive CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" -skipPackagePluginValidation -skipMacroValidation | grep -vE '^\s*(cd |export |/Applications|builtin-|    )' | cut -c1-240
           mkdir -p "$RUNNER_TEMP/Payload" && cp -R "$RUNNER_TEMP/App.xcarchive/Products/Applications/App.app" "$RUNNER_TEMP/Payload/"
           cd "$RUNNER_TEMP" && zip -qry XiyuShijuan.ipa Payload && ls -la XiyuShijuan.ipa
       - name: Publish IPA
