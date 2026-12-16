@@ -1,16 +1,16 @@
 {
  "id": "a2-06",
  "level": "A2",
- "no": 6,
+ "no": 14,
  "title": "IVE 特辑",
  "theme": "女团",
  "focus": "ser vs estar 与代词式动词",
  "minutes": 60,
  "units": [
-  "a2-08",
   "a2-11",
-  "a1-06",
-  "a2-03"
+  "a2-08",
+  "a2-12",
+  "a2-10"
  ],
  "sections": [
   {
@@ -608,5 +608,7 @@
    "El teatro era pequeño."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 5,
+ "li": 2
 }

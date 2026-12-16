@@ -15,7 +15,7 @@ save('a2-07', 'A2', 7, '《逐玉》特辑', '国剧', '两种过去时对比与
  CLOZE([
   '«Pursuit of Jade» (《逐玉》) es una serie china que se estrenó en marzo de 2026. Los protagonistas son Zhang Linghe y Tian Xiwei. Al principio de la historia, Fan Changyu {0} una joven fuerte que vendía carne en un pueblo.',
   'Un día de invierno, {1} mucho y ella encontró a un joven herido en la nieve. Lo {2} a su casa y lo cuidó. El joven decía que {3} un estudiante pobre, pero en realidad era un marqués (侯爷) que se escondía.',
-  'Para proteger su casa, Changyu le propuso un matrimonio falso y él {4}. Al principio solo eran compañeros, pero poco a poco {5} enamorando.',
+  'Para proteger su casa, Changyu le propuso un matrimonio falso y él {4}. Al principio solo eran compañeros, pero poco a poco {5} cada vez más tiempo juntos.',
   'Yo vi la serie con mi hermano. Al principio él no {6} quería ver, pero después del tercer episodio me pidió: «¡Pon el siguiente!». Al final {7} vimos entera en una semana.',
  ], [
   cq(['era', 'fue', 'estaba', 'es siendo'], 'A', '介绍人物身份背景，用未完成过去时 era。'),
@@ -23,7 +23,7 @@ save('a2-07', 'A2', 7, '《逐玉》特辑', '国剧', '两种过去时对比与
   cq(['llevó', 'llevaba', 'lleva', 'ha llevado'], 'A', '一连串完成的动作：encontró → llevó → cuidó。'),
   cq(['era', 'fue', 'es', 'será'], 'A', '他当时自称的身份，背景用 era。'),
   cq(['aceptó', 'aceptaba', 'acepta', 'ha aceptado'], 'A', '一次性的回应，用简单过去时。'),
-  cq(['se fueron', 'se iban', 'iban', 'fueron'], 'B', 'irse + 副动词表示逐渐：se iban enamorando（过程，未完成过去时）。'),
+  cq(['pasaron', 'pasaban', 'pasan', 'han pasado'], 'B', 'poco a poco 描写逐渐变化的过程，用未完成过去时 pasaban。'),
   cq(['la', 'lo', 'le', 'las'], 'A', 'la 指 la serie。'),
   cq(['la', 'lo', 'las', 'le'], 'A', 'la 仍然指 la serie：la vimos entera。'),
  ], 2),
@@ -56,7 +56,7 @@ save('a2-07', 'A2', 7, '《逐玉》特辑', '国剧', '两种过去时对比与
 ], [
  PT('背景 vs 事件', '1、2、6、9、10、11、13、25、26', '讲故事时：人物、天气、状态用未完成过去时；一连串的动作用简单过去时。', ['Un día de invierno, nevaba mucho y ella encontró…']),
  PT('宾语代词', '3、4、8、15、16、24', 'lo/la/los/las 代替东西或整句话；le/les “给某人”；le + lo → se lo。'),
- PT('irse + 副动词', '14', '表示逐渐地：se iban enamorando（逐渐相爱）。'),
+ PT('逐渐变化的过程', '14', 'poco a poco + 未完成过去时：pasaban cada vez más tiempo juntos。'),
  PT('trataba de', '26', 'tratar de = 讲的是……：¿De qué trata la serie?'),
 ], [
  ['el / la carnicero, -a', 'n.', '屠户', 'Es hija de un carnicero.'],

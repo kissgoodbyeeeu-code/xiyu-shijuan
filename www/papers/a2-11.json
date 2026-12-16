@@ -1,16 +1,16 @@
 {
  "id": "a2-11",
  "level": "A2",
- "no": 11,
+ "no": 16,
  "title": "LE SSERAFIM 特辑",
  "theme": "女团",
  "focus": "不规则简单过去时与 ser / estar",
  "minutes": 60,
  "units": [
-  "a2-02",
+  "a2-11",
   "a2-08",
-  "a2-01",
-  "a2-07"
+  "a2-12",
+  "a2-10"
  ],
  "sections": [
   {
@@ -604,5 +604,7 @@
    "Se me olvidó todo."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 6,
+ "li": 1
 }

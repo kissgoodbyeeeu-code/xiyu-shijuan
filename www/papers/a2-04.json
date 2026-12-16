@@ -1,16 +1,16 @@
 {
  "id": "a2-04",
  "level": "A2",
- "no": 4,
+ "no": 2,
  "title": "BTS 特辑",
  "theme": "男团",
  "focus": "不规则简单过去时与 por / para",
  "minutes": 60,
  "units": [
-  "a2-02",
+  "a2-07",
   "a2-09",
-  "a2-01",
-  "a2-05"
+  "a2-02",
+  "a2-01"
  ],
  "sections": [
   {
@@ -267,13 +267,13 @@
     },
     {
      "o": [
-      "la escribí",
-      "le escribí",
-      "le escribía",
-      "escribí le"
+      "escribía",
+      "escribí",
+      "escribo",
+      "escribiré"
      ],
      "a": 1,
-     "e": "间接宾语“给她”用 le；一次性动作用简单过去时。",
+     "e": "读到消息后的一次性动作，用简单过去时：escribí。",
      "p": [
       1,
       0,
@@ -612,5 +612,7 @@
    "Esperaron pacientemente."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 1,
+ "li": 2
 }

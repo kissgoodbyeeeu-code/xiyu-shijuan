@@ -1,16 +1,16 @@
 {
  "id": "a2-14",
  "level": "A2",
- "no": 14,
+ "no": 13,
  "title": "《炽夏》特辑",
  "theme": "国剧",
  "focus": "两种过去时对比与代词式动词",
  "minutes": 60,
  "units": [
-  "a2-04",
   "a2-11",
-  "a2-05",
-  "a2-07"
+  "a2-08",
+  "a2-12",
+  "a2-10"
  ],
  "sections": [
   {
@@ -605,5 +605,7 @@
    "Nos quedamos en silencio."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 5,
+ "li": 1
 }

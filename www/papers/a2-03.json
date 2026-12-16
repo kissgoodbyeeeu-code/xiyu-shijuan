@@ -1,16 +1,16 @@
 {
  "id": "a2-03",
  "level": "A2",
- "no": 3,
+ "no": 7,
  "title": "aespa 特辑",
  "theme": "女团",
  "focus": "比较级与宾语代词",
  "minutes": 60,
  "units": [
-  "a2-07",
   "a2-06",
-  "a2-01",
-  "a1-03"
+  "a2-05",
+  "a2-04",
+  "a2-03"
  ],
  "sections": [
   {
@@ -612,5 +612,7 @@
    "Estaba muy orgullosa."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 3,
+ "li": 1
 }

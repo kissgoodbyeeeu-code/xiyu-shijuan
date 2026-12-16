@@ -1,16 +1,16 @@
 {
  "id": "a2-17",
  "level": "A2",
- "no": 17,
+ "no": 10,
  "title": "NMIXX 特辑",
  "theme": "女团",
  "focus": "进行时与 por / para",
  "minutes": 60,
  "units": [
+  "a2-12",
   "a2-10",
-  "a2-09",
-  "a2-02",
-  "a2-06"
+  "a2-06",
+  "a2-05"
  ],
  "sections": [
   {
@@ -605,5 +605,7 @@
    "Gracias por animarme."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 4,
+ "li": 1
 }

@@ -1,16 +1,16 @@
 {
  "id": "a2-08",
  "level": "A2",
- "no": 8,
+ "no": 1,
  "title": "ITZY 特辑",
  "theme": "女团",
  "focus": "时间介词、por / para 与规则简单过去时",
  "minutes": 60,
  "units": [
-  "a2-09",
-  "a2-01",
   "a2-07",
-  "a1-11"
+  "a2-09",
+  "a2-02",
+  "a2-01"
  ],
  "sections": [
   {
@@ -604,5 +604,7 @@
    "Quedamos segundas."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 1,
+ "li": 1
 }

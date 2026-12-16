@@ -16,7 +16,7 @@ save('a2-13', 'A2', 13, 'ILLIT 特辑', '女团', '宾语代词与肯定命令�
   'ILLIT es un grupo de cinco chicas de Belift Lab: Yunah, Minju, Moka, Wonhee e Iroha. Las miembros {0} conocieron en el programa de supervivencia «R U Next?» en 2023.',
   'El grupo {1} el 25 de marzo de 2024 con «Magnetic». La canción fue un éxito enorme: millones de personas la {2} en las redes sociales y muchas bailaron su coreografía.',
   'Yo la descubrí gracias a mi amiga Mei. Un día me mandó un vídeo y me escribió: «¡{3} ya! Te va a encantar». Lo vi y tenía razón. Desde entonces escucho la canción en el autobús y la {4} con mis compañeras en el recreo.',
-  'La semana pasada le regalé a Mei una foto firmada de Wonhee. {5} la di en su cumpleaños y se puso a gritar. Luego me dijo: «¡{6} un abrazo!». Y yo le contesté: «Vale, pero {7} tranquila, ¡que todo el mundo nos mira!».',
+  'La semana pasada le regalé a Mei una foto firmada de Wonhee. {5} la di en su cumpleaños y se puso a gritar. Luego me dijo: «¡{6} un abrazo!». Y yo le contesté: «Vale, pero {7} más bajo, ¡que todo el mundo nos mira!».',
  ], [
   cq(['se', 'las', 'les', 'lo'], 'A', 'conocerse = 相识，相互动词带 se。'),
   cq(['debutó', 'debutaba', 'ha debutado', 'debuta'], 'A', '具体日期，简单过去时。'),
@@ -25,7 +25,7 @@ save('a2-13', 'A2', 13, 'ILLIT 特辑', '女团', '宾语代词与肯定命令�
   cq(['bailo', 'bailé', 'bailaba', 'he bailado'], 'A', '与 escucho 并列，现在的习惯。'),
   cq(['Se', 'Le', 'La', 'Lo'], 'A', 'le + la → se la di。'),
   cq(['Dame', 'Da me', 'Dámelo', 'Me das'], 'A', 'dar 的 tú 命令式 da + me = dame。'),
-  cq(['ponte', 'pon', 'está', 'estate'], 'D', 'estarse tranquilo = 安静待着：estate tranquila。'),
+  cq(['habla', 'hablas', 'hablar', 'hable'], 'A', 'hablar 的 tú 命令式 = 第三人称单数现在时 habla。'),
  ], 2),
  READ([
   PASS('A', '出道曲 MV 截图', 'ILLIT Magnetic music video', [

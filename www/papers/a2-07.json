@@ -1,16 +1,16 @@
 {
  "id": "a2-07",
  "level": "A2",
- "no": 7,
+ "no": 9,
  "title": "《逐玉》特辑",
  "theme": "国剧",
  "focus": "两种过去时对比与宾语代词",
  "minutes": 60,
  "units": [
-  "a2-04",
   "a2-06",
-  "a2-03",
-  "a2-02"
+  "a2-05",
+  "a2-04",
+  "a2-03"
  ],
  "sections": [
   {
@@ -165,7 +165,7 @@
    "text": [
     "«Pursuit of Jade» (《逐玉》) es una serie china que se estrenó en marzo de 2026. Los protagonistas son Zhang Linghe y Tian Xiwei. Al principio de la historia, Fan Changyu {0} una joven fuerte que vendía carne en un pueblo.",
     "Un día de invierno, {1} mucho y ella encontró a un joven herido en la nieve. Lo {2} a su casa y lo cuidó. El joven decía que {3} un estudiante pobre, pero en realidad era un marqués (侯爷) que se escondía.",
-    "Para proteger su casa, Changyu le propuso un matrimonio falso y él {4}. Al principio solo eran compañeros, pero poco a poco {5} enamorando.",
+    "Para proteger su casa, Changyu le propuso un matrimonio falso y él {4}. Al principio solo eran compañeros, pero poco a poco {5} cada vez más tiempo juntos.",
     "Yo vi la serie con mi hermano. Al principio él no {6} quería ver, pero después del tercer episodio me pidió: «¡Pon el siguiente!». Al final {7} vimos entera en una semana."
    ],
    "items": [
@@ -251,13 +251,13 @@
     },
     {
      "o": [
-      "fueron",
-      "se iban",
-      "se fueron",
-      "iban"
+      "han pasado",
+      "pasaban",
+      "pasaron",
+      "pasan"
      ],
      "a": 1,
-     "e": "irse + 副动词表示逐渐：se iban enamorando（过程，未完成过去时）。",
+     "e": "poco a poco 描写逐渐变化的过程，用未完成过去时 pasaban。",
      "p": [
       3,
       1,
@@ -520,9 +520,9 @@
    "l": []
   },
   {
-   "t": "irse + 副动词",
+   "t": "逐渐变化的过程",
    "q": "14",
-   "r": "表示逐渐地：se iban enamorando（逐渐相爱）。",
+   "r": "poco a poco + 未完成过去时：pasaban cada vez más tiempo juntos。",
    "l": []
   },
   {
@@ -606,5 +606,7 @@
    "Parecía frágil."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 3,
+ "li": 3
 }

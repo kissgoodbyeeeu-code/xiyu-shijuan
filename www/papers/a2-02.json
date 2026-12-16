@@ -1,17 +1,16 @@
 {
  "id": "a2-02",
  "level": "A2",
- "no": 2,
+ "no": 4,
  "title": "《暴君的厨师》特辑",
  "theme": "韩剧",
  "focus": "未完成过去时与现在完成时",
  "minutes": 60,
  "units": [
-  "a2-03",
-  "a2-04",
   "a2-05",
-  "a1-09",
-  "a2-10"
+  "a2-04",
+  "a2-03",
+  "a2-07"
  ],
  "sections": [
   {
@@ -106,15 +105,15 @@
      ]
     },
     {
-     "s": "Ahora mismo mi hermana ___ el último episodio.",
+     "s": "Hoy mi hermana ya ___ dos episodios.",
      "o": [
-      "está viendo",
-      "veía",
-      "estaba viendo",
-      "ha visto"
+      "ha visto",
+      "ve",
+      "vio",
+      "veía"
      ],
      "a": 0,
-     "e": "ahora mismo + 进行时。",
+     "e": "hoy 还没结束 + ya，用现在完成时。",
      "p": [
       0,
       3,
@@ -614,5 +613,7 @@
    "He vuelto a hacer kimchi."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 2,
+ "li": 1
 }

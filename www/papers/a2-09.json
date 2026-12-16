@@ -1,16 +1,16 @@
 {
  "id": "a2-09",
  "level": "A2",
- "no": 9,
+ "no": 8,
  "title": "CORTIS 特辑",
  "theme": "男团",
  "focus": "现在完成时与比较级",
  "minutes": 60,
  "units": [
+  "a2-06",
   "a2-05",
-  "a2-07",
-  "a2-01",
-  "a2-11"
+  "a2-04",
+  "a2-03"
  ],
  "sections": [
   {
@@ -606,5 +606,7 @@
    "Hemos formado una banda."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 3,
+ "li": 2
 }

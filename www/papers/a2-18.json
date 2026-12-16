@@ -7,11 +7,10 @@
  "focus": "综合复习：过去时、ser/estar 与比较",
  "minutes": 60,
  "units": [
-  "a2-04",
+  "a2-11",
   "a2-08",
-  "a2-07",
-  "a2-05",
-  "a1-09"
+  "a2-12",
+  "a2-10"
  ],
  "sections": [
   {
@@ -605,5 +604,7 @@
    "Estoy en época de exámenes."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 6,
+ "li": 3
 }

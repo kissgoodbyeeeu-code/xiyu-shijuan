@@ -348,8 +348,8 @@ async function learnDyn(lv) {
 /* ---------- course (单元) ---------- */
 const wuOk = (lv, n) => (S.wu[`${lv}-${n}`]?.best || 0) >= 80;
 function lesStat(lv, c) {
-  const g = c.g.filter(learned).length, p = c.p.filter(id => S.rec[id]?.done).length, t = wuOk(lv, c.n);
-  return { g, p, t, done: t && g === c.g.length && p === c.p.length, f: ((t ? 1 : 0) + g / c.g.length + p / c.p.length) / 3 };
+  const g = c.g.filter(learned).length, p = c.p.filter(id => S.rec[id]?.done).length, t = wuOk(lv, c.n), gn = c.g.length;
+  return { g, p, t, done: t && g === gn && p === c.p.length, f: ((t ? 1 : 0) + (gn ? g / gn : 1) + p / c.p.length) / 3 };
 }
 async function lessonOf(kind, id) {
   for (const lv of LV) { const d = await getLearn(lv); const c = d.course?.find(c => (kind === 'g' ? c.g : c.p).includes(id)); if (c) return { lv, c }; }
@@ -360,13 +360,13 @@ async function courseDyn(lv, d) {
   const C = d.course, st = C.map(c => lesStat(lv, c)), n = st.filter(x => x.done).length, nx = C.find((c, i) => !st[i].done);
   const wn = d.vocab.reduce((a, t) => a + t.w.length, 0);
   return `<div class="glass lprog"><div class="ring sm"><svg viewBox="0 0 84 84"><circle class="bgc" cx="42" cy="42" r="36"/><circle class="fgc" cx="42" cy="42" r="36" data-f="${n / C.length}"/></svg><b>${n}<small>/${C.length}</small></b></div>
-    <div class="lp-t"><b>${lv} ${LVN[lv]}</b><span>${esc(wd?.intro || '每个单元：课文 → 单词 → 语法 → 单元试卷')}</span>${nx ? `<button class="sbtn pri" data-les="${lv}-${nx.n}">${ic('play')}${n || st.some(x => x.f > 0) ? '继续' : '开始'}：第${CNN[nx.n]}单元</button>` : `<span style="color:var(--green)">${ic('check')} ${lv} 全部学完！</span>`}</div></div>
+    <div class="lp-t"><b>${lv} ${LVN[lv]}</b><span>${esc(wd?.intro || '每个单元：课文 → 单词 → 语法 → 单元试卷')}</span>${nx ? `<button class="sbtn pri" data-les="${lv}-${nx.n}">${ic('play')}${st.some(x => x.t || x.g || x.p) ? '继续' : '开始'}：第${CNN[nx.n]}单元</button>` : `<span style="color:var(--green)">${ic('check')} ${lv} 全部学完！</span>`}</div></div>
   <div class="sec-h"><h2>单元</h2><span>课文 · 语法 · 3 张试卷</span></div>
   <div class="lesl">${C.map((c, i) => { const s2 = st[i], cur = nx && nx.n === c.n;
     return `<button class="glass lesc press${s2.done ? ' ok' : ''}${cur ? ' cur' : ''}" data-les="${lv}-${c.n}" style="--i:${i}">
       <span class="wnum"><small>Unidad</small><b>${c.n}</b></span>
       <span class="lsc"><em>第${CNN[c.n]}单元${cur ? ' · 学到这里' : ''}</em><b>${esc(c.title)}</b><i>${esc(c.zh)}</i>
-        <span class="lsteps"><span class="${s2.t ? 'on' : ''}">${ic(s2.t ? 'check' : 'book')}课文</span><span class="${s2.g === c.g.length ? 'on' : ''}">${ic(s2.g === c.g.length ? 'check' : 'layers')}语法 ${s2.g}/${c.g.length}</span><span class="${s2.p === c.p.length ? 'on' : ''}">${ic(s2.p === c.p.length ? 'check' : 'edit')}试卷 ${s2.p}/${c.p.length}</span></span>
+        <span class="lsteps"><span class="${s2.t ? 'on' : ''}">${ic(s2.t ? 'check' : 'book')}课文</span>${c.g.length ? `<span class="${s2.g === c.g.length ? 'on' : ''}">${ic(s2.g === c.g.length ? 'check' : 'layers')}语法 ${s2.g}/${c.g.length}</span>` : `<span class="on">${ic('spark')}总复习</span>`}<span class="${s2.p === c.p.length ? 'on' : ''}">${ic(s2.p === c.p.length ? 'check' : 'edit')}试卷 ${s2.p}/${c.p.length}</span></span>
         <i class="lbar" style="--w:${s2.f * 100}%"></i></span>${s2.done ? `<span class="wok">${ic('check')}</span>` : ic('chev')}</button>`; }).join('')}</div>
   <div class="sec-h"><h2>拓展词汇</h2><span>${wn} 个词，按主题</span></div>
   <div class="vgrid">${d.vocab.map((t, i) => { const c = t.w.filter((_, j) => S.words[`L|${lv}|${i}|${j}`]).length; return `<button class="vcard press" style="--h:${i * 47}" data-vt="${lv}-${i}"><b>${esc(t.th)}</b><span>${t.w.length} 个词</span><i style="--w:${c / t.w.length * 100}%"></i><small>${c ? `已收藏 ${c}` : '点开学习'}</small></button>`; }).join('')}</div>`;
@@ -386,8 +386,9 @@ async function vLesson(key) {
     <div class="uhero st"><em>Unidad ${c.n} · ${st.done ? '已学完' : Math.round(st.f * 100) + '%'}</em><h2>${esc(c.title)}</h2><i>${esc(c.zh)}</i></div>
     <div class="sec-h"><h2><span class="stepn">1</span>课文与单词</h2><span>读课文 → 记单词 → 自测 80 分过关</span></div>
     ${wu ? `<button class="glass wunit press${st.t ? ' ok' : ''} st" data-wu="${lv}-${c.n}" style="--i:1"><span class="wnum"><small>Texto</small><b>${wu.texts.length}</b></span><span class="wt2"><em>${wu.texts.map(t => esc((t.t.split('·')[1] || t.t).trim())).join(' / ')}</em><b>${esc(wu.title)}</b><span class="wm">${unitWords(wu).length} 个词${best != null ? ` · 自测 ${best} 分` : ''}</span></span>${st.t ? `<span class="wok">${ic('check')}</span>` : ic('chev')}</button>` : '<div class="glass empty2"><b>课文编写中</b></div>'}
-    <div class="sec-h"><h2><span class="stepn">2</span>语法</h2><span>小测通过即掌握 · ${st.g}/${gs.length}</span></div>
-    <div class="glass list st" style="--i:2">${gs.map(u => `<button class="row rowbtn" data-unit="${u.id}"><span class="ic" style="background:${learned(u.id) ? 'var(--green)' : 'var(--lv)'}">${ic(learned(u.id) ? 'check' : 'layers')}</span><span class="lb">${esc(u.title)}<small>${esc(u.es)}${learned(u.id) ? ' · 已掌握' : ''}</small></span>${ic('chev')}</button>`).join('')}</div>
+    <div class="sec-h"><h2><span class="stepn">2</span>语法</h2><span>${gs.length ? `小测通过即掌握 · ${st.g}/${gs.length}` : '本单元是总复习'}</span></div>
+    ${gs.length ? '' : `<div class="glass empty2 st" style="--i:2"><b>没有新语法</b><span>本单元复习前面所有单元的内容，可以回到前面的语法点查漏补缺</span></div>`}
+    <div class="glass list st" style="--i:2"${gs.length ? '' : ' hidden'}>${gs.map(u => `<button class="row rowbtn" data-unit="${u.id}"><span class="ic" style="background:${learned(u.id) ? 'var(--green)' : 'var(--lv)'}">${ic(learned(u.id) ? 'check' : 'layers')}</span><span class="lb">${esc(u.title)}<small>${esc(u.es)}${learned(u.id) ? ' · 已掌握' : ''}</small></span>${ic('chev')}</button>`).join('')}</div>
     <div class="sec-h"><h2><span class="stepn">3</span>单元试卷</h2><span>完成 ${st.p}/${ps.length}</span></div>
     <div class="shelf st" style="--i:3">${books.join('')}</div>
     <div class="unav">${prev ? `<button class="sbtn" data-les="${lv}-${prev.n}">${ic('back')}第${CNN[prev.n]}单元</button>` : '<span></span>'}${next ? `<button class="sbtn" data-les="${lv}-${next.n}">第${CNN[next.n]}单元${ic('chev')}</button>` : ''}</div>

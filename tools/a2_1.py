@@ -8,7 +8,7 @@ save('a2-02', 'A2', 2, '《暴君的厨师》特辑', '韩剧', '未完成过去
   mc('¿___ alguna vez comida coreana?', ['Has probado', 'Probabas', 'Probaste ya', 'Pruebas'], 'A', 'alguna vez 问经历，用现在完成时。'),
   mc('A los protagonistas les ___ mucho la cocina.', ['gusta', 'gustan', 'gusto', 'gustamos'], 'A', 'la cocina 单数，用 gusta。'),
   mc('Mientras la chef ___, el rey la miraba en silencio.', ['cocinó', 'cocinaba', 'ha cocinado', 'cocinará'], 'B', 'mientras 连接同时进行的动作，用未完成过去时。'),
-  mc('Ahora mismo mi hermana ___ el último episodio.', ['está viendo', 'estaba viendo', 'ha visto', 'veía'], 'A', 'ahora mismo + 进行时。'),
+  mc('Hoy mi hermana ya ___ dos episodios.', ['ha visto', 'vio', 'veía', 've'], 'A', 'hoy 还没结束 + ya，用现在完成时。'),
   mc('Todavía no ___ el final. ¡No me lo cuentes!', ['vi', 'he visto', 'veía', 'veré'], 'B', 'todavía no 常和现在完成时连用。'),
   mc('El drama tuvo mucho éxito ___ todo el mundo.', ['para', 'en', 'de', 'desde'], 'B', 'en todo el mundo = 在全世界。'),
  ], 2),
@@ -171,7 +171,7 @@ save('a2-04', 'A2', 4, 'BTS 特辑', '男团', '不规则简单过去时与 por 
   cq(['dio', 'daba', 'dará', 'dé'], 'A', 'dar la noticia；dar 的简单过去时 dio。'),
   cq(['lloraron', 'lloraban', 'lloran', 'llorarán'], 'A', '读到公告时的一次性反应。'),
   cq(['salió', 'salía', 'sale', 'ha salido'], 'A', '具体日期发行，简单过去时。'),
-  cq(['le escribí', 'la escribí', 'le escribía', 'escribí le'], 'A', '间接宾语“给她”用 le；一次性动作用简单过去时。'),
+  cq(['escribí', 'escribía', 'escribo', 'escribiré'], 'A', '读到消息后的一次性动作，用简单过去时：escribí。'),
   cq(['para', 'por', 'de', 'a'], 'A', '目的用 para + 原形。'),
  ], 2),
  READ([

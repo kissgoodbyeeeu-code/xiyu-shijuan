@@ -1,16 +1,16 @@
 {
  "id": "a2-13",
  "level": "A2",
- "no": 13,
+ "no": 12,
  "title": "ILLIT 特辑",
  "theme": "女团",
  "focus": "宾语代词与肯定命令式",
  "minutes": 60,
  "units": [
-  "a2-06",
   "a2-12",
-  "a2-05",
-  "a1-02"
+  "a2-10",
+  "a2-06",
+  "a2-05"
  ],
  "sections": [
   {
@@ -166,7 +166,7 @@
     "ILLIT es un grupo de cinco chicas de Belift Lab: Yunah, Minju, Moka, Wonhee e Iroha. Las miembros {0} conocieron en el programa de supervivencia «R U Next?» en 2023.",
     "El grupo {1} el 25 de marzo de 2024 con «Magnetic». La canción fue un éxito enorme: millones de personas la {2} en las redes sociales y muchas bailaron su coreografía.",
     "Yo la descubrí gracias a mi amiga Mei. Un día me mandó un vídeo y me escribió: «¡{3} ya! Te va a encantar». Lo vi y tenía razón. Desde entonces escucho la canción en el autobús y la {4} con mis compañeras en el recreo.",
-    "La semana pasada le regalé a Mei una foto firmada de Wonhee. {5} la di en su cumpleaños y se puso a gritar. Luego me dijo: «¡{6} un abrazo!». Y yo le contesté: «Vale, pero {7} tranquila, ¡que todo el mundo nos mira!»."
+    "La semana pasada le regalé a Mei una foto firmada de Wonhee. {5} la di en su cumpleaños y se puso a gritar. Luego me dijo: «¡{6} un abrazo!». Y yo le contesté: «Vale, pero {7} más bajo, ¡que todo el mundo nos mira!»."
    ],
    "items": [
     {
@@ -283,18 +283,18 @@
     },
     {
      "o": [
-      "ponte",
-      "está",
-      "pon",
-      "estate"
+      "hablas",
+      "hable",
+      "hablar",
+      "habla"
      ],
      "a": 3,
-     "e": "estarse tranquilo = 安静待着：estate tranquila。",
+     "e": "hablar 的 tú 命令式 = 第三人称单数现在时 habla。",
      "p": [
-      0,
-      2,
       1,
-      3
+      3,
+      2,
+      0
      ]
     }
    ]
@@ -605,5 +605,7 @@
    "Practica los pasos uno a uno."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 4,
+ "li": 3
 }
