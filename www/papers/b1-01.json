@@ -7,9 +7,9 @@
  "focus": "将来时：构成、不规则形式与“推测”用法",
  "minutes": 90,
  "units": [
-  "b1-01",
+  "b1-06",
   "b1-02",
-  "b1-06"
+  "b1-01"
  ],
  "sections": [
   {
@@ -121,15 +121,15 @@
      ]
     },
     {
-     "s": "Cuando ___ el nuevo álbum, lo compraré.",
+     "s": "El mes que viene BLACKPINK ___ un nuevo álbum.",
      "o": [
-      "saldrá",
-      "salga",
-      "salió",
-      "sale"
+      "sacaría",
+      "sacará",
+      "saque",
+      "sacó"
      ],
      "a": 1,
-     "e": "cuando 引导将来的时间从句要用虚拟式现在时：cuando salga。",
+     "e": "el mes que viene → 将来时：sacará。",
      "p": [
       1,
       0,
@@ -890,9 +890,9 @@
    "l": []
   },
   {
-   "t": "cuando + 虚拟式现在时",
+   "t": "将来时：计划与预告",
    "q": "7、49",
-   "r": "Cuando salga el álbum, lo compraré（cuando 指将来时不能用将来时）。",
+   "r": "El mes que viene sacará un álbum：有明确将来时间时用将来时。",
    "l": []
   },
   {
@@ -988,5 +988,7 @@
    "Mis padres me apoyan."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 1,
+ "li": 1
 }

@@ -1,15 +1,16 @@
 {
  "id": "b1-05",
  "level": "B1",
- "no": 5,
+ "no": 8,
  "title": "宋威龙：从凌霄到《骄阳似我》",
  "theme": "明星",
  "focus": "关系代词：que, quien, donde, lo que, el que",
  "minutes": 90,
  "units": [
   "b1-08",
-  "b1-06",
-  "b1-02"
+  "b1-07",
+  "b1-12",
+  "b1-05"
  ],
  "sections": [
   {
@@ -984,5 +985,7 @@
    "¡Casi me desmayo!"
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 3,
+ "li": 2
 }

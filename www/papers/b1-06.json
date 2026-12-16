@@ -1,15 +1,16 @@
 {
  "id": "b1-06",
  "level": "B1",
- "no": 6,
+ "no": 10,
  "title": "aespa：《LEMONADE》与 SYNK 巡演",
  "theme": "女团",
  "focus": "无人称 se 与被动 se",
  "minutes": 90,
  "units": [
-  "b1-09",
-  "b1-01",
-  "b1-07"
+  "b1-16",
+  "b1-11",
+  "b1-10",
+  "b1-09"
  ],
  "sections": [
   {
@@ -979,5 +980,7 @@
    "Como recompensa…"
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 4,
+ "li": 1
 }

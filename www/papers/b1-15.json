@@ -1,15 +1,16 @@
 {
  "id": "b1-15",
  "level": "B1",
- "no": 15,
+ "no": 6,
  "title": "BABYMONSTER：CHOOM 世界巡演",
  "theme": "女团",
  "focus": "将来时与表示可能性的结构（quizá, a lo mejor, es probable que）",
  "minutes": 90,
  "units": [
-  "b1-01",
-  "b1-03",
-  "b1-05"
+  "b1-12",
+  "b1-05",
+  "b1-04",
+  "b1-03"
  ],
  "sections": [
   {
@@ -206,7 +207,7 @@
      ]
     },
     {
-     "s": "Cuando ___ la fecha de Madrid, te aviso.",
+     "s": "Es probable que ___ la fecha de Madrid pronto.",
      "o": [
       "anunciarán",
       "anunciaron",
@@ -214,7 +215,7 @@
       "anuncian"
      ],
      "a": 2,
-     "e": "cuando 指将来 + 虚拟式。",
+     "e": "Es probable que + 虚拟式：anuncien。",
      "p": [
       2,
       3,
@@ -283,19 +284,19 @@
    "text": [
     "BABYMONSTER es un grupo de seis chicas de YG Entertainment: Ahyeon, Ruka, Asa, Rora, Chiquita y Pharita. El 4 de mayo de 2026 publicaron su tercer mini álbum, «CHOOM» («baile» en coreano).",
     "Poco después empezó su segunda gira mundial, que lleva el mismo nombre. Los primeros conciertos fueron en el Jamsil Indoor Stadium de Seúl, del 26 al 28 de junio, con todas las entradas vendidas. Después el grupo viajó a Japón y a varias ciudades de Asia, y en diciembre visitó Australia por primera vez.",
-    "En diciembre de 2026, la agencia anunció que la gira {0} a Latinoamérica y Europa. En total, el grupo {1} 43 conciertos en 26 ciudades, y la gira {2} en 2027. Es probable que esta gira {3} el récord de su primera gira mundial, «HELLO MONSTERS», que reunió a unas 300.000 personas.",
-    "Mi amiga Valeria, que vive en Ciudad de México, ya está preparada: «En cuanto {4} las entradas, las compro. {5} que hacer cola virtual durante horas, pero no me importa». Yo vivo en Madrid y todavía no sé si {6} fecha en España. A lo mejor {7} a Londres o a París. Quizá mis padres me {8} ir si saco buenas notas. ¡Ya {9}!"
+    "En diciembre de 2026, la agencia lo anunció: la gira {0} a Latinoamérica y Europa. En total, el grupo {1} 43 conciertos en 26 ciudades, y la gira {2} en 2027. Es probable que esta gira {3} el récord de su primera gira mundial, «HELLO MONSTERS», que reunió a unas 300.000 personas.",
+    "Mi amiga Valeria, que vive en Ciudad de México, ya está preparada: «Si {4} las entradas en enero, las compro el primer día. {5} que hacer cola virtual durante horas, pero no me importa». Yo vivo en Madrid y todavía no sé si {6} fecha en España. A lo mejor {7} a Londres o a París. Quizá mis padres me {8} ir si saco buenas notas. ¡Ya {9}!"
    ],
    "items": [
     {
      "o": [
       "se amplía",
       "se amplíe",
-      "se ampliaría",
-      "se ampliará"
+      "se ampliará",
+      "se ampliaría"
      ],
      "a": 2,
-     "e": "过去转述中的将来：条件式。",
+     "e": "对将来的预告：将来时 se ampliará。",
      "p": [
       1,
       3,
@@ -353,13 +354,13 @@
     },
     {
      "o": [
-      "salgan",
+      "salen",
       "saldrán",
       "salieron",
-      "salen"
+      "salgan"
      ],
      "a": 0,
-     "e": "en cuanto 指将来 + 虚拟式。",
+     "e": "真实条件：si + 陈述式现在时 salen。",
      "p": [
       0,
       2,
@@ -983,5 +984,7 @@
    "Viviré en el extranjero."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 2,
+ "li": 3
 }

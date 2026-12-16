@@ -7,9 +7,9 @@
  "focus": "条件式：假设、建议与礼貌请求",
  "minutes": 90,
  "units": [
+  "b1-06",
   "b1-02",
-  "b1-01",
-  "b1-04"
+  "b1-01"
  ],
  "sections": [
   {
@@ -206,15 +206,15 @@
      ]
     },
     {
-     "s": "Me dijo que nunca ___ a nadie su secreto.",
+     "s": "¿Le ___ (tú) a tu mejor amiga un secreto así?",
      "o": [
-      "cuente",
-      "contará",
-      "contaría",
-      "cuenta"
+      "contaste",
+      "contarás",
+      "contarías",
+      "cuentes"
      ],
      "a": 2,
-     "e": "间接引语中过去的将来：contaría。",
+     "e": "假设性提问：条件式 contarías。",
      "p": [
       3,
       1,
@@ -223,15 +223,15 @@
      ]
     },
     {
-     "s": "Sería mejor que no ___ spoilers en el grupo.",
+     "s": "Yo en tu lugar no ___ spoilers en el grupo.",
      "o": [
-      "mandaras",
-      "mandarás",
-      "mandas",
-      "mandarías"
+      "mandaría",
+      "mandaba",
+      "mande",
+      "mandaré"
      ],
      "a": 0,
-     "e": "sería mejor que + 虚拟式过去时（了解即可）。",
+     "e": "yo en tu lugar + 条件式：mandaría。",
      "p": [
       0,
       3,
@@ -283,9 +283,9 @@
    "text": [
     "«嫁金钗» es una serie histórica china que se estrenó el 16 de octubre de 2026 en CCTV-8 y en Youku, y que también {0} en Netflix. Está basada en una novela y sus protagonistas son Tian Xiwei y Yan An.",
     "Tian Xiwei interpreta a dos personajes: una joven pobre que vive en la calle y una señorita de una familia noble. Las dos tienen exactamente la misma {1}.",
-    "La señorita no quiere casarse con Lu Zhuo, un joven heredero que está gravemente herido. Por eso su familia busca a otra chica para que {2} su lugar. La joven pobre acepta porque necesita dinero para su familia.",
+    "La señorita no quiere casarse con Lu Zhuo, un joven heredero que está gravemente herido. Su familia piensa que otra chica {2} ocupar su lugar. La joven pobre acepta porque necesita dinero para su familia.",
     "Al principio, Lu Zhuo no {3} en ella. Pero poco a poco descubren que juntos son más fuertes.",
-    "Después de ver los primeros episodios, le pregunté a mi amiga: «¿Tú qué {4} en su lugar?». Ella me contestó: «Yo nunca {5} con un desconocido, pero si mi familia lo {6}, quizá lo {7} también». Yo creo que yo {8} escapar. ¡Aunque entonces no {9} serie!"
+    "Después de ver los primeros episodios, le pregunté a mi amiga: «¿Tú qué {4} en su lugar?». Ella me contestó: «Yo nunca {5} con un desconocido, pero si mi familia lo {6}, seguramente lo {7} también». Yo creo que yo {8} escapar. ¡Aunque entonces no {9} serie!"
    ],
    "items": [
     {
@@ -322,13 +322,13 @@
     },
     {
      "o": [
-      "ocuparía",
-      "ocupa",
-      "ocupará",
-      "ocupe"
+      "puede",
+      "podrá",
+      "pueda",
+      "podría"
      ],
      "a": 3,
-     "e": "para que + 虚拟式：ocupe su lugar。",
+     "e": "委婉的推测：条件式 podría。",
      "p": [
       3,
       1,
@@ -386,13 +386,13 @@
     },
     {
      "o": [
-      "necesitara",
+      "necesita",
       "necesitaría",
       "necesitará",
-      "necesita"
+      "necesitara"
      ],
      "a": 0,
-     "e": "si + 虚拟式过去时，主句条件式（B1 了解）。",
+     "e": "真实条件：si + 陈述式现在时。",
      "p": [
       0,
       3,
@@ -404,11 +404,11 @@
      "o": [
       "hice",
       "hago",
-      "haría",
-      "hará"
+      "haré",
+      "haría"
      ],
      "a": 2,
-     "e": "与上一空对应：条件式。",
+     "e": "真实条件句的主句：将来时 haré。",
      "p": [
       3,
       2,
@@ -898,9 +898,9 @@
    "l": []
   },
   {
-   "t": "si + 虚拟式过去时（预习）",
-   "q": "22、49、阅读表达",
-   "r": "Si necesitara…, lo haría：与现在事实相反的假设，B1 后期重点。",
+   "t": "真实条件句",
+   "q": "22、23",
+   "r": "si + 陈述式现在时，主句用将来时：si mi familia lo necesita, lo haré。与现实相反的假设到第六单元再学。",
    "l": []
   }
  ],
@@ -990,5 +990,7 @@
    "Escucha tus grabaciones."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 1,
+ "li": 2
 }

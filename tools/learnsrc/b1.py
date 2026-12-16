@@ -67,9 +67,13 @@ unit('b1-07', '命令式（全部人称与否定）', 'Imperativo completo', '�
 unit('b1-08', '关系代词', 'Pronombres relativos', '语法',
  'que 最常用，人和物都行；donde 指地点；lo que = 所……的事；quien 指人（常在介词后）。',
  [{'t': [['关系词', '例句'], ['que', 'La canción que más me gusta es «Supernova».'], ['donde', 'Es el estadio donde actuaron.'], ['lo que', 'Lo que más me gusta es su voz.'], ['quien / quienes', 'La chica con quien hablé es fan de ILLIT.'], ['el / la que', 'El chico del que te hablé.']]},
+  {'h': '介词 + el / la / los / las que'},
+  {'p': '关系词前有介词时，一般用“介词 + 冠词 + que”，冠词和先行词性数一致：el restaurante en el que cenamos；las escenas en las que llora；el actor con el que creció。指地点时 en el que 也可以换成 donde。'},
+  {'ex': [['Es el chico con el que bailo.', '这就是和我一起跳舞的男孩'], ['La serie de la que te hablé.', '我跟你说过的那部剧'], ['Los días en los que no hay ensayo.', '不用排练的日子']]},
   {'tip': '介词 + 关系词时，介词不能丢：la persona con la que vivo。'}],
  [{'s': 'Es la ciudad ___ nací.', 'o': ['que', 'donde', 'lo que', 'quien'], 'a': 1, 'e': '地点用 donde。'},
-  {'s': '___ necesito es dormir.', 'o': ['Que', 'Lo que', 'El que', 'Quien'], 'a': 1, 'e': 'lo que = 所……的事。'}])
+  {'s': '___ necesito es dormir.', 'o': ['Que', 'Lo que', 'El que', 'Quien'], 'a': 1, 'e': 'lo que = 所……的事。'},
+  {'s': 'Es la amiga con ___ viajé a Seúl.', 'o': ['que', 'la que', 'lo que', 'el que'], 'a': 1, 'e': 'amiga 阴性单数，介词 con 后用 la que。'}])
 
 unit('b1-09', '无人称 se 与被动 se', 'Se impersonal y pasivo', '语法',
  'se + 第三人称动词，表示“人们……”或“被……”。被动 se 时动词和后面的名词单复数一致。',
@@ -85,6 +89,76 @@ unit('b1-10', '转述引语（基础）', 'Estilo indirecto', '语法',
   {'tip': '主句是现在时（dice que…）时，从句时态不需要后移。'}],
  [{'s': 'Ella dijo: «Tengo hambre». → Dijo que ___ hambre.', 'o': ['tiene', 'tenía', 'tendrá', 'tuvo'], 'a': 1, 'e': '现在时 → 未完成过去时。'},
   {'s': '«Iremos mañana.» → Dijeron que irían ___.', 'o': ['mañana', 'al día siguiente', 'ayer', 'hoy'], 'a': 1, 'e': 'mañana → al día siguiente。'}])
+
+unit('b1-11', '时间从句与虚拟式', 'Oraciones temporales', '语法',
+ 'cuando、en cuanto、hasta que、mientras 等时间连词：说将来的事用虚拟式；说习惯或已经发生的事用陈述式。antes de que 永远用虚拟式。',
+ [{'t': [['情况', '语气', '例句'], ['指将来', '虚拟式', 'Cuando salga el álbum, lo compraré.'], ['习惯（每次都）', '陈述式', 'Cuando sale un álbum, lo compro.'], ['过去已发生', '陈述式', 'Cuando salió el álbum, lo compré.']]},
+  {'h': '常用时间连词'},
+  {'ex': [['En cuanto lleguen las entradas, te aviso.', '票一到我就告诉你（en cuanto = 一……就）'], ['Esperaré hasta que termine el concierto.', '我会一直等到演唱会结束'], ['Mientras estés en Madrid, puedes quedarte en mi casa.', '你在马德里期间可以住我家'], ['Te lo digo antes de que te vayas.', '在你走之前告诉你（antes de que 永远 + 虚拟式）'], ['Después de que termine la gira, descansarán.', '巡演结束之后她们会休息']]},
+  {'tip': '主语相同时用原形：Antes de salir, cierro la puerta.（不说 antes de que salga yo）'}],
+ [{'s': 'Cuando ___ a Madrid, iremos al concierto.', 'o': ['vienes', 'vengas', 'vendrás', 'viniste'], 'a': 1, 'e': 'cuando 指将来 → 虚拟式 vengas。'},
+  {'s': 'Siempre que ___ K-pop, me pongo contenta.', 'o': ['escucho', 'escuche', 'escucharé', 'escuchara'], 'a': 0, 'e': '习惯性的事 → 陈述式。'},
+  {'s': 'Llámame antes de que ___ el tren.', 'o': ['sale', 'salga', 'saldrá', 'salió'], 'a': 1, 'e': 'antes de que + 虚拟式。'}])
+
+unit('b1-12', '可能性与推测', 'Expresar probabilidad', '语法',
+ '表达“可能、也许”：a lo mejor + 陈述式；es probable que / puede que + 虚拟式；quizá(s) / tal vez 两者都行，越不确定越常用虚拟式。将来时还能表示对现在的猜测。',
+ [{'t': [['结构', '语气', '例句'], ['a lo mejor', '陈述式', 'A lo mejor vienen a España.'], ['seguramente / probablemente', '陈述式', 'Seguramente sacarán un álbum.'], ['quizá(s) / tal vez', '陈述式或虚拟式', 'Quizá vengan / Quizá vienen.'], ['es probable / es posible que', '虚拟式', 'Es probable que haya más fechas.'], ['puede que', '虚拟式', 'Puede que llueva mañana.']]},
+  {'h': '用将来时猜测现在'},
+  {'ex': [['¿Dónde está Lucía? — Estará en el ensayo.', '露西亚在哪？——大概在排练吧'], ['Tendrá unos veinte años.', '她大概二十岁左右']]},
+  {'tip': 'a lo mejor 后面绝不用虚拟式：A lo mejor voy（不说 a lo mejor vaya）。'}],
+ [{'s': 'A lo mejor ___ (ellas) a Barcelona.', 'o': ['vayan', 'van', 'fueran', 'irían'], 'a': 1, 'e': 'a lo mejor + 陈述式。'},
+  {'s': 'Es probable que ___ más fechas.', 'o': ['hay', 'haya', 'habrá', 'había'], 'a': 1, 'e': 'es probable que + 虚拟式。'},
+  {'s': '—¿Qué hora es? —No sé, ___ las diez.', 'o': ['serán', 'sean', 'son seguro', 'fueran'], 'a': 0, 'e': '将来时表示对现在的推测。'}])
+
+unit('b1-13', '评价句中的虚拟式', 'Valorar con subjuntivo', '语法',
+ '“es + 形容词/名词 + que”和“me parece + 形容词 + que”这类评价句后面用虚拟式；但表示“确定”的 es verdad / está claro / es evidente que 用陈述式。',
+ [{'t': [['评价', '例句'], ['es normal / lógico que', 'Es normal que estés nerviosa.'], ['es una pena / lástima que', 'Es una pena que no vengan.'], ['es increíble que', 'Es increíble que tenga solo 20 años.'], ['me parece bien / mal que', 'Me parece bien que descanses.'], ['me molesta / me encanta que', 'Me molesta que hablen en el cine.']]},
+  {'h': '确定 vs 评价'},
+  {'ex': [['Es verdad que es muy buena actriz.', '她确实是个好演员（确定 → 陈述式）'], ['Es increíble que sea tan buena actriz.', '她演得这么好真不可思议（评价 → 虚拟式）']]},
+  {'p': '评价已经发生的事，用虚拟式现在完成时：Me alegra que hayas venido. 没有具体主语时用原形：Es importante descansar.'}],
+ [{'s': 'Es normal que ___ nerviosa antes del examen.', 'o': ['estás', 'estés', 'estarás', 'estar'], 'a': 1, 'e': '评价 + 虚拟式。'},
+  {'s': 'Está claro que ___ mucho talento.', 'o': ['tiene', 'tenga', 'tuviera', 'tendría'], 'a': 0, 'e': 'está claro que 表示确定 → 陈述式。'},
+  {'s': 'Me alegra que ___ (tú) a la fiesta ayer.', 'o': ['vengas', 'hayas venido', 'has venido', 'vendrás'], 'a': 1, 'e': '评价已发生的事 → 虚拟式现在完成时。'}])
+
+unit('b1-14', '让步与目的', 'Concesión y finalidad', '语法',
+ 'aunque + 陈述式 = 虽然（事实）；aunque + 虚拟式 = 即使（假设或不重要）。为了让别人做某事：para que + 虚拟式；sin que + 虚拟式 = 在……没有……的情况下。主语相同用 para / sin + 原形。',
+ [{'t': [['结构', '意思', '例句'], ['aunque + 陈述式', '虽然（我知道是事实）', 'Aunque llueve, voy a salir.'], ['aunque + 虚拟式', '即使（不确定/无所谓）', 'Aunque llueva, voy a salir.'], ['a pesar de que', '尽管', 'A pesar de que estaba cansada, bailó.'], ['para que + 虚拟式', '为了让（别人）', 'Te lo explico para que lo entiendas.'], ['sin que + 虚拟式', '在……不……的情况下', 'Salí sin que me vieran.']]},
+  {'h': '主语相同就用原形'},
+  {'ex': [['Estudio para aprobar.', '我学习是为了考过（同一主语）'], ['Estudio para que mis padres estén contentos.', '我学习是为了让父母高兴（不同主语）']]},
+  {'tip': '主句是过去时，para que / sin que 后面用虚拟式过去时（见第四单元）：Lo dijo para que lo supiéramos.'}],
+ [{'s': 'Aunque ___ cansada, terminó el ensayo.', 'o': ['estaba', 'estuviera', 'esté', 'estará'], 'a': 0, 'e': '已知事实 → 陈述式。'},
+  {'s': 'Te presto el libro para que lo ___.', 'o': ['lees', 'leas', 'leer', 'leerás'], 'a': 1, 'e': 'para que + 虚拟式。'},
+  {'s': 'Estudio coreano para ___ las series sin subtítulos.', 'o': ['entienda', 'entender', 'que entienda', 'entiendo'], 'a': 1, 'e': '主语相同 → para + 原形。'}])
+
+unit('b1-15', '关系从句进阶', 'Relativos (II)', '语法',
+ 'cuyo, cuya, cuyos, cuyas = “其……”，和后面的名词性数一致；lo que / lo cual 可以指代前面整件事；quien 可以不带先行词，泛指“谁……”。',
+ [{'t': [['结构', '例句'], ['cuyo + 名词', 'Es un grupo cuyas canciones conozco.'], ['lo que / lo cual（指整句）', 'Llegó tarde, lo que me molestó.'], ['quien（泛指）', 'Quien quiera venir, que venga.'], ['el / la que（泛指）', 'El que llegue primero, gana.']]},
+  {'h': '注意 cuyo 的一致'},
+  {'p': 'cuyo 跟后面的名词一致，不跟先行词：la cantante cuyo hermano es actor（hermano 阳性 → cuyo）。'},
+  {'tip': '非限定从句（有逗号）指人时可以用 quien：Mi prima, quien vive en Osaka, vino ayer.'}],
+ [{'s': 'Es una actriz ___ películas me encantan.', 'o': ['cuyo', 'cuyas', 'cuya', 'que sus'], 'a': 1, 'e': 'cuyas 与 películas（阴性复数）一致。'},
+  {'s': 'No vino, ___ me sorprendió.', 'o': ['lo que', 'que', 'la que', 'cual'], 'a': 0, 'e': 'lo que 指代前面整件事。'},
+  {'s': '___ quiera entradas, que se dé prisa.', 'o': ['Quien', 'Que', 'Cual', 'Cuyo'], 'a': 0, 'e': 'quien 泛指“谁……”。'}])
+
+unit('b1-16', '虚拟式过去时', 'Pretérito imperfecto de subjuntivo', '时态',
+ '构成：简单过去时 ellos 形式去掉 -ron，加 -ra, -ras, -ra, -ramos, -rais, -ran（hablaron → hablara；tuvieron → tuviera）。主句是过去时或条件式时，从句该用虚拟式就用虚拟式过去时。',
+ [{'t': [['原形', 'ellos（简单过去时）', '虚拟式过去时'], ['hablar', 'hablaron', 'hablara, hablaras, hablara…'], ['tener', 'tuvieron', 'tuviera'], ['ser / ir', 'fueron', 'fuera'], ['poder', 'pudieron', 'pudiera'], ['decir', 'dijeron', 'dijera']]},
+  {'h': '时态配合'},
+  {'ex': [['Quiero que vengas. → Quería que vinieras.', '主句现在时 → 虚拟式现在时；主句过去时 → 虚拟式过去时'], ['Me pidió que la llamara.', '她让我给她打电话（转述请求）'], ['Esperaban que los fans disfrutaran.', '她们希望粉丝们喜欢'], ['Me gustaría que vinieras.', '我希望你能来（条件式 + 虚拟式过去时）']]},
+  {'tip': 'nosotros 形式重音前移要加重音符号：habláramos, tuviéramos, fuéramos。'}],
+ [{'s': 'Mi madre me pidió que ___ temprano.', 'o': ['vuelva', 'volviera', 'volveré', 'vuelvo'], 'a': 1, 'e': '主句过去时 → 虚拟式过去时。'},
+  {'s': 'tener 的虚拟式过去时（yo）是？', 'o': ['tenera', 'tuviera', 'tuvera', 'teniera'], 'a': 1, 'e': 'tuvieron → tuviera。'},
+  {'s': 'Me gustaría que ___ conmigo.', 'o': ['vengas', 'vinieras', 'vendrás', 'vienes'], 'a': 1, 'e': '条件式 + que + 虚拟式过去时。'}])
+
+unit('b1-17', 'si 条件句', 'Oraciones condicionales con si', '语法',
+ '可能实现：si + 陈述式现在时，主句用现在时 / 将来时 / 命令式。与现在事实相反或不太可能：si + 虚拟式过去时，主句用条件式。si 后面不能用将来时或条件式。',
+ [{'t': [['类型', 'si 从句', '主句', '例句'], ['真实可能', '现在时', '将来时 / 现在时 / 命令式', 'Si tengo dinero, iré al concierto.'], ['不太可能 / 与现在相反', '虚拟式过去时', '条件式', 'Si tuviera dinero, iría al concierto.']]},
+  {'h': '常见说法'},
+  {'ex': [['Si yo fuera tú, no le diría nada.', '要是我是你，我什么都不跟他说'], ['Si pudiera, viviría en Seúl.', '要是可以，我会住在首尔'], ['Si vienes, avísame.', '你来的话告诉我（命令式）']]},
+  {'tip': '错误：si tendría / si tendré。si 后面永远不接条件式和将来时。'}],
+ [{'s': 'Si ___ más tiempo, aprendería japonés.', 'o': ['tengo', 'tuviera', 'tendría', 'tendré'], 'a': 1, 'e': '与现在相反 → si + 虚拟式过去时。'},
+  {'s': 'Si mañana hace sol, ___ a la playa.', 'o': ['iremos', 'iríamos', 'fuéramos', 'vayamos'], 'a': 0, 'e': '真实可能 → 主句将来时。'},
+  {'s': 'Si yo ___ tú, se lo diría.', 'o': ['soy', 'fuera', 'sería', 'sea'], 'a': 1, 'e': '固定说法 si yo fuera tú。'}])
 
 V = [
  {'th': '娱乐圈与行业', 'w': [['la agencia', 'n.f.', '经纪公司', 'Firmó con una nueva agencia.'], ['el / la aprendiz', 'n.', '练习生', 'Fue aprendiz durante cinco años.'], ['la audición', 'n.f.', '试镜，选拔', 'Pasó la audición a los quince.'], ['el contrato', 'n.m.', '合同', 'Renovaron el contrato.'], ['el regreso', 'n.m.', '回归', 'Esperamos su regreso.'], ['las ventas', 'n.f.pl.', '销量', 'Batió récords de ventas.'], ['el récord', 'n.m.', '纪录', 'Rompió un récord.'], ['la industria', 'n.f.', '行业', 'La industria del K-pop crece.'], ['el / la representante', 'n.', '经纪人', 'Habló su representante.'], ['la polémica', 'n.f.', '争议', 'Hubo mucha polémica.']]},

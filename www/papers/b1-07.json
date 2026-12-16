@@ -1,15 +1,16 @@
 {
  "id": "b1-07",
  "level": "B1",
- "no": 7,
+ "no": 5,
  "title": "《Boyfriend on Demand》：订阅一个男朋友？",
  "theme": "韩剧",
  "focus": "虚拟式：建议、怀疑、否定与 para que",
  "minutes": 90,
  "units": [
+  "b1-12",
   "b1-05",
-  "b1-03",
-  "b1-04"
+  "b1-04",
+  "b1-03"
  ],
  "sections": [
   {
@@ -121,15 +122,15 @@
      ]
     },
     {
-     "s": "Te lo explico para que lo ___.",
+     "s": "Te recomiendo que lo ___ hoy.",
      "o": [
-      "entiendes",
-      "entiendas",
-      "entenderás",
-      "entender"
+      "ves",
+      "veas",
+      "verás",
+      "ver"
      ],
      "a": 1,
-     "e": "para que + 虚拟式。",
+     "e": "recomendar que + 虚拟式：veas。",
      "p": [
       1,
       0,
@@ -284,7 +285,7 @@
     "«Boyfriend on Demand» es una comedia romántica coreana que se estrenó en Netflix el 6 de marzo de 2026, con sus diez episodios disponibles el mismo día. La protagonista es Jisoo, de BLACKPINK, junto al actor Seo In-guk.",
     "Jisoo interpreta a Seo Mi-rae, una productora de webtoons que está agotada por el trabajo y no cree que el amor {0} la pena. Un día descubre un servicio de realidad virtual que permite «suscribirse» a novios perfectos. Al principio, le parece una solución ideal: no hay discusiones ni decepciones.",
     "Sin embargo, poco a poco, Mi-rae empieza a dudar de que una relación virtual {1} sustituir a una persona real. Además, su compañero de trabajo, Park Kyeong-nam, interpretado por Seo In-guk, se convierte en alguien cada vez más importante para ella.",
-    "Mi amiga Laura me recomendó que {2} la serie. Me dijo: «Es probable que al principio te {3} un poco rara, pero te aseguro que te {4} a reír». Yo no creía que {5} a gustarme, pero me equivoqué.",
+    "Mi amiga Laura me recomienda que {2} la serie. Me dice: «Es probable que al principio te {3} un poco rara, pero te aseguro que te {4} a reír». Yo no creo que {5} una serie para todo el mundo, pero a mí me encanta.",
     "Ahora le digo a todo el mundo que la {6}. Eso sí, también les aconsejo que no {7} demasiado tiempo con el móvil. ¡Es mejor que {8} con sus amigos de verdad y que no {9} su vida en la pantalla!"
    ],
    "items": [
@@ -325,10 +326,10 @@
       "veré",
       "veo",
       "vería",
-      "viera"
+      "vea"
      ],
      "a": 3,
-     "e": "主句过去时 recomendó → que + 虚拟式过去时（B1 了解）。",
+     "e": "recomendar que + 虚拟式：vea。",
      "p": [
       2,
       1,
@@ -370,13 +371,13 @@
     },
     {
      "o": [
-      "irá",
       "fuera",
-      "iba",
-      "va"
+      "sea",
+      "es",
+      "será"
      ],
      "a": 1,
-     "e": "no creía que + 虚拟式过去时：fuera a gustarme。",
+     "e": "no creer que + 虚拟式：sea。",
      "p": [
       3,
       0,
@@ -892,9 +893,9 @@
    "l": []
   },
   {
-   "t": "para que vs para",
+   "t": "recomendar que / para",
    "q": "7、8、45",
-   "r": "主语不同 para que + 虚拟式；主语相同 para + 原形。",
+   "r": "recomendar que + 虚拟式（te recomiendo que lo veas）；目的“为了”用 para + 原形。",
    "l": []
   }
  ],
@@ -984,5 +985,7 @@
    "No les hizo caso."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 2,
+ "li": 2
 }

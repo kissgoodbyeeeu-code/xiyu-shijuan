@@ -1,15 +1,16 @@
 {
  "id": "b1-04",
  "level": "B1",
- "no": 4,
+ "no": 7,
  "title": "《Teach You a Lesson》：校园里的规则",
  "theme": "韩剧",
  "focus": "命令式：肯定、否定与代词位置",
  "minutes": 90,
  "units": [
+  "b1-08",
   "b1-07",
-  "b1-05",
-  "b1-09"
+  "b1-12",
+  "b1-05"
  ],
  "sections": [
   {
@@ -986,5 +987,7 @@
    "Te adaptarás rápido."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 3,
+ "li": 1
 }

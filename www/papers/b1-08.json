@@ -1,15 +1,16 @@
 {
  "id": "b1-08",
  "level": "B1",
- "no": 8,
+ "no": 11,
  "title": "CORTIS：从新人到大赏",
  "theme": "男团",
  "focus": "转述引语（基础）",
  "minutes": 90,
  "units": [
+  "b1-16",
+  "b1-11",
   "b1-10",
-  "b1-06",
-  "b1-02"
+  "b1-09"
  ],
  "sections": [
   {
@@ -987,5 +988,7 @@
    "Se aprendió el estribillo."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 4,
+ "li": 2
 }

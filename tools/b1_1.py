@@ -8,7 +8,7 @@ B1('b1-01', 1, 'BLACKPINK：DEADLINE 之后', '女团', '将来时：构成、�
   mc('Mañana te ___ todas las fotos del concierto.', ['mandaré', 'mandaba', 'mandaría', 'mandé'], 'A', '承诺未来的动作：mandaré。'),
   mc('—¿Dónde está Lisa? —No sé, ___ en el camerino.', ['estará', 'estaba', 'esté', 'estuvo'], 'A', '将来时表示对现在的猜测：“大概在……”。'),
   mc('Nosotros ___ que esperar dos horas para entrar.', ['tendremos', 'teneremos', 'tendríamos', 'tenemos que'], 'A', 'tener 将来时不规则：tendr-。'),
-  mc('Cuando ___ el nuevo álbum, lo compraré.', ['salga', 'saldrá', 'sale', 'salió'], 'A', 'cuando 引导将来的时间从句要用虚拟式现在时：cuando salga。'),
+  mc('El mes que viene BLACKPINK ___ un nuevo álbum.', ['sacará', 'sacaría', 'sacó', 'saque'], 'A', 'el mes que viene → 将来时：sacará。'),
   mc('Las chicas ___ en Tokio en enero.', ['actuarán', 'actuaban', 'actúen', 'actuarían'], 'A', '计划中的将来行为：actuarán。'),
   mc('¿Qué ___ tú en mi lugar?', ['harías', 'harás', 'hiciste', 'hacías'], 'A', '假设“如果你是我”用条件式：harías。'),
   mc('Te prometo que no ___ nada a nadie.', ['diré', 'deciré', 'diría', 'dijera'], 'A', 'decir 将来时：diré。'),
@@ -92,6 +92,6 @@ B1('b1-01', 1, 'BLACKPINK：DEADLINE 之后', '女团', '将来时：构成、�
  [PT('将来时的构成', '1、6、10、12、16–25、43–50', '原形 + -é, -ás, -á, -emos, -éis, -án；不规则词根：tendr-, podr-, saldr-, vendr-, habr-, sabr-, har-, dir-, querr-。'),
   PT('将来时表示推测', '3、5、11、44', '对现在的猜测：Estará en el camerino（大概在后台）；Tendrá treinta años。'),
   PT('si + 现在时，主句将来时', '2、22、47', 'Si consigo entradas, iré al concierto。'),
-  PT('cuando + 虚拟式现在时', '7、49', 'Cuando salga el álbum, lo compraré（cuando 指将来时不能用将来时）。'),
+  PT('将来时：计划与预告', '7、49', 'El mes que viene sacará un álbum：有明确将来时间时用将来时。'),
   PT('七选五：解释句', '38–42', '找“建议—原因”的对应关系，注意代词与上下文的衔接。')],
  [['la gira', 'n.f.', '巡演', 'La gira empezó en julio.'], ['el estadio', 'n.m.', '体育场', 'Llenaron el estadio dos noches.'], ['llenar', 'v.', '填满；使满座', 'Llenó el SoFi Stadium.'], ['echar de menos', '短语', '想念', 'Os echaremos de menos.'], ['la pancarta', 'n.f.', '应援横幅', 'Haré la pancarta más grande.'], ['ahorrar', 'v.', '存钱', 'Ahorraré dinero.'], ['anunciar', 'v.', '宣布', 'Anunciarán las fechas.'], ['perseguir un sueño', '短语', '追逐梦想', 'Nunca es tarde para perseguir un sueño.'], ['la realidad virtual', 'n.f.', '虚拟现实', 'Gafas de realidad virtual.'], ['sustituir', 'v.', '替代', 'Nada sustituirá la emoción.'], ['el revendedor', 'n.m.', '黄牛', 'Nunca compres a revendedores.'], ['el empujón', 'n.m.', '推搡', 'Saldrás sin empujones.'], ['por casualidad', '短语', '偶然', 'La descubrí por casualidad.'], ['apoyar', 'v.', '支持', 'Mis padres me apoyan.']])

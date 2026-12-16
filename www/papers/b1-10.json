@@ -1,15 +1,15 @@
 {
  "id": "b1-10",
  "level": "B1",
- "no": 10,
+ "no": 3,
  "title": "包上恩：从《装腔启示录》到《炽夏》",
  "theme": "明星",
  "focus": "过去完成时",
  "minutes": 90,
  "units": [
   "b1-06",
-  "b1-10",
-  "b1-08"
+  "b1-02",
+  "b1-01"
  ],
  "sections": [
   {
@@ -983,5 +983,7 @@
    "Vi la película borrosa."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 1,
+ "li": 3
 }

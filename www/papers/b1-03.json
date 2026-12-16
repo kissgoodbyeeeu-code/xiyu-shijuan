@@ -1,15 +1,16 @@
 {
  "id": "b1-03",
  "level": "B1",
- "no": 3,
+ "no": 4,
  "title": "IVE：《REVIVE+》与第二次世界巡演",
  "theme": "女团",
  "focus": "虚拟式：愿望与情感",
  "minutes": 90,
  "units": [
+  "b1-12",
+  "b1-05",
   "b1-04",
-  "b1-03",
-  "b1-01"
+  "b1-03"
  ],
  "sections": [
   {
@@ -282,7 +283,7 @@
    "pts": 1,
    "text": [
     "IVE es un grupo de seis chicas de la agencia Starship: An Yujin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo. El 23 de febrero de 2026 publicaron su segundo álbum completo, «REVIVE+», con las canciones «Bang Bang» y «Blackhole».",
-    "Antes del lanzamiento, las chicas visitaron un famoso programa de noticias. Jang Wonyoung contó que de pequeña soñaba con ser presentadora de noticias y que le {0} mucho estar allí. Las demás dijeron que esperaban que los fans {1} el álbum tanto como ellas.",
+    "Antes del lanzamiento, las chicas visitaron un famoso programa de noticias. Jang Wonyoung contó que de pequeña soñaba con ser presentadora de noticias y que le {0} mucho estar allí. Las demás dicen que esperan que los fans {1} el álbum tanto como ellas.",
     "Poco después empezó su segunda gira mundial, «SHOW WHAT I AM», con un concierto en Kuala Lumpur el 4 de abril. Después {2} por Asia, Australia, Nueva Zelanda y Norteamérica.",
     "Mi prima vive en Toronto y consiguió una entrada para julio. Me escribió: «¡No me {3} que vaya a verlas! Ojalá {4} «Bang Bang» al final». Yo le contesté: «¡Qué envidia! Espero que lo {5} genial y que me {6} muchos vídeos». Ella me prometió: «Te mando todo, y ojalá algún día {7} juntas a un concierto».",
     "Ahora solo espero que IVE {8} a Europa pronto. ¡Ojalá no {9} mucho tiempo!"
@@ -307,12 +308,12 @@
     {
      "o": [
       "disfrutan",
-      "disfrutaran",
+      "disfruten",
       "disfrutarán",
       "disfrutaron"
      ],
      "a": 1,
-     "e": "主句过去时 esperaban → que + 虚拟式过去时（B1 了解）。",
+     "e": "esperar que + 虚拟式现在时：disfruten。",
      "p": [
       1,
       0,
@@ -985,5 +986,7 @@
    "No soporto los spoilers."
   ]
  ],
- "ver": 2
+ "ver": 2,
+ "les": 2,
+ "li": 1
 }
