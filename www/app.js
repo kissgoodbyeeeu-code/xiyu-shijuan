@@ -124,6 +124,7 @@ async function route() {
   const [v, arg] = (location.hash.slice(1) || 'home').split('/');
   leavePaper();
   document.body.classList.toggle('inpaper', v === 'paper');
+  document.body.classList.toggle('inchat', v === 'tchat');
   const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt' || v === 'wu' || v === 'les') ? 'learn' : v === 'wall' ? 'settings' : ['vocab', 'vlib', 'vlist', 'study'].includes(v) ? 'words' : ['teach', 'tchat', 'tprac'].includes(v) ? 'wrong' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
   document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.t === tv));
   $('#tind').style.transform = `translateX(${tn * 100}%)`;
@@ -1808,7 +1809,16 @@ document.addEventListener('change', e => {
 
 Object.assign(I, { target: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/>', chat: '<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.8V16A1.5 1.5 0 0 1 4 14.5z"/>', fwd: '<path d="M9 6l6 6-6 6"/>', up: '<path d="M12 19V5M6 11l6-6 6 6"/>' });
 /* ---------- 老师 (teacher) ---------- */
-S.tch ??= {}; S.tch.chat ??= []; S.tch.prog ??= {}; S.tch.pq ??= {};
+S.tch ??= {}; S.tch.chat ??= []; S.tch.prog ??= {}; S.tch.pq ??= {}; S.tch.diags ??= {}; S.tch.scope ??= 'all';
+if (S.tch.diag) { S.tch.diags.all ??= S.tch.diag; delete S.tch.diag; }
+const tD = (sc = S.tch.scope) => S.tch.diags[sc];
+let TIX = null;
+async function tScopeInfo() { // pid -> {level, units, name}
+  if (TIX) return TIX; const idx = await getIndex(); TIX = {};
+  for (const lv of LV) (idx[lv] || []).forEach(p => TIX[p.id] = { lv, units: p.units || [], name: `${lv} ${pName({ ...p, level: lv })} · ${p.title}` });
+  return TIX;
+}
+async function tPids(sc) { if (sc === 'all') return null; const [k, v] = [sc.slice(0, 1), sc.slice(2)]; if (k === 'p') return new Set([v]); const ix = await tScopeInfo(); return new Set(Object.keys(ix).filter(id => ix[id].units.includes(v))); }
 const TST = ['待攻克', '在进步', '已攻克'];
 const tStat = kp => { const h = S.tch.prog[kp]?.h || []; if (h.length >= 2 && h.slice(-2).every(x => x === 5)) return 2; return h.some(x => x >= 3) ? 1 : 0; };
 /* streaming plain-text DeepSeek call */
@@ -1837,35 +1847,35 @@ function qPlain(o, p) {
   if (choice(o.s.type) && o.q.o) s += '　选项：' + o.q.o.map((x, i) => `${L[i]}. ${x}`).join(' / ');
   return s;
 }
-async function collectMistakes() {
-  const qs = [], es = [], ws = [];
-  for (const e of Object.values(S.wrong).sort((a, b) => b.t - a.t).slice(0, 80)) {
+async function collectMistakes(sc = 'all') {
+  const qs = [], es = [], ws = [], ids = await tPids(sc);
+  for (const e of Object.values(S.wrong).filter(e => !ids || ids.has(e.pid)).sort((a, b) => b.t - a.t).slice(0, 80)) {
     let p; try { p = await getPaper(e.pid); } catch { continue; }
     const { KM: km } = index(p), o = km[e.k]; if (!o) continue;
     const r = S.rec[e.pid] || { ans: {} }, x = r.ex?.[e.k] || p.explain?.[e.k];
     qs.push({ src: `${p.level} ${pName(p)} 第${o.num}题（${o.s.title}）`, q: qPlain(o, p).slice(0, 260), mine: ansT(o, r.ans?.[o.k]), right: choice(o.s.type) ? `${L[o.q.a]}. ${o.q.o?.[o.q.a] ?? ''}` : rightTxt(o), kp: x?.kp?.[0] || '' });
   }
-  for (const [id, r] of Object.entries(S.rec)) (r.eg?.errors || []).filter(x => !x.minor).forEach(x => es.push({ src: '作文 ' + id, orig: x.orig, fix: x.fix, why: x.why }));
+  for (const [id, r] of Object.entries(S.rec)) if (!ids || ids.has(id)) (r.eg?.errors || []).filter(x => !x.minor).forEach(x => es.push({ src: '作文 ' + id, orig: x.orig, fix: x.fix, why: x.why }));
   try {
-    const D = await getDict();
-    Object.entries(S.srs).filter(([k, s]) => (s.lp || 0) >= 2 || (s.n === 0 && s.last)).sort((a, b) => (b[1].lp || 0) - (a[1].lp || 0)).slice(0, 30)
+    const D = await getDict(); const inSc = k => { if (!ids) return true; const e = D.byK[k]; if (!e) return false; if (sc[0] === 'u') return `${e.l}-${e.u}` === sc.slice(2); return [...ids].some(id => (D.pw?.[id] || []).includes(e.i)); };
+    Object.entries(S.srs).filter(([k]) => inSc(k)).filter(([k, s]) => (s.lp || 0) >= 2 || (s.n === 0 && s.last)).sort((a, b) => (b[1].lp || 0) - (a[1].lp || 0)).slice(0, 30)
       .forEach(([k, s]) => { const e = D.byK[k]; if (e) ws.push({ w: e.w, zh: e.z, miss: s.lp || 1 }); });
-    Object.entries(S.look).sort((a, b) => b[1] - a[1]).slice(0, 15).forEach(([k, n]) => { const e = D.byK[k]; if (e && n >= 3 && !ws.some(x => x.w === e.w)) ws.push({ w: e.w, zh: e.z, looked: n }); });
+    Object.entries(S.look).filter(([k]) => inSc(k)).sort((a, b) => b[1] - a[1]).slice(0, 15).forEach(([k, n]) => { const e = D.byK[k]; if (e && n >= 3 && !ws.some(x => x.w === e.w)) ws.push({ w: e.w, zh: e.z, looked: n }); });
   } catch {}
   return { qs, es: es.slice(-40), ws };
 }
-const tSig = () => `${Object.keys(S.wrong).length}|${Object.values(S.rec).reduce((a, r) => a + (r.eg?.errors?.length || 0), 0)}|${Object.values(S.srs).reduce((a, s) => a + (s.lp || 0), 0)}`;
+const tSig = async (sc = S.tch.scope) => { const ids = await tPids(sc), f = id => !ids || ids.has(id); return `${Object.values(S.wrong).filter(e => f(e.pid)).length}|${Object.entries(S.rec).filter(([id]) => f(id)).reduce((a, [, r]) => a + (r.eg?.errors?.length || 0), 0)}|${sc === 'all' ? Object.values(S.srs).reduce((a, s) => a + (s.lp || 0), 0) : ''}`; };
 let tBusy = '';
 async function tDiagnose() {
   if (tBusy) return; tBusy = 'diag'; route();
   try {
-    const m = await collectMistakes();
-    if (!m.qs.length && !m.es.length && !m.ws.length) throw new Error('还没有错题，先做几张卷子再来');
+    const sc = S.tch.scope, m = await collectMistakes(sc);
+    if (!m.qs.length && !m.es.length && !m.ws.length) throw new Error(sc === 'all' ? '还没有错题，先做几张卷子再来' : '这个范围里还没有错题');
     const out = await ai([
       { role: 'system', content: `你是一位耐心、专业的西班牙语老师，学生是中文母语的中学生，当前水平 ${S.lv}。根据学生的错题做学情诊断。只输出 json。` },
       { role: 'user', content: `下面是学生的全部错误记录（qs=试卷错题，es=作文错误，ws=总记错/总查的单词）。\n请按「知识点」归类（同一类错误合并，例如 ser/estar 混用、gustar 用法、虚拟式触发、重音拼写、过去时选择、阅读细节定位、某类词汇……），按出错次数从多到少，最多 8 个。\n每个知识点：kp 名称（中文，简短）、area（语法/词汇/拼写/阅读/写作 之一）、n 出错次数、rule 用 2-3 句中文讲清规则、ex 从学生自己的错误里挑 1-3 个（wrong 学生原来的写法或句子，fix 正确写法，why 一句话）、trap 一句「常见陷阱」。\n再写 summary：2-3 句中文总体点评，先肯定再指出重点。\n输出：{"summary":"","items":[{"kp":"","area":"","n":0,"rule":"","ex":[{"wrong":"","fix":"","why":""}],"trap":""}]}\n\n${JSON.stringify(m)}` }
     ]);
-    S.tch.diag = { at: Date.now(), sig: tSig(), summary: out.summary || '', items: (out.items || []).slice(0, 8) }; save(); toast('诊断完成');
+    S.tch.diags[sc] = { at: Date.now(), sig: await tSig(sc), summary: out.summary || '', items: (out.items || []).slice(0, 8) }; save(); toast('诊断完成');
   } catch (e) { toast(e.message); }
   tBusy = ''; if (location.hash.startsWith('#teach')) route();
 }
@@ -1874,7 +1884,7 @@ async function tWeek() {
   try {
     const t = vday(), days = [...Array(7)].map((_, i) => t - i), lg = days.map(d => S.vlog[d] || { n: 0, r: 0 });
     const wk = Date.now() - 7 * 864e5, papers = Object.entries(S.rec).filter(([, r]) => r.done && (r.at || 0) > wk).map(([id, r]) => ({ id, score: r.sc?.tot }));
-    const d = S.tch.diag;
+    const d = tD('all');
     const txt = await aiText([
       { role: 'system', content: `你是学生的西班牙语老师，语气温暖、具体、不说空话。学生水平 ${S.lv}。` },
       { role: 'user', content: `写一份本周学习小结（中文，150-250 字，分 3 小段：这周做得好的；最需要注意的 1-2 个问题（举学生的真实错误）；下周建议先做什么）。\n数据：本周背新词 ${lg.reduce((a, x) => a + x.n, 0)} 个、复习 ${lg.reduce((a, x) => a + x.r, 0)} 次；本周完成试卷 ${JSON.stringify(papers)}；薄弱点 ${JSON.stringify((d?.items || []).map(i => ({ kp: i.kp, n: i.n, 状态: TST[tStat(i.kp)] })))}；练习记录 ${JSON.stringify(S.tch.prog)}。不要用 markdown 标题。` }
@@ -1897,30 +1907,40 @@ function sayAny(t) {
 function tToday(D) {
   const out = [], p = plan(D), n = p.due.length + p.fresh.length;
   if (n) out.push({ ic: 'star', t: `背单词 ${n} 个`, s: `复习 ${p.due.length} · 新词 ${p.fresh.length}`, go: '#study' });
-  const weak = (S.tch.diag?.items || []).find(i => tStat(i.kp) < 2);
-  if (weak) out.push({ ic: 'target', t: `练薄弱点：${weak.kp}`, s: '5 道针对练习，约 5 分钟', go: '#tprac/' + S.tch.diag.items.indexOf(weak) });
+  const dA = tD('all'), weak = (dA?.items || []).find(i => tStat(i.kp) < 2);
+  if (weak) out.push({ ic: 'target', t: `练薄弱点：${weak.kp}`, s: '5 道针对练习，约 5 分钟', go: '#tprac/all~' + dA.items.indexOf(weak) });
   const wn = Object.keys(S.wrong).length;
   if (wn) out.push({ ic: 'bookmark', t: `回看错题 ${Math.min(wn, 5)} 道`, s: '看讲解，不懂就问老师', go: '#wrong' });
   out.push({ ic: 'book', t: '继续课程', s: '学下一篇课文或做下一张卷子', go: '#learn' });
   return out.slice(0, 4);
 }
+const tScName = (sc, ix) => sc === 'all' ? '整体' : sc[0] === 'p' ? (ix[sc.slice(2)]?.name || sc.slice(2)) : `${sc.slice(2).replace('-', ' 第')}单元`;
+function tScopeBar(ix) {
+  const sc = S.tch.scope, mode = sc[0] === 'p' ? 'p' : sc[0] === 'u' ? 'u' : 'all';
+  const cnt = {}; Object.values(S.wrong).forEach(e => { cnt['p:' + e.pid] = (cnt['p:' + e.pid] || 0) + 1; (ix[e.pid]?.units || []).forEach(u => cnt['u:' + u] = (cnt['u:' + u] || 0) + 1); });
+  const opts = Object.keys(cnt).filter(k => k[0] === mode).sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+  if (mode !== 'all' && !opts.includes(sc)) opts.unshift(sc);
+  return `<div class="tscope st"><div class="tseg glass">${[['all', '整体'], ['u', '按单元'], ['p', '按试卷']].map(([k, n]) => `<button data-tmode="${k}" class="${mode === k ? 'on' : ''}">${n}</button>`).join('')}</div>
+  ${mode !== 'all' ? `<select class="tsel" data-tscope>${opts.map(k => `<option value="${esc(k)}" ${k === sc ? 'selected' : ''}>${esc(tScName(k, ix))}${cnt[k] ? `（${cnt[k]} 道错题）` : '（暂无错题）'}</option>`).join('')}</select>` : ''}</div>`;
+}
 async function vTeach() {
   setLv(S.lv);
   let D = null; try { D = await getDict(); } catch {}
-  const d = S.tch.diag, stale = d && d.sig !== tSig(), wn = Object.keys(S.wrong).length, last = S.tch.chat.slice(-2);
+  const sc = S.tch.scope, d = tD(), stale = d && d.sig !== await tSig(), ix = await tScopeInfo(), wn = Object.keys(S.wrong).length, last = S.tch.chat.slice(-2);
   const it = (x, i) => { const st = tStat(x.kp); return `<details class="glass titem st" style="--i:${Math.min(i, 8)}"><summary><span class="tn2">${x.n || ''}</span><span class="tk"><b>${esc(x.kp)}</b><small>${esc(x.area || '')} · 错 ${x.n || '?'} 次</small></span><span class="tst s${st}">${TST[st]}</span>${ic('down')}</summary>
     <div class="tbody"><p class="trule">${esc(x.rule || '')}</p>
     ${(x.ex || []).map(e => `<div class="tex"><div><s>${esc(e.wrong)}</s><ins>${esc(e.fix)}</ins></div>${e.why ? `<small>${esc(e.why)}</small>` : ''}</div>`).join('')}
     ${x.trap ? `<p class="ttrap"><b>陷阱</b>${esc(x.trap)}</p>` : ''}
-    <div class="acts"><a class="sbtn pri" href="#tprac/${i}">${ic('target')}练一练</a><button class="sbtn" data-ask="${esc(`我的薄弱点：${x.kp}\n${x.rule || ''}\n请再给我讲讲，并举几个例子。`)}">${ic('chat')}问老师</button></div></div></details>`; };
+    <div class="acts"><a class="sbtn pri" href="#tprac/${encodeURIComponent(sc)}~${i}">${ic('target')}练一练</a><button class="sbtn" data-ask="${esc(`我的薄弱点：${x.kp}\n${x.rule || ''}\n请再给我讲讲，并举几个例子。`)}">${ic('chat')}问老师</button></div></div></details>`; };
   app.innerHTML = `<div class="view"><header class="ph"><div class="tt"><small>Mi profesora</small><h1>老师</h1></div><a class="streak" href="#wrong" style="color:var(--red)">${ic('bookmark')}<span>${wn}</span></a></header><div class="wrapc">
   ${S.set.key ? '' : `<div class="glass tnote st">${ic('key')}<span>老师用的是 DeepSeek。先到「设置」里填写 API key 才能诊断和提问。</span><a class="sbtn" href="#settings">去设置</a></div>`}
   <a class="glass task tchatin st" href="#tchat"><span class="tav">${ic('chat')}</span><span class="tk"><b>问老师</b><small>${last.length ? esc(strip(last[last.length - 1].c).slice(0, 40)) + '…' : '语法、单词、课文，什么都可以问'}</small></span>${ic('fwd')}</a>
   <div class="sec-h"><h2>今日任务</h2><span>大约 20 分钟</span></div>
   <div class="glass tlist st">${D ? tToday(D).map(x => `<a href="${x.go}" class="trow">${ic(x.ic)}<span class="tk"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span>${ic('fwd')}</a>`).join('') : ''}</div>
   <div class="sec-h"><h2>我的薄弱点</h2><span>${d ? new Date(d.at).toLocaleDateString('zh-CN') + ' 诊断' : ''}</span></div>
+  ${tScopeBar(ix)}
   ${tBusy === 'diag' ? `<div class="glass tnote st"><span class="spin"></span><span>老师正在看你的错题，整理薄弱点…（约 20 秒）</span></div>` : ''}
-  ${!d && tBusy !== 'diag' ? `<div class="glass tdiag0 st"><b>让老师看看你的错题</b><p>汇总错题本、作文错误和总记错的单词，按知识点归类，告诉你最该先补哪里。</p><button class="sbtn pri" data-tdiag ${wn || Object.keys(S.rec).length ? '' : 'disabled'}>${ic('spark')}开始诊断</button></div>` : ''}
+  ${!d && tBusy !== 'diag' ? `<div class="glass tdiag0 st"><b>${sc === 'all' ? '让老师看看你的错题' : '分析「' + esc(tScName(sc, ix)) + '」的错题'}</b><p>${sc === 'all' ? '汇总错题本、作文错误和总记错的单词，按知识点归类，告诉你最该先补哪里。' : '只看这个范围里的错题和作文错误，归纳这里没掌握的知识点。'}</p><button class="sbtn pri" data-tdiag>${ic('spark')}开始诊断</button></div>` : ''}
   ${d && stale && tBusy !== 'diag' ? `<button class="glass tnote tnew st" data-tdiag>${ic('spark')}<span>有新的错题，点这里重新分析</span></button>` : ''}
   ${d ? `${d.summary ? `<p class="tsum st">${esc(d.summary)}</p>` : ''}${d.items.map(it).join('')}` : ''}
   <div class="sec-h"><h2>本周小结</h2>${S.tch.week ? `<span>${new Date(S.tch.week.at).toLocaleDateString('zh-CN')}</span>` : ''}</div>
@@ -1931,6 +1951,7 @@ async function vTeach() {
 }
 /* ----- chat ----- */
 let tCtx = null, tStream = false;
+const tScroll = force => { const se = document.scrollingElement; if (force || se.scrollHeight - (se.scrollTop + innerHeight) < 220) se.scrollTo({ top: se.scrollHeight, behavior: force ? 'smooth' : 'auto' }); };
 function tSys() {
   const d = S.tch.diag;
   return `你是学生的西班牙语私人老师，名字叫 Lucía 老师。学生是中文母语的中学生，正在学 CEFR ${S.lv}，用一款以 K-pop、韩剧、中国影视为主题的试卷 App 学习。\n${d ? '学生目前的薄弱点：' + d.items.map(i => i.kp).join('、') + '。讲解时如果相关，就联系这些点。' : ''}\n要求：${S.tch.es ? '这是西语对话练习模式：只用简单的西班牙语（符合学生水平）回复，像聊天一样，每次 2-4 句并在最后问学生一个问题；学生句子里有错误时，先用「✏️ 」开头的一行中文指出并给出正确写法，再继续聊天。' : '用简体中文讲解，西语例句单独成行并在后面给中文翻译。讲解要短、清楚、举例具体，不要长篇大论；适合手机阅读。不确定的不要编。'}不要使用 markdown 标题和表格，可以用 **加粗** 和「- 」列表。`;
@@ -1955,21 +1976,31 @@ async function tSend(q) {
   if (!S.set.key) return toast('先到「设置」里填写 DeepSeek API key');
   const m = { r: 'u', c: q || '请讲解这个。', t: Date.now() }; if (tCtx) { m.ctx = tCtx; tCtx = null; }
   S.tch.chat.push(m); save(); await vChat();
-  const box = $('#tmsgs'), el = document.createElement('div'); el.className = 'tm a'; el.innerHTML = '<div class="tb2 tmd"><p><span class="spin"></span></p></div>'; box.appendChild(el); scrollTo(0, document.body.scrollHeight);
+  const box = $('#tmsgs'), el = document.createElement('div'); el.className = 'tm a tin2'; el.innerHTML = '<div class="tb2 tmd"><div class="tdots"><i></i><i></i><i></i></div></div>'; box.appendChild(el); tScroll(true);
   tStream = true;
+  let full = '', shown = 0, fin = false, raf = 0, lastT = 0;
+  const pump = now => {
+    const dt = Math.min(64, now - (lastT || now)); lastT = now;
+    const back = full.length - shown;
+    if (back > 0) { shown = Math.min(full.length, shown + Math.max(1, Math.ceil(back * dt / 260))); el.firstChild.innerHTML = tFmt(full.slice(0, shown)) ; if (!fin || shown < full.length) el.firstChild.lastElementChild?.insertAdjacentHTML('beforeend', '<span class="tcur"></span>'); tScroll(); }
+    if (fin && shown >= full.length) { el.firstChild.innerHTML = tFmt(full); return; }
+    raf = requestAnimationFrame(pump);
+  };
   const hist = S.tch.chat.slice(-16).map(x => ({ role: x.r === 'u' ? 'user' : 'assistant', content: x.ctx ? `【我想问的内容】\n${x.ctx}\n\n${x.c}` : x.c }));
   try {
-    const txt = await aiText([{ role: 'system', content: tSys() }, ...hist], t => { el.firstChild.innerHTML = tFmt(t); if (innerHeight + scrollY > document.body.scrollHeight - 160) scrollTo(0, document.body.scrollHeight); });
+    const txt = await aiText([{ role: 'system', content: tSys() }, ...hist], t => { full = t; if (!raf) raf = requestAnimationFrame(pump); });
+    full = txt; fin = true; if (!raf) { el.firstChild.innerHTML = tFmt(txt); } else await new Promise(r => { const w = () => shown >= full.length ? r() : setTimeout(w, 50); w(); });
     S.tch.chat.push({ r: 'a', c: txt, t: Date.now() }); if (S.tch.chat.length > 200) S.tch.chat = S.tch.chat.slice(-200); save();
-  } catch (e) { el.firstChild.innerHTML = `<p style="color:var(--red)">${esc(e.message)}</p>`; }
+  } catch (e) { fin = true; cancelAnimationFrame(raf); el.firstChild.innerHTML = `<p style="color:var(--red)">${esc(e.message)}</p>`; }
   tStream = false;
 }
 /* ----- practice ----- */
 let TP = null;
 async function vPrac(i) {
-  const x = S.tch.diag?.items?.[+i];
+  const [psc, pi] = decodeURIComponent(i || '').includes('~') ? decodeURIComponent(i).split('~') : ['all', i]; i = +pi;
+  const x = tD(psc)?.items?.[i];
   if (!x) { location.hash = '#teach'; return; }
-  if (!TP || TP.i !== +i) TP = { i: +i, kp: x.kp, qs: S.tch.pq[x.kp] || null, ans: {}, done: false };
+  if (!TP || TP.i !== i || TP.sc !== psc) TP = { sc: psc, i, kp: x.kp, qs: S.tch.pq[x.kp] || null, ans: {}, done: false };
   const hd = `<header class="top"><div class="row"><button class="back" data-go="#teach">${ic('back')}</button><h1>练一练 · ${esc(x.kp)}</h1></div></header>`;
   if (!TP.qs) {
     app.innerHTML = `<div class="view">${hd}<div class="wrapc"><div class="glass tnote st"><span class="spin"></span><span>老师正在出题…</span></div></div></div>`;
@@ -1999,6 +2030,7 @@ document.addEventListener('click', async e => {
   const t = e.target, c = s => t.closest(s); let el;
   if ((el = c('[data-ask]'))) { e.preventDefault(); e.stopPropagation(); hap(); sessionStorage.setItem('tctx', el.dataset.ask); try { closeSheet(); } catch {} document.querySelectorAll('.ov.on').forEach(o => o.classList.remove('on')); document.body.style.overflow = ''; location.hash = '#tchat'; return; }
   if (c('[data-tdiag]')) { hap(); tDiagnose(); return; }
+  if ((el = c('[data-tmode]'))) { hap(); const m = el.dataset.tmode; if (m === 'all') S.tch.scope = 'all'; else { const ix = await tScopeInfo(), ks = Object.values(S.wrong).flatMap(e => m === 'p' ? ['p:' + e.pid] : (ix[e.pid]?.units || []).map(u => 'u:' + u)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true })); S.tch.scope = ks[ks.length - 1] || (m === 'p' ? 'p:' + (S.last || 'a1-01') : 'u:' + (S.lv || 'A1') + '-1'); } save(); const y = scrollY; await vTeach(); scrollTo(0, y); return; }
   if (c('[data-tweek]')) { hap(); tWeek(); return; }
   if ((el = c('[data-tsay]'))) { sayAny(el.dataset.tsay); return; }
   if ((el = c('[data-tq]'))) { tSend(el.dataset.tq); return; }
@@ -2012,10 +2044,11 @@ document.addEventListener('click', async e => {
     TP.done = true; const sc = TP.qs.filter((q, j) => q.t === 'mc' ? TP.ans[j] === q.a : Math.max(0, ...[].concat(q.a).map(w => fcmp(TP.ans[j], w))) === 1).length;
     const pg = S.tch.prog[TP.kp] ??= { h: [] }; pg.h.push(sc); pg.h = pg.h.slice(-10); pg.at = Date.now(); save();
     sc === TP.qs.length ? (hapOk(), setTimeout(() => { try { confetti(); } catch {} }, 200)) : hap();
-    await vPrac(TP.i); scrollTo(0, 0); return;
+    await vPrac(TP.sc + '~' + TP.i); scrollTo(0, 0); return;
   }
-  if (c('[data-tnewq]')) { delete S.tch.pq[TP.kp]; TP = { ...TP, qs: null, ans: {}, done: false }; vPrac(TP.i); return; }
+  if (c('[data-tnewq]')) { delete S.tch.pq[TP.kp]; TP = { ...TP, qs: null, ans: {}, done: false }; vPrac(TP.sc + '~' + TP.i); return; }
 });
+document.addEventListener('change', e => { if (e.target.matches?.('[data-tscope]')) { S.tch.scope = e.target.value; save(); const y = scrollY; vTeach().then(() => scrollTo(0, y)); } });
 document.addEventListener('input', e => { if (e.target.matches?.('[data-tpf]') && TP) TP.ans[+e.target.dataset.tpf] = e.target.value; });
 /* tab: 错题本 → 老师 */
 (() => { const a = document.querySelector('.tabbar [data-t="wrong"]'); if (a) { a.href = '#teach'; a.querySelector('svg').innerHTML = '<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.8V16h0A1.5 1.5 0 0 1 4 14.5z"/><path d="M8.5 9h7M8.5 12h4.5"/>'; a.lastChild.nodeValue = '老师'; } })();

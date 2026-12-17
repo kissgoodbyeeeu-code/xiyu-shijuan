@@ -1044,3 +1044,23 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 .xask{margin-top:8px}
 .tq.ok .sopts button.sel,.tq.bad .sopts button.sel{outline:0}
 .vgo{margin:16px 0 0;font-size:17px;line-height:1}.vgo .i{width:18px;height:18px;flex:none}
+/* v2.1 chat polish */
+.inchat .tabbar{transform:translate(-50%,140%);opacity:0;pointer-events:none}
+.inchat .tin{bottom:0;padding-bottom:calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,color-mix(in srgb,var(--bg) 70%,transparent) 40%)}
+.inchat .tchatv{padding-bottom:110px}
+.tchatv header.top{position:sticky;top:0;z-index:15}
+.tm{animation:tmIn .32s cubic-bezier(.2,.8,.2,1) both}
+@keyframes tmIn{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.tdots{display:flex;gap:5px;padding:6px 2px}
+.tdots i{width:7px;height:7px;border-radius:50%;background:var(--mute);animation:tdot 1.2s infinite ease-in-out}
+.tdots i:nth-child(2){animation-delay:.15s}.tdots i:nth-child(3){animation-delay:.3s}
+@keyframes tdot{0%,60%,100%{opacity:.3;transform:translateY(0)}30%{opacity:1;transform:translateY(-4px)}}
+.tcur{display:inline-block;width:7px;height:1.05em;margin-left:2px;vertical-align:-.15em;border-radius:2px;background:var(--lv);animation:tcur .9s steps(2) infinite}
+@keyframes tcur{50%{opacity:0}}
+.tscope{display:grid;gap:8px;margin-bottom:12px}
+.tseg{display:flex;width:100%}.tseg button{flex:1}
+.tsel{width:100%;font:15px var(--ui);padding:11px 14px;border-radius:14px;border:0;background:var(--glass);box-shadow:inset 0 0 0 1px var(--gline);color:inherit;-webkit-appearance:none;appearance:none}
+.tseg{padding:4px;border-radius:16px;gap:4px}
+.tseg button{border:0;background:none;min-height:38px;border-radius:12px;font:600 14px var(--ui);color:var(--mute);transition:background .25s,color .25s}
+.tseg button.on{background:var(--ink);color:var(--bg)}
+.tsel{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23888%27 stroke-width=%272.5%27%3E%3Cpath d=%27M6 9l6 6 6-6%27/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:16px;padding-right:38px}
