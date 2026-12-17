@@ -990,8 +990,8 @@ function blocks() {
   return B;
 }
 function markEssay(t, errs) {
-  const txt = t || '', found = []; let pos = 0;
-  (errs || []).forEach(e => { if (!e.orig) return; let i = txt.indexOf(e.orig, pos); if (i < 0) i = txt.indexOf(e.orig); if (i >= 0) found.push([i, e]); });
+  const txt = t || '', low = txt.toLowerCase(), found = []; let pos = 0;
+  (errs || []).forEach(e => { if (!e.orig) return; const o = e.orig.toLowerCase(); let i = low.indexOf(o, pos); if (i < 0) i = low.indexOf(o); if (i >= 0) { found.push([i, { ...e, orig: txt.slice(i, i + o.length) }]); pos = i; } });
   found.sort((a, b) => a[0] - b[0]);
   let out = '', n = 0; const list = []; pos = 0;
   for (const [i, e] of found) {
