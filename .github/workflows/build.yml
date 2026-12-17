@@ -35,7 +35,7 @@ jobs:
           python tools/tts_texts.py www --dict > "$RUNNER_TEMP/dict.tsv"; sort -u "$RUNNER_TEMP/clips.tsv" "$RUNNER_TEMP/dict.tsv" > "$RUNNER_TEMP/clips_sharvard.tsv"; wc -l "$RUNNER_TEMP/clips_sharvard.tsv"
           mkdir -p "$RUNNER_TEMP/voices"
           declare -A M=([sharvard]=es/es_ES/sharvard/medium/es_ES-sharvard-medium [davefx]=es/es_ES/davefx/medium/es_ES-davefx-medium [carlfm]=es/es_ES/carlfm/x_low/es_ES-carlfm-x_low)
-          for v in sharvard davefx carlfm; do
+          for v in sharvard; do  # single voice now (others kept as-is)
             m="$RUNNER_TEMP/voices/$v.onnx"
             curl -sSfL -o "$m" "https://huggingface.co/rhasspy/piper-voices/resolve/main/${M[$v]}.onnx"
             curl -sSfL -o "$m.json" "https://huggingface.co/rhasspy/piper-voices/resolve/main/${M[$v]}.onnx.json"

@@ -946,9 +946,22 @@ const letters = (k, n) => `<div class="op c7">` + Array.from({ length: n }, (_, 
 const ok = k => R.res?.[k] === 1;
 const mk = k => R.done ? `<span class="mk">${ok(k) ? '✓' : R.res?.[k] === .5 ? '½' : '✗'}</span>` : '';
 const ex = k => { const o = KM[k]; return R.done && !ok(k) && choice(o.s.type) ? `<div class="ex">${L[o.q.a]}　${o.q.e || ''}</div>` : ''; };
-const qb = (k, pre = '') => { const o = KM[k]; return `${pre}<div class="q" data-q="${k}"><p><span class="n">${o.num}.</span>${stem(o.q.s)}${mk(k)}</p>${opts(k, o.q.o)}${ex(k)}</div>`; };
+const qb = (k, pre = '') => { const o = KM[k]; return `${pre}<div class="q" data-q="${k}"><p><span class="n">${o.num}.</span><span class="qst" data-qst="${k}">${stem(o.q.s)}</span>${qsay(k)}${mk(k)}</p>${opts(k, o.q.o)}${ex(k)}</div>`; };
 const bin = k => { const o = KM[k], i = R.ans[k]; return i == null ? o.num : `<small>${o.num}</small><span class="pen">${o.s.type === 'seven' ? L[i] : o.q.o[i]}</span>`; };
 const blanks = (p, si, cur) => p.replace(/\{(\d+)\}/g, (_, d) => { const k = `${si}-${d}`; return `<span class="cb${cur === k ? ' cur' : ''}" data-bl="${k}">${bin(k)}</span>`; });
+/* tap-to-hear for question stems & options (one voice) */
+const qsay = k => `<button class="qsay" data-qsay="${k}" aria-label="朗读本题">${ic('vol')}</button>`;
+function qStemText(o) {
+  const t = o.s.type, s = o.q.s || '';
+  const fill = t === 'wordbank' ? [].concat(o.q.a)[0] : choice(t) && o.q.o ? o.q.o[o.q.a] : '';
+  return SAY.clean(R.done && fill ? s.replace(/_{3,}/g, fill) : s.replace(/_{3,}/g, '…'));
+}
+function qItems(k, withOpts) {
+  const o = KM[k]; if (!o) return [];
+  const ts = [...SAY.sentences(qStemText(o))];
+  if (withOpts && o.q.o) o.q.o.forEach(x => ts.push(...SAY.sentences(SAY.clean(strip(String(x))))));
+  return ts.map(t => ({ k: SAY.key(t), t }));
+}
 const inp = (k, cls = '') => `<input class="wi ${cls}" data-k="${k}" value="${esc(R.ans[k])}" ${R.done ? `readonly data-q="${k}"` : ''} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="第${KM[k].num}题">`;
 const fixW = k => R.done ? mk(k) + (ok(k) ? '' : `<span class="fix">${esc(rightTxt(KM[k]))}</span>`) : '';
 const vocabP = (p, si) => p.replace(/\{(\d+)\}/g, (_, d) => { const k = `${si}-${d}`; return `(${KM[k].num}) ${esc(KM[k].q.w[0])}${inp(k)}${fixW(k)}`; });
@@ -979,15 +992,15 @@ function blocks() {
         }); break;
       case 'seven':
         s.text.forEach(p => B.push(h() + `<p class="pp">${blanks(p, si)}</p>`));
-        B.push(`<div class="box">${s.options.map((x, i) => `${L[i]}. ${x}`).join('<br>')}</div>`);
+        B.push(`<div class="box">${s.options.map((x, i) => `<div class="say sevo"><b class="nosay">${L[i]}.</b> ${x}</div>`).join('')}</div>`);
         ks.forEach(k => B.push(`<div class="crow" data-q="${k}"><span>${KM[k].num}.</span>${letters(k, s.options.length)}${mk(k)}</div>${ex(k)}`)); break;
       case 'vocab': s.text.forEach(p => B.push(h() + `<p class="pp">${vocabP(p, si)}</p>`)); break;
       case 'wordbank':
         B.push(h() + wordsBox(s));
-        ks.forEach(k => { const o = KM[k]; B.push(`<div class="q"><p><span class="n">${o.num}.</span>${esc(o.q.s).replace('___', inp(k))}${fixW(k)}</p></div>`); }); break;
+        ks.forEach(k => { const o = KM[k]; B.push(`<div class="q"><p><span class="n">${o.num}.</span>${esc(o.q.s).replace('___', inp(k))}${qsay(k)}${fixW(k)}</p></div>`); }); break;
       case 'qa':
         s.body.forEach((t, i) => B.push((i === 0 ? h() + `<p class="ra sayr">${sayBtn(`data-sayall="q${si}"`, ' 朗读短文')}</p>` : '') + `<p class="pp say" data-sg="q${si}">${t}</p>`));
-        ks.forEach(k => { const o = KM[k], g = R.qa?.[k]; B.push(`<div class="q"><p><span class="n">${o.num}.</span>${esc(o.q.s)}${R.done && g ? mk(k) : ''}</p><div style="padding-left:1.7em">${inp(k, 'long')}${R.done ? `<div class="ex" style="padding-left:0">${g?.comment ? esc(g.comment) + '　' : ''}参考:${esc(o.q.a)}</div>` : ''}</div></div>`); }); break;
+        ks.forEach(k => { const o = KM[k], g = R.qa?.[k]; B.push(`<div class="q"><p><span class="n">${o.num}.</span><span class="qst" data-qst="${k}">${esc(o.q.s)}</span>${qsay(k)}${R.done && g ? mk(k) : ''}</p><div style="padding-left:1.7em">${inp(k, 'long')}${R.done ? `<div class="ex" style="padding-left:0">${g?.comment ? esc(g.comment) + '　' : ''}参考:${esc(o.q.a)}</div>` : ''}</div></div>`); }); break;
       case 'essay': essayBlocks(B, s, h()); break;
     }
   });
@@ -1356,7 +1369,7 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) { if 
 /* ---------- speech: pre-recorded clips, system voice as fallback ---------- */
 const REPO_RAW = 'https://raw.githubusercontent.com/kissgoodbyeeeu-code/xiyu-shijuan/';
 const VOICES = [['sharvard', 'Sharvard'], ['davefx', 'Davefx'], ['carlfm', 'Carlfm']];
-S.set.voice ??= 'sharvard'; S.set.spd ??= 1; S.set.tap ??= true;
+S.set.voice = 'sharvard'; S.set.spd ??= 1; S.set.tap ??= true;
 const SAY = (() => {
   // must match tools/tts_texts.py exactly
   const CJK = /[　-鿿＀-￯]/, LET = /[A-Za-zÁÉÍÓÚÑáéíóúñü]/;
@@ -1511,6 +1524,8 @@ const sayBtn = (attr, label = '') => `<button class="sayb2" ${attr} aria-label="
 const sayW = w => { const t = SAY.wordSay(w || ''); return SAY.ok(t) ? `<button class="sayw" data-sayw="${esc(t)}" aria-label="发音">${ic('vol')}</button>` : ''; };
 document.addEventListener('click', e => {
   const t = e.target;
+  const qs = t.closest('[data-qsay]'); if (qs) { e.stopPropagation(); e.preventDefault(); const it = qItems(qs.dataset.qsay, true); if (it.length) sayQueue(it, true); return; }
+  const qt = t.closest('[data-qst]'); if (qt && !getSelection()?.toString()) { const it = qItems(qt.dataset.qst, false); if (it.length) { e.stopPropagation(); sayQueue(it, true); return; } }
   const w = t.closest('[data-sayw]'); if (w) { e.stopPropagation(); e.preventDefault(); sayText(w.dataset.sayw, { btn: w }); return; }
   const g = t.closest('[data-sayall]'); if (g) { e.preventDefault(); const items = groupItems(g.dataset.sayall); if (PL.all && PL.on && PL.q[0]?.k === items[0]?.k) sayStop(); else if (items.length) sayQueue(items, true); return; }
   const f = t.closest('[data-sayfill]'); if (f) { e.preventDefault(); const items = fillItems(+f.dataset.sayfill); if (PL.all && PL.on) sayStop(); else if (items.length) sayQueue(items, true); return; }
@@ -1573,7 +1588,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) upSo
 function voiceHtml() {
   const seg = (attr, cur, opts) => `<div class="seg3">${opts.map(([k, n]) => `<button ${attr}="${k}" aria-pressed="${cur === k}">${n}</button>`).join('')}</div>`;
   return `<div class="glass list st" style="--i:2">
-    <div class="row"><span class="lb">声音<small>点一下试听</small></span>${seg('data-voice', S.set.voice, VOICES)}</div>
+
     <div class="row"><span class="lb">语速</span>${seg('data-spd2', S.set.spd, [[0.75, '慢'], [1, '正常'], [1.25, '快']])}</div>
     <div class="row"><span class="lb">点句子朗读<small>点课文或阅读里的任意一句就读出来</small></span><input type="checkbox" class="sw" id="saytap" ${S.set.tap ? 'checked' : ''}></div>
   </div>`;

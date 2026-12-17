@@ -1064,3 +1064,8 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 .tseg button{border:0;background:none;min-height:38px;border-radius:12px;font:600 14px var(--ui);color:var(--mute);transition:background .25s,color .25s}
 .tseg button.on{background:var(--ink);color:var(--bg)}
 .tsel{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23888%27 stroke-width=%272.5%27%3E%3Cpath d=%27M6 9l6 6 6-6%27/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:16px;padding-right:38px}
+.qsay{display:inline-grid;place-items:center;width:26px;height:26px;margin-left:6px;vertical-align:-6px;border:0;border-radius:50%;background:color-mix(in srgb,var(--lv) 12%,transparent);color:var(--lv);cursor:pointer;padding:0}
+.qsay .i{width:15px;height:15px}
+.qst{cursor:pointer}
+.sevo{margin:2px 0}.sevo b{margin-right:4px}
+@media print{.qsay{display:none}}

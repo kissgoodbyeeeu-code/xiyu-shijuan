@@ -54,6 +54,20 @@ def collect(www):
                 for x in fill(s['text'], lambda n: s['options'][s['items'][n]['a']]): add_s(x)
             elif t == 'vocab':
                 for x in fill(s['text'], lambda n: s['words'][n]): add_s(x)
+            elif t == 'seven':
+                pass
+            # question stems & options (tap-to-hear); blank -> '…' before submit, answer after
+            if t in ('mc', 'reading', 'wordbank', 'qa'):
+                qs = s['items'] if t != 'reading' else [q for p in s['passages'] for q in p['items']]
+                for q in qs:
+                    st = q.get('s') or ''
+                    if not st: continue
+                    add_s(re.sub(r'_{3,}', '…', st))
+                    ans = (q['o'][q['a']] if 'o' in q else (q['a'][0] if isinstance(q['a'], list) else None)) if t != 'qa' else None
+                    if ans and re.search(r'_{3,}', st): add_s(re.sub(r'_{3,}', ans, st))
+                    for o in q.get('o', []) if t != 'qa' else []: add_s(re.sub(r'<[^>]+>', '', str(o)))
+            if t == 'seven':
+                for o in s['options']: add_s(o)
         for v in d.get('vocab', []): add_w(v[0])
     for f in sorted(glob.glob(os.path.join(www, 'words', '*.json'))):
         d = json.load(open(f, encoding='utf-8'))
