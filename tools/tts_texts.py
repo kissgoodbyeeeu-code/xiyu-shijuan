@@ -77,6 +77,20 @@ def collect(www):
         if not CJK.search(x) and x not in seen: seen[x] = key(x)
     return seen
 
+def collect_dict(www):
+    """Dictionary words and example sentences (built into the default voice only)."""
+    f = os.path.join(www, 'dict', 'dict.json')
+    if not os.path.exists(f): return {}
+    S = []
+    for e in json.load(open(f, encoding='utf-8'))['entries']:
+        x = word_say(e['w'])
+        if x and not CJK.search(x): S.append(x)
+        S.extend(sentences(e['e'][0]))
+    seen = {}
+    for x in S:
+        if not CJK.search(x) and x not in seen: seen[x] = key(x)
+    return seen
+
 if __name__ == '__main__':
-    clips = collect(sys.argv[1])
+    clips = collect_dict(sys.argv[1]) if '--dict' in sys.argv else collect(sys.argv[1])
     for t, k in clips.items(): print(f'{k}\t{t}')

@@ -1,0 +1,91 @@
+# 不规则动词速查：原形|变化要点
+ser|现在时 soy, eres, es, somos, sois, son · 简单过去时 fui, fue · 未完成 era
+estar|现在时 estoy, estás, está · 简单过去时 estuve, estuvo · 虚拟式 esté
+ir|现在时 voy, vas, va, vamos · 简单过去时 fui, fue · 未完成 iba · 虚拟式 vaya
+tener|现在时 tengo, tienes, tiene · 简单过去时 tuve, tuvo · 将来时 tendré
+haber|hay（有）· 现在时 he, has, ha · 简单过去时 hubo · 虚拟式 haya, hubiera
+hacer|现在时 hago · 简单过去时 hice, hizo · 将来时 haré · 过去分词 hecho
+decir|现在时 digo, dices · 简单过去时 dije, dijo · 将来时 diré · 过去分词 dicho
+poder|现在时 puedo, puedes（o→ue）· 简单过去时 pude, pudo · 将来时 podré
+querer|现在时 quiero（e→ie）· 简单过去时 quise, quiso · 将来时 querré
+saber|现在时 sé, sabes · 简单过去时 supe, supo · 将来时 sabré · 虚拟式 sepa
+venir|现在时 vengo, vienes · 简单过去时 vine, vino · 将来时 vendré
+salir|现在时 salgo, sales · 将来时 saldré · 命令式 sal
+poner|现在时 pongo, pones · 简单过去时 puse, puso · 过去分词 puesto · 命令式 pon
+ponerse|现在时 me pongo · 简单过去时 me puse · 命令式 ponte
+ver|现在时 veo, ves · 简单过去时 vi, vio · 未完成 veía · 过去分词 visto
+dar|现在时 doy, das · 简单过去时 di, dio · 虚拟式 dé
+conocer|现在时 conozco, conoces · 虚拟式 conozca
+traer|现在时 traigo · 简单过去时 traje, trajo
+oír|现在时 oigo, oyes, oye · 简单过去时 oí, oyó
+seguir|现在时 sigo, sigues（e→i）· 简单过去时 siguió
+pedir|现在时 pido, pides（e→i）· 简单过去时 pidió
+sentir|现在时 siento（e→ie）· 简单过去时 sintió
+dormir|现在时 duermo（o→ue）· 简单过去时 durmió
+volver|现在时 vuelvo（o→ue）· 过去分词 vuelto
+jugar|现在时 juego, juegas（u→ue）· 简单过去时 jugué
+empezar|现在时 empiezo（e→ie）· 简单过去时 empecé
+pensar|现在时 pienso（e→ie）
+entender|现在时 entiendo（e→ie）
+encontrar|现在时 encuentro（o→ue）
+contar|现在时 cuento（o→ue）
+costar|现在时 cuesta（o→ue）
+doler|现在时 duele（o→ue）：me duele la cabeza
+preferir|现在时 prefiero（e→ie）· 简单过去时 prefirió
+cerrar|现在时 cierro（e→ie）
+volar|现在时 vuelo（o→ue）
+vestir|现在时 visto（e→i）· 简单过去时 vistió
+vestirse|现在时 me visto（e→i）
+despertarse|现在时 me despierto（e→ie）
+acostarse|现在时 me acuesto（o→ue）
+divertirse|现在时 me divierto（e→ie）· 简单过去时 se divirtió
+competir|现在时 compito（e→i）
+corregir|现在时 corrijo, corriges（e→i）
+servir|现在时 sirvo（e→i）
+leer|简单过去时 leyó, leyeron · 副动词 leyendo
+creer|简单过去时 creyó · 副动词 creyendo
+construir|现在时 construyo · 简单过去时 construyó
+conducir|现在时 conduzco · 简单过去时 conduje
+traducir|现在时 traduzco · 简单过去时 traduje
+producir|现在时 produzco · 简单过去时 produjo
+nacer|现在时 nazco
+crecer|现在时 crezco
+aparecer|现在时 aparezco
+parecer|现在时 parezco
+escribir|过去分词 escrito
+abrir|过去分词 abierto
+morir|现在时 muero（o→ue）· 过去分词 muerto
+romper|过去分词 roto
+elegir|现在时 elijo（e→i）
+conseguir|现在时 consigo（e→i）
+caer|现在时 caigo · 简单过去时 cayó
+caerse|现在时 me caigo · 简单过去时 se cayó
+mantener|同 tener：mantengo, mantuve
+obtener|同 tener：obtengo, obtuve
+proponer|同 poner：propongo, propuse
+suponer|同 poner：supongo, supuse
+detener|同 tener：detengo, detuve
+convertirse|现在时 me convierto（e→ie）· 简单过去时 se convirtió
+sugerir|现在时 sugiero（e→ie）
+reír|现在时 río, ríes · 简单过去时 rió
+sonreír|现在时 sonrío · 简单过去时 sonrió
+llover|只用第三人称：llueve（o→ue）
+recordar|现在时 recuerdo（o→ue）
+mostrar|现在时 muestro（o→ue）
+soñar|现在时 sueño（o→ue）
+probar|现在时 pruebo（o→ue）
+mover|现在时 muevo（o→ue）
+resolver|现在时 resuelvo（o→ue）· 过去分词 resuelto
+devolver|现在时 devuelvo · 过去分词 devuelto
+descubrir|过去分词 descubierto
+cubrir|过去分词 cubierto
+atraer|同 traer：atraigo, atraje
+distraer|同 traer：distraigo, distraje
+andar|简单过去时 anduve, anduvo
+caber|现在时 quepo · 简单过去时 cupe
+valer|现在时 valgo · 将来时 valdré
+reconocer|现在时 reconozco
+ofrecer|现在时 ofrezco
+pertenecer|现在时 pertenezco
+merecer|现在时 merezco
+agradecer|现在时 agradezco

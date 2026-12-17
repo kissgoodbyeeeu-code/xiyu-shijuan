@@ -1,0 +1,264 @@
+# A1 · 第一单元   词|词性|释义|例句|例句译文|c=必备 e=拓展
+el, la|art.|（定冠词）这个，那个|La canción es bonita.|这首歌很好听。|c
+un, una|art.|（不定冠词）一个|Es un chico simpático.|他是个可爱的男孩。|c
+de|prep.|……的；来自|Soy de Shanghái.|我来自上海。|c
+ser|v.|是|Mi madre es profesora.|我妈妈是老师。|c
+que|conj./pron.|（连接从句）；……的|Creo que es verdad.|我觉得是真的。|c
+en|prep.|在……里/上|Vivo en Madrid.|我住在马德里。|c
+él|pron.|他|Él es mi hermano.|他是我弟弟。|c
+ella|pron.|她|Ella es Lucía.|她是露西亚。|c
+uno|num.|一|Tengo uno.|我有一个。|c
+a|prep.|向，到；（间接宾语前）|Voy a Madrid.|我去马德里。|c
+haber|v.|有（hay）；（助动词）|Hay tres sillas.|有三把椅子。|c
+y|conj.|和|Mei y Lucía son amigas.|梅和露西亚是朋友。|c
+yo|pron.|我|Yo soy Mei.|我是梅。|c
+no|adv.|不；没有|No soy de Pekín.|我不是北京人。|c
+su|adj.|他的；她的；您的；他们的|Su casa es grande.|他家很大。|c
+mucho|adj./adv.|很多；很|Me gusta mucho.|我很喜欢。|c
+tener|v.|有|Tengo dos hermanos.|我有两个兄弟。|c
+estar|v.|在；处于（状态）|Estoy cansada.|我累了。|c
+qué|pron.|什么|¿Qué es esto?|这是什么？|c
+con|prep.|和……一起|Vivo con mis padres.|我和父母一起住。|c
+por|prep.|因为；经过；在（时段）|Por la tarde estudio.|下午我学习。|c
+para|prep.|为了；给|Es un regalo para ti.|这是给你的礼物。|c
+mi|adj.|我的|Mi canción favorita.|我最喜欢的歌。|c
+ver|v.|看|Veo una serie.|我在看一部剧。|c
+la serie|n.f.|电视剧|Es una serie china.|这是一部中国剧。|c
+tú|pron.|你|¿Tú eres Leo?|你是莱奥吗？|c
+al|contr.|= a + el|Voy al cine.|我去电影院。|c
+ir|v.|去|Vamos al parque.|我们去公园吧。|c
+el año|n.m.|年；岁|Tengo quince años.|我十五岁。|c
+del|contr.|= de + el|Es el libro del profesor.|这是老师的书。|c
+decir|v.|说|¿Qué dices?|你在说什么？|c
+el grupo|n.m.|组合；小组|Mi grupo favorito es IVE.|我最喜欢的组合是 IVE。|c
+poder|v.|能，可以|¿Puedo entrar?|我可以进来吗？|c
+porque|conj.|因为|Estudio porque tengo examen.|我在学习，因为有考试。|c
+la canción|n.f.|歌曲|Es una canción nueva.|这是一首新歌。|c
+todo|adj./pron.|所有；一切|Todo está bien.|一切都好。|c
+gustar|v.|使喜欢|Me gusta el K-pop.|我喜欢 K-pop。|c
+el concierto|n.m.|演唱会|El concierto es el sábado.|演唱会在周六。|c
+primero|adj./adv.|第一；首先|Es mi primer concierto.|这是我第一次看演唱会。|c
+cuando|conj.|当……的时候|Cuando llueve, leo.|下雨的时候我看书。|c
+pero|conj.|但是|Es caro, pero bonito.|贵，但是好看。|c
+el día|n.m.|天，日子|Hoy es un buen día.|今天是个好日子。|c
+querer|v.|想要；爱|Quiero un helado.|我想要一个冰淇淋。|c
+hablar|v.|说，讲|Hablo un poco de español.|我会说一点西班牙语。|c
+el / la fan|n.|粉丝|Soy fan de BLACKPINK.|我是 BLACKPINK 的粉丝。|c
+dos|num.|二|Tengo dos gatos.|我有两只猫。|c
+el álbum|n.m.|专辑|El álbum sale mañana.|专辑明天发行。|c
+venir|v.|来|¿Vienes conmigo?|你跟我一起来吗？|c
+antes|adv.|以前；之前|Antes vivía en China.|我以前住在中国。|c
+chino, -a|adj./n.|中国的；中文；中国人|Hablo chino y español.|我会说中文和西班牙语。|c
+otro, -a|adj.|另一个|Quiero otro café.|我还要一杯咖啡。|c
+coreano, -a|adj./n.|韩国的；韩语；韩国人|Es una cantante coreana.|她是一位韩国歌手。|c
+estudiar|v.|学习|Estudio español.|我学西班牙语。|c
+trabajar|v.|工作|Mi padre trabaja mucho.|我爸爸工作很忙。|c
+nuevo, -a|adj.|新的|Tengo un móvil nuevo.|我有一部新手机。|c
+cómo|adv.|怎么，如何|¿Cómo estás?|你好吗？|c
+joven|adj./n.|年轻的；年轻人|Es una actriz joven.|她是一位年轻女演员。|c
+según|prep.|根据，据……说|Según Leo, es fácil.|据莱奥说，这很简单。|c
+tu|adj.|你的|¿Es tu libro?|这是你的书吗？|c
+el pop|n.m.|流行音乐|Me gusta el pop coreano.|我喜欢韩国流行音乐。|c
+saber|v.|知道；会|No sé.|我不知道。|c
+después|adv.|之后|Después comemos.|之后我们吃饭。|c
+mejor|adj./adv.|更好的；最好|Es mi mejor amiga.|她是我最好的朋友。|c
+la música|n.f.|音乐|Escucho música cada día.|我每天听音乐。|c
+escribir|v.|写|Escribo un mensaje.|我在写一条消息。|c
+la persona|n.f.|人|Es una persona amable.|他是个和善的人。|c
+tres|num.|三|Son las tres.|现在三点。|c
+dar|v.|给|Te doy un regalo.|我给你一份礼物。|c
+el actor / la actriz|n.|演员|Es un actor famoso.|他是一位有名的演员。|c
+bailar|v.|跳舞|Me encanta bailar.|我超爱跳舞。|c
+debutar|v.|出道；首次亮相|El grupo debutó en 2024.|这个组合在 2024 年出道。|e
+vivir|v.|住；生活|Vivo en el centro.|我住在市中心。|c
+también|adv.|也|Yo también.|我也是。|c
+volver|v.|回来；再次|Vuelvo a casa a las seis.|我六点回家。|c
+llevar|v.|带；穿着；（时间）已经|Llevo una camiseta blanca.|我穿着一件白T恤。|c
+la historia|n.f.|历史；故事|Es una historia de amor.|这是一个爱情故事。|c
+la clase|n.f.|课；班级|La clase empieza a las nueve.|九点上课。|c
+el español|n.m.|西班牙语|El español es bonito.|西班牙语很好听。|c
+cinco|num.|五|Somos cinco.|我们有五个人。|c
+el miembro|n.m.|成员|El grupo tiene cuatro miembros.|这个组合有四名成员。|c
+el nombre|n.m.|名字|¿Cuál es tu nombre?|你叫什么名字？|c
+el profesor / la profesora|n.|老师|La profesora es simpática.|老师很亲切。|c
+dónde|adv.|哪里|¿Dónde vives?|你住在哪里？|c
+la semana|n.f.|周，星期|Una vez a la semana.|一周一次。|c
+llamarse|v.|名叫|Me llamo Mei.|我叫梅。|c
+llamar|v.|打电话；叫|Te llamo mañana.|我明天给你打电话。|c
+la casa|n.f.|家；房子|Estoy en casa.|我在家。|c
+siempre|adv.|总是|Siempre llega tarde.|他总是迟到。|c
+diez|num.|十|Tengo diez euros.|我有十欧元。|c
+bien|adv.|好|Estoy bien, gracias.|我很好，谢谢。|c
+ahora|adv.|现在|Ahora no puedo.|我现在不行。|c
+el amigo / la amiga|n.|朋友|Lucía es mi amiga.|露西亚是我的朋友。|c
+pasar|v.|经过；度过；发生|¿Qué pasa?|怎么了？|c
+el vídeo|n.m.|视频|Mira este vídeo.|看这个视频。|c
+encantar|v.|非常喜欢|Me encanta esta canción.|我超爱这首歌。|c
+cuánto, -a|adj./adv.|多少|¿Cuánto cuesta?|多少钱？|c
+hasta|prep.|直到|Hasta mañana.|明天见。|c
+el chico / la chica|n.|男孩；女孩|La chica de la foto es Mei.|照片里的女孩是梅。|c
+pequeño, -a|adj.|小的|Mi habitación es pequeña.|我的房间很小。|c
+la ciudad|n.f.|城市|Madrid es una ciudad grande.|马德里是座大城市。|c
+quién|pron.|谁|¿Quién es?|是谁？|c
+la madre|n.f.|母亲|Mi madre es alta.|我妈妈个子高。|c
+el padre|n.m.|父亲|Mi padre es ingeniero.|我爸爸是工程师。|c
+deber|v.|应该|Debes descansar.|你应该休息。|c
+mañana|adv./n.f.|明天；早上|Mañana tengo clase.|我明天有课。|c
+la familia|n.f.|家庭|Mi familia es pequeña.|我家人不多。|c
+nada|pron.|什么也没有|No pasa nada.|没关系。|c
+el instituto|n.m.|中学|Voy al instituto en metro.|我坐地铁去学校。|c
+el éxito|n.m.|成功；热门|La canción es un éxito.|这首歌很火。|c
+favorito, -a|adj.|最喜欢的|Mi color favorito es el azul.|我最喜欢的颜色是蓝色。|c
+la agencia|n.f.|经纪公司；机构|Su agencia es JYP.|她的经纪公司是 JYP。|e
+famoso, -a|adj.|有名的|Es muy famosa en Corea.|她在韩国很有名。|c
+el / la estudiante|n.|学生|Soy estudiante.|我是学生。|c
+el hermano / la hermana|n.|兄弟；姐妹|Mi hermana es mayor.|我姐姐比我大。|c
+el / la protagonista|n.|主角|La protagonista es muy valiente.|女主角很勇敢。|c
+cuál|pron.|哪个|¿Cuál prefieres?|你更喜欢哪个？|c
+el país|n.m.|国家|¿De qué país eres?|你是哪国人？|c
+entrar|v.|进入|Entra, por favor.|请进。|c
+cuatro|num.|四|Son cuatro chicas.|是四个女孩。|c
+bueno, -a|adj.|好的|Es una buena idea.|好主意。|c
+el idioma|n.m.|语言|Hablo tres idiomas.|我会说三种语言。|c
+el inglés|n.m.|英语|Estudio inglés en el instituto.|我在学校学英语。|c
+el baile|n.m.|舞蹈|La clase de baile es los sábados.|舞蹈课在周六。|c
+la noche|n.f.|夜晚|Buenas noches.|晚安。|c
+la foto|n.f.|照片|Mira esta foto.|看这张照片。|c
+el espectador / la espectadora|n.|观众|Muchos espectadores ven la serie.|很多观众在看这部剧。|e
+el lugar|n.m.|地方|Es un lugar bonito.|这是个漂亮的地方。|c
+el drama|n.m.|电视剧；戏剧|Es un drama coreano.|这是一部韩剧。|e
+estrenar|v.|首播；首映|La serie se estrena hoy.|这部剧今天首播。|e
+especial|adj.|特别的|Es un día especial.|这是特别的一天。|c
+cuándo|adv.|什么时候|¿Cuándo es tu cumpleaños?|你的生日是什么时候？|c
+el miedo|n.m.|害怕|Tengo miedo.|我害怕。|c
+el compañero / la compañera|n.|同学；同伴|Es mi compañera de clase.|她是我的同班同学。|c
+el problema|n.m.|问题|No hay problema.|没问题。|c
+entre|prep.|在……之间|Entre tú y yo.|你我之间。|c
+aquí|adv.|这里|Vivo aquí.|我住在这里。|c
+nuestro, -a|adj.|我们的|Es nuestra casa.|这是我们的家。|c
+la novela|n.f.|小说|La serie se basa en una novela.|这部剧改编自一本小说。|c
+gran, grande|adj.|大的；伟大的|Es un gran artista.|他是位了不起的艺术家。|c
+triste|adj.|难过的|Estoy triste hoy.|我今天很难过。|c
+el experto / la experta|n.|专家|Según los expertos, es bueno.|专家说这很好。|e
+internet|n.m.|互联网|Veo series por internet.|我在网上看剧。|c
+alto, -a|adj.|高的|Mi hermano es alto.|我哥哥很高。|c
+la parte|n.f.|部分|Es la mejor parte.|这是最好的部分。|c
+hola|interj.|你好|¡Hola, Mei!|你好，梅！|c
+el / la cantante|n.|歌手|Es mi cantante favorita.|她是我最喜欢的歌手。|c
+japonés, -esa|adj./n.|日本的；日语|Aprendo japonés.|我在学日语。|c
+siete|num.|七|Son las siete.|现在七点。|c
+pronto|adv.|很快；早|Hasta pronto.|回头见。|c
+nervioso, -a|adj.|紧张的|Estoy nerviosa.|我很紧张。|c
+la gente|n.f.|人们|Hay mucha gente.|人很多。|c
+la ayuda|n.f.|帮助|Gracias por tu ayuda.|谢谢你的帮助。|c
+allí|adv.|那里|Mi casa está allí.|我家在那边。|c
+el libro|n.m.|书|Leo un libro.|我在看一本书。|c
+fuerte|adj.|强壮的；强烈的|Es una chica fuerte.|她是个坚强的女孩。|c
+ninguno, -a|adj./pron.|没有一个|No tengo ninguna pregunta.|我没有任何问题。|c
+antiguo, -a|adj.|古老的；古代的|Es una serie de la China antigua.|这是一部讲中国古代的剧。|c
+el escenario|n.m.|舞台|Bailan en el escenario.|她们在舞台上跳舞。|e
+el estilo|n.m.|风格|Me gusta su estilo.|我喜欢她的风格。|c
+la comida|n.f.|食物；午饭|La comida china es rica.|中国菜很好吃。|c
+octubre|n.m.|十月|Mi cumpleaños es en octubre.|我的生日在十月。|c
+el mensaje|n.m.|消息|Te mando un mensaje.|我给你发条消息。|c
+la experiencia|n.f.|经历；经验|Es una experiencia increíble.|这是一次难以置信的经历。|c
+la ropa|n.f.|衣服|Compro ropa nueva.|我买新衣服。|c
+divertido, -a|adj.|有趣的|La película es divertida.|这部电影很有趣。|c
+original|adj.|原创的；有新意的|Es una idea original.|这是个有创意的想法。|c
+tranquilo, -a|adj.|安静的；平静的|Es un barrio tranquilo.|这是个安静的街区。|c
+diferente|adj.|不同的|Somos muy diferentes.|我们很不一样。|c
+la habitación|n.f.|房间|Mi habitación es azul.|我的房间是蓝色的。|c
+principal|adj.|主要的|Es el actor principal.|他是男主演。|c
+mayo|n.m.|五月|El concierto es en mayo.|演唱会在五月。|c
+mirar|v.|看；注视|Mira, es Leo.|看，是莱奥。|c
+doce|num.|十二|Son las doce.|现在十二点。|c
+la opinión|n.f.|意见，看法|¿Cuál es tu opinión?|你怎么看？|c
+el director / la directora|n.|导演；校长|El director es chino.|导演是中国人。|c
+el programa|n.m.|节目；程序|Es un programa de televisión.|这是一个电视节目。|c
+el niño / la niña|n.|孩子|Es un niño simpático.|他是个可爱的孩子。|c
+simpático, -a|adj.|亲切的，讨人喜欢的|Mi profesor es simpático.|我的老师很亲切。|c
+el lunes|n.m.|星期一|El lunes tengo examen.|我周一有考试。|c
+bonito, -a|adj.|漂亮的|¡Qué foto tan bonita!|这张照片真漂亮！|c
+quince|num.|十五|Tengo quince años.|我十五岁。|c
+el ordenador|n.m.|电脑|Mi ordenador es nuevo.|我的电脑是新的。|c
+inteligente|adj.|聪明的|Es muy inteligente.|他很聪明。|c
+tímido, -a|adj.|害羞的|Soy un poco tímida.|我有点害羞。|c
+el bailarín / la bailarina|n.|舞者|Es la mejor bailarina del grupo.|她是组合里跳得最好的。|e
+frío, -a|adj.|冷的|Hace frío.|天很冷。|c
+dieciséis|num.|十六|Tiene dieciséis años.|她十六岁。|c
+enero|n.m.|一月|En enero hace frío.|一月很冷。|c
+guapo, -a|adj.|好看的，帅气的|Es muy guapo.|他很帅。|c
+septiembre|n.m.|九月|Las clases empiezan en septiembre.|九月开学。|c
+la relación|n.f.|关系|Tienen una buena relación.|他们关系很好。|c
+el sonido|n.m.|声音|Me gusta el sonido de la guitarra.|我喜欢吉他的声音。|c
+significar|v.|意思是|¿Qué significa esta palabra?|这个词是什么意思？|c
+lento, -a|adj.|慢的|Es una canción lenta.|这是一首慢歌。|c
+sufrir|v.|受苦；遭受|La protagonista sufre mucho.|女主角吃了很多苦。|c
+la luz|n.f.|光；灯|Apaga la luz.|关灯。|c
+el tema|n.m.|主题；歌曲|Es el tema principal.|这是主打歌。|c
+agosto|n.m.|八月|En agosto hace calor.|八月很热。|c
+la radio|n.f.|收音机；广播|Escucho la radio.|我在听广播。|c
+aburrido, -a|adj.|无聊的|La clase es aburrida.|这节课很无聊。|c
+las matemáticas|n.f.pl.|数学|No me gustan las matemáticas.|我不喜欢数学。|c
+la televisión|n.f.|电视|Veo la televisión.|我在看电视。|c
+el cómic|n.m.|漫画|Leo cómics.|我看漫画。|c
+el sol|n.m.|太阳|Hace sol.|天气晴朗。|c
+la ventana|n.f.|窗户|Abre la ventana.|打开窗户。|c
+negro, -a|adj.|黑色的|Lleva un vestido negro.|她穿着一条黑裙子。|c
+el fútbol|n.m.|足球|Juego al fútbol.|我踢足球。|c
+el póster|n.m.|海报|Tengo un póster de IVE.|我有一张 IVE 的海报。|e
+importar|v.|重要；在意|No importa.|没关系。|c
+la cama|n.f.|床|Estoy en la cama.|我在床上。|c
+el color|n.m.|颜色|¿De qué color es?|它是什么颜色的？|c
+el arte|n.m.|艺术|Me interesa el arte.|我对艺术感兴趣。|c
+la tele|n.f.|电视（口语）|¿Qué hay en la tele?|电视上在放什么？|c
+el lightstick|n.m.|应援棒|Llevo mi lightstick al concierto.|我带应援棒去演唱会。|e
+secundario, -a|adj.|次要的；中学的|Es un personaje secundario.|这是个配角。|e
+la cena|n.f.|晚饭|La cena es a las nueve.|九点吃晚饭。|c
+el zapato|n.m.|鞋|Son zapatos nuevos.|这是新鞋。|c
+listo, -a|adj.|聪明的（ser）；准备好的（estar）|¿Estás lista?|你准备好了吗？|c
+las vacaciones|n.f.pl.|假期|En vacaciones viajo.|假期我去旅行。|c
+nosotros, -as|pron.|我们|Nosotros somos amigos.|我们是朋友。|c
+catorce|num.|十四|Tengo catorce años.|我十四岁。|c
+infantil|adj.|儿童的|Es una serie infantil.|这是一部儿童剧。|e
+la pasión|n.f.|热情；热爱|La música es su pasión.|音乐是她的热爱。|c
+el hijo / la hija|n.|儿子；女儿|Tienen una hija.|他们有一个女儿。|c
+el perro|n.m.|狗|Mi perro se llama Coco.|我的狗叫可可。|c
+el primo / la prima|n.|堂/表兄弟姐妹|Mi prima vive en Seúl.|我表姐住在首尔。|c
+amable|adj.|和善的|Es muy amable.|他人很好。|c
+el agua|n.f.|水|Un vaso de agua, por favor.|请给我一杯水。|c
+estadounidense|adj./n.|美国的；美国人|Es un cantante estadounidense.|他是一位美国歌手。|c
+el gato|n.m.|猫|Tengo un gato blanco.|我有一只白猫。|c
+elegante|adj.|优雅的|Lleva un vestido elegante.|她穿着一条优雅的裙子。|c
+la mochila|n.f.|书包|Mi mochila es negra.|我的书包是黑色的。|c
+la construcción|n.f.|建筑；建造|Es un experto en construcción.|他是建筑方面的专家。|e
+el museo|n.m.|博物馆|Vamos al museo.|我们去博物馆吧。|c
+la pared|n.f.|墙|Hay fotos en la pared.|墙上有照片。|c
+la caja|n.f.|盒子|La caja está vacía.|盒子是空的。|c
+la mano|n.f.|手|Levanta la mano.|举手。|c
+el cuaderno|n.m.|笔记本|Escribo en el cuaderno.|我在本子上写。|c
+la botella|n.f.|瓶子|Una botella de agua.|一瓶水。|c
+la asignatura|n.f.|科目|Mi asignatura favorita es Música.|我最喜欢的科目是音乐。|c
+la arquitectura|n.f.|建筑学|Estudia arquitectura.|她学建筑。|e
+fantástico, -a|adj.|极好的|¡Es fantástico!|太棒了！|c
+enérgico, -a|adj.|充满活力的|Es una canción enérgica.|这是一首充满活力的歌。|e
+la estrella|n.f.|星星；明星|Es una estrella del K-pop.|她是 K-pop 明星。|c
+la galleta|n.f.|饼干|Como galletas.|我吃饼干。|c
+trece|num.|十三|Tiene trece años.|他十三岁。|c
+la capital|n.f.|首都|Madrid es la capital de España.|马德里是西班牙的首都。|c
+veterano, -a|adj.|资深的|Es una actriz veterana.|她是一位资深女演员。|e
+el escritorio|n.m.|书桌|El ordenador está en el escritorio.|电脑在书桌上。|c
+la lámpara|n.f.|台灯|Hay una lámpara en la mesa.|桌上有一盏台灯。|c
+oscuro, -a|adj.|暗的；深色的|La habitación es oscura.|房间很暗。|c
+el recreo|n.m.|课间休息|Hablamos en el recreo.|我们课间聊天。|c
+el mapa|n.m.|地图|Mira el mapa.|看地图。|c
+la tragedia|n.f.|悲剧|La historia es una tragedia.|这个故事是个悲剧。|e
+imaginario, -a|adj.|想象的|Es un mundo imaginario.|这是一个想象中的世界。|e
+la silla|n.f.|椅子|Hay dos sillas.|有两把椅子。|c
+el armario|n.m.|衣柜|La ropa está en el armario.|衣服在衣柜里。|c
+feo, -a|adj.|丑的|No es feo.|它不丑。|c
+el estuche|n.m.|笔袋|Mi estuche es rosa.|我的笔袋是粉色的。|c
+ruidoso, -a|adj.|吵闹的|Mi hermano es ruidoso.|我弟弟很吵。|c
+el lápiz|n.m.|铅笔|¿Tienes un lápiz?|你有铅笔吗？|c
+la goma|n.f.|橡皮|Necesito una goma.|我需要一块橡皮。|c
+el llavero|n.m.|钥匙扣|Es un llavero de BTS.|这是一个 BTS 的钥匙扣。|e

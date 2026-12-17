@@ -32,13 +32,15 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q piper-tts
           python tools/tts_texts.py www > "$RUNNER_TEMP/clips.tsv"; wc -l "$RUNNER_TEMP/clips.tsv"
+          python tools/tts_texts.py www --dict > "$RUNNER_TEMP/dict.tsv"; sort -u "$RUNNER_TEMP/clips.tsv" "$RUNNER_TEMP/dict.tsv" > "$RUNNER_TEMP/clips_sharvard.tsv"; wc -l "$RUNNER_TEMP/clips_sharvard.tsv"
           mkdir -p "$RUNNER_TEMP/voices"
           declare -A M=([sharvard]=es/es_ES/sharvard/medium/es_ES-sharvard-medium [davefx]=es/es_ES/davefx/medium/es_ES-davefx-medium [carlfm]=es/es_ES/carlfm/x_low/es_ES-carlfm-x_low)
           for v in sharvard davefx carlfm; do
             m="$RUNNER_TEMP/voices/$v.onnx"
             curl -sSfL -o "$m" "https://huggingface.co/rhasspy/piper-voices/resolve/main/${M[$v]}.onnx"
             curl -sSfL -o "$m.json" "https://huggingface.co/rhasspy/piper-voices/resolve/main/${M[$v]}.onnx.json"
-            python tools/tts_gen.py "$RUNNER_TEMP/clips.tsv" "$RUNNER_TEMP/audio" $v "$m" > "$RUNNER_TEMP/$v.log" 2>&1 &
+            CL="$RUNNER_TEMP/clips.tsv"; [ $v = sharvard ] && CL="$RUNNER_TEMP/clips_sharvard.tsv"
+            python tools/tts_gen.py "$CL" "$RUNNER_TEMP/audio" $v "$m" > "$RUNNER_TEMP/$v.log" 2>&1 &
           done
           fail=0; for j in $(jobs -p); do wait $j || fail=1; done
           tail -n 4 "$RUNNER_TEMP"/*.log; exit $fail
