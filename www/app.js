@@ -6,6 +6,15 @@ const app = $('#app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const strip = s => String(s ?? '').replace(/<br\s*\/?>/g, '\n').replace(/<[^>]+>/g, '');
 const norm = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[.,;!¡?¿]/g, '').trim();
+/* 填空比对：大小写/标点/空格不计；重音要对，只错重音得一半 */
+const fnorm = s => (s || '').normalize('NFC').toLowerCase().replace(/[.,;:!¡?¿«»"“”()]/g, ' ').replace(/[’']/g, "'").replace(/\s+/g, ' ').trim();
+function fcmp(a, w, first) {
+  const x = fnorm(a), y = fnorm(w); if (!x) return 0;
+  const ok = v => v === y || (first && y[0] + v === y);
+  if (ok(x)) return 1;
+  const dx = norm(x).replace(/\s+/g, ' '), dy = norm(y).replace(/\s+/g, ' ');
+  return dx === dy || (first && dy[0] + dx === dy) ? .5 : 0;
+}
 const choice = t => ['mc', 'cloze', 'reading', 'seven'].includes(t);
 
 /* ---------- storage ---------- */
@@ -882,6 +891,7 @@ async function openPaper(id) {
   ({ K, KM } = index(P));
   R = S.rec[id] ??= { ans: {}, done: false, essay: '', time: 0, v: 2 };
   if (migRec(P, R)) save();
+  if (R.done) { grade(); updateWrong(); save(); }
   uz = 1; ft = 0; fi = 0; xk = null; armed = false;
   app.innerHTML = `
   <header class="top"><div class="row">
@@ -908,6 +918,7 @@ async function openPaper(id) {
     <div class="btns"><button id="redo">重做</button><button id="review">看卷面</button><button class="pri" id="toxp">逐题讲解</button></div>
   </div></div>`;
   paginate(); prog(); dragInit();
+  if (R.done && S.set.key && K.some(o => o.s.type === 'qa' && !R.qa?.[o.k])) gradeQA();
   t0 = Date.now() - (R.time || 0) * 1000; showTime();
   tick = setInterval(showTime, 1000);
   document.fonts?.ready.then(() => { if (P) paginate(); });
@@ -1039,9 +1050,9 @@ function grade() {
   for (const o of K) {
     const t = o.s.type, a = R.ans[o.k]; let p = 0;
     if (choice(t)) p = a === o.q.a ? o.s.pts : 0;
-    else if (t === 'vocab') { const x = norm(a), w = norm(o.q.w); p = x && (x === w || w[0] + x === w) ? o.s.pts : 0; }
-    else if (t === 'wordbank') { const x = norm(a); p = x && [].concat(o.q.a).some(w => norm(w) === x) ? o.s.pts : 0; }
-    else if (t === 'qa') { const g = R.qa?.[o.k]; p = g ? Math.max(0, Math.min(o.s.pts, +g.score || 0)) : 0; }
+    else if (t === 'vocab') p = fcmp(a, o.q.w, true) * o.s.pts;
+    else if (t === 'wordbank') p = Math.max(0, ...[].concat(o.q.a).map(w => fcmp(a, w))) * o.s.pts;
+    else if (t === 'qa') { const g = R.qa?.[o.k]; p = !String(a || '').trim() ? 0 : g ? Math.max(0, Math.min(o.s.pts, parseFloat(g.score) || 0)) : 0; }
     res[o.k] = p >= o.s.pts ? 1 : p > 0 ? .5 : 0;
     sec[o.si] = (sec[o.si] || 0) + p; tot += p;
   }
@@ -1074,7 +1085,7 @@ function showRes() {
   const wrong = K.filter(o => R.res[o.k] < 1).length;
   const notes = [];
   if (P.sections.some(x => x.type === 'essay') && !R.eg) notes.push('作文还没批改，批改后计入总分。');
-  if (K.some(o => o.s.type === 'qa') && !R.qa) notes.push(S.set.key ? '阅读表达正在由 AI 批改…' : '阅读表达需要填写 API key 后由 AI 批改。');
+  if (K.some(o => o.s.type === 'qa') && K.some(o => o.s.type === 'qa' && !R.qa?.[o.k])) notes.push(S.set.key ? '阅读表达正在由 AI 批改…' : '阅读表达需要填写 API key 后由 AI 批改。');
   $('#mist').textContent = (wrong ? `${wrong} 道题没拿满分，已收进错题本。` : '全部正确！') + notes.join('');
   $('#res').classList.add('on');
   const N = $('#bigN'), st = performance.now();
@@ -1104,16 +1115,22 @@ async function runEssay() {
   } catch (e) { toast(e.message); }
   aiBusy = false; if (P) { paginate(); prog(); }
 }
+let qaBusy = false;
 async function gradeQA() {
-  const ks = K.filter(o => o.s.type === 'qa');
+  const all = K.filter(o => o.s.type === 'qa'), ks = all.filter(o => String(R.ans[o.k] || '').trim());
+  R.qa = R.qa || {}; all.forEach(o => { if (!ks.includes(o)) R.qa[o.k] = { score: 0, comment: '没有作答' }; });
+  if (!ks.length) { grade(); updateWrong(); save(); paginate(); return; }
+  if (qaBusy) return; qaBusy = true;
   try {
     const out = await ai([
       { role: 'system', content: '你是西班牙语老师，批改阅读表达题。只输出 json。' },
       { role: 'user', content: `每题满分 ${ks[0].s.pts} 分。对照参考答案判断：意思正确且语法基本正确给满分，部分正确给一半，错误或空白给 0。\n输出：{"results":{"题目id":{"score":0,"comment":"中文一句话点评"}}}\n${JSON.stringify(ks.map(o => ({ id: o.k, question: o.q.s, reference: o.q.a, student: R.ans[o.k] || '' })))}` }
     ]);
     if (!P) return;
-    R.qa = out.results || {}; grade(); updateWrong(); save(); paginate(); toast('阅读表达已批改');
-  } catch (e) { toast(e.message); }
+    const got = out.results || {}; ks.forEach(o => { const g = got[o.k] || got[String(o.num)]; if (g) R.qa[o.k] = g; });
+    grade(); updateWrong(); save(); paginate(); toast(ks.every(o => R.qa[o.k]) ? '阅读表达已批改' : '阅读表达部分没批到，重新打开试卷会再批');
+  } catch (e) { toast('阅读表达批改失败：' + e.message + '（重新打开试卷会再试）'); }
+  qaBusy = false;
 }
 const expOf = k => R.ex?.[k] || P.explain?.[k];
 async function genExplain(ks) {
