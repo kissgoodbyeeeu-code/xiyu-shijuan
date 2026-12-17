@@ -1069,3 +1069,6 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 .qst{cursor:pointer}
 .sevo{margin:2px 0}.sevo b{margin-right:4px}
 @media print{.qsay{display:none}}
+.tmem{padding:6px 0}.tmem .mute{color:var(--mute);font-size:14px;padding:8px 16px;margin:0;line-height:1.6}
+.tmr{display:flex;align-items:center;gap:10px;padding:10px 16px;font-size:14px;line-height:1.5}.tmr+.tmr{border-top:1px solid var(--line)}
+.tmr span{flex:1}.tmr button{border:0;background:none;color:var(--mute);font-size:20px;width:28px;height:28px}

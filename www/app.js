@@ -124,6 +124,7 @@ async function route() {
   const [v, arg] = (location.hash.slice(1) || 'home').split('/');
   leavePaper();
   document.body.classList.toggle('inpaper', v === 'paper');
+  if (document.body.classList.contains('inchat') && v !== 'tchat') tRemember();
   document.body.classList.toggle('inchat', v === 'tchat');
   const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt' || v === 'wu' || v === 'les') ? 'learn' : v === 'wall' ? 'settings' : ['vocab', 'vlib', 'vlist', 'study'].includes(v) ? 'words' : ['teach', 'tchat', 'tprac'].includes(v) ? 'wrong' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
   document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.t === tv));
@@ -1899,10 +1900,10 @@ async function tWeek() {
   try {
     const t = vday(), days = [...Array(7)].map((_, i) => t - i), lg = days.map(d => S.vlog[d] || { n: 0, r: 0 });
     const wk = Date.now() - 7 * 864e5, papers = Object.entries(S.rec).filter(([, r]) => r.done && (r.at || 0) > wk).map(([id, r]) => ({ id, score: r.sc?.tot }));
-    const d = tD('all');
+    const d = tD('all'); let prof = ''; try { prof = await tProfile(); } catch {}
     const txt = await aiText([
       { role: 'system', content: `你是学生的西班牙语老师，语气温暖、具体、不说空话。学生水平 ${S.lv}。` },
-      { role: 'user', content: `写一份本周学习小结（中文，150-250 字，分 3 小段：这周做得好的；最需要注意的 1-2 个问题（举学生的真实错误）；下周建议先做什么）。\n数据：本周背新词 ${lg.reduce((a, x) => a + x.n, 0)} 个、复习 ${lg.reduce((a, x) => a + x.r, 0)} 次；本周完成试卷 ${JSON.stringify(papers)}；薄弱点 ${JSON.stringify((d?.items || []).map(i => ({ kp: i.kp, n: i.n, 状态: TST[tStat(i.kp)] })))}；练习记录 ${JSON.stringify(S.tch.prog)}。不要用 markdown 标题。` }
+      { role: 'user', content: `写一份本周学习小结（中文，150-250 字，分 3 小段：这周做得好的；最需要注意的 1-2 个问题（举学生的真实错误）；下周建议先做什么）。\n数据：本周背新词 ${lg.reduce((a, x) => a + x.n, 0)} 个、复习 ${lg.reduce((a, x) => a + x.r, 0)} 次；本周完成试卷 ${JSON.stringify(papers)}；薄弱点 ${JSON.stringify((d?.items || []).map(i => ({ kp: i.kp, n: i.n, 状态: TST[tStat(i.kp)] })))}；练习记录 ${JSON.stringify(S.tch.prog)}。不要用 markdown 标题。\n完整学习档案：\n${prof}${S.tch.mem.length ? '\n你对学生的记忆：' + S.tch.mem.join('；') : ''}` }
     ], txt => { const el = $('#tweek'); if (el) el.innerHTML = tFmt(txt); });
     S.tch.week = { at: Date.now(), text: txt }; save();
   } catch (e) { toast(e.message); }
@@ -1961,15 +1962,48 @@ async function vTeach() {
   <div class="sec-h"><h2>本周小结</h2>${S.tch.week ? `<span>${new Date(S.tch.week.at).toLocaleDateString('zh-CN')}</span>` : ''}</div>
   <div class="glass tweekc st"><div id="tweek" class="tmd">${S.tch.week ? tFmt(S.tch.week.text) : '<p class="mute">每周让老师帮你回顾一次：做得好的、要注意的、下周先学什么。</p>'}</div>
   <button class="sbtn" data-tweek ${tBusy ? 'disabled' : ''}>${tBusy === 'week' ? '<span class="spin"></span> 正在写…' : ic('spark') + (S.tch.week ? '重新生成' : '生成本周小结')}</button></div>
+  <div class="sec-h"><h2>老师记得的</h2><span>${S.tch.mem.length} 条</span></div>
+  <div class="glass tmem st">${S.tch.mem.length ? S.tch.mem.map((m, i) => `<div class="tmr"><span>${esc(m)}</span><button data-tmdel="${i}" aria-label="删除">×</button></div>`).join('') : '<p class="mute">和老师多聊几次，老师会记住你的目标、常错的地方和喜欢的讲解方式。做过的试卷、分数和错题老师随时都能看到。</p>'}</div>
   <a class="glass task st" href="#wrong" style="margin-top:14px"><span class="tav" style="--c:var(--red)">${ic('bookmark')}</span><span class="tk"><b>错题本</b><small>${wn} 道 · 按知识点归类</small></span>${ic('fwd')}</a>
   </div></div>`;
 }
 /* ----- chat ----- */
-let tCtx = null, tStream = false;
+let tCtx = null, tStream = false, TPROF = '';
 const tScroll = force => { const se = document.scrollingElement; if (force || se.scrollHeight - (se.scrollTop + innerHeight) < 220) se.scrollTo({ top: se.scrollHeight, behavior: force ? 'smooth' : 'auto' }); };
+S.tch.mem ??= []; S.tch.memAt ??= 0;
+/* what the teacher knows: papers, scores, sections, mistakes, vocab, course */
+async function tProfile() {
+  const ix = await tScopeInfo(), done = Object.entries(S.rec).filter(([, r]) => r.done).sort((a, b) => (b[1].at || 0) - (a[1].at || 0));
+  const secAgg = {}, papers = [], wrongBy = {};
+  for (const [id, r] of done) {
+    let p; try { p = await getPaper(id); } catch { continue; }
+    const { K: kk } = index(p), secs = {};
+    kk.forEach(o => { const t = o.s.title, v = r.res?.[o.k] ?? 0; (secAgg[t] ??= [0, 0]); secAgg[t][0] += v; secAgg[t][1]++; secs[t] ??= [0, 0]; secs[t][0] += v; secs[t][1]++; });
+    const weak = Object.entries(secs).filter(([, [a, n]]) => a / n < .7).map(([t, [a, n]]) => `${t} ${Math.round(a)}/${n}`);
+    papers.push(`${ix[id]?.name || id}：${r.sc?.tot ?? '?'}/100${r.at ? '（' + new Date(r.at).toLocaleDateString('zh-CN') + '）' : ''}${weak.length ? '，失分：' + weak.join('、') : ''}${r.eg ? `，作文 ${Math.round(r.eg.total / 5)}/20` : ''}`);
+  }
+  for (const e of Object.values(S.wrong)) { let p; try { p = await getPaper(e.pid); } catch { continue; } const o = index(p).KM[e.k]; if (!o) continue; const x = S.rec[e.pid]?.ex?.[e.k] || p.explain?.[e.k];
+    (wrongBy[e.pid] ??= []).push(`第${o.num}题${x?.kp?.[0] ? '(' + x.kp[0] + ')' : ''}`); }
+  let vocab = ''; try { const D = await getDict(), lr = Object.keys(S.srs).length, kn = Object.entries(S.srs).filter(([, s]) => s.n >= 4 && s.iv >= 14).length; vocab = `背单词：学过 ${lr} 个，已掌握 ${kn} 个，连续 ${vStreak()} 天。`; } catch {}
+  const essays = Object.entries(S.rec).filter(([, r]) => r.eg?.errors?.length).slice(-4).map(([id, r]) => `${id}: ` + r.eg.errors.filter(e => !e.minor).slice(0, 4).map(e => `${e.orig}→${e.fix}`).join('；'));
+  return [`做过的试卷（共 ${done.length} 张，最近在前）：\n` + (papers.slice(0, 25).join('\n') || '还没做过'),
+    `各题型正确率：` + (Object.entries(secAgg).map(([t, [a, n]]) => `${t} ${Math.round(a / n * 100)}%`).join('，') || '无'),
+    `错题本（${Object.keys(S.wrong).length} 道）：` + (Object.entries(wrongBy).slice(0, 20).map(([id, l]) => `${id} ${l.slice(0, 8).join(' ')}`).join('；') || '无'),
+    essays.length ? '作文常见错误：' + essays.join(' | ') : '', vocab,
+    tD('all') ? '诊断出的薄弱点：' + tD('all').items.map(i => `${i.kp}(${TST[tStat(i.kp)]})`).join('、') : ''].filter(Boolean).join('\n');
+}
+/* long-term memory: distil durable facts about the student from chats */
+async function tRemember() {
+  const fresh = S.tch.chat.filter(m => m.t > S.tch.memAt); if (fresh.filter(m => m.r === 'u').length < 3) return;
+  try {
+    const out = await ai([{ role: 'system', content: '你在帮一位西班牙语老师整理对学生的长期记忆。只输出 json。' },
+      { role: 'user', content: `已有记忆：${JSON.stringify(S.tch.mem)}\n最近的对话：${JSON.stringify(fresh.map(m => (m.r === 'u' ? '学生：' : '老师：') + m.c.slice(0, 400)))}\n\n更新记忆：保留仍然有用的，合并重复的，加入新的关于这个学生的长期信息（学习目标、反复问/反复错的点、已经讲懂的点、喜欢的讲解方式、兴趣爱好、学习安排等）。不要记录一次性的闲聊。每条一句中文，最多 20 条。\n输出：{"mem":["…"]}` }]);
+    if (Array.isArray(out.mem)) { S.tch.mem = out.mem.slice(0, 20).map(String); S.tch.memAt = Date.now(); save(); }
+  } catch {}
+}
 function tSys() {
   const d = S.tch.diag;
-  return `你是学生的西班牙语私人老师，名字叫 Lucía 老师。学生是中文母语的中学生，正在学 CEFR ${S.lv}，用一款以 K-pop、韩剧、中国影视为主题的试卷 App 学习。\n${d ? '学生目前的薄弱点：' + d.items.map(i => i.kp).join('、') + '。讲解时如果相关，就联系这些点。' : ''}\n要求：${S.tch.es ? '这是西语对话练习模式：只用简单的西班牙语（符合学生水平）回复，像聊天一样，每次 2-4 句并在最后问学生一个问题；学生句子里有错误时，先用「✏️ 」开头的一行中文指出并给出正确写法，再继续聊天。' : '用简体中文讲解，西语例句单独成行并在后面给中文翻译。讲解要短、清楚、举例具体，不要长篇大论；适合手机阅读。不确定的不要编。'}不要使用 markdown 标题和表格，可以用 **加粗** 和「- 」列表。`;
+  return `${TPROF ? '【学生学习档案（实时）】\n' + TPROF + '\n\n' : ''}${S.tch.mem.length ? '【你对这个学生的长期记忆】\n- ' + S.tch.mem.join('\n- ') + '\n\n' : ''}你是学生的西班牙语私人老师，名字叫 Lucía 老师。你能看到上面的学习档案和记忆：回答时主动结合学生做过的试卷、分数、错题和以前聊过的内容，像一直在带这个学生的老师；学生问到某张试卷或某道题时，根据档案回答，档案里没有的细节就请学生点那道题的「问老师」按钮带过来。学生是中文母语的中学生，正在学 CEFR ${S.lv}，用一款以 K-pop、韩剧、中国影视为主题的试卷 App 学习。\n${d ? '学生目前的薄弱点：' + d.items.map(i => i.kp).join('、') + '。讲解时如果相关，就联系这些点。' : ''}\n要求：${S.tch.es ? '这是西语对话练习模式：只用简单的西班牙语（符合学生水平）回复，像聊天一样，每次 2-4 句并在最后问学生一个问题；学生句子里有错误时，先用「✏️ 」开头的一行中文指出并给出正确写法，再继续聊天。' : '用简体中文讲解，西语例句单独成行并在后面给中文翻译。讲解要短、清楚、举例具体，不要长篇大论；适合手机阅读。不确定的不要编。'}不要使用 markdown 标题和表格，可以用 **加粗** 和「- 」列表。`;
 }
 function tMsgHtml(m) { return `<div class="tm ${m.r}">${m.ctx ? `<div class="tctxq">${esc(m.ctx)}</div>` : ''}<div class="tb2 tmd">${m.r === 'u' ? esc(m.c).replace(/\n/g, '<br>') : tFmt(m.c)}</div></div>`; }
 async function vChat() {
@@ -2003,9 +2037,11 @@ async function tSend(q) {
   };
   const hist = S.tch.chat.slice(-16).map(x => ({ role: x.r === 'u' ? 'user' : 'assistant', content: x.ctx ? `【我想问的内容】\n${x.ctx}\n\n${x.c}` : x.c }));
   try {
+    try { TPROF = await tProfile(); } catch { TPROF = ''; }
     const txt = await aiText([{ role: 'system', content: tSys() }, ...hist], t => { full = t; if (!raf) raf = requestAnimationFrame(pump); });
     full = txt; fin = true; if (!raf) { el.firstChild.innerHTML = tFmt(txt); } else await new Promise(r => { const w = () => shown >= full.length ? r() : setTimeout(w, 50); w(); });
     S.tch.chat.push({ r: 'a', c: txt, t: Date.now() }); if (S.tch.chat.length > 200) S.tch.chat = S.tch.chat.slice(-200); save();
+    if (S.tch.chat.filter(m => m.t > S.tch.memAt && m.r === 'u').length >= 4) tRemember();
   } catch (e) { fin = true; cancelAnimationFrame(raf); el.firstChild.innerHTML = `<p style="color:var(--red)">${esc(e.message)}</p>`; }
   tStream = false;
 }
@@ -2045,6 +2081,7 @@ document.addEventListener('click', async e => {
   const t = e.target, c = s => t.closest(s); let el;
   if ((el = c('[data-ask]'))) { e.preventDefault(); e.stopPropagation(); hap(); sessionStorage.setItem('tctx', el.dataset.ask); try { closeSheet(); } catch {} document.querySelectorAll('.ov.on').forEach(o => o.classList.remove('on')); document.body.style.overflow = ''; location.hash = '#tchat'; return; }
   if (c('[data-tdiag]')) { hap(); tDiagnose(); return; }
+  if ((el = c('[data-tmdel]'))) { S.tch.mem.splice(+el.dataset.tmdel, 1); save(); const y = scrollY; await vTeach(); scrollTo(0, y); return; }
   if ((el = c('[data-tmode]'))) { hap(); const m = el.dataset.tmode; if (m === 'all') S.tch.scope = 'all'; else { const ix = await tScopeInfo(), ks = Object.values(S.wrong).flatMap(e => m === 'p' ? ['p:' + e.pid] : (ix[e.pid]?.units || []).map(u => 'u:' + u)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true })); S.tch.scope = ks[ks.length - 1] || (m === 'p' ? 'p:' + (S.last || 'a1-01') : 'u:' + (S.lv || 'A1') + '-1'); } save(); const y = scrollY; await vTeach(); scrollTo(0, y); return; }
   if (c('[data-tweek]')) { hap(); tWeek(); return; }
   if ((el = c('[data-tsay]'))) { sayAny(el.dataset.tsay); return; }
