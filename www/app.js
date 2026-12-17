@@ -124,7 +124,7 @@ async function route() {
   const [v, arg] = (location.hash.slice(1) || 'home').split('/');
   leavePaper();
   document.body.classList.toggle('inpaper', v === 'paper');
-  const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt' || v === 'wu' || v === 'les') ? 'learn' : v === 'wall' ? 'settings' : ['vocab', 'vlib', 'vlist', 'study'].includes(v) ? 'words' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
+  const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt' || v === 'wu' || v === 'les') ? 'learn' : v === 'wall' ? 'settings' : ['vocab', 'vlib', 'vlist', 'study'].includes(v) ? 'words' : ['teach', 'tchat', 'tprac'].includes(v) ? 'wrong' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
   document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.t === tv));
   $('#tind').style.transform = `translateX(${tn * 100}%)`;
   scrollTo(0, 0);
@@ -136,6 +136,9 @@ async function route() {
     else if (v === 'wu') await vWordUnit(arg);
     else if (v === 'les') await vLesson(arg);
     else if (v === 'wrong') await vWrong();
+    else if (v === 'teach') await vTeach();
+    else if (v === 'tchat') await vChat();
+    else if (v === 'tprac') await vPrac(arg);
     else if (v === 'words') vWords();
     else if (v === 'vocab') await vVocab();
     else if (v === 'vlib') await vLib(arg);
@@ -594,14 +597,14 @@ async function vWrong() {
   const keys = ['全部', ...Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a])];
   if (!keys.includes(wk)) wk = '全部';
   const show = rows.filter(w => wk === '全部' || w.kp === wk);
-  app.innerHTML = `<div class="view"><header class="ph"><div class="tt"><small>Mis errores</small><h1>错题本</h1></div><div class="streak" style="color:var(--red)">${ic('bookmark')}<span data-count="${rows.length}">0</span></div></header><div class="wrapc">
+  app.innerHTML = `<div class="view"><header class="ph"><div class="tt"><small>Mis errores</small><h1>错题本</h1></div><a class="sbtn" href="#teach">${ic('chat')}老师</a><div class="streak" style="color:var(--red)">${ic('bookmark')}<span data-count="${rows.length}">0</span></div></header><div class="wrapc">
   ${rows.length ? `<div class="filt">${keys.map(k => `<button data-wk="${esc(k)}" aria-pressed="${k === wk}">${esc(k)}<em>${k === '全部' ? rows.length : cnt[k]}</em></button>`).join('')}</div>` : ''}
   ${rows.length ? show.map(({ e, p, o, r, x, kp }, i) => `<div class="glass item st" style="--i:${Math.min(i, 8)};--c:var(--${p.level})" data-row="${esc(p.id + '|' + o.k)}">
     <div class="src"><span><span class="tg">${p.level}</span>　${pName(p)} · 第 ${o.num} 题 · ${esc(o.s.title)}</span><b>${esc(kp)}</b></div>
     <div class="mini">${qShort(o)}</div>
     <div class="ans"><span class="y">${ic('x')}你的 ${esc(yourTxt(o, r))}</span><span class="r">${ic('check')}正确 ${esc(rightTxt(o))}</span></div>
     ${x || o.q.e ? `<details><summary>${ic('down')}看讲解</summary><p>${esc(x?.t || o.q.e)}</p></details>` : ''}
-    <div class="acts"><a class="sbtn" href="#paper/${esc(p.id)}">${ic('book')}打开试卷</a><button class="sbtn" data-unw="${esc(p.id + '|' + o.k)}">${ic('check')}已掌握</button></div></div>`).join('')
+    <div class="acts"><a class="sbtn" href="#paper/${esc(p.id)}">${ic('book')}打开试卷</a><button class="sbtn" data-unw="${esc(p.id + '|' + o.k)}">${ic('check')}已掌握</button><button class="sbtn" data-ask="${esc(`${p.level} ${pName(p)} 第 ${o.num} 题（${o.s.title}）\n${qPlain(o, p).slice(0, 300)}\n我的答案：${ansT(o, r.ans?.[o.k])}\n正确答案：${rightTxt(o)}\n我为什么错了？`)}">${ic('chat')}问老师</button></div></div>`).join('')
     : `<div class="empty st">${ic('bookmark')}<b style="color:var(--ink);font-size:17px">还没有错题</b>做完一张卷子，错的题会自动收进这里，按知识点归类。</div>`}
   </div></div>`;
   countUp(app);
@@ -1010,7 +1013,8 @@ function essayBlocks(B, s, H) {
   B.push(`<div class="mkd">${m.html}</div>`);
   B.push(`<div class="tn">${Object.entries(g.scores || {}).map(([a, b]) => `${esc(a)} ${+b}/25`).join('　')}　→ 本题 ${Math.round(g.total / 100 * s.pts)}/${s.pts}<ol>${m.list.map(e => `<li>${esc(e.orig)} → ${esc(e.fix)}：${esc(e.why)}${e.minor ? '（建议）' : ''}</li>`).join('')}</ol>${esc(g.comment || '')}</div>`);
   if (g.model) B.push(`<p class="sh" style="margin-top:8px"><b>参考范文</b></p><p class="pp">${esc(g.model)}</p>`);
-  B.push(`<button class="aib" id="reessay" style="margin-top:6px">重写作文</button>`);
+  if (g.cmp) B.push(`<div class="tn">对比上一版：改好了 ${g.cmp.fixed?.length || 0} 处${g.cmp.still?.length ? `，还有 ${g.cmp.still.length} 处没改好：${esc(g.cmp.still.join('；'))}` : '，全部改好了！'}</div>`);
+  B.push(`<button class="aib" id="reessay" style="margin-top:6px">按批改重写</button> <button class="aib" data-ask="${esc(`我的作文（${P.level} ${pName(P)}）：\n${R.essay}\n\n批改出的错误：\n${(g.errors || []).map(e => `${e.orig} → ${e.fix}：${e.why}`).join('\n')}\n\n请帮我讲讲这些错误，还有怎么把作文写得更好。`)}" style="margin-top:6px">问老师</button>`);
 }
 function paginate() {
   const book = $('#book'); if (!book) return;
@@ -1071,7 +1075,7 @@ async function submit() {
   const left = K.filter(o => R.ans[o.k] == null || R.ans[o.k] === '').length;
   if (left && !armed) { armed = true; toast(`还有 ${left} 题没答，再点一次「交卷」确认`); setTimeout(() => armed = false, 4000); return; }
   document.querySelectorAll('.toast').forEach(x => x.remove());
-  R.time = Math.floor((Date.now() - t0) / 1000); R.done = true;
+  R.time = Math.floor((Date.now() - t0) / 1000); R.done = true; R.at = Date.now();
   grade(); updateWrong(); save(); paginate(); prog();
   $('#submit').textContent = '成绩'; showTime();
   markDay(); hapOk(); showRes();
@@ -1108,7 +1112,7 @@ async function runEssay() {
   try {
     const g = await ai([
       { role: 'system', content: `你是严格又友善的西班牙语老师，批改 CEFR ${P.level} 水平中国学生的作文。只输出 json。` },
-      { role: 'user', content: `题目：${strip(s.prompt)}\n开头（已给出）：${strip(s.opening)}\n结尾（已给出）：${strip(s.closing)}\n学生作文：\n${txt}\n\n按四项打分，每项 0-25 分：内容、语法、词汇、连贯。\n找出所有错误：orig 必须是作文里逐字出现的片段（尽量短，2-5 个词），fix 是改正后的写法，why 用中文简短说明涉及的语法点；纯风格建议标 minor:true。\n输出：{"scores":{"内容":0,"语法":0,"词汇":0,"连贯":0},"errors":[{"orig":"","fix":"","why":"","minor":false}],"comment":"中文总评，2-3 句","model":"保留学生原意、改正后的范文"}` }
+      { role: 'user', content: `题目：${strip(s.prompt)}\n开头（已给出）：${strip(s.opening)}\n结尾（已给出）：${strip(s.closing)}\n学生作文：\n${txt}\n\n按四项打分，每项 0-25 分：内容、语法、词汇、连贯。\n找出所有错误：orig 必须是作文里逐字出现的片段（尽量短，2-5 个词），fix 是改正后的写法，why 用中文简短说明涉及的语法点；纯风格建议标 minor:true。${R.egPrev ? `\n这是学生按上一次批改重写的版本。上一次指出的错误：${JSON.stringify((R.egPrev.errors || []).filter(e => !e.minor).map(e => e.orig + ' → ' + e.fix))}。请逐条判断这次是否改好，写进 cmp。` : ''}\n输出：{"scores":{"内容":0,"语法":0,"词汇":0,"连贯":0},"errors":[{"orig":"","fix":"","why":"","minor":false}],"comment":"中文总评，2-3 句","model":"保留学生原意、改正后的范文"${R.egPrev ? ',"cmp":{"fixed":["已改好的错误"],"still":["仍没改好的错误"]}' : ''}}` }
     ]);
     g.total = Math.min(100, Object.values(g.scores || {}).reduce((a, b) => a + (+b || 0), 0));
     R.eg = g; if (R.done) { grade(); } save();
@@ -1169,7 +1173,7 @@ function rxp() {
       const x = expOf(o.k), good = ok(o.k);
       return `<article class="xc${good ? '' : ' bad'}" id="xp-${o.k}"><div class="xt"><b>第 ${o.num} 题　${good ? '✓ 正确' : R.res[o.k] === .5 ? '½ 部分正确' : '✗ 错误'}</b><span>你的答案 ${esc(yourTxt(o, R))} · 正确 ${esc(rightTxt(o))}</span></div>` +
         (x ? `<div class="tags">${(x.kp || []).map(t => `<span>${esc(t)}</span>`).join('')}</div><p>${esc(x.t)}</p>${x.eg ? `<div class="eg"><i>${esc(x.eg[0])}</i>${esc(x.eg[1] || '')}</div>` : ''}${x.tip ? `<p class="tip">易错：${esc(x.tip)}</p>` : ''}`
-           : `<p>${esc(o.q.e || '还没有讲解，点上面的按钮让 AI 生成。')}</p>`) + `</article>`;
+           : `<p>${esc(o.q.e || '还没有讲解，点上面的按钮让 AI 生成。')}</p>`) + (good ? '' : `<button class="sbtn xask" data-ask="${esc(`${P.level} ${pName(P)} 第 ${o.num} 题（${o.s.title}）\n${qPlain(o, P).slice(0, 300)}\n我的答案：${ansT(o, R.ans?.[o.k])}\n正确答案：${rightTxt(o)}\n我还是不太懂，能再讲讲吗？`)}">${ic('chat')}问老师</button>`) + `</article>`;
     }).join('') : '<div class="lock">没有错题，切到「全部」可以看每题的知识点。</div>');
   if (xk) { const el = document.getElementById('xp-' + xk); if (el) { el.classList.add('hit'); el.scrollIntoView({ block: 'start' }); } }
 }
@@ -1306,7 +1310,7 @@ document.addEventListener('click', async e => {
     return;
   }
   if (c('#ai')) return runEssay();
-  if (c('#reessay')) { R.eg = null; if (R.done) grade(); save(); paginate(); prog(); return; }
+  if (c('#reessay')) { R.egPrev = R.eg ? { errors: R.eg.errors, essay: R.essay } : R.egPrev; R.eg = null; if (R.done) grade(); save(); paginate(); prog(); return; }
   if ((el = c('.pg.done [data-q]'))) return openXp(el.dataset.q);
   if ((el = c('.fx-x'))) return openXp(el.dataset.x);
   if (c('#genx')) return genExplain(K.filter(o => (xf === 'all' || !ok(o.k)) && !expOf(o.k)).map(o => o.k));
@@ -1592,7 +1596,7 @@ const headOf = w => w.split('/')[0].replace(/^(el|la|los|las|un|una)\s+/i, '').r
 function srsGrade(k, ok) {
   const t = vday(), s = S.srs[k] ??= { n: 0, iv: 0, ef: 2.5, due: t };
   if (ok) { s.n++; s.iv = s.n === 1 ? 1 : s.n === 2 ? 3 : Math.max(s.iv + 1, Math.round(s.iv * s.ef)); s.ef = Math.min(3, s.ef + 0.05); }
-  else { s.n = 0; s.iv = 0; s.ef = Math.max(1.3, s.ef - 0.2); }
+  else { s.n = 0; s.iv = 0; s.ef = Math.max(1.3, s.ef - 0.2); s.lp = (s.lp || 0) + 1; }
   s.due = t + s.iv; s.last = t;
 }
 const markKnown = k => { const t = vday(); S.srs[k] = { n: 5, iv: 60, ef: 2.6, due: t + 60, last: t }; };
@@ -1618,7 +1622,7 @@ function entryHtml(e, opt = {}) {
     ${opt.sent ? `<div class="wsent"><small>原句</small><p>${esc(opt.sent)}</p><button class="sayb2" data-sayst="${esc(opt.sent)}">${ic('vol')} 朗读整句</button></div>` : ''}
     ${occ ? `<div class="wocc"><small>出现在</small><div>${occ}</div></div>` : ''}
     <div class="wfoot"><span class="wtag t${st}">${e.l} · ${e.t === 'c' ? '必备' : '拓展'} · ${VST[st]}</span>
-      ${st === 0 ? `<button class="sbtn" data-vadd="${esc(e.k)}">${ic('plus')}加入背诵</button>` : ''}${st < 3 ? `<button class="sbtn" data-vknow="${esc(e.k)}">${ic('check')}已认识</button>` : ''}</div>`;
+      ${st === 0 ? `<button class="sbtn" data-vadd="${esc(e.k)}">${ic('plus')}加入背诵</button>` : ''}${st < 3 ? `<button class="sbtn" data-vknow="${esc(e.k)}">${ic('check')}已认识</button>` : ''}<button class="sbtn" data-ask="${esc(`单词：${e.w}（${e.p}，${e.z}）${opt.sent ? '\n原句：' + opt.sent : ''}\n这个词怎么用？有什么要注意的？`)}">${ic('chat')}问老师</button></div>`;
 }
 function sheet(html) {
   let s = $('#wsheet');
@@ -1801,6 +1805,220 @@ document.addEventListener('change', e => {
 });
 /* the 生词本 tab becomes 单词 */
 (() => { const a = document.querySelector('.tabbar [data-t="words"]'); if (a) { a.href = '#vocab'; a.lastChild.nodeValue = '单词'; } })();
+
+Object.assign(I, { target: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/>', chat: '<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.8V16A1.5 1.5 0 0 1 4 14.5z"/>', fwd: '<path d="M9 6l6 6-6 6"/>', up: '<path d="M12 19V5M6 11l6-6 6 6"/>' });
+/* ---------- 老师 (teacher) ---------- */
+S.tch ??= {}; S.tch.chat ??= []; S.tch.prog ??= {}; S.tch.pq ??= {};
+const TST = ['待攻克', '在进步', '已攻克'];
+const tStat = kp => { const h = S.tch.prog[kp]?.h || []; if (h.length >= 2 && h.slice(-2).every(x => x === 5)) return 2; return h.some(x => x >= 3) ? 1 : 0; };
+/* streaming plain-text DeepSeek call */
+async function aiText(messages, onDelta, temp = 0.6) {
+  if (!S.set.key) throw new Error('请先在「设置」里填写 DeepSeek API key');
+  const send = extra => fetch('https://api.deepseek.com/chat/completions', {
+    method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + S.set.key },
+    body: JSON.stringify({ model: S.set.model || 'deepseek-flash', messages, temperature: temp, stream: true, ...extra })
+  });
+  let r = await send({ thinking: { type: 'disabled' } });
+  if (r.status === 400) r = await send({});
+  if (!r.ok) { let m = ''; try { m = (await r.json()).error?.message || ''; } catch {} throw new Error(`DeepSeek 请求失败（${r.status}）${m ? '：' + m : ''}`); }
+  const rd = r.body.getReader(), dec = new TextDecoder(); let buf = '', out = '';
+  for (;;) {
+    const { done, value } = await rd.read(); if (done) break;
+    buf += dec.decode(value, { stream: true }); const ls = buf.split('\n'); buf = ls.pop();
+    for (const l of ls) { const d = l.trim(); if (!d.startsWith('data:')) continue; const p = d.slice(5).trim(); if (p === '[DONE]') continue;
+      try { const c = JSON.parse(p).choices?.[0]?.delta?.content; if (c) { out += c; onDelta?.(out); } } catch {} }
+  }
+  return out;
+}
+const ansT = (o, a) => a == null || a === '' ? '（空）' : choice(o.s.type) ? `${L[a]}. ${o.q.o?.[a] ?? ''}` : a;
+function qPlain(o, p) {
+  let s = strip(qShort(o));
+  if (o.s.type === 'cloze' || o.s.type === 'vocab') { const c = (o.context || '').toString(); if (c) s = strip(c); }
+  if (choice(o.s.type) && o.q.o) s += '　选项：' + o.q.o.map((x, i) => `${L[i]}. ${x}`).join(' / ');
+  return s;
+}
+async function collectMistakes() {
+  const qs = [], es = [], ws = [];
+  for (const e of Object.values(S.wrong).sort((a, b) => b.t - a.t).slice(0, 80)) {
+    let p; try { p = await getPaper(e.pid); } catch { continue; }
+    const { KM: km } = index(p), o = km[e.k]; if (!o) continue;
+    const r = S.rec[e.pid] || { ans: {} }, x = r.ex?.[e.k] || p.explain?.[e.k];
+    qs.push({ src: `${p.level} ${pName(p)} 第${o.num}题（${o.s.title}）`, q: qPlain(o, p).slice(0, 260), mine: ansT(o, r.ans?.[o.k]), right: choice(o.s.type) ? `${L[o.q.a]}. ${o.q.o?.[o.q.a] ?? ''}` : rightTxt(o), kp: x?.kp?.[0] || '' });
+  }
+  for (const [id, r] of Object.entries(S.rec)) (r.eg?.errors || []).filter(x => !x.minor).forEach(x => es.push({ src: '作文 ' + id, orig: x.orig, fix: x.fix, why: x.why }));
+  try {
+    const D = await getDict();
+    Object.entries(S.srs).filter(([k, s]) => (s.lp || 0) >= 2 || (s.n === 0 && s.last)).sort((a, b) => (b[1].lp || 0) - (a[1].lp || 0)).slice(0, 30)
+      .forEach(([k, s]) => { const e = D.byK[k]; if (e) ws.push({ w: e.w, zh: e.z, miss: s.lp || 1 }); });
+    Object.entries(S.look).sort((a, b) => b[1] - a[1]).slice(0, 15).forEach(([k, n]) => { const e = D.byK[k]; if (e && n >= 3 && !ws.some(x => x.w === e.w)) ws.push({ w: e.w, zh: e.z, looked: n }); });
+  } catch {}
+  return { qs, es: es.slice(-40), ws };
+}
+const tSig = () => `${Object.keys(S.wrong).length}|${Object.values(S.rec).reduce((a, r) => a + (r.eg?.errors?.length || 0), 0)}|${Object.values(S.srs).reduce((a, s) => a + (s.lp || 0), 0)}`;
+let tBusy = '';
+async function tDiagnose() {
+  if (tBusy) return; tBusy = 'diag'; route();
+  try {
+    const m = await collectMistakes();
+    if (!m.qs.length && !m.es.length && !m.ws.length) throw new Error('还没有错题，先做几张卷子再来');
+    const out = await ai([
+      { role: 'system', content: `你是一位耐心、专业的西班牙语老师，学生是中文母语的中学生，当前水平 ${S.lv}。根据学生的错题做学情诊断。只输出 json。` },
+      { role: 'user', content: `下面是学生的全部错误记录（qs=试卷错题，es=作文错误，ws=总记错/总查的单词）。\n请按「知识点」归类（同一类错误合并，例如 ser/estar 混用、gustar 用法、虚拟式触发、重音拼写、过去时选择、阅读细节定位、某类词汇……），按出错次数从多到少，最多 8 个。\n每个知识点：kp 名称（中文，简短）、area（语法/词汇/拼写/阅读/写作 之一）、n 出错次数、rule 用 2-3 句中文讲清规则、ex 从学生自己的错误里挑 1-3 个（wrong 学生原来的写法或句子，fix 正确写法，why 一句话）、trap 一句「常见陷阱」。\n再写 summary：2-3 句中文总体点评，先肯定再指出重点。\n输出：{"summary":"","items":[{"kp":"","area":"","n":0,"rule":"","ex":[{"wrong":"","fix":"","why":""}],"trap":""}]}\n\n${JSON.stringify(m)}` }
+    ]);
+    S.tch.diag = { at: Date.now(), sig: tSig(), summary: out.summary || '', items: (out.items || []).slice(0, 8) }; save(); toast('诊断完成');
+  } catch (e) { toast(e.message); }
+  tBusy = ''; if (location.hash.startsWith('#teach')) route();
+}
+async function tWeek() {
+  if (tBusy) return; tBusy = 'week'; route();
+  try {
+    const t = vday(), days = [...Array(7)].map((_, i) => t - i), lg = days.map(d => S.vlog[d] || { n: 0, r: 0 });
+    const wk = Date.now() - 7 * 864e5, papers = Object.entries(S.rec).filter(([, r]) => r.done && (r.at || 0) > wk).map(([id, r]) => ({ id, score: r.sc?.tot }));
+    const d = S.tch.diag;
+    const txt = await aiText([
+      { role: 'system', content: `你是学生的西班牙语老师，语气温暖、具体、不说空话。学生水平 ${S.lv}。` },
+      { role: 'user', content: `写一份本周学习小结（中文，150-250 字，分 3 小段：这周做得好的；最需要注意的 1-2 个问题（举学生的真实错误）；下周建议先做什么）。\n数据：本周背新词 ${lg.reduce((a, x) => a + x.n, 0)} 个、复习 ${lg.reduce((a, x) => a + x.r, 0)} 次；本周完成试卷 ${JSON.stringify(papers)}；薄弱点 ${JSON.stringify((d?.items || []).map(i => ({ kp: i.kp, n: i.n, 状态: TST[tStat(i.kp)] })))}；练习记录 ${JSON.stringify(S.tch.prog)}。不要用 markdown 标题。` }
+    ], txt => { const el = $('#tweek'); if (el) el.innerHTML = tFmt(txt); });
+    S.tch.week = { at: Date.now(), text: txt }; save();
+  } catch (e) { toast(e.message); }
+  tBusy = ''; if (location.hash.startsWith('#teach')) route();
+}
+/* light markdown + tappable Spanish */
+function tFmt(s) {
+  let h = esc(s || '').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/`([^`]+)`/g, '<code>$1</code>');
+  h = h.replace(/([¡¿A-ZÁÉÍÓÚÑa-záéíóúñü][A-Za-zÁÉÍÓÚÑáéíóúñü0-9,;:'’\- ]{6,}[.!?]+)/g, (m) => m.trim().split(/\s+/).length >= 3 ? `<span class="tsay" data-tsay="${m.trim()}">${m}</span>` : m);
+  return h.split(/\n{2,}/).map(p => '<p>' + p.replace(/^\s*[-•]\s+/gm, '· ').replace(/\n/g, '<br>') + '</p>').join('');
+}
+function sayAny(t) {
+  t = (t || '').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+  if (SAY.ok(SAY.clean(t))) return sayText(t);
+  try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'es-ES'; u.rate = S.set.spd || 1; const v = speechSynthesis.getVoices().find(v => /^es(-ES)?/i.test(v.lang)); if (v) u.voice = v; speechSynthesis.speak(u); } catch {}
+}
+function tToday(D) {
+  const out = [], p = plan(D), n = p.due.length + p.fresh.length;
+  if (n) out.push({ ic: 'star', t: `背单词 ${n} 个`, s: `复习 ${p.due.length} · 新词 ${p.fresh.length}`, go: '#study' });
+  const weak = (S.tch.diag?.items || []).find(i => tStat(i.kp) < 2);
+  if (weak) out.push({ ic: 'target', t: `练薄弱点：${weak.kp}`, s: '5 道针对练习，约 5 分钟', go: '#tprac/' + S.tch.diag.items.indexOf(weak) });
+  const wn = Object.keys(S.wrong).length;
+  if (wn) out.push({ ic: 'bookmark', t: `回看错题 ${Math.min(wn, 5)} 道`, s: '看讲解，不懂就问老师', go: '#wrong' });
+  out.push({ ic: 'book', t: '继续课程', s: '学下一篇课文或做下一张卷子', go: '#learn' });
+  return out.slice(0, 4);
+}
+async function vTeach() {
+  setLv(S.lv);
+  let D = null; try { D = await getDict(); } catch {}
+  const d = S.tch.diag, stale = d && d.sig !== tSig(), wn = Object.keys(S.wrong).length, last = S.tch.chat.slice(-2);
+  const it = (x, i) => { const st = tStat(x.kp); return `<details class="glass titem st" style="--i:${Math.min(i, 8)}"><summary><span class="tn2">${x.n || ''}</span><span class="tk"><b>${esc(x.kp)}</b><small>${esc(x.area || '')} · 错 ${x.n || '?'} 次</small></span><span class="tst s${st}">${TST[st]}</span>${ic('down')}</summary>
+    <div class="tbody"><p class="trule">${esc(x.rule || '')}</p>
+    ${(x.ex || []).map(e => `<div class="tex"><div><s>${esc(e.wrong)}</s><ins>${esc(e.fix)}</ins></div>${e.why ? `<small>${esc(e.why)}</small>` : ''}</div>`).join('')}
+    ${x.trap ? `<p class="ttrap"><b>陷阱</b>${esc(x.trap)}</p>` : ''}
+    <div class="acts"><a class="sbtn pri" href="#tprac/${i}">${ic('target')}练一练</a><button class="sbtn" data-ask="${esc(`我的薄弱点：${x.kp}\n${x.rule || ''}\n请再给我讲讲，并举几个例子。`)}">${ic('chat')}问老师</button></div></div></details>`; };
+  app.innerHTML = `<div class="view"><header class="ph"><div class="tt"><small>Mi profesora</small><h1>老师</h1></div><a class="streak" href="#wrong" style="color:var(--red)">${ic('bookmark')}<span>${wn}</span></a></header><div class="wrapc">
+  ${S.set.key ? '' : `<div class="glass tnote st">${ic('key')}<span>老师用的是 DeepSeek。先到「设置」里填写 API key 才能诊断和提问。</span><a class="sbtn" href="#settings">去设置</a></div>`}
+  <a class="glass task tchatin st" href="#tchat"><span class="tav">${ic('chat')}</span><span class="tk"><b>问老师</b><small>${last.length ? esc(strip(last[last.length - 1].c).slice(0, 40)) + '…' : '语法、单词、课文，什么都可以问'}</small></span>${ic('fwd')}</a>
+  <div class="sec-h"><h2>今日任务</h2><span>大约 20 分钟</span></div>
+  <div class="glass tlist st">${D ? tToday(D).map(x => `<a href="${x.go}" class="trow">${ic(x.ic)}<span class="tk"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span>${ic('fwd')}</a>`).join('') : ''}</div>
+  <div class="sec-h"><h2>我的薄弱点</h2><span>${d ? new Date(d.at).toLocaleDateString('zh-CN') + ' 诊断' : ''}</span></div>
+  ${tBusy === 'diag' ? `<div class="glass tnote st"><span class="spin"></span><span>老师正在看你的错题，整理薄弱点…（约 20 秒）</span></div>` : ''}
+  ${!d && tBusy !== 'diag' ? `<div class="glass tdiag0 st"><b>让老师看看你的错题</b><p>汇总错题本、作文错误和总记错的单词，按知识点归类，告诉你最该先补哪里。</p><button class="sbtn pri" data-tdiag ${wn || Object.keys(S.rec).length ? '' : 'disabled'}>${ic('spark')}开始诊断</button></div>` : ''}
+  ${d && stale && tBusy !== 'diag' ? `<button class="glass tnote tnew st" data-tdiag>${ic('spark')}<span>有新的错题，点这里重新分析</span></button>` : ''}
+  ${d ? `${d.summary ? `<p class="tsum st">${esc(d.summary)}</p>` : ''}${d.items.map(it).join('')}` : ''}
+  <div class="sec-h"><h2>本周小结</h2>${S.tch.week ? `<span>${new Date(S.tch.week.at).toLocaleDateString('zh-CN')}</span>` : ''}</div>
+  <div class="glass tweekc st"><div id="tweek" class="tmd">${S.tch.week ? tFmt(S.tch.week.text) : '<p class="mute">每周让老师帮你回顾一次：做得好的、要注意的、下周先学什么。</p>'}</div>
+  <button class="sbtn" data-tweek ${tBusy ? 'disabled' : ''}>${tBusy === 'week' ? '<span class="spin"></span> 正在写…' : ic('spark') + (S.tch.week ? '重新生成' : '生成本周小结')}</button></div>
+  <a class="glass task st" href="#wrong" style="margin-top:14px"><span class="tav" style="--c:var(--red)">${ic('bookmark')}</span><span class="tk"><b>错题本</b><small>${wn} 道 · 按知识点归类</small></span>${ic('fwd')}</a>
+  </div></div>`;
+}
+/* ----- chat ----- */
+let tCtx = null, tStream = false;
+function tSys() {
+  const d = S.tch.diag;
+  return `你是学生的西班牙语私人老师，名字叫 Lucía 老师。学生是中文母语的中学生，正在学 CEFR ${S.lv}，用一款以 K-pop、韩剧、中国影视为主题的试卷 App 学习。\n${d ? '学生目前的薄弱点：' + d.items.map(i => i.kp).join('、') + '。讲解时如果相关，就联系这些点。' : ''}\n要求：${S.tch.es ? '这是西语对话练习模式：只用简单的西班牙语（符合学生水平）回复，像聊天一样，每次 2-4 句并在最后问学生一个问题；学生句子里有错误时，先用「✏️ 」开头的一行中文指出并给出正确写法，再继续聊天。' : '用简体中文讲解，西语例句单独成行并在后面给中文翻译。讲解要短、清楚、举例具体，不要长篇大论；适合手机阅读。不确定的不要编。'}不要使用 markdown 标题和表格，可以用 **加粗** 和「- 」列表。`;
+}
+function tMsgHtml(m) { return `<div class="tm ${m.r}">${m.ctx ? `<div class="tctxq">${esc(m.ctx)}</div>` : ''}<div class="tb2 tmd">${m.r === 'u' ? esc(m.c).replace(/\n/g, '<br>') : tFmt(m.c)}</div></div>`; }
+async function vChat() {
+  const pend = sessionStorage.getItem('tctx'); if (pend != null) { tCtx = pend; sessionStorage.removeItem('tctx'); }
+  const msgs = S.tch.chat;
+  app.innerHTML = `<div class="view tchatv"><header class="top"><div class="row"><button class="back" data-go="#teach">${ic('back')}</button><h1>问老师</h1>
+    <button class="kbtn${S.tch.es ? ' on' : ''}" data-tes>${S.tch.es ? '西语对话中' : '西语对话'}</button>${msgs.length ? `<button class="back" data-tclr aria-label="清空">${ic('trash')}</button>` : ''}</div></header>
+  <div class="wrapc tmsgs" id="tmsgs">${msgs.length ? msgs.slice(-60).map(tMsgHtml).join('') : `<div class="tm a"><div class="tb2 tmd"><p>¡Hola! 我是 Lucía 老师。语法、单词、课文、错题，都可以问我。${S.tch.es ? '<br>现在是西语对话模式，我们用西班牙语聊天，我会顺便帮你改错。' : ''}</p></div></div>
+    <div class="tquick">${(S.tch.es ? ['Hola, ¿qué tal?', '¿Qué serie coreana me recomiendas?', 'Háblame de tu cantante favorito'] : ['讲讲我最常错的知识点', 'ser 和 estar 到底怎么分？', '出 3 道题考考我', '帮我改一段西语']).map(q => `<button data-tq="${esc(q)}">${esc(q)}</button>`).join('')}</div>`}</div>
+  <div class="tin"><div class="row">${tCtx ? `<div class="tctxc"><span>${esc(tCtx.slice(0, 80))}</span><button data-tctxx aria-label="移除">×</button></div>` : ''}
+    <div class="tinr"><textarea id="tq" rows="1" placeholder="${S.tch.es ? 'Escribe en español…' : '问老师…'}"></textarea><button class="tsend" id="tsend" aria-label="发送">${ic('up')}</button></div></div></div></div>`;
+  const ta = $('#tq'); ta.addEventListener('input', () => { ta.style.height = 'auto'; ta.style.height = Math.min(140, ta.scrollHeight) + 'px'; });
+  ta.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && matchMedia('(pointer:fine)').matches) { e.preventDefault(); tSend(); } });
+  scrollTo(0, document.body.scrollHeight);
+}
+async function tSend(q) {
+  if (tStream) return;
+  const ta = $('#tq'); q = (q ?? ta?.value ?? '').trim(); if (!q && !tCtx) return;
+  if (!S.set.key) return toast('先到「设置」里填写 DeepSeek API key');
+  const m = { r: 'u', c: q || '请讲解这个。', t: Date.now() }; if (tCtx) { m.ctx = tCtx; tCtx = null; }
+  S.tch.chat.push(m); save(); await vChat();
+  const box = $('#tmsgs'), el = document.createElement('div'); el.className = 'tm a'; el.innerHTML = '<div class="tb2 tmd"><p><span class="spin"></span></p></div>'; box.appendChild(el); scrollTo(0, document.body.scrollHeight);
+  tStream = true;
+  const hist = S.tch.chat.slice(-16).map(x => ({ role: x.r === 'u' ? 'user' : 'assistant', content: x.ctx ? `【我想问的内容】\n${x.ctx}\n\n${x.c}` : x.c }));
+  try {
+    const txt = await aiText([{ role: 'system', content: tSys() }, ...hist], t => { el.firstChild.innerHTML = tFmt(t); if (innerHeight + scrollY > document.body.scrollHeight - 160) scrollTo(0, document.body.scrollHeight); });
+    S.tch.chat.push({ r: 'a', c: txt, t: Date.now() }); if (S.tch.chat.length > 200) S.tch.chat = S.tch.chat.slice(-200); save();
+  } catch (e) { el.firstChild.innerHTML = `<p style="color:var(--red)">${esc(e.message)}</p>`; }
+  tStream = false;
+}
+/* ----- practice ----- */
+let TP = null;
+async function vPrac(i) {
+  const x = S.tch.diag?.items?.[+i];
+  if (!x) { location.hash = '#teach'; return; }
+  if (!TP || TP.i !== +i) TP = { i: +i, kp: x.kp, qs: S.tch.pq[x.kp] || null, ans: {}, done: false };
+  const hd = `<header class="top"><div class="row"><button class="back" data-go="#teach">${ic('back')}</button><h1>练一练 · ${esc(x.kp)}</h1></div></header>`;
+  if (!TP.qs) {
+    app.innerHTML = `<div class="view">${hd}<div class="wrapc"><div class="glass tnote st"><span class="spin"></span><span>老师正在出题…</span></div></div></div>`;
+    try {
+      const out = await ai([{ role: 'system', content: `你是西班牙语老师，给 CEFR ${S.lv} 水平的中国中学生出针对性练习。主题尽量用 K-pop、韩剧、中国影视、校园生活。只输出 json。` },
+        { role: 'user', content: `知识点：${x.kp}\n规则：${x.rule}\n学生的典型错误：${JSON.stringify(x.ex || [])}\n出 5 道题：3 道单选（t:"mc"，s 句子用 ___ 表示空，o 4 个选项，a 正确选项下标 0-3，干扰项要针对学生的典型错误）+ 2 道填空（t:"fill"，s 句子含 ___ 并在括号里给原形或提示，a 所有可接受答案的数组）。每题 e 用中文一句话解释。答案必须唯一且确定正确。\n输出：{"qs":[{"t":"mc","s":"","o":["","","",""],"a":0,"e":""},{"t":"fill","s":"","a":[""],"e":""}]}` }]);
+      TP.qs = (out.qs || []).filter(q => q.s && (q.t === 'mc' ? q.o?.length >= 2 && q.o[q.a] != null : [].concat(q.a).length)).slice(0, 5);
+      if (!TP.qs.length) throw new Error('出题失败，再试一次');
+      S.tch.pq[x.kp] = TP.qs; save();
+    } catch (e) { app.innerHTML = `<div class="view">${hd}<div class="wrapc"><div class="glass tnote">${esc(e.message)}<button class="sbtn" data-tnewq>重试</button></div></div></div>`; return; }
+    if (!location.hash.startsWith('#tprac')) return;
+  }
+  const res = TP.done ? TP.qs.map((q, j) => q.t === 'mc' ? (TP.ans[j] === q.a ? 1 : 0) : Math.max(0, ...[].concat(q.a).map(w => fcmp(TP.ans[j], w)))) : [];
+  const sc = res.reduce((a, b) => a + (b === 1 ? 1 : 0), 0);
+  app.innerHTML = `<div class="view">${hd}<div class="wrapc">
+  <div class="glass trulec st"><small>规则</small><p>${esc(x.rule)}</p></div>
+  ${TP.qs.map((q, j) => `<div class="glass tq st${TP.done ? (res[j] === 1 ? ' ok' : ' bad') : ''}" style="--i:${j}"><p class="tqs"><b>${j + 1}.</b> ${esc(q.s).replace('___', '<span class="ul"></span>')}</p>
+    ${q.t === 'mc' ? `<div class="sopts">${q.o.map((o, k) => `<button data-tpo="${j}-${k}" class="${TP.ans[j] === k ? 'sel' : ''}${TP.done && k === q.a ? ' right' : ''}${TP.done && TP.ans[j] === k && k !== q.a ? ' wrong' : ''}" ${TP.done ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>`
+      : `<input class="tfill" data-tpf="${j}" value="${esc(TP.ans[j] || '')}" autocapitalize="off" autocomplete="off" spellcheck="false" ${TP.done ? 'readonly' : ''} placeholder="填写答案">${TP.done && res[j] < 1 ? `<p class="tright">正确：${esc([].concat(q.a).join(' / '))}${res[j] === .5 ? '（注意重音）' : ''}</p>` : ''}`}
+    ${TP.done ? `<p class="te">${esc(q.e || '')}</p>` : ''}</div>`).join('')}
+  ${TP.done ? `<div class="glass tres st"><b>${sc} / ${TP.qs.length}</b><span>${sc === TP.qs.length ? '全对！再全对一次就算攻克了。' : sc >= 3 ? '在进步，错的那几道看看解释。' : '别急，看看规则和解释，或者问问老师。'}</span>
+    <div class="acts"><button class="sbtn pri" data-tnewq>${ic('spark')}再练一组</button><button class="sbtn" data-ask="${esc(`练习「${x.kp}」我错了这些：\n` + TP.qs.map((q, j) => res[j] < 1 ? `${q.s}　我答：${q.t === 'mc' ? q.o[TP.ans[j]] ?? '空' : TP.ans[j] || '空'}　正确：${q.t === 'mc' ? q.o[q.a] : [].concat(q.a)[0]}` : '').filter(Boolean).join('\n'))}">${ic('chat')}问老师</button></div></div>`
+    : `<button class="bigbtn" data-tpcheck style="margin-top:12px">检查答案</button>`}
+  </div></div>`;
+}
+document.addEventListener('click', async e => {
+  const t = e.target, c = s => t.closest(s); let el;
+  if ((el = c('[data-ask]'))) { e.preventDefault(); e.stopPropagation(); hap(); sessionStorage.setItem('tctx', el.dataset.ask); try { closeSheet(); } catch {} document.querySelectorAll('.ov.on').forEach(o => o.classList.remove('on')); document.body.style.overflow = ''; location.hash = '#tchat'; return; }
+  if (c('[data-tdiag]')) { hap(); tDiagnose(); return; }
+  if (c('[data-tweek]')) { hap(); tWeek(); return; }
+  if ((el = c('[data-tsay]'))) { sayAny(el.dataset.tsay); return; }
+  if ((el = c('[data-tq]'))) { tSend(el.dataset.tq); return; }
+  if (c('#tsend')) { tSend(); return; }
+  if (c('[data-tctxx]')) { tCtx = null; vChat(); return; }
+  if (c('[data-tes]')) { S.tch.es = !S.tch.es; save(); vChat(); return; }
+  if (c('[data-tclr]')) { if (confirm('清空和老师的聊天记录？')) { S.tch.chat = []; save(); vChat(); } return; }
+  if ((el = c('[data-tpo]'))) { const [j, k] = el.dataset.tpo.split('-').map(Number); TP.ans[j] = k; hap(); el.parentElement.querySelectorAll('button').forEach(b => b.classList.toggle('sel', b === el)); return; }
+  if (c('[data-tpcheck]')) {
+    document.querySelectorAll('[data-tpf]').forEach(i => TP.ans[+i.dataset.tpf] = i.value);
+    TP.done = true; const sc = TP.qs.filter((q, j) => q.t === 'mc' ? TP.ans[j] === q.a : Math.max(0, ...[].concat(q.a).map(w => fcmp(TP.ans[j], w))) === 1).length;
+    const pg = S.tch.prog[TP.kp] ??= { h: [] }; pg.h.push(sc); pg.h = pg.h.slice(-10); pg.at = Date.now(); save();
+    sc === TP.qs.length ? (hapOk(), setTimeout(() => { try { confetti(); } catch {} }, 200)) : hap();
+    await vPrac(TP.i); scrollTo(0, 0); return;
+  }
+  if (c('[data-tnewq]')) { delete S.tch.pq[TP.kp]; TP = { ...TP, qs: null, ans: {}, done: false }; vPrac(TP.i); return; }
+});
+document.addEventListener('input', e => { if (e.target.matches?.('[data-tpf]') && TP) TP.ans[+e.target.dataset.tpf] = e.target.value; });
+/* tab: 错题本 → 老师 */
+(() => { const a = document.querySelector('.tabbar [data-t="wrong"]'); if (a) { a.href = '#teach'; a.querySelector('svg').innerHTML = '<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.8V16h0A1.5 1.5 0 0 1 4 14.5z"/><path d="M8.5 9h7M8.5 12h4.5"/>'; a.lastChild.nodeValue = '老师'; } })();
 
 /* ---------- sync (GitHub Gist) ---------- */
 const SYNC_FILE = 'xiyu-sync.json', SYNC_DESC = '西语试卷 · 同步数据（请勿删除）', NOSYNC = ['ap', 'set', 'sync'];
