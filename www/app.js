@@ -1670,7 +1670,7 @@ async function vVocab(still) {
   <div class="wrapc">
     <div class="glass vtoday st" style="--i:1">
       <div class="vt-n"><div><b>${p.due.length}</b><small>待复习</small></div><div><b>${p.fresh.length}</b><small>新词</small></div><div><b>${st}</b><small>连续天数</small></div></div>
-      ${total ? `<button class="sbtn pri big" data-go="#study">${ic('play')}开始背单词 · ${total} 个</button>` : `<p class="vt-done">${ic('check')} 今天的任务完成了！学了 ${td.n} 个新词，复习 ${td.r} 次</p><button class="sbtn" data-vmore>再学 10 个新词</button>`}
+      ${total ? `<button class="bigbtn vgo" data-go="#study">${ic('play')}开始背单词 · ${total} 个</button>` : `<p class="vt-done">${ic('check')} 今天的任务完成了！学了 ${td.n} 个新词，复习 ${td.r} 次</p><button class="sbtn" data-vmore>再学 10 个新词</button>`}
     </div>
     <div class="sec-h"><h2>学习计划</h2><span>每天 ${S.vset.daily} 个新词</span></div>
     <div class="glass list st" style="--i:2">

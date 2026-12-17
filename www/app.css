@@ -1043,3 +1043,4 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 .tres{padding:16px;text-align:center;display:grid;gap:8px;justify-items:center}.tres b{font-size:30px}.tres span{color:var(--mute);font-size:14px}
 .xask{margin-top:8px}
 .tq.ok .sopts button.sel,.tq.bad .sopts button.sel{outline:0}
+.vgo{margin:16px 0 0;font-size:17px;line-height:1}.vgo .i{width:18px;height:18px;flex:none}
