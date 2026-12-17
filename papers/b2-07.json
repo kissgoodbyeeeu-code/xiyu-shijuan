@@ -1,0 +1,980 @@
+{
+ "id": "b2-07",
+ "level": "B2",
+ "no": 5,
+ "title": "CORTIS：一年之后会怎样？",
+ "theme": "男团",
+ "focus": "将来完成时与条件完成时",
+ "minutes": 90,
+ "units": [
+  "b2-13",
+  "b2-06",
+  "b2-12",
+  "b2-02"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Para finales de 2027, el grupo ___ su primera gira mundial.",
+     "o": [
+      "hubiera terminado",
+      "terminaba",
+      "habría terminado",
+      "habrá terminado"
+     ],
+     "a": 3,
+     "e": "para + 将来时间点：将来完成时（届时将已完成）。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "¿Dónde estará Martin? ___ ya al estudio.",
+     "o": [
+      "Ha ido ya",
+      "Habría ido",
+      "Habrá ido",
+      "Hubiera ido"
+     ],
+     "a": 2,
+     "e": "对过去刚完成动作的推测：将来完成时（大概已经去了）。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Sin aquel primer premio, quizá no ___ tanta confianza.",
+     "o": [
+      "tienen",
+      "habrían tenido",
+      "tendrán",
+      "habrán tenido"
+     ],
+     "a": 1,
+     "e": "与过去事实相反的结果：条件完成时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Me dijo que para junio ___ el nuevo álbum.",
+     "o": [
+      "habrían grabado",
+      "habrán grabado",
+      "grabarán",
+      "grabaron"
+     ],
+     "a": 0,
+     "e": "转述过去所说的“将来完成”：条件完成时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "No contesta al teléfono; ___ dormido.",
+     "o": [
+      "se hubiera quedado",
+      "se queda",
+      "se habrá quedado",
+      "se habría quedado"
+     ],
+     "a": 2,
+     "e": "推测：将来完成时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "Yo, en tu lugar, ___ las entradas antes.",
+     "o": [
+      "habría comprado",
+      "compraba",
+      "habré comprado",
+      "compraré"
+     ],
+     "a": 0,
+     "e": "对过去的建议/遗憾：条件完成时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Cuando llegues, ya ___ el ensayo.",
+     "o": [
+      "empiezan",
+      "empezaban",
+      "habrían empezado",
+      "habrán empezado"
+     ],
+     "a": 3,
+     "e": "将来某时之前完成：将来完成时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Si hubieran debutado antes, ___ menos experiencia.",
+     "o": [
+      "habrían tenido",
+      "tuvieron",
+      "tendrán",
+      "habrán tenido"
+     ],
+     "a": 0,
+     "e": "si + 虚拟式过去完成时，主句条件完成时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "El fan estaba seguro de que, para entonces, el grupo ___ famoso.",
+     "o": [
+      "se hace",
+      "se habría hecho",
+      "se habrá hecho",
+      "se hizo"
+     ],
+     "a": 1,
+     "e": "过去视角的将来完成：条件完成时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "¿Quién ___ escrito esta letra tan buena? Seguro que fue James.",
+     "o": [
+      "ha",
+      "habrá",
+      "habría",
+      "hubiera"
+     ],
+     "a": 1,
+     "e": "推测过去：将来完成时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Dentro de diez años, ___ cientos de canciones.",
+     "o": [
+      "habrán compuesto",
+      "componían",
+      "compusieron",
+      "habrían compuesto"
+     ],
+     "a": 0,
+     "e": "dentro de + 时间：将来完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Con un poco más de tiempo, ___ terminado la coreografía.",
+     "o": [
+      "hubiéramos",
+      "hemos",
+      "habremos",
+      "habríamos"
+     ],
+     "a": 3,
+     "e": "假设（与过去事实相反）：条件完成时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Calculo que a estas horas ya ___ al aeropuerto de Tokio.",
+     "o": [
+      "llegaban",
+      "habrían llegado",
+      "hubieran llegado",
+      "habrán llegado"
+     ],
+     "a": 3,
+     "e": "推测：将来完成时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "De haberlo sabido, ___ a verlos a Los Ángeles.",
+     "o": [
+      "habría ido",
+      "habré ido",
+      "iba",
+      "iré"
+     ],
+     "a": 0,
+     "e": "de + 完成时原形 = si lo hubiera sabido；主句条件完成时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "Pensé que a esa hora ya ___ el concierto.",
+     "o": [
+      "empezará",
+      "habrá empezado",
+      "habría empezado",
+      "empieza"
+     ],
+     "a": 2,
+     "e": "过去的推测：条件完成时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "CORTIS debutó en agosto de 2025 con BigHit Music y se presentó como un «equipo de jóvenes creadores»: sus cinco miembros —Martin, James, Juhoon, Seonghyeon y Keonho— participan en la composición, las letras y las coreografías.",
+    "En marzo de 2026 ganaron su primer premio en Estados Unidos, en los iHeartRadio Music Awards. En abril lanzaron su segundo mini álbum, «GREENGREEN», con la canción «REDRED», y en julio, solo once meses después de debutar, obtuvieron su primer gran premio en Corea. A finales de noviembre ya {0} cuatro grandes premios.",
+    "Muchos se preguntan qué {1} conseguido el grupo dentro de cinco años. Un crítico escribió que, si CORTIS no {2} las canciones ellos mismos, su ascenso no {3} tan rápido. Otro, en cambio, opinó que sin el respaldo de una gran agencia {4} mucho más difícil.",
+    "Mi hermano, que es fan desde el debut, tiene su propia teoría: «Para 2030, {5} su propio estudio y {6} canciones para otros artistas». Yo le dije que, con lo que trabajan, a lo mejor para entonces ya se {7} un descanso. Él se rio: «Si fueran a descansar, ya lo {8}».",
+    "Lo que sí parece seguro es que, dentro de unos años, nadie {9} olvidado cómo un grupo de cinco chicos se atrevió a «colorear fuera de las líneas»."
+   ],
+   "items": [
+    {
+     "o": [
+      "hubieran ganado",
+      "habrán ganado",
+      "ganarán",
+      "habían ganado"
+     ],
+     "a": 3,
+     "e": "过去某时之前已完成：过去完成时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "habría",
+      "habrá",
+      "ha",
+      "hubiera"
+     ],
+     "a": 1,
+     "e": "对将来的推测：将来完成时（届时将已取得什么）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "ha escrito",
+      "habría escrito",
+      "escribiera ya",
+      "hubiera escrito"
+     ],
+     "a": 3,
+     "e": "与过去事实相反：si + 虚拟式过去完成时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "habría sido",
+      "habrá sido",
+      "hubiera sido ya",
+      "es"
+     ],
+     "a": 0,
+     "e": "主句：条件完成时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "era",
+      "habría sido",
+      "habrá sido",
+      "fue"
+     ],
+     "a": 1,
+     "e": "与过去事实相反的假设结果：条件完成时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "habrían creado",
+      "crearon",
+      "crean",
+      "habrán creado"
+     ],
+     "a": 3,
+     "e": "para + 将来时间点：将来完成时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "escriben",
+      "habrían escrito",
+      "habrán escrito",
+      "escribieron"
+     ],
+     "a": 2,
+     "e": "与上一空并列：将来完成时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "habrán tomado",
+      "tomaron",
+      "toman",
+      "habrían tomado"
+     ],
+     "a": 0,
+     "e": "对将来的推测：将来完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "hacían",
+      "habrán hecho",
+      "harán",
+      "habrían hecho"
+     ],
+     "a": 3,
+     "e": "与现实相反的条件 + 条件完成时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "habría",
+      "ha",
+      "habrá",
+      "hubiera"
+     ],
+     "a": 2,
+     "e": "dentro de unos años + 将来完成时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "奖杯与舞台",
+     "imgQuery": "award trophy stage lights",
+     "body": [
+      "Pocas veces un grupo ha recorrido tanto camino en tan poco tiempo. En 2025, CORTIS acumuló premios a mejor artista nuevo dentro y fuera de Corea, y en marzo de 2026 recibió en Los Ángeles su primer galardón estadounidense.",
+      "Su segundo mini álbum, «GREENGREEN», lo consolidó. En julio de 2026, once meses después de su debut, el grupo ganó el premio a Grabación del Año en Seúl, y en los meses siguientes sumó grandes premios en algunas de las ceremonias más importantes del país.",
+      "Los miembros han explicado en varias ocasiones que estos reconocimientos tienen un significado especial porque las canciones nacen de su propio trabajo creativo."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde recibió el grupo su primer premio estadounidense?",
+       "o": [
+        "En Los Ángeles.",
+        "En Chicago.",
+        "En Seúl.",
+        "En Nueva York."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "recibió en Los Ángeles su primer galardón estadounidense",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué efecto tuvo «GREENGREEN»?",
+       "o": [
+        "No se publicó.",
+        "Fue un fracaso.",
+        "Consolidó al grupo.",
+        "Provocó su separación."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "lo consolidó",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Cuándo ganaron el premio a Grabación del Año?",
+       "o": [
+        "En diciembre de 2026.",
+        "En 2025.",
+        "En julio de 2026, once meses después del debut.",
+        "En marzo de 2026."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "En julio de 2026, once meses después de su debut",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Por qué son especiales los premios para los miembros?",
+       "o": [
+        "Porque son los primeros de HYBE.",
+        "Porque las canciones nacen de su propio trabajo creativo.",
+        "Porque son de oro.",
+        "Porque los votan sus familias."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "las canciones nacen de su propio trabajo creativo",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "未来预测",
+     "imgQuery": "crystal ball future forecast",
+     "body": [
+      "Predecir el futuro de un grupo musical es casi imposible. Si alguien hubiera intentado prever en 2015 cómo habría evolucionado la industria diez años después, difícilmente habría acertado: las plataformas de vídeo corto, la inteligencia artificial y las giras en estadios de grupos asiáticos habrían parecido ciencia ficción.",
+      "Aun así, los analistas se atreven con algunas hipótesis. Para 2030, afirman, la mayoría de los grupos habrán incorporado herramientas digitales en sus procesos creativos, y las barreras lingüísticas se habrán reducido todavía más gracias a la traducción automática.",
+      "Lo que nadie se atreve a predecir es qué canciones se habrán convertido en clásicos."
+     ],
+     "items": [
+      {
+       "s": "¿Por qué es casi imposible predecir el futuro de un grupo?",
+       "o": [
+        "Porque la industria cambia de forma imprevisible.",
+        "Porque los grupos son secretos.",
+        "Porque está prohibido.",
+        "Porque no hay datos."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "difícilmente habría acertado",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué habría parecido ciencia ficción en 2015?",
+       "o": [
+        "Las plataformas de vídeo corto y la IA, entre otras cosas.",
+        "La radio.",
+        "Los discos de vinilo.",
+        "Los conciertos."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "las plataformas de vídeo corto, la inteligencia artificial y las giras en estadios",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "Según los analistas, ¿qué habrá pasado para 2030?",
+       "o": [
+        "Los grupos habrán desaparecido.",
+        "Los grupos habrán incorporado herramientas digitales.",
+        "Solo habrá música en inglés.",
+        "Nadie escuchará música."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "la mayoría de los grupos habrán incorporado herramientas digitales",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué no se atreve a predecir nadie?",
+       "o": [
+        "El precio de las entradas.",
+        "El número de fans.",
+        "Qué canciones se habrán convertido en clásicos.",
+        "La edad de los artistas."
+       ],
+       "a": 2,
+       "e": "第三段。",
+       "ev": "qué canciones se habrán convertido en clásicos",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "年轻创作者",
+     "imgQuery": "young creators studio laptop",
+     "body": [
+      "Hace apenas unos años, para producir una canción profesional hacía falta un estudio caro y un equipo de técnicos. Hoy, muchos adolescentes componen en su habitación con un ordenador portátil y comparten sus creaciones en internet.",
+      "Esta democratización ha permitido que surjan talentos que, en otra época, habrían pasado desapercibidos. Algunos de los artistas más jóvenes de la industria empezaron precisamente así.",
+      "Sin embargo, los profesores de música advierten de que la tecnología no sustituye la formación: «Sin conocimientos de armonía y ritmo, muchos jóvenes habrían llegado mucho más lejos de lo que han llegado», opina uno de ellos."
+     ],
+     "items": [
+      {
+       "s": "¿Qué hacía falta antes para producir una canción profesional?",
+       "o": [
+        "Una guitarra.",
+        "Un estudio caro y técnicos.",
+        "Un móvil.",
+        "Nada."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "hacía falta un estudio caro y un equipo de técnicos",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué ha permitido la «democratización»?",
+       "o": [
+        "Que desaparezcan los estudios.",
+        "Que las canciones sean más caras.",
+        "Que surjan talentos que antes habrían pasado desapercibidos.",
+        "Que todos sean famosos."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "ha permitido que surjan talentos que, en otra época, habrían pasado desapercibidos",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué advierten los profesores de música?",
+       "o": [
+        "Que el K-pop es fácil.",
+        "Que la tecnología no sustituye la formación.",
+        "Que los ordenadores son caros.",
+        "Que nadie debe componer."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "la tecnología no sustituye la formación",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué expresa «habrían llegado mucho más lejos»?",
+       "o": [
+        "Una certeza sobre el futuro.",
+        "Un deseo presente.",
+        "Una orden.",
+        "Una hipótesis sobre el pasado."
+       ],
+       "a": 3,
+       "e": "条件完成时表示对过去的假设。",
+       "ev": "muchos jóvenes habrían llegado mucho más lejos",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Querido yo de 2036: Cuando leas esta carta, habrán pasado diez años. {0}",
+    "Para entonces, ya habrás terminado la universidad. {1}",
+    "Supongo que habrás viajado a Seúl al menos una vez. {2}",
+    "Quizá también habrás aprendido a tocar algún instrumento. {3}",
+    "Y, si no has conseguido todo lo que imaginabas, no te preocupes. {4}"
+   ],
+   "options": [
+    "Espero que hayas elegido una carrera que de verdad te guste, y no la que esperaban los demás.",
+    "Llevas años diciendo que lo harás, así que espero que por fin te hayas decidido.",
+    "Si no lo has hecho, ¿a qué esperas? Siempre decías que querías ver un concierto allí.",
+    "Nunca me ha gustado la música.",
+    "Lo importante es que hayas disfrutado del camino.",
+    "Las cartas al futuro están prohibidas en mi instituto.",
+    "Me pregunto cuántas cosas habrán cambiado en tu vida."
+   ],
+   "items": [
+    {
+     "a": 6,
+     "e": "开头：好奇十年后的变化。"
+    },
+    {
+     "a": 0,
+     "e": "与“大学毕业”呼应。"
+    },
+    {
+     "a": 2,
+     "e": "与“去过首尔”呼应。"
+    },
+    {
+     "a": 1,
+     "e": "与“学乐器”呼应。"
+    },
+    {
+     "a": 4,
+     "e": "安慰：享受过程。"
+    }
+   ],
+   "p": [
+    1,
+    3,
+    2,
+    6,
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "habrá",
+    "habrán",
+    "habrás",
+    "habría",
+    "habrían",
+    "habríamos",
+    "habremos",
+    "habré",
+    "hubiera",
+    "hubieras"
+   ],
+   "items": [
+    {
+     "s": "Para el viernes, ya ___ (yo) terminado el trabajo.",
+     "a": [
+      "habré"
+     ]
+    },
+    {
+     "s": "Si me lo ___ (tú) dicho antes, te habría ayudado.",
+     "a": [
+      "hubieras"
+     ]
+    },
+    {
+     "s": "¿Dónde están las llaves? Las ___ dejado mi hermano en el coche.",
+     "a": [
+      "habrá"
+     ]
+    },
+    {
+     "s": "Con más tiempo, ___ (nosotros) visitado el museo.",
+     "a": [
+      "habríamos"
+     ]
+    },
+    {
+     "s": "Dentro de un año, mis padres ___ cumplido veinte años de casados.",
+     "a": [
+      "habrán"
+     ]
+    },
+    {
+     "s": "Yo en tu lugar ___ pedido perdón.",
+     "a": [
+      "habría"
+     ]
+    },
+    {
+     "s": "Para cuando llegues, ya ___ (tú) olvidado todo esto.",
+     "a": [
+      "habrás"
+     ]
+    },
+    {
+     "s": "Mis amigos ___ venido, pero tenían examen.",
+     "a": [
+      "habrían"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Pablo tiene dieciocho años y produce música en su habitación desde los catorce. Empezó usando una aplicación gratuita en el móvil y, con el tiempo, ahorró para comprarse un teclado y unos auriculares profesionales.",
+    "Hace un año subió una de sus canciones a internet y, para su sorpresa, una pequeña discográfica se puso en contacto con él. «Si no la hubiera publicado, nunca me habrían descubierto», reconoce.",
+    "Ahora estudia Producción Musical y tiene un objetivo claro: «Para cuando termine la carrera, habré lanzado mi primer EP». Su madre, que al principio dudaba, ahora es su mayor apoyo.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Cómo empezó Pablo a producir música?",
+     "a": "Usando una aplicación gratuita en el móvil."
+    },
+    {
+     "s": "¿Qué pasó cuando subió una canción a internet?",
+     "a": "Una pequeña discográfica se puso en contacto con él."
+    },
+    {
+     "s": "¿Qué habría pasado si no la hubiera publicado?",
+     "a": "Nunca lo habrían descubierto."
+    },
+    {
+     "s": "¿Qué objetivo tiene para cuando termine la carrera?",
+     "a": "Haber lanzado su primer EP."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "请写一篇短文,想象十年后的你,内容包括:<br>(1) 到那时你将已经完成哪些事(用将来完成时);<br>(2) 回顾过去,哪件事如果当初做法不同,结果会不一样(用条件完成时);<br>(3) 你现在为此做的准备。<br>请至少使用三个将来完成时和两个条件完成时。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Dentro de diez años",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "将来完成时",
+   "q": "1、2、5、7、10、11、13、16、17、22、23、24、25、43、45、47、49",
+   "r": "habré, habrás, habrá… + 过去分词：将来某时前已完成（para 2030 habrán…）；对过去的推测（se habrá quedado dormido）。",
+   "l": []
+  },
+  {
+   "t": "条件完成时",
+   "q": "3、4、6、8、9、12、14、15、19、20、44、46、48、50",
+   "r": "habría… + 过去分词：与过去事实相反的结果（si hubieran…, habrían…）；过去视角的将来完成；对过去的建议（yo habría…）。",
+   "l": []
+  },
+  {
+   "t": "de + 完成时原形",
+   "q": "14",
+   "r": "De haberlo sabido = Si lo hubiera sabido。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el ascenso",
+   "n.m.",
+   "上升，崛起"
+  ],
+  [
+   "el respaldo",
+   "n.m.",
+   "支持"
+  ],
+  [
+   "atreverse a",
+   "v.",
+   "敢于"
+  ],
+  [
+   "colorear",
+   "v.",
+   "涂色"
+  ],
+  [
+   "recorrer",
+   "v.",
+   "走过"
+  ],
+  [
+   "el galardón",
+   "n.m.",
+   "奖项"
+  ],
+  [
+   "consolidar",
+   "v.",
+   "巩固"
+  ],
+  [
+   "el reconocimiento",
+   "n.m.",
+   "认可"
+  ],
+  [
+   "predecir",
+   "v.",
+   "预测"
+  ],
+  [
+   "prever",
+   "v.",
+   "预见"
+  ],
+  [
+   "acertar",
+   "v.",
+   "猜中，做对"
+  ],
+  [
+   "la hipótesis",
+   "n.f.",
+   "假设"
+  ],
+  [
+   "la democratización",
+   "n.f.",
+   "大众化"
+  ],
+  [
+   "pasar desapercibido",
+   "短语",
+   "不被注意"
+  ],
+  [
+   "la armonía",
+   "n.f.",
+   "和声；和谐"
+  ],
+  [
+   "la discográfica",
+   "n.f.",
+   "唱片公司"
+  ]
+ ],
+ "ver": 2,
+ "les": 2,
+ "li": 2
+}

@@ -1,0 +1,989 @@
+{
+ "id": "b1-10",
+ "level": "B1",
+ "no": 3,
+ "title": "包上恩：从《装腔启示录》到《炽夏》",
+ "theme": "明星",
+ "focus": "过去完成时",
+ "minutes": 90,
+ "units": [
+  "b1-06",
+  "b1-02",
+  "b1-01"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Cuando llegué al cine, la película ya ___.",
+     "o": [
+      "empezaba",
+      "ha empezado",
+      "había empezado",
+      "empezó"
+     ],
+     "a": 2,
+     "e": "过去某时之前已完成：过去完成时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "Antes de 2023, Bao Shangen ya ___ en varias series.",
+     "o": [
+      "había trabajado",
+      "trabaje",
+      "trabajó ya",
+      "ha trabajado"
+     ],
+     "a": 0,
+     "e": "antes de + 过去时间点 → 过去完成时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Nunca ___ una serie tan emocionante hasta que vi «炽夏».",
+     "o": [
+      "he visto",
+      "vi",
+      "había visto",
+      "veía"
+     ],
+     "a": 2,
+     "e": "nunca + 过去完成时：“在那之前从未……”。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Me dijo que ya ___ la novela original.",
+     "o": [
+      "leyó",
+      "ha leído",
+      "había leído",
+      "leía"
+     ],
+     "a": 2,
+     "e": "转述中的“之前已读”。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Cuando la conocí, ella ya ___ en la universidad.",
+     "o": [
+      "había terminado sus estudios",
+      "terminó sus estudios",
+      "terminaba sus estudios",
+      "ha terminado sus estudios"
+     ],
+     "a": 0,
+     "e": "过去之前的过去。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "No pude entrar porque ___ las llaves en casa.",
+     "o": [
+      "me dejo",
+      "me había dejado",
+      "me dejaré",
+      "me he dejado"
+     ],
+     "a": 1,
+     "e": "原因发生在“不能进”之前。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "Los fans estaban felices porque la serie ___ un gran éxito.",
+     "o": [
+      "tendrá",
+      "tenga",
+      "ha tenido",
+      "había tenido"
+     ],
+     "a": 3,
+     "e": "过去完成时表示先于过去状态的事。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "¿___ (tú) estado alguna vez en Hengdian antes de aquel viaje?",
+     "o": [
+      "Habrías",
+      "Habías",
+      "Has",
+      "Hayas"
+     ],
+     "a": 1,
+     "e": "询问“在那次旅行之前”：habías estado。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Cuando empezó el segundo episodio, mi hermana ya se ___.",
+     "o": [
+      "durmió",
+      "dormía",
+      "ha dormido",
+      "había dormido"
+     ],
+     "a": 3,
+     "e": "dormirse 的过去完成时：se había dormido。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "El director dijo que nunca ___ con una actriz tan joven.",
+     "o": [
+      "trabajará",
+      "había trabajado",
+      "trabajó",
+      "trabaje"
+     ],
+     "a": 1,
+     "e": "转述 + 过去完成时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Hasta ese día, nosotros no ___ de ella.",
+     "o": [
+      "oímos hablar",
+      "oiremos",
+      "hemos oído",
+      "habíamos oído hablar"
+     ],
+     "a": 3,
+     "e": "hasta ese día + 过去完成时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Ella se puso a llorar porque alguien le ___ una carta preciosa.",
+     "o": [
+      "había escrito",
+      "escribía",
+      "escribirá",
+      "escriba"
+     ],
+     "a": 0,
+     "e": "escribir 的过去分词不规则：escrito。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Cuando volvimos, alguien ya ___ la ventana.",
+     "o": [
+      "había abierto",
+      "había abrido",
+      "abrió",
+      "ha abierto"
+     ],
+     "a": 0,
+     "e": "abrir → abierto（不规则）。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Ya ___ (yo) la cena cuando llamaste.",
+     "o": [
+      "hice",
+      "había hacido",
+      "hago",
+      "había hecho"
+     ],
+     "a": 3,
+     "e": "hacer → hecho（不规则）。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Le pregunté si ___ el final de la serie.",
+     "o": [
+      "vio ya",
+      "había veído",
+      "vea",
+      "había visto"
+     ],
+     "a": 3,
+     "e": "ver → visto（不规则）。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "Bao Shangen es una actriz china que nació en mayo de 2002 y debutó como actriz en 2021. En 2023 se hizo más conocida con «装腔启示录», donde interpretaba a la mejor amiga de la protagonista. Hasta entonces, muy poca gente {0} de ella.",
+    "Ese mismo año apareció en el Festival de Cine de Busan con un vestido blanco. Sus fotos se compartieron millones de veces, y muchos se preguntaron quién era aquella chica que {1} a todo el mundo.",
+    "Más tarde protagonizó «韶华若锦» junto a Song Weilong, una historia de amor en la que los protagonistas se casan por un contrato. Cuando la serie llegó a Netflix, Bao ya {2} su propio estilo: natural, alegre y muy expresivo.",
+    "En junio de 2026 se estrenó «炽夏», en Mango TV y Netflix, con Zhou Keyu. En la serie, Bao interpreta a Zhou Wan, una estudiante brillante que, años después de separarse de su primer amor, lo vuelve a encontrar en el trabajo. Muchos espectadores comentaron que nunca la {3} tan madura.",
+    "Mi prima me contó que, antes de ver «炽夏», ya {4} la novela original, «坠落», y que {5} llorado mucho con ella. Me dijo que por eso {6} miedo de que la serie la decepcionara. Pero cuando terminó el primer episodio, ya se {7} de la actriz. «Nunca {8} a alguien tan perfecto para un papel», me dijo. Yo todavía no la he visto, pero después de lo que me {9}, ¡tengo muchas ganas!"
+   ],
+   "items": [
+    {
+     "o": [
+      "ha oído hablar",
+      "oyó hablar",
+      "había oído hablar",
+      "oiga hablar"
+     ],
+     "a": 2,
+     "e": "hasta entonces + 过去完成时。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "había sorprendido",
+      "sorprende",
+      "ha sorprendido",
+      "sorprenda"
+     ],
+     "a": 0,
+     "e": "在“人们好奇”之前已经惊艳了大家。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "ha encontrado",
+      "había encontrado",
+      "encontró",
+      "encuentra"
+     ],
+     "a": 1,
+     "e": "cuando… ya + 过去完成时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "vean",
+      "han visto",
+      "habían visto",
+      "vieron"
+     ],
+     "a": 2,
+     "e": "nunca + 过去完成时（转述）。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "lea",
+      "leyó",
+      "había leído",
+      "ha leído"
+     ],
+     "a": 2,
+     "e": "antes de + 过去完成时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "haya",
+      "hubo",
+      "había",
+      "ha"
+     ],
+     "a": 2,
+     "e": "与上一空并列：había llorado。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "tuvo",
+      "tendrá",
+      "tenía",
+      "tiene"
+     ],
+     "a": 2,
+     "e": "过去的状态：未完成过去时。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "había enamorado",
+      "enamora",
+      "ha enamorado",
+      "enamoró"
+     ],
+     "a": 0,
+     "e": "cuando terminó…, ya se había enamorado。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "he visto",
+      "había visto",
+      "vi",
+      "veré"
+     ],
+     "a": 1,
+     "e": "原话 Nunca había visto…：在那之前从未见过。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "contó",
+      "contaba",
+      "ha contado",
+      "contará"
+     ],
+     "a": 0,
+     "e": "叙述过去具体动作：简单过去时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "夏日校园",
+     "imgQuery": "summer school campus youth",
+     "body": [
+      "«炽夏» se estrenó el 16 de junio de 2026 en Mango TV y Netflix. Tiene 29 episodios y está basada en la novela «坠落». La protagonizan Bao Shangen y Zhou Keyu, dos actores que nacieron el mismo año, en 2002.",
+      "La historia comienza en el instituto: Zhou Wan, una chica de familia humilde que vive con su abuela, se acerca a Lu Xixiao, un chico rebelde de familia rica. Al principio lo hace por una razón práctica, pero poco a poco se enamoran. Un malentendido los separa y, años después, se reencuentran en el trabajo.",
+      "El director, Hsu Chao-jen, ya había ganado premios importantes en Taiwán antes de dirigir esta serie."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde se estrenó «炽夏»?",
+       "o": [
+        "En Youku.",
+        "En Mango TV y Netflix.",
+        "En Tencent Video.",
+        "En iQiyi."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "se estrenó el 16 de junio de 2026 en Mango TV y Netflix",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué tienen en común los dos protagonistas?",
+       "o": [
+        "Estudiaron juntos.",
+        "Nacieron el mismo año.",
+        "Son de Taiwán.",
+        "Son hermanos."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "dos actores que nacieron el mismo año",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué los separa en la historia?",
+       "o": [
+        "Un malentendido.",
+        "Una enfermedad.",
+        "Un viaje.",
+        "Una guerra."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "Un malentendido los separa",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué sabemos del director?",
+       "o": [
+        "Es de Corea.",
+        "Era su primera serie.",
+        "Ya había ganado premios importantes.",
+        "Es actor."
+       ],
+       "a": 2,
+       "e": "第三段。",
+       "ev": "ya había ganado premios importantes en Taiwán",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "电影节红毯",
+     "imgQuery": "film festival red carpet night",
+     "body": [
+      "El Festival Internacional de Cine de Busan, en Corea del Sur, es uno de los más importantes de Asia. Se celebra cada otoño desde 1996 y en él se presentan películas de todo el mundo.",
+      "Muchos actores jóvenes han vivido allí momentos decisivos. En 2023, por ejemplo, Bao Shangen participó como invitada para entregar un premio. Aunque ya había trabajado en varias series, para mucha gente fue la primera vez que la veían. Esa noche, sus fotos se compartieron por todas partes.",
+      "Para los actores, estos festivales son una oportunidad para darse a conocer fuera de su país."
+     ],
+     "items": [
+      {
+       "s": "¿Desde cuándo se celebra el festival de Busan?",
+       "o": [
+        "Desde 1996.",
+        "Desde 2006.",
+        "Desde 1986.",
+        "Desde 2023."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "Se celebra cada otoño desde 1996",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué hizo Bao Shangen en el festival de 2023?",
+       "o": [
+        "Cantó.",
+        "Entregó un premio como invitada.",
+        "Ganó un premio.",
+        "Presentó su película."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "participó como invitada para entregar un premio",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Era Bao una actriz sin experiencia en ese momento?",
+       "o": [
+        "Sí, era estudiante.",
+        "Sí, era su primer trabajo.",
+        "No se dice.",
+        "No, ya había trabajado en varias series."
+       ],
+       "a": 3,
+       "e": "第二段。",
+       "ev": "ya había trabajado en varias series",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "Según el texto, ¿para qué sirven estos festivales?",
+       "o": [
+        "Para darse a conocer fuera de su país.",
+        "Para descansar.",
+        "Para vender entradas.",
+        "Para estudiar coreano."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "una oportunidad para darse a conocer fuera de su país",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "重逢",
+     "imgQuery": "reunion old friends station",
+     "body": [
+      "Muchas series y novelas cuentan historias de reencuentros: dos personas que se habían conocido de jóvenes se vuelven a ver años después. ¿Por qué nos gustan tanto estas historias?",
+      "Según una profesora de literatura, la clave está en el tiempo. «Cuando dos personajes se reencuentran, el lector compara quiénes eran y quiénes son ahora. Ve lo que había pasado entre ellos y lo que han aprendido», explica.",
+      "Además, estas historias nos hacen pensar en nuestras propias vidas: en las amistades que habíamos dejado atrás o en las palabras que nunca dijimos. Quizá por eso emocionan tanto."
+     ],
+     "items": [
+      {
+       "s": "¿De qué tratan las historias de reencuentros?",
+       "o": [
+        "De viajes en el tiempo.",
+        "De personas que se vuelven a ver después de años.",
+        "De personas que se conocen por primera vez.",
+        "De familias grandes."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "dos personas que se habían conocido de jóvenes se vuelven a ver años después",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "Según la profesora, ¿cuál es la clave?",
+       "o": [
+        "El dinero.",
+        "La música.",
+        "El lugar.",
+        "El tiempo."
+       ],
+       "a": 3,
+       "e": "第二段。",
+       "ev": "la clave está en el tiempo",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué compara el lector?",
+       "o": [
+        "Dos novelas.",
+        "Dos países.",
+        "Los precios.",
+        "Quiénes eran y quiénes son los personajes."
+       ],
+       "a": 3,
+       "e": "第二段。",
+       "ev": "compara quiénes eran y quiénes son ahora",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿Por qué nos emocionan estas historias, según el último párrafo?",
+       "o": [
+        "Porque tienen finales tristes.",
+        "Porque son reales.",
+        "Porque son cortas.",
+        "Porque nos hacen pensar en nuestras vidas."
+       ],
+       "a": 3,
+       "e": "第三段。",
+       "ev": "estas historias nos hacen pensar en nuestras propias vidas",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "El sábado pasado fue un día desastroso. Mis amigas y yo habíamos planeado ir al estreno de una película china en el cine del centro. {0}",
+    "Primero, me desperté tarde porque no había puesto la alarma. {1} Corrí a la parada, pero el autobús ya había pasado.",
+    "Cuando por fin llegué al cine, mis amigas ya habían entrado. {2} Tuve que esperar en la puerta hasta que una de ellas salió a buscarme.",
+    "Además, al sentarme me di cuenta de que me había olvidado las gafas en casa. {3}",
+    "Lo mejor del día fue al salir: la actriz principal había venido por sorpresa a saludar al público. {4} ¡Al final, el día no fue tan malo!"
+   ],
+   "options": [
+    "Nadie nos había dicho que iba a estar allí.",
+    "Yo no tenía mi entrada, porque la había comprado mi amiga Lucía.",
+    "El cine había cerrado hacía años.",
+    "Nunca me han gustado las películas.",
+    "Llevábamos semanas esperando ese día.",
+    "La noche anterior me había acostado a las dos viendo vídeos.",
+    "Vi toda la película un poco borrosa."
+   ],
+   "items": [
+    {
+     "a": 4,
+     "e": "“我们早就计划好了”→ 期待已久。"
+    },
+    {
+     "a": 5,
+     "e": "解释为什么没设闹钟/起晚。"
+    },
+    {
+     "a": 1,
+     "e": "解释为什么只能在门口等。"
+    },
+    {
+     "a": 6,
+     "e": "忘带眼镜的结果。"
+    },
+    {
+     "a": 0,
+     "e": "与“女主角突然到场”呼应。"
+    }
+   ],
+   "p": [
+    4,
+    2,
+    5,
+    6,
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "ver",
+    "escribir",
+    "hacer",
+    "volver",
+    "decir",
+    "poner",
+    "abrir",
+    "romper",
+    "estar",
+    "salir"
+   ],
+   "items": [
+    {
+     "s": "Cuando llegué, mi madre ya había ___ la cena.",
+     "a": [
+      "hecho"
+     ]
+    },
+    {
+     "s": "Nunca había ___ una serie tan bonita.",
+     "a": [
+      "visto"
+     ]
+    },
+    {
+     "s": "Me dijo que había ___ una canción para mí.",
+     "a": [
+      "escrito"
+     ]
+    },
+    {
+     "s": "Ellos ya habían ___ de vacaciones cuando los llamé.",
+     "a": [
+      "vuelto"
+     ]
+    },
+    {
+     "s": "¿Quién había ___ el vaso?",
+     "a": [
+      "roto"
+     ]
+    },
+    {
+     "s": "Alguien había ___ la televisión muy alta.",
+     "a": [
+      "puesto"
+     ]
+    },
+    {
+     "s": "Me di cuenta de que no había ___ la verdad.",
+     "a": [
+      "dicho"
+     ]
+    },
+    {
+     "s": "Antes de ese viaje, nunca había ___ en el extranjero.",
+     "a": [
+      "estado"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Marina tiene diecisiete años y quiere ser actriz. El verano pasado se presentó a un casting para una serie juvenil. Antes de ir, había ensayado su texto durante semanas delante del espejo y había visto decenas de entrevistas de actrices jóvenes, entre ellas algunas de Bao Shangen.",
+    "El día del casting estaba tan nerviosa que se le olvidó una frase. Pensó que lo había estropeado todo. Sin embargo, la directora le dijo que le había gustado mucho su naturalidad y le pidió que volviera la semana siguiente.",
+    "Al final no consiguió el papel principal, pero sí uno secundario. «Nunca había estado en un rodaje de verdad. Aprendí más en un mes que en un año de clases», dice.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Qué hizo Marina el verano pasado?",
+     "a": "Se presentó a un casting para una serie juvenil."
+    },
+    {
+     "s": "¿Cómo se había preparado?",
+     "a": "Había ensayado su texto delante del espejo y había visto entrevistas de actrices."
+    },
+    {
+     "s": "¿Qué le pasó el día del casting?",
+     "a": "Se le olvidó una frase porque estaba muy nerviosa."
+    },
+    {
+     "s": "¿Qué papel consiguió al final?",
+     "a": "Un papel secundario."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "请讲述一次让你印象深刻的经历(比如第一次看演唱会、第一次见到偶像、一次难忘的旅行)。内容包括:<br>(1) 发生在什么时候、在哪里;<br>(2) 在那之前你已经做了哪些准备或发生了什么;<br>(3) 当时发生了什么,你的感受。<br>请至少使用四个过去完成时(había + 过去分词),并结合简单过去时和未完成过去时。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Un día que nunca olvidaré",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "过去完成时的构成",
+   "q": "全卷",
+   "r": "había, habías, había, habíamos, habíais, habían + 过去分词；不规则分词：hecho, visto, escrito, dicho, puesto, vuelto, abierto, roto。",
+   "l": []
+  },
+  {
+   "t": "“过去的过去”",
+   "q": "1、2、5、6、7、9、16–18、37–42",
+   "r": "两个过去动作中更早的一个用过去完成时：Cuando llegué, la película ya había empezado。",
+   "l": []
+  },
+  {
+   "t": "nunca / ya / todavía no + 过去完成时",
+   "q": "3、11、19、24、48",
+   "r": "Nunca había visto… = 在那之前从未见过。",
+   "l": []
+  },
+  {
+   "t": "转述中的过去完成时",
+   "q": "4、10、15、19–25",
+   "r": "Me dijo que ya había leído la novela。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "debutar",
+   "v.",
+   "出道",
+   "Debutó en 2021."
+  ],
+  [
+   "hacerse conocido/a",
+   "短语",
+   "出名",
+   "Se hizo más conocida."
+  ],
+  [
+   "el contrato",
+   "n.m.",
+   "合同",
+   "Se casan por un contrato."
+  ],
+  [
+   "expresivo, -a",
+   "adj.",
+   "富有表现力的",
+   "Un estilo muy expresivo."
+  ],
+  [
+   "maduro, -a",
+   "adj.",
+   "成熟的",
+   "Nunca la habían visto tan madura."
+  ],
+  [
+   "decepcionar",
+   "v.",
+   "使失望",
+   "Tenía miedo de que la decepcionara."
+  ],
+  [
+   "enamorarse de",
+   "v.",
+   "爱上",
+   "Se había enamorado de la actriz."
+  ],
+  [
+   "rebelde",
+   "adj.",
+   "叛逆的",
+   "Un chico rebelde."
+  ],
+  [
+   "el malentendido",
+   "n.m.",
+   "误会",
+   "Un malentendido los separa."
+  ],
+  [
+   "reencontrarse",
+   "v.",
+   "重逢",
+   "Se reencuentran en el trabajo."
+  ],
+  [
+   "darse a conocer",
+   "短语",
+   "让人认识自己",
+   "Darse a conocer fuera."
+  ],
+  [
+   "desanimarse",
+   "v.",
+   "灰心",
+   "No se desanimó."
+  ],
+  [
+   "la constancia",
+   "n.f.",
+   "坚持",
+   "Un ejemplo de constancia."
+  ],
+  [
+   "borroso, -a",
+   "adj.",
+   "模糊的",
+   "Vi la película borrosa."
+  ]
+ ],
+ "ver": 2,
+ "les": 1,
+ "li": 3
+}

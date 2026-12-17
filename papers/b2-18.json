@@ -1,0 +1,986 @@
+{
+ "id": "b2-18",
+ "level": "B2",
+ "no": 18,
+ "title": "Rosé «APT.»：一首歌与 K-pop 的世界",
+ "theme": "女团",
+ "focus": "B2 综合复习：虚拟式、条件句、被动、间接引语、连接词",
+ "minutes": 90,
+ "units": [
+  "b2-11",
+  "b2-10",
+  "b2-07",
+  "b2-09"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "«APT.» ___ el 18 de octubre de 2024.",
+     "o": [
+      "se lanzaron",
+      "fue lanzada",
+      "lanzó",
+      "fue lanzado por"
+     ],
+     "a": 1,
+     "e": "被动：la canción → lanzada。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Nadie imaginaba que una canción inspirada en un juego de bebida coreano ___ tanto éxito.",
+     "o": [
+      "tendrá",
+      "tenga",
+      "tiene",
+      "tuviera"
+     ],
+     "a": 3,
+     "e": "主句过去 + 否定/不确定 → 虚拟式过去时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Si Rosé no ___ grabado la canción con Bruno Mars, quizá no habría llegado tan lejos.",
+     "o": [
+      "habría",
+      "había",
+      "hubiera",
+      "haya"
+     ],
+     "a": 2,
+     "e": "与过去事实相反：si + 虚拟式过去完成时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Rosé contó que la idea ___ de un juego que jugaba con sus amigos.",
+     "o": [
+      "surgiera",
+      "surja",
+      "surgirá",
+      "había surgido"
+     ],
+     "a": 3,
+     "e": "间接引语：过去完成时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Es increíble que una canción en parte coreana ___ el top 5 del Hot 100.",
+     "o": [
+      "alcanzó",
+      "alcanzara",
+      "alcanza",
+      "alcanzará"
+     ],
+     "a": 1,
+     "e": "价值判断 + 过去事件：虚拟式过去时（或现在完成时虚拟式）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "___ que la escuché, no he podido sacármela de la cabeza.",
+     "o": [
+      "Desde",
+      "Cuando",
+      "Hace",
+      "Lleva"
+     ],
+     "a": 0,
+     "e": "desde que：自从。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Aunque ___ el coreano, cualquiera puede cantar el estribillo.",
+     "o": [
+      "no hablará",
+      "no se hablaba",
+      "no se hable",
+      "no hablaba"
+     ],
+     "a": 2,
+     "e": "aunque + 虚拟式：假设情况。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "La canción ___ nominada a tres premios Grammy.",
+     "o": [
+      "había",
+      "estuvo",
+      "fue",
+      "se"
+     ],
+     "a": 2,
+     "e": "ser + 过去分词。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Me dijo que ___ el vídeo más de cien veces.",
+     "o": [
+      "había visto",
+      "haya visto",
+      "vería",
+      "viera"
+     ],
+     "a": 0,
+     "e": "间接引语：过去完成时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "Ojalá Rosé ___ a España algún día.",
+     "o": [
+      "vendrá",
+      "viene",
+      "vino",
+      "venga"
+     ],
+     "a": 3,
+     "e": "ojalá + 虚拟式现在时：可能实现的愿望。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Cuando ___ el próximo álbum, haré una fiesta.",
+     "o": [
+      "saldrá",
+      "salga",
+      "sale",
+      "salió"
+     ],
+     "a": 1,
+     "e": "将来时间从句：cuando + 虚拟式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Es la primera artista de K-pop ___ nominada en las categorías generales de los Grammy.",
+     "o": [
+      "donde",
+      "que ha sido",
+      "lo cual",
+      "cuya"
+     ],
+     "a": 1,
+     "e": "关系从句：la primera artista que…",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "El juego, ___ nombre da título a la canción, es muy popular en Corea.",
+     "o": [
+      "el cual",
+      "que su",
+      "cuyo",
+      "cuya"
+     ],
+     "a": 2,
+     "e": "cuyo nombre。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "Por mucho que la ___, no me canso de ella.",
+     "o": [
+      "escuche",
+      "escuchara",
+      "escuchaba",
+      "escucharé"
+     ],
+     "a": 0,
+     "e": "por mucho que + 虚拟式（假设/泛指）。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "La canción estuvo quince semanas en el número 1 de la lista Global Excl. US; ___, batió un récord.",
+     "o": [
+      "por consiguiente",
+      "aunque",
+      "puesto que",
+      "dado que"
+     ],
+     "a": 0,
+     "e": "结果：por consiguiente。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "El 18 de octubre de 2024, Rosé, integrante de BLACKPINK, publicó «APT.», una colaboración con el cantante estadounidense Bruno Mars. La canción {0} inspirada en un juego de bebida muy popular en Corea, y su estribillo, pegadizo y fácil de repetir, se hizo viral en pocos días.",
+    "Pocos esperaban que una canción con una palabra coreana en el título {1} tan lejos. Debutó en el número 8 del Billboard Hot 100 y más tarde llegó al número 5, la posición más alta {2} alcanzada por una artista femenina de K-pop en esa lista. Además, pasó quince semanas en el número 1 de la lista Billboard Global Excl. US, {3} superó el récord que hasta entonces tenía Mariah Carey.",
+    "El éxito no se detuvo ahí. La canción ganó el premio a la Canción del Año en los MTV VMAs y {4} nominada a tres Grammy, entre ellos Grabación del Año y Canción del Año. Rosé se convirtió así en la primera artista de K-pop nominada en las categorías generales de estos premios, y el 1 de febrero de 2026 {5} la ceremonia junto a Bruno Mars.",
+    "Muchos expertos opinan que, si la canción no {6} combinado el pop occidental con un elemento tan coreano, probablemente no {7} el mismo impacto. «Es la prueba de que no hace falta renunciar a la propia cultura para conquistar el mundo», declaró un crítico.",
+    "Mi profesora de español nos pidió que {8} una canción para analizar en clase, y yo elegí «APT.». Cuando terminé la presentación, me dijo que nunca {9} a toda la clase cantar a la vez."
+   ],
+   "items": [
+    {
+     "o": [
+      "fue",
+      "es",
+      "ha",
+      "está"
+     ],
+     "a": 3,
+     "e": "estar + 过去分词：状态（inspirada en）。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "llegó",
+      "llega",
+      "llegara",
+      "llegará"
+     ],
+     "a": 2,
+     "e": "esperar（过去，否定含义）+ 虚拟式过去时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "siempre",
+      "jamás",
+      "nunca no",
+      "ya"
+     ],
+     "a": 1,
+     "e": "la posición más alta jamás alcanzada.",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "con lo cual",
+      "cuyo",
+      "sin que",
+      "por lo que no"
+     ],
+     "a": 0,
+     "e": "con lo cual = 因此（指代前句）。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "había",
+      "estuvo",
+      "se",
+      "fue"
+     ],
+     "a": 3,
+     "e": "被动：fue nominada。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "abrió",
+      "abra",
+      "abría",
+      "había abierto"
+     ],
+     "a": 0,
+     "e": "一次性过去事件：简单过去时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "habría",
+      "había",
+      "haya",
+      "hubiera"
+     ],
+     "a": 3,
+     "e": "si + 虚拟式过去完成时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "haya tenido",
+      "tenía",
+      "habría tenido",
+      "tuvo"
+     ],
+     "a": 2,
+     "e": "主句：条件完成时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "elegiremos",
+      "elijamos",
+      "eligiéramos",
+      "elegimos"
+     ],
+     "a": 2,
+     "e": "pedir（过去）+ que + 虚拟式过去时。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "había visto",
+      "vio",
+      "viera",
+      "ha visto"
+     ],
+     "a": 0,
+     "e": "间接引语：过去完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "颁奖典礼舞台",
+     "imgQuery": "award ceremony stage lights",
+     "body": [
+      "Lanzada el 18 de octubre de 2024, «APT.» fue el resultado de la colaboración entre Rosé y Bruno Mars. La canción, inspirada en un juego de bebida coreano, combinaba un ritmo pop-rock muy enérgico con un estribillo fácil de cantar.",
+      "En el Billboard Hot 100 debutó en el número 8 y alcanzó después el número 5, la posición más alta jamás conseguida por una artista femenina de K-pop. En total permaneció cuarenta y cinco semanas en esa lista. Además, estuvo quince semanas en el número 1 de la lista Global Excl. US, con lo cual superó el récord de Mariah Carey.",
+      "La canción fue nominada a tres Grammy, entre ellos Grabación del Año y Canción del Año, y en la ceremonia del 1 de febrero de 2026, Rosé y Bruno Mars se encargaron de abrir la gala."
+     ],
+     "items": [
+      {
+       "s": "¿En qué se inspiró la canción?",
+       "o": [
+        "En un juego de bebida coreano.",
+        "En una novela.",
+        "En una película.",
+        "En un viaje."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "inspirada en un juego de bebida coreano",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Cuál fue la posición más alta de la canción en el Hot 100?",
+       "o": [
+        "La 15.",
+        "La 8.",
+        "La 1.",
+        "La 5."
+       ],
+       "a": 3,
+       "e": "第二段。",
+       "ev": "alcanzó después el número 5",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "¿Cuántas semanas permaneció en el Hot 100?",
+       "o": [
+        "8.",
+        "15.",
+        "45.",
+        "5."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "permaneció cuarenta y cinco semanas en esa lista",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué hicieron Rosé y Bruno Mars en la ceremonia de los Grammy de 2026?",
+       "o": [
+        "Presentaron un premio.",
+        "No asistieron.",
+        "Cerraron la gala.",
+        "Abrieron la gala."
+       ],
+       "a": 3,
+       "e": "第三段。",
+       "ev": "se encargaron de abrir la gala",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "全球音乐流动",
+     "imgQuery": "global music streaming world map",
+     "body": [
+      "Hace veinte años habría sido difícil imaginar que canciones en coreano sonaran en las radios de medio mundo. Hoy, gracias a las plataformas de streaming y a las redes sociales, una canción puede volverse viral en varios continentes en cuestión de días.",
+      "Según algunos estudiosos, el éxito global del K-pop no se explica solo por la música, sino también por un modelo de producción que cuida cada detalle: las coreografías, la estética de los vídeos y la relación con los fans en internet.",
+      "Otros, sin embargo, advierten de que la presión sobre los artistas es enorme y de que la industria debe garantizar que su salud física y mental esté protegida. En definitiva, el desafío del K-pop es seguir creciendo sin olvidar a las personas que lo hacen posible."
+     ],
+     "items": [
+      {
+       "s": "¿Qué habría sido difícil imaginar hace veinte años?",
+       "o": [
+        "Que la gente escuchara música.",
+        "Que existiera internet.",
+        "Que canciones en coreano sonaran en medio mundo.",
+        "Que existieran las radios."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "habría sido difícil imaginar que canciones en coreano sonaran",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "Según algunos estudiosos, ¿qué explica el éxito del K-pop además de la música?",
+       "o": [
+        "La publicidad en televisión.",
+        "Un modelo de producción que cuida cada detalle.",
+        "Los precios bajos.",
+        "La suerte."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "un modelo de producción que cuida cada detalle",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿De qué advierten otros?",
+       "o": [
+        "De que la música es aburrida.",
+        "De la enorme presión sobre los artistas.",
+        "De que no hay fans.",
+        "De que el streaming desaparecerá."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "la presión sobre los artistas es enorme",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Cuál es, según el texto, el desafío del K-pop?",
+       "o": [
+        "Vender más discos.",
+        "Cantar solo en inglés.",
+        "Dejar las giras.",
+        "Crecer sin olvidar a las personas que lo hacen posible."
+       ],
+       "a": 3,
+       "e": "第三段。",
+       "ev": "seguir creciendo sin olvidar a las personas que lo hacen posible",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "语言学习与流行文化",
+     "imgQuery": "language learning pop culture notebook",
+     "body": [
+      "Cada vez más jóvenes empiezan a estudiar una lengua extranjera gracias a la música, las series o los videojuegos. Varias aplicaciones de idiomas han observado que el interés por el coreano aumentó notablemente en los últimos años, en paralelo al éxito del K-pop y de los K-dramas.",
+      "Los profesores de idiomas valoran esta motivación, ya que aprender con contenidos que a uno le gustan facilita la memorización y hace que el estudio resulte menos pesado. No obstante, recuerdan que, para alcanzar un nivel avanzado, también hace falta estudiar gramática de forma sistemática.",
+      "Así pues, la combinación ideal sería usar la cultura popular como puerta de entrada y, después, apoyarse en métodos más estructurados. Como dijo un profesor: «La canción te hace empezar; el esfuerzo diario te hace llegar»."
+     ],
+     "items": [
+      {
+       "s": "¿Qué han observado varias aplicaciones de idiomas?",
+       "o": [
+        "Que el interés por el coreano aumentó notablemente.",
+        "Que nadie estudia coreano.",
+        "Que los jóvenes no usan el móvil.",
+        "Que el inglés ya no interesa."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "el interés por el coreano aumentó notablemente",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Por qué valoran los profesores esta motivación?",
+       "o": [
+        "Porque facilita la memorización y hace el estudio menos pesado.",
+        "Porque sustituye a la gramática.",
+        "Porque es barata.",
+        "Porque es obligatoria."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "facilita la memorización y hace que el estudio resulte menos pesado",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué hace falta para alcanzar un nivel avanzado?",
+       "o": [
+        "Viajar al país.",
+        "Estudiar gramática de forma sistemática.",
+        "Ver series sin subtítulos.",
+        "Solo escuchar música."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "también hace falta estudiar gramática de forma sistemática",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Cuál sería la combinación ideal según el texto?",
+       "o": [
+        "Solo gramática.",
+        "Usar la cultura popular como entrada y luego métodos estructurados.",
+        "Solo cultura popular.",
+        "No estudiar."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "usar la cultura popular como puerta de entrada y, después, apoyarse en métodos más estructurados",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Querido diario: Hoy he terminado mi último examen de español de nivel B2. {0}",
+    "Hace un año no habría sido capaz de escribir ni dos líneas sin el diccionario. {1}",
+    "Si alguien me hubiera dicho entonces que aprendería tanto con canciones y series, no me lo habría creído. {2}",
+    "Ahora sé que la música me abrió la puerta, pero que fue el esfuerzo diario lo que me hizo llegar. {3}",
+    "Ojalá dentro de un año pueda escribir este diario en un nivel todavía más alto. {4}"
+   ],
+   "options": [
+    "Por eso, aunque no me apetezca, sigo repasando un poco cada noche.",
+    "El examen fue cancelado y no lo hice.",
+    "Me siento orgullosa, aunque todavía no sé la nota.",
+    "Sin embargo, gracias a ellas empecé a escuchar español todos los días.",
+    "Mientras tanto, seguiré cantando «APT.» en la ducha, por supuesto.",
+    "Por aquel entonces, me costaba incluso entender las letras más sencillas.",
+    "Nunca me ha gustado estudiar idiomas."
+   ],
+   "items": [
+    {
+     "a": 2,
+     "e": "与“考完 B2”呼应，表达感受。"
+    },
+    {
+     "a": 5,
+     "e": "与“一年前”呼应。"
+    },
+    {
+     "a": 3,
+     "e": "与“没人会相信”形成转折。"
+    },
+    {
+     "a": 0,
+     "e": "从结论引出现在的习惯。"
+    },
+    {
+     "a": 4,
+     "e": "轻松收尾。"
+    }
+   ],
+   "p": [
+    3,
+    6,
+    0,
+    2,
+    4,
+    1,
+    5
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "fuera",
+    "hubiera",
+    "sea",
+    "fue",
+    "se",
+    "cuyo",
+    "lo cual",
+    "dado que",
+    "por consiguiente",
+    "había"
+   ],
+   "items": [
+    {
+     "s": "Me pidió que ___ puntual.",
+     "a": [
+      "fuera"
+     ]
+    },
+    {
+     "s": "Si lo ___ sabido, te habría avisado.",
+     "a": [
+      "hubiera"
+     ]
+    },
+    {
+     "s": "Cuando ___ mayor, quiero vivir en Madrid.",
+     "a": [
+      "sea"
+     ]
+    },
+    {
+     "s": "La canción ___ escrita por tres compositores.",
+     "a": [
+      "fue"
+     ]
+    },
+    {
+     "s": "En España ___ cena muy tarde.",
+     "a": [
+      "se"
+     ]
+    },
+    {
+     "s": "Es un cantante ___ voz es inconfundible.",
+     "a": [
+      "cuyo"
+     ]
+    },
+    {
+     "s": "Ganaron el partido, ___ los clasificó para la final.",
+     "a": [
+      "lo cual"
+     ]
+    },
+    {
+     "s": "Me dijo que ya ___ terminado los deberes.",
+     "a": [
+      "había"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Lin es una estudiante china de dieciocho años que acaba de aprobar el examen DELE B2 de español. Empezó a estudiar el idioma a los quince, después de ver un vídeo de fans españoles cantando una canción de K-pop en un concierto en Madrid.",
+    "«Me pareció increíble que personas de países tan distintos compartieran la misma pasión», recuerda. Al principio estudiaba con canciones y series, pero pronto comprendió que necesitaba algo más. Por eso, cada día resolvía ejercicios de gramática y escribía un pequeño texto en español.",
+    "Ahora quiere estudiar Traducción en la universidad. «Si no hubiera visto aquel vídeo, quizá nunca habría empezado. Pero si no hubiera estudiado cada día, nunca habría llegado hasta aquí», afirma.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Qué motivó a Lin a empezar a estudiar español?",
+     "a": "Un vídeo de fans españoles cantando una canción de K-pop en un concierto en Madrid."
+    },
+    {
+     "s": "¿Qué le pareció increíble?",
+     "a": "Que personas de países tan distintos compartieran la misma pasión."
+    },
+    {
+     "s": "¿Qué hacía cada día además de escuchar canciones y ver series?",
+     "a": "Resolvía ejercicios de gramática y escribía un pequeño texto en español."
+    },
+    {
+     "s": "¿Qué quiere estudiar en la universidad?",
+     "a": "Traducción."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "学完 B2 后,请回顾你的西班牙语学习之旅,写一篇文章,内容包括:<br>(1) 你开始学习的原因(一首歌、一部剧或一个人);<br>(2) 学习中遇到的困难以及你如何克服;<br>(3) 你对未来的愿望和计划。<br>请综合使用本级别学过的语法:虚拟式、条件句(含与过去事实相反)、被动句、间接引语和连接词。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Mi viaje con el español",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "虚拟式综合",
+   "q": "2、5、7、10、11、14、17、24、43、45",
+   "r": "情感、价值判断、愿望、请求、将来时间从句、让步等结构后用虚拟式。",
+   "l": []
+  },
+  {
+   "t": "条件句",
+   "q": "3、22、23、44",
+   "r": "si + 虚拟式过去完成时 → 条件完成时。",
+   "l": []
+  },
+  {
+   "t": "被动与间接引语",
+   "q": "1、4、8、9、16、20、21、25、46、47、50",
+   "r": "ser / estar + 过去分词；se 被动；间接引语中时态后移。",
+   "l": []
+  },
+  {
+   "t": "关系词与连接词",
+   "q": "6、12、13、15、18、19、48、49",
+   "r": "cuyo, lo cual, con lo cual；desde que；por consiguiente；dado que。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la integrante",
+   "n.f.",
+   "成员"
+  ],
+  [
+   "la colaboración",
+   "n.f.",
+   "合作"
+  ],
+  [
+   "el juego de bebida",
+   "n.m.",
+   "酒桌游戏"
+  ],
+  [
+   "hacerse viral",
+   "短语",
+   "走红网络"
+  ],
+  [
+   "debutar",
+   "v.",
+   "首次登榜；出道"
+  ],
+  [
+   "batir un récord",
+   "短语",
+   "打破纪录"
+  ],
+  [
+   "la nominación",
+   "n.f.",
+   "提名"
+  ],
+  [
+   "la gala",
+   "n.f.",
+   "晚会，典礼"
+  ],
+  [
+   "conquistar",
+   "v.",
+   "征服"
+  ],
+  [
+   "en cuestión de",
+   "短语",
+   "在……之内"
+  ],
+  [
+   "el estudioso",
+   "n.m.",
+   "学者"
+  ],
+  [
+   "garantizar",
+   "v.",
+   "保证"
+  ],
+  [
+   "el desafío",
+   "n.m.",
+   "挑战"
+  ],
+  [
+   "en paralelo a",
+   "短语",
+   "与……同步"
+  ],
+  [
+   "pesado, -a",
+   "adj.",
+   "沉闷的，繁重的"
+  ],
+  [
+   "sistemático, -a",
+   "adj.",
+   "系统的"
+  ]
+ ],
+ "ver": 2,
+ "les": 6,
+ "li": 3
+}

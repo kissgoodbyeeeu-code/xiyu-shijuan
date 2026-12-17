@@ -1,0 +1,618 @@
+{
+ "id": "a2-04",
+ "level": "A2",
+ "no": 2,
+ "title": "BTS 特辑",
+ "theme": "男团",
+ "focus": "不规则简单过去时与 por / para",
+ "minutes": 60,
+ "units": [
+  "a2-07",
+  "a2-09",
+  "a2-02",
+  "a2-01"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "BTS ___ en junio de 2013.",
+     "o": [
+      "debuta",
+      "ha debutado",
+      "debutaba",
+      "debutó"
+     ],
+     "a": 3,
+     "e": "具体日期，简单过去时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "El año pasado los miembros ___ el servicio militar.",
+     "o": [
+      "terminaban",
+      "terminaron",
+      "terminan",
+      "han terminado"
+     ],
+     "a": 1,
+     "e": "el año pasado，简单过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "Ayer no ___ ver el directo porque tenía clase.",
+     "o": [
+      "pude",
+      "podía",
+      "puedo",
+      "he podido"
+     ],
+     "a": 0,
+     "e": "poder 的不规则简单过去时 pude。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Compré las entradas ___ internet.",
+     "o": [
+      "por",
+      "hasta",
+      "para",
+      "de"
+     ],
+     "a": 0,
+     "e": "途径用 por。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Este regalo es ___ mi hermano, que es ARMY.",
+     "o": [
+      "para",
+      "a",
+      "por",
+      "desde"
+     ],
+     "a": 0,
+     "e": "对象用 para。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "¿Qué ___ (tú) cuando escuchaste la noticia?",
+     "o": [
+      "hiciste",
+      "hacéis",
+      "hacías",
+      "has hecho"
+     ],
+     "a": 0,
+     "e": "hacer 不规则简单过去时 hiciste。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Los fans ___ horas esperando delante del estadio.",
+     "o": [
+      "estuvo",
+      "están",
+      "estaban",
+      "estuvieron"
+     ],
+     "a": 3,
+     "e": "estar 的不规则简单过去时 estuvieron。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Gracias ___ esperarnos tanto tiempo.",
+     "o": [
+      "de",
+      "por",
+      "a",
+      "para"
+     ],
+     "a": 1,
+     "e": "gracias por + 原因。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "BTS es uno de los grupos más importantes de la historia del K-pop. Sus siete miembros, RM, Jin, Suga, j-hope, Jimin, V y Jungkook, {0} en 2013 con la agencia Big Hit.",
+    "Entre 2022 y 2025, todos {1} el servicio militar obligatorio. Durante esos años los fans {2} pacientemente y escucharon los proyectos en solitario de cada miembro.",
+    "En enero de 2026 el grupo {3} la gran noticia: un nuevo álbum, «ARIRANG», y una gira mundial. El nombre viene de una canción tradicional coreana muy famosa. Muchos fans {4} al leer el anuncio.",
+    "El álbum {5} el 20 de marzo de 2026 y la gira empezó en abril en el estadio de Goyang. Yo {6} un mensaje a mi mejor amiga: «¡Vamos a ahorrar dinero {7} verlos en concierto!»."
+   ],
+   "items": [
+    {
+     "o": [
+      "debutan",
+      "debutaban",
+      "han debutado",
+      "debutaron"
+     ],
+     "a": 3,
+     "e": "en 2013，简单过去时复数。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "harán",
+      "hacen",
+      "hacían",
+      "hicieron"
+     ],
+     "a": 3,
+     "e": "hacer el servicio militar；已结束的时段看作整体。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "esperarán",
+      "esperaban",
+      "esperaron",
+      "esperan"
+     ],
+     "a": 2,
+     "e": "durante esos años 整体完成，与后面的 escucharon 平行。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "dé",
+      "daba",
+      "dará",
+      "dio"
+     ],
+     "a": 3,
+     "e": "dar la noticia；dar 的简单过去时 dio。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "lloraron",
+      "llorarán",
+      "lloraban",
+      "lloran"
+     ],
+     "a": 0,
+     "e": "读到公告时的一次性反应。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "salió",
+      "salía",
+      "ha salido",
+      "sale"
+     ],
+     "a": 0,
+     "e": "具体日期发行，简单过去时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "escribía",
+      "escribí",
+      "escribo",
+      "escribiré"
+     ],
+     "a": 1,
+     "e": "读到消息后的一次性动作，用简单过去时：escribí。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "a",
+      "de",
+      "para",
+      "por"
+     ],
+     "a": 2,
+     "e": "目的用 para + 原形。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "演唱会现场",
+     "imgQuery": "BTS concert stadium fans",
+     "body": [
+      "Me llamo Sofía y soy ARMY desde 2018. Cuando los chicos se fueron al servicio militar, estuve muy triste. Pero mi hermana me dijo: «Ahora es el momento de aprender coreano para entenderlos mejor».",
+      "Así que empecé a estudiar coreano por internet. Al principio era difícil, pero cada semana aprendía una canción nueva. En dos años aprendí a leer y escribir en coreano.",
+      "Cuando anunciaron «ARIRANG», mi hermana y yo hicimos un plan: trabajamos todo el verano para pagar el viaje. El día del concierto llegamos al estadio a las nueve de la mañana. Cuando por fin salieron al escenario, no pude dejar de llorar.",
+      "<span style=\"float:right\">—Sofía（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Desde cuándo es ARMY Sofía?",
+       "o": [
+        "Desde 2026.",
+        "Desde 2018.",
+        "Desde 2013.",
+        "Desde 2022."
+       ],
+       "a": 1,
+       "e": "soy ARMY desde 2018。",
+       "ev": "soy ARMY desde 2018",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué le aconsejó su hermana?",
+       "o": [
+        "Olvidar al grupo.",
+        "Viajar a Corea.",
+        "Aprender coreano.",
+        "Escuchar otros grupos."
+       ],
+       "a": 2,
+       "e": "es el momento de aprender coreano。",
+       "ev": "aprender coreano para entenderlos mejor",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "¿Cómo pagaron el viaje?",
+       "o": [
+        "Vendiendo álbumes.",
+        "Trabajando todo el verano.",
+        "Con una beca.",
+        "Con ayuda de sus padres."
+       ],
+       "a": 1,
+       "e": "trabajamos todo el verano para pagar el viaje。",
+       "ev": "trabajamos todo el verano para pagar el viaje",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué le pasó a Sofía cuando salieron al escenario?",
+       "o": [
+        "Perdió su entrada.",
+        "Se durmió.",
+        "No pudo dejar de llorar.",
+        "Se fue a casa."
+       ],
+       "a": 2,
+       "e": "no pude dejar de llorar。",
+       "ev": "no pude dejar de llorar",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "专辑实体",
+     "imgQuery": "BTS Arirang album",
+     "body": [
+      "«ARIRANG» es el quinto álbum de estudio de BTS. Salió el 20 de marzo de 2026 y es el primer álbum del grupo completo después de casi cuatro años.",
+      "El título viene de «Arirang», una canción popular coreana que habla de separación (分离), distancia y reencuentro. Según la agencia, el álbum explora la identidad y las raíces (根) del grupo.",
+      "Para acompañar el álbum, BTS empezó una gran gira mundial el 9 de abril de 2026 en el estadio de Goyang, en Corea del Sur. La gira tiene más de setenta conciertos en Asia, América, Europa y Australia."
+     ],
+     "items": [
+      {
+       "s": "¿Qué número de álbum de estudio es «ARIRANG»?",
+       "o": [
+        "El primero.",
+        "El tercero.",
+        "El séptimo.",
+        "El quinto."
+       ],
+       "a": 3,
+       "e": "el quinto álbum de estudio。",
+       "ev": "el quinto álbum de estudio",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿De qué habla la canción tradicional «Arirang»?",
+       "o": [
+        "Del mar.",
+        "De separación, distancia y reencuentro.",
+        "De comida y fiestas.",
+        "De deportes."
+       ],
+       "a": 1,
+       "e": "habla de separación, distancia y reencuentro。",
+       "ev": "habla de separación (分离), distancia y reencuentro",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Dónde empezó la gira?",
+       "o": [
+        "En Los Ángeles.",
+        "En Seúl.",
+        "En Goyang.",
+        "En Tokio."
+       ],
+       "a": 2,
+       "e": "en el estadio de Goyang。",
+       "ev": "en el estadio de Goyang",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué frase es VERDADERA?",
+       "o": [
+        "El álbum salió en abril.",
+        "La gira tiene menos de veinte conciertos.",
+        "Es el primer álbum del grupo completo en casi cuatro años.",
+        "El álbum no tiene relación con Corea."
+       ],
+       "a": 2,
+       "e": "原文第一段最后一句。",
+       "ev": "es el primer álbum del grupo completo",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "El día que salió «ARIRANG» me levanté a las cinco de la {0}. Quería escuchar el álbum en cuanto saliera. Mis padres {1} que estaba loca, pero luego lo escucharon conmigo.",
+    "Mi canción favorita es la última, porque la letra habla de volver a {2} a las personas que quieres. Por la tarde fui a la tienda {3} comprar el CD, pero ya estaba {4}. Al final lo pedí {5} internet."
+   ],
+   "words": [
+    "mañana",
+    "dijeron",
+    "ver",
+    "para",
+    "agotado",
+    "por"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "假如你叫 Hugo,上周末你做了一件和喜欢的歌手/组合有关的事(例如看演唱会、买专辑、看直播)。请给西班牙朋友 Inés 写一封邮件,内容包括:<br>(1) 你做了什么;<br>(2) 过程中发生了什么;<br>(3) 你的感受。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 至少使用三个不规则简单过去时动词,并正确使用 por 和 para。",
+   "opening": "Querida Inés:",
+   "closing": "Besos,<br>Hugo"
+  }
+ ],
+ "points": [
+  {
+   "t": "不规则简单过去时",
+   "q": "3、6、7、11、12、20",
+   "r": "hacer → hizo/hicieron，estar → estuvieron，poder → pude，dar → dio，decir → dijeron。",
+   "l": [
+    "ser / ir 共用：fui, fuiste, fue…"
+   ]
+  },
+  {
+   "t": "por 和 para",
+   "q": "4、5、8、16、28、30",
+   "r": "para：目的、对象、期限；por：原因、途径（por internet）、gracias por。",
+   "l": []
+  },
+  {
+   "t": "简单过去时（规则）",
+   "q": "1、2、9、13、14",
+   "r": "具体时间点、已结束时段内完成的动作。",
+   "l": []
+  },
+  {
+   "t": "间接宾语代词 le",
+   "q": "15",
+   "r": "“给某人”：le escribí un mensaje。",
+   "l": []
+  },
+  {
+   "t": "desde 与时间",
+   "q": "17",
+   "r": "soy ARMY desde 2018：从……起到现在。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el servicio militar",
+   "n.m.",
+   "兵役",
+   "Hicieron el servicio militar."
+  ],
+  [
+   "obligatorio, -a",
+   "adj.",
+   "义务的，必须的",
+   "Es obligatorio en Corea."
+  ],
+  [
+   "anunciar",
+   "v.",
+   "宣布",
+   "Anunciaron un nuevo álbum."
+  ],
+  [
+   "el anuncio",
+   "n.m.",
+   "公告；广告",
+   "Lloré al leer el anuncio."
+  ],
+  [
+   "la gira mundial",
+   "n.f.",
+   "世界巡演",
+   "Empezaron una gira mundial."
+  ],
+  [
+   "ahorrar",
+   "v.",
+   "存钱，节省",
+   "Vamos a ahorrar dinero."
+  ],
+  [
+   "tradicional",
+   "adj.",
+   "传统的",
+   "Es una canción tradicional."
+  ],
+  [
+   "el reencuentro",
+   "n.m.",
+   "重逢",
+   "Habla de reencuentro."
+  ],
+  [
+   "la identidad",
+   "n.f.",
+   "身份，认同",
+   "Explora la identidad del grupo."
+  ],
+  [
+   "en solitario",
+   "短语",
+   "个人的，单飞的",
+   "Escuchamos sus proyectos en solitario."
+  ],
+  [
+   "dejar de + inf.",
+   "短语",
+   "停止",
+   "No pude dejar de llorar."
+  ],
+  [
+   "pacientemente",
+   "adv.",
+   "耐心地",
+   "Esperaron pacientemente."
+  ]
+ ],
+ "ver": 2,
+ "les": 1,
+ "li": 2
+}

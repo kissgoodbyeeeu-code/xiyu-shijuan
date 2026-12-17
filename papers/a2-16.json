@@ -1,0 +1,610 @@
+{
+ "id": "a2-16",
+ "level": "A2",
+ "no": 6,
+ "title": "《苦尽柑来遇见你》特辑",
+ "theme": "韩剧",
+ "focus": "未完成过去时与现在完成时",
+ "minutes": 60,
+ "units": [
+  "a2-05",
+  "a2-04",
+  "a2-03",
+  "a2-07"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "En los años cincuenta, la gente de Jeju ___ del mar.",
+     "o": [
+      "vivía",
+      "ha vivido",
+      "vive",
+      "vivió ya"
+     ],
+     "a": 0,
+     "e": "过去长期的生活方式，未完成过去时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Ae-sun ___ ser poeta cuando era niña.",
+     "o": [
+      "quería",
+      "ha querido",
+      "quiere",
+      "quiso"
+     ],
+     "a": 0,
+     "e": "小时候的愿望，背景。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Gwan-sik siempre la ___ en silencio.",
+     "o": [
+      "ayudó",
+      "ha ayudado",
+      "ayudaba",
+      "ayuda"
+     ],
+     "a": 2,
+     "e": "siempre + 过去的习惯。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Este mes ___ (yo) la serie dos veces.",
+     "o": [
+      "vi",
+      "veo",
+      "he visto",
+      "veía"
+     ],
+     "a": 2,
+     "e": "este mes，现在完成时。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "¿Ya ___ (tú) el último episodio?",
+     "o": [
+      "veías",
+      "ves",
+      "viste ayer",
+      "has visto"
+     ],
+     "a": 3,
+     "e": "ya + 现在完成时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "La serie tiene 16 episodios y es ___ larga que otras.",
+     "o": [
+      "muy",
+      "más",
+      "tan",
+      "mejor"
+     ],
+     "a": 1,
+     "e": "más … que。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Mi abuela ___ mucho cuando vio el final.",
+     "o": [
+      "lloró",
+      "ha llorado",
+      "llora",
+      "lloraba"
+     ],
+     "a": 0,
+     "e": "一次性反应，简单过去时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Nunca ___ (yo) una historia tan bonita.",
+     "o": [
+      "ver",
+      "veía",
+      "he visto",
+      "vi"
+     ],
+     "a": 2,
+     "e": "nunca + 现在完成时表示经历。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "«When Life Gives You Tangerines» (《苦尽柑来遇见你》) es una serie coreana de Netflix de 2025, protagonizada por IU y Park Bo-gum. La historia {0} en la isla de Jeju, en los años cincuenta.",
+    "Ae-sun era una chica inteligente que {1} escribir poemas. Su familia {2} pobre y ella tenía que trabajar mucho. Gwan-sik era un chico tranquilo que la {3} desde pequeño.",
+    "La serie cuenta su vida durante muchas décadas: su juventud, su matrimonio, sus hijos y su vejez. Por eso tiene muchos actores que {4} a los mismos personajes en diferentes edades.",
+    "Yo la vi con mi abuela. Ella me contó que su vida de joven {5} parecida: en su pueblo no {6} agua corriente y caminaba una hora para ir al colegio. Este año mi abuela y yo {7} muchas series juntas, pero esta es nuestra favorita."
+   ],
+   "items": [
+    {
+     "o": [
+      "ha empezado",
+      "empezó",
+      "empieza",
+      "empezaba"
+     ],
+     "a": 2,
+     "e": "介绍剧情用现在时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "sueña",
+      "soñaba con",
+      "ha soñado",
+      "soñó"
+     ],
+     "a": 1,
+     "e": "soñar con = 梦想；过去持续的愿望。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "es",
+      "estaba",
+      "fue",
+      "era"
+     ],
+     "a": 3,
+     "e": "家境贫穷是长期状态，ser pobre，背景用 era。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "quiere",
+      "quería",
+      "quiso",
+      "ha querido"
+     ],
+     "a": 1,
+     "e": "从小一直爱着她：持续状态。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "interpretan",
+      "interpretaban",
+      "interpretan a",
+      "interpretaron"
+     ],
+     "a": 0,
+     "e": "介绍现在仍成立的事实，现在时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "estuvo",
+      "era",
+      "fue",
+      "ha sido"
+     ],
+     "a": 1,
+     "e": "描写过去的情况，未完成过去时 era。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "ha habido",
+      "había",
+      "hubo",
+      "hay"
+     ],
+     "a": 1,
+     "e": "haber 的未完成过去时 había，描写背景。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "vimos",
+      "veíamos",
+      "hemos visto",
+      "veremos"
+     ],
+     "a": 2,
+     "e": "este año，现在完成时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "济州岛橘子园",
+     "imgQuery": "Jeju island tangerines",
+     "body": [
+      "«When Life Gives You Tangerines» se estrenó en Netflix en marzo de 2025. Los episodios no salieron todos el mismo día: Netflix los publicó en cuatro partes, una por semana.",
+      "La protagonista, Ae-sun, quiere ser poeta, pero la vida no es fácil en la isla de Jeju. Gwan-sik la quiere desde que son niños y siempre está a su lado. La serie muestra más de cincuenta años de su historia.",
+      "Muchos espectadores dijeron que lloraron en todos los episodios. La serie fue una de las más vistas del año y ganó varios premios en Corea."
+     ],
+     "items": [
+      {
+       "s": "¿Cómo publicó Netflix los episodios?",
+       "o": [
+        "Uno cada día.",
+        "Todos el mismo día.",
+        "En cuatro partes, una por semana.",
+        "Uno cada mes."
+       ],
+       "a": 2,
+       "e": "en cuatro partes, una por semana。",
+       "ev": "en cuatro partes, una por semana",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué quiere ser Ae-sun?",
+       "o": [
+        "Actriz.",
+        "Poeta.",
+        "Pescadora.",
+        "Médica."
+       ],
+       "a": 1,
+       "e": "Ae-sun, quiere ser poeta。",
+       "ev": "quiere ser poeta",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Cuántos años de historia muestra la serie?",
+       "o": [
+        "Diez.",
+        "Veinte.",
+        "Cien.",
+        "Más de cincuenta."
+       ],
+       "a": 3,
+       "e": "más de cincuenta años de su historia。",
+       "ev": "más de cincuenta años de su historia",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué dijeron muchos espectadores?",
+       "o": [
+        "Que era aburrida.",
+        "Que era muy corta.",
+        "Que no la entendían.",
+        "Que lloraron en todos los episodios."
+       ],
+       "a": 3,
+       "e": "lloraron en todos los episodios。",
+       "ev": "lloraron en todos los episodios",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "老照片",
+     "imgQuery": "old family photo grandmother",
+     "body": [
+      "Mi abuela nació en un pueblo pequeño de Galicia. De niña, se levantaba a las seis para ayudar a sus padres con las vacas. No tenía juguetes, pero jugaba con sus hermanos en el río.",
+      "A los dieciséis años se fue a trabajar a la ciudad. Allí conoció a mi abuelo en un baile. Él era tímido y no sabía bailar, pero la invitó a un café al día siguiente.",
+      "Este año mi abuela ha cumplido ochenta años. Ha tenido una vida difícil, pero siempre dice: «He sido muy feliz». Cuando vimos juntas «When Life Gives You Tangerines», me dijo: «Esta historia se parece a la mía».",
+      "<span style=\"float:right\">—Uxía（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué hacía la abuela de niña?",
+       "o": [
+        "Ayudaba con las vacas.",
+        "Trabajaba en una tienda.",
+        "Iba al cine.",
+        "Estudiaba piano."
+       ],
+       "a": 0,
+       "e": "se levantaba a las seis para ayudar … con las vacas。",
+       "ev": "para ayudar a sus padres con las vacas",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Dónde conoció a su marido?",
+       "o": [
+        "En el colegio.",
+        "En el río.",
+        "En un café.",
+        "En un baile."
+       ],
+       "a": 3,
+       "e": "conoció a mi abuelo en un baile。",
+       "ev": "conoció a mi abuelo en un baile",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿Cómo era el abuelo?",
+       "o": [
+        "Rico.",
+        "Muy buen bailarín.",
+        "Muy hablador.",
+        "Tímido."
+       ],
+       "a": 3,
+       "e": "Él era tímido y no sabía bailar。",
+       "ev": "Él era tímido",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué edad ha cumplido la abuela este año?",
+       "o": [
+        "Ochenta.",
+        "Noventa.",
+        "Setenta.",
+        "Sesenta."
+       ],
+       "a": 0,
+       "e": "ha cumplido ochenta años。",
+       "ev": "ha cumplido ochenta años",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Cuando mi madre era joven, no {0} móviles. Para hablar con sus amigas, les {1} cartas o las llamaba desde una cabina.",
+    "Los domingos {2} con su familia a casa de los abuelos y comían todos juntos. Hoy le he {3} si echa de menos esa época. Me ha dicho que sí, pero que ahora es más fácil hablar con la gente que {4}. Y también me ha confesado que nunca ha {5} un día sin mirar el móvil."
+   ],
+   "words": [
+    "había",
+    "escribía",
+    "iba",
+    "preguntado",
+    "quiere",
+    "pasado"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "请采访你的一位长辈(爷爷奶奶、外公外婆或父母),然后写一篇短文,内容包括:<br>(1) 他/她年轻时住在哪里、过着怎样的生活;<br>(2) 他/她这一生做过的一件重要的事;<br>(3) 你从中学到了什么。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用未完成过去时和现在完成时。",
+   "opening": "La vida de mi ___",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "未完成过去时：描写过去的生活",
+   "q": "1、2、3、10、11、12、14、15、25、26、27",
+   "r": "过去的生活方式、性格、愿望、习惯：vivía, quería, soñaba con, se levantaba, había。",
+   "l": []
+  },
+  {
+   "t": "现在完成时：经历与“今年”",
+   "q": "4、5、8、16、28、30",
+   "r": "este mes, este año, ya, nunca：he visto, ha cumplido, ha sido。",
+   "l": []
+  },
+  {
+   "t": "简单过去时：一生中的重要事件",
+   "q": "7、22",
+   "r": "nació, se fue, conoció, la invitó。",
+   "l": []
+  },
+  {
+   "t": "haber 的用法",
+   "q": "15、25",
+   "r": "había（过去“有”）— hay 的未完成过去时。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la isla",
+   "n.f.",
+   "岛",
+   "La historia pasa en una isla."
+  ],
+  [
+   "el / la poeta",
+   "n.",
+   "诗人",
+   "Quiere ser poeta."
+  ],
+  [
+   "soñar con",
+   "v.",
+   "梦想",
+   "Soñaba con escribir poemas."
+  ],
+  [
+   "la década",
+   "n.f.",
+   "十年",
+   "Cuenta muchas décadas."
+  ],
+  [
+   "la juventud",
+   "n.f.",
+   "青春",
+   "Su juventud fue difícil."
+  ],
+  [
+   "la vejez",
+   "n.f.",
+   "老年",
+   "Muestra su vejez."
+  ],
+  [
+   "parecido, -a",
+   "adj.",
+   "相似的",
+   "Su vida era parecida."
+  ],
+  [
+   "el agua corriente",
+   "n.f.",
+   "自来水",
+   "No había agua corriente."
+  ],
+  [
+   "parecerse a",
+   "v.",
+   "像",
+   "Se parece a la mía."
+  ],
+  [
+   "cumplir … años",
+   "短语",
+   "满……岁",
+   "Ha cumplido ochenta años."
+  ],
+  [
+   "echar de menos",
+   "短语",
+   "想念",
+   "Echa de menos esa época."
+  ],
+  [
+   "confesar",
+   "v.",
+   "坦白",
+   "Me ha confesado algo."
+  ]
+ ],
+ "ver": 2,
+ "les": 2,
+ "li": 3
+}

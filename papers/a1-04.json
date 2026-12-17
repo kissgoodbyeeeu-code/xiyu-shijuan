@@ -1,0 +1,645 @@
+{
+ "id": "a1-04",
+ "level": "A1",
+ "no": 16,
+ "title": "BTS 成员的一天",
+ "theme": "男团",
+ "focus": "反身动词与日常作息",
+ "minutes": 50,
+ "units": [
+  "a1-12",
+  "a1-11",
+  "a1-09",
+  "a1-10"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Yo ___ a las siete de la mañana.",
+     "o": [
+      "te levantas",
+      "levanto",
+      "me levanto",
+      "se levanta"
+     ],
+     "a": 2,
+     "e": "yo → me levanto。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Los chicos ___ muy tarde después del concierto.",
+     "o": [
+      "acuestan",
+      "se acuesta",
+      "se acuestan",
+      "nos acostamos"
+     ],
+     "a": 2,
+     "e": "ellos → se acuestan（o→ue）。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "¿A qué hora ___ tú?",
+     "o": [
+      "duchas",
+      "se ducha",
+      "me ducho",
+      "te duchas"
+     ],
+     "a": 3,
+     "e": "tú → te duchas。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Nosotros ___ en el gimnasio por la mañana.",
+     "o": [
+      "entrenamos",
+      "entrenan",
+      "entreno",
+      "entrenas"
+     ],
+     "a": 0,
+     "e": "nosotros → -amos。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Jungkook ___ mucho deporte.",
+     "o": [
+      "haces",
+      "hace",
+      "hago",
+      "hacen"
+     ],
+     "a": 1,
+     "e": "hacer 第三人称 hace。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "¿Cómo ___ llamas?",
+     "o": [
+      "se",
+      "me",
+      "te",
+      "tu"
+     ],
+     "a": 2,
+     "e": "tú → te llamas。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Primero desayuno y ___ voy al instituto.",
+     "o": [
+      "nunca",
+      "después",
+      "antes",
+      "ya"
+     ],
+     "a": 1,
+     "e": "先……然后……：primero … después。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Mi madre ___ a las seis.",
+     "o": [
+      "se despierta",
+      "despierta",
+      "me despierto",
+      "se despiertan"
+     ],
+     "a": 0,
+     "e": "despertarse e→ie，ella → se despierta。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Los ensayos ___ cuatro horas.",
+     "o": [
+      "duran",
+      "duro",
+      "duramos",
+      "dura"
+     ],
+     "a": 0,
+     "e": "los ensayos 复数 → duran。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Por la noche yo ___ los dientes.",
+     "o": [
+      "se lava",
+      "me lavo",
+      "me lava",
+      "lavo me"
+     ],
+     "a": 1,
+     "e": "lavarse los dientes = 刷牙。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "Este es un día normal de un idol imaginario de K-pop. Se {0} a las siete de la mañana y desayuna arroz y fruta. Después {1} al gimnasio con los otros miembros.",
+    "A las diez empiezan los ensayos de baile. Los chicos bailan mucho y {2} muy cansados. A las dos comen juntos en la agencia.",
+    "Por la tarde graban música en el estudio. A veces {3} entrevistas o programas de televisión. Cenan a las nueve y luego {4} un rato con los fans por internet. Después se {5} y se lavan los dientes. Normalmente se {6} a la una. ¡Es un día muy {7}!"
+   ],
+   "items": [
+    {
+     "o": [
+      "levanto",
+      "levanta",
+      "levantan",
+      "levantas"
+     ],
+     "a": 1,
+     "e": "se levanta，主语单数。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "va",
+      "van",
+      "voy",
+      "vas"
+     ],
+     "a": 0,
+     "e": "ir 第三人称单数 va。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "terminas",
+      "termina",
+      "termino",
+      "terminan"
+     ],
+     "a": 3,
+     "e": "los chicos → terminan。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "hace",
+      "hago",
+      "haces",
+      "hacen"
+     ],
+     "a": 3,
+     "e": "ellos → hacen。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "hablas",
+      "habla",
+      "hablo",
+      "hablan"
+     ],
+     "a": 3,
+     "e": "ellos → hablan。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "ducho",
+      "duchas",
+      "duchan",
+      "ducha"
+     ],
+     "a": 2,
+     "e": "se duchan。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "acuesto",
+      "acuestan",
+      "acosta",
+      "acostan"
+     ],
+     "a": 1,
+     "e": "acostarse o→ue：se acuestan。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "largo",
+      "larga",
+      "largos",
+      "largas"
+     ],
+     "a": 0,
+     "e": "día 阳性 → largo。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "练习室",
+     "imgQuery": "kpop practice room mirror",
+     "body": [
+      "BTS es un grupo de siete chicos: RM, Jin, Suga, j-hope, Jimin, V y Jungkook. Debutan en 2013 con la agencia Big Hit.",
+      "Jungkook es el miembro más joven. Le gusta mucho el deporte y también dibujar. RM es el líder y habla inglés muy bien.",
+      "En marzo de 2026 el grupo saca un nuevo álbum, «ARIRANG». Sus fans se llaman ARMY."
+     ],
+     "items": [
+      {
+       "s": "¿Cuántos miembros tiene BTS?",
+       "o": [
+        "Cinco.",
+        "Siete.",
+        "Seis.",
+        "Ocho."
+       ],
+       "a": 1,
+       "e": "siete chicos。",
+       "ev": "siete chicos",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "¿Quién es el más joven?",
+       "o": [
+        "V.",
+        "Jin.",
+        "Jungkook.",
+        "RM."
+       ],
+       "a": 2,
+       "e": "Jungkook es el miembro más joven。",
+       "ev": "Jungkook es el miembro más joven",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Quién es el líder?",
+       "o": [
+        "RM.",
+        "j-hope.",
+        "Jimin.",
+        "Suga."
+       ],
+       "a": 0,
+       "e": "RM es el líder。",
+       "ev": "RM es el líder",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Cómo se llaman sus fans?",
+       "o": [
+        "BLINK.",
+        "MIDZY.",
+        "ARMY.",
+        "FEARNOT."
+       ],
+       "a": 2,
+       "e": "Sus fans se llaman ARMY。",
+       "ev": "Sus fans se llaman ARMY",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "学生的一天",
+     "imgQuery": "student morning routine",
+     "body": [
+      "Me llamo Tomás y tengo catorce años. De lunes a viernes me despierto a las siete. Me ducho, me visto y desayuno leche con galletas.",
+      "Voy al instituto en bicicleta. Las clases empiezan a las ocho y media y terminan a las dos y media. Como en casa con mi madre.",
+      "Por la tarde hago los deberes y escucho música. Los martes y los jueves voy a clase de baile. Me acuesto a las diez y media.",
+      "<span style=\"float:right\">（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué desayuna Tomás?",
+       "o": [
+        "Arroz.",
+        "Fruta.",
+        "Pan y café.",
+        "Leche con galletas."
+       ],
+       "a": 3,
+       "e": "desayuno leche con galletas。",
+       "ev": "desayuno leche con galletas",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "¿Cómo va al instituto?",
+       "o": [
+        "A pie.",
+        "En bicicleta.",
+        "En autobús.",
+        "En coche."
+       ],
+       "a": 1,
+       "e": "Voy al instituto en bicicleta。",
+       "ev": "Voy al instituto en bicicleta",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿A qué hora terminan las clases?",
+       "o": [
+        "A la una.",
+        "A las ocho y media.",
+        "A las tres.",
+        "A las dos y media."
+       ],
+       "a": 3,
+       "e": "terminan a las dos y media。",
+       "ev": "terminan a las dos y media",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué hace los martes y los jueves?",
+       "o": [
+        "Va a clase de baile.",
+        "Juega al fútbol.",
+        "Va al cine.",
+        "Estudia inglés."
+       ],
+       "a": 0,
+       "e": "Los martes y los jueves voy a clase de baile。",
+       "ev": "voy a clase de baile",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Mi hermana mayor se {0} Elena. Todas las mañanas se {1} a las seis y media porque trabaja lejos.",
+    "Primero se ducha y luego se {2} el pelo. {3} un café y sale de casa a las siete. Vuelve por la noche, {4} con nosotros y se {5} muy pronto."
+   ],
+   "words": [
+    "llama",
+    "levanta",
+    "seca",
+    "Toma",
+    "cena",
+    "acuesta"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍你平时的一天,内容包括:<br>(1) 几点起床、早上做什么;<br>(2) 上学或白天的活动;<br>(3) 晚上做什么、几点睡觉。<br>请至少使用四个反身动词(levantarse, ducharse, acostarse…)。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Mi día",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "反身动词",
+   "q": "1、2、3、6、8、10、11、16、17、25、26、27、30",
+   "r": "me levanto, te duchas, se acuesta, nos lavamos…：代词随主语变。",
+   "l": [
+    "acostarse o→ue，despertarse e→ie，vestirse e→i"
+   ]
+  },
+  {
+   "t": "现在时规则与不规则",
+   "q": "4、5、9、12–15",
+   "r": "hace, va, van, hacen：常用不规则动词。",
+   "l": []
+  },
+  {
+   "t": "表示顺序的词",
+   "q": "7、26",
+   "r": "primero, después, luego, por la tarde, por la noche。",
+   "l": []
+  },
+  {
+   "t": "钟点",
+   "q": "21–24",
+   "r": "a las siete, a las dos y media, a la una。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "levantarse",
+   "v.",
+   "起床",
+   "Me levanto a las siete."
+  ],
+  [
+   "ducharse",
+   "v.",
+   "洗澡",
+   "Se ducha por la mañana."
+  ],
+  [
+   "vestirse",
+   "v.",
+   "穿衣服",
+   "Me visto rápido."
+  ],
+  [
+   "acostarse",
+   "v.",
+   "睡觉，上床",
+   "Se acuestan a la una."
+  ],
+  [
+   "lavarse los dientes",
+   "短语",
+   "刷牙",
+   "Me lavo los dientes."
+  ],
+  [
+   "desayunar",
+   "v.",
+   "吃早饭",
+   "Desayuno fruta."
+  ],
+  [
+   "el gimnasio",
+   "n.m.",
+   "健身房",
+   "Van al gimnasio."
+  ],
+  [
+   "el ensayo",
+   "n.m.",
+   "排练",
+   "Los ensayos duran cuatro horas."
+  ],
+  [
+   "grabar",
+   "v.",
+   "录制",
+   "Graban música."
+  ],
+  [
+   "la entrevista",
+   "n.f.",
+   "采访",
+   "Hacen entrevistas."
+  ],
+  [
+   "los deberes",
+   "n.m.pl.",
+   "作业",
+   "Hago los deberes."
+  ],
+  [
+   "dibujar",
+   "v.",
+   "画画",
+   "Le gusta dibujar."
+  ]
+ ],
+ "ver": 2,
+ "les": 6,
+ "li": 1
+}

@@ -1,0 +1,991 @@
+{
+ "id": "b1-05",
+ "level": "B1",
+ "no": 8,
+ "title": "宋威龙：从凌霄到《骄阳似我》",
+ "theme": "明星",
+ "focus": "关系代词：que, quien, donde, lo que, el que",
+ "minutes": 90,
+ "units": [
+  "b1-08",
+  "b1-07",
+  "b1-12",
+  "b1-05"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Song Weilong es el actor ___ protagoniza «骄阳似我».",
+     "o": [
+      "quien",
+      "que",
+      "cual",
+      "donde"
+     ],
+     "a": 1,
+     "e": "限定性从句指人最常用 que。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "La serie ___ vi ayer era muy romántica.",
+     "o": [
+      "quien",
+      "que",
+      "cuyo",
+      "donde"
+     ],
+     "a": 1,
+     "e": "指物用 que。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "Esta es la ciudad ___ se rodó la serie.",
+     "o": [
+      "quien",
+      "que",
+      "donde",
+      "cual"
+     ],
+     "a": 2,
+     "e": "地点用 donde（= en la que）。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "No entiendo ___ dices.",
+     "o": [
+      "que",
+      "lo que",
+      "el que",
+      "cual"
+     ],
+     "a": 1,
+     "e": "“你说的东西”：lo que（中性）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "La actriz con ___ trabajó es Zhao Jinmai.",
+     "o": [
+      "donde",
+      "quien",
+      "cuya",
+      "que"
+     ],
+     "a": 1,
+     "e": "介词后指人：con quien / con la que。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Mi amiga, ___ vive en Shanghái, vio el rodaje.",
+     "o": [
+      "lo que",
+      "que",
+      "cual",
+      "donde"
+     ],
+     "a": 1,
+     "e": "非限定从句指人：que / quien。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "El papel por ___ es más conocido es Ling Xiao.",
+     "o": [
+      "donde",
+      "quien",
+      "que",
+      "el que"
+     ],
+     "a": 3,
+     "e": "介词 + 阳性名词：por el que。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Todo ___ necesitas es paciencia.",
+     "o": [
+      "lo que",
+      "quien",
+      "que",
+      "el que"
+     ],
+     "a": 0,
+     "e": "todo lo que = 你需要的一切。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Los fans ___ esperaban en la puerta gritaron su nombre.",
+     "o": [
+      "cuales",
+      "donde",
+      "que",
+      "cuyos"
+     ],
+     "a": 2,
+     "e": "限定性从句一般用 que。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Es el restaurante en ___ comimos con el equipo.",
+     "o": [
+      "que",
+      "el que",
+      "la que",
+      "quien"
+     ],
+     "a": 1,
+     "e": "restaurante 阳性：en el que。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "___ quiera ir al estreno, que se apunte aquí.",
+     "o": [
+      "Lo que",
+      "Que",
+      "Donde",
+      "Quien"
+     ],
+     "a": 3,
+     "e": "泛指“谁……”：Quien quiera…",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Ella es la chica de ___ te hablé.",
+     "o": [
+      "lo que",
+      "que",
+      "el que",
+      "la que"
+     ],
+     "a": 3,
+     "e": "chica 阴性 + 介词 de：de la que。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Me regaló un póster, ___ me hizo muy feliz.",
+     "o": [
+      "el que",
+      "que",
+      "cual",
+      "lo que"
+     ],
+     "a": 3,
+     "e": "指代前面整件事：lo que。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Las fotos ___ subió a Weibo tienen millones de «me gusta».",
+     "o": [
+      "lo que",
+      "donde",
+      "quien",
+      "que"
+     ],
+     "a": 3,
+     "e": "指物 que。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Es un actor a ___ admiro mucho.",
+     "o": [
+      "que",
+      "donde",
+      "quien",
+      "lo que"
+     ],
+     "a": 2,
+     "e": "介词 a + 人：a quien / al que。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "Song Weilong es un actor chino {0} se hizo muy popular con la serie «以家人之名» (2020). En ella interpretaba a Ling Xiao, un chico {1} crece junto a dos «hermanos» que no son de su familia de sangre. Muchos espectadores recuerdan las escenas en {2} los tres comparten la vida cotidiana.",
+    "En diciembre de 2025 volvió a la pantalla con «骄阳似我», una serie romántica {3} protagoniza junto a Zhao Jinmai y que se estrenó en Tencent Video. Según los datos de 2026, fue una de las series chinas con más reproducciones del año, {4} demuestra su popularidad.",
+    "Lo {5} más valoran sus fans es su naturalidad. Una fan, {6} lleva diez años siguiéndolo, me explicó: «Es un actor con {7} creces. Sus personajes parecen personas reales, de las {8} te puedes enamorar».",
+    "Yo todavía no he visto la serie, pero mi hermana, {9} es su mayor fan, dice que tengo que empezar esta misma noche."
+   ],
+   "items": [
+    {
+     "o": [
+      "que",
+      "cual",
+      "quien",
+      "donde"
+     ],
+     "a": 0,
+     "e": "指人限定从句：que。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "que",
+      "el cual",
+      "donde",
+      "quien"
+     ],
+     "a": 0,
+     "e": "指人：que。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "que",
+      "quien",
+      "donde que",
+      "las que"
+     ],
+     "a": 3,
+     "e": "escenas 阴性复数 + en：en las que。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "que",
+      "donde",
+      "quien",
+      "cuya"
+     ],
+     "a": 0,
+     "e": "指物 que（serie 是 protagoniza 的宾语）。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "lo que",
+      "el que",
+      "que",
+      "la que"
+     ],
+     "a": 0,
+     "e": "指代前面整件事：lo que。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "cual",
+      "que",
+      "donde",
+      "quien"
+     ],
+     "a": 1,
+     "e": "Lo que + 从句：lo que más valoran。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "cual",
+      "donde",
+      "que",
+      "lo que"
+     ],
+     "a": 2,
+     "e": "非限定从句指人：que / quien。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "el que",
+      "que",
+      "lo que",
+      "quien"
+     ],
+     "a": 0,
+     "e": "actor 阳性：con el que（“和他一起成长”）。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "donde",
+      "quien",
+      "que",
+      "cual"
+     ],
+     "a": 2,
+     "e": "de las que：personas 阴性复数。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "donde",
+      "que",
+      "lo que",
+      "cual"
+     ],
+     "a": 1,
+     "e": "非限定从句指人。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "城市夜景",
+     "imgQuery": "city skyline night romance",
+     "body": [
+      "«骄阳似我» es una serie romántica que se estrenó en Tencent Video en diciembre de 2025. Los protagonistas son Zhao Jinmai y Song Weilong.",
+      "En 2026, varias listas de las series chinas más vistas en internet colocaron «骄阳似我» entre las cinco primeras. Se trata de una historia que empieza en la adolescencia y continúa en la vida adulta de los protagonistas.",
+      "Muchos espectadores destacan la química entre los dos actores, que ya eran conocidos por papeles anteriores en series juveniles."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde se estrenó la serie?",
+       "o": [
+        "En Mango TV.",
+        "En Netflix.",
+        "En Tencent Video.",
+        "En Youku."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "se estrenó en Tencent Video en diciembre de 2025",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué dicen las listas de 2026?",
+       "o": [
+        "Que estaba entre las cinco primeras.",
+        "Que fue la última.",
+        "Que la serie fue un fracaso.",
+        "Que no tenía datos."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "colocaron «骄阳似我» entre las cinco primeras",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué periodo de la vida cuenta la historia?",
+       "o": [
+        "Solo la vejez.",
+        "Un solo día.",
+        "De la adolescencia a la vida adulta.",
+        "Solo la infancia."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "empieza en la adolescencia y continúa en la vida adulta",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué destacan muchos espectadores?",
+       "o": [
+        "Los efectos especiales.",
+        "Los paisajes.",
+        "La música.",
+        "La química entre los actores."
+       ],
+       "a": 3,
+       "e": "第三段。",
+       "ev": "la química entre los dos actores",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "影视城",
+     "imgQuery": "film studio set ancient street",
+     "body": [
+      "Hengdian, en la provincia de Zhejiang, es el lugar donde se ruedan muchísimas series chinas. Se trata de uno de los estudios de cine más grandes del mundo, en el que hay reproducciones de palacios, calles antiguas y templos.",
+      "Los turistas que lo visitan pueden ver rodajes reales, lo que convierte la visita en una aventura. Además, hay actores que trabajan como extras y que llegan desde todo el país con la esperanza de conseguir un papel importante.",
+      "Para quienes quieran visitarlo, lo mejor es ir entre semana, cuando hay menos gente y es más fácil encontrar un rodaje."
+     ],
+     "items": [
+      {
+       "s": "¿Qué es Hengdian?",
+       "o": [
+        "Un parque natural.",
+        "Una universidad.",
+        "Uno de los estudios de cine más grandes del mundo.",
+        "Un museo de arte."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "uno de los estudios de cine más grandes del mundo",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué pueden ver los turistas?",
+       "o": [
+        "Rodajes reales.",
+        "Animales salvajes.",
+        "Conciertos de K-pop.",
+        "Partidos de fútbol."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "pueden ver rodajes reales",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Por qué llegan extras de todo el país?",
+       "o": [
+        "Para hacer turismo.",
+        "Para estudiar.",
+        "Para vender comida.",
+        "Con la esperanza de conseguir un papel importante."
+       ],
+       "a": 3,
+       "e": "第二段。",
+       "ev": "con la esperanza de conseguir un papel importante",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿Cuándo es mejor ir?",
+       "o": [
+        "Entre semana.",
+        "Los fines de semana.",
+        "De noche.",
+        "En vacaciones."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "lo mejor es ir entre semana",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "家庭聚餐",
+     "imgQuery": "family dinner table chinese",
+     "body": [
+      "«以家人之名» (2020) cuenta la historia de tres niños que crecen juntos como hermanos aunque no comparten la misma sangre. La serie, en la que Song Weilong interpretaba a Ling Xiao, emocionó a millones de espectadores.",
+      "Lo que hace especial la historia es su mensaje: la familia no son solo las personas con las que compartes apellido, sino también aquellas que te cuidan y te acompañan.",
+      "Para muchos jóvenes que se sentían solos, la serie fue una especie de abrazo. Hoy, años después, sigue siendo una de las series familiares que más se recomiendan en las redes."
+     ],
+     "items": [
+      {
+       "s": "¿Qué tienen en común los tres niños?",
+       "o": [
+        "Son vecinos famosos.",
+        "Son hermanos de sangre.",
+        "Crecen juntos como hermanos.",
+        "Van al mismo colegio de baile."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "crecen juntos como hermanos aunque no comparten la misma sangre",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué personaje interpretaba Song Weilong?",
+       "o": [
+        "Al padre.",
+        "A Ling Xiao.",
+        "No se dice.",
+        "Al profesor."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "Song Weilong interpretaba a Ling Xiao",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Cuál es el mensaje de la serie?",
+       "o": [
+        "Hay que vivir solo.",
+        "La familia es solo la de sangre.",
+        "Los amigos no importan.",
+        "La familia también son quienes te cuidan."
+       ],
+       "a": 3,
+       "e": "第二段。",
+       "ev": "sino también aquellas que te cuidan y te acompañan",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué significa «una especie de abrazo» en el texto?",
+       "o": [
+        "Un consuelo emocional.",
+        "Una crítica.",
+        "Un regalo físico.",
+        "Una canción."
+       ],
+       "a": 0,
+       "e": "比喻：情感上的安慰。",
+       "ev": "la serie fue una especie de abrazo",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Ver una serie en versión original con subtítulos es una de las mejores formas de aprender idiomas. {0}",
+    "Primero, elige una serie que ya conozcas. {1} Así te concentrarás en las palabras y no en la historia.",
+    "Después, apunta las expresiones que se repiten. {2}",
+    "Otro truco es pausar y repetir las frases en voz alta. {3}",
+    "Por último, comenta los episodios con otros fans en el idioma que estás aprendiendo. {4}"
+   ],
+   "options": [
+    "Lo que ya sabes de la trama te ayudará a entender los diálogos.",
+    "Los subtítulos que llevan errores son divertidos.",
+    "Las personas con las que hablas también te enseñarán palabras nuevas.",
+    "Las palabras que oyes muchas veces son las más útiles.",
+    "Estos son algunos consejos que funcionan.",
+    "Lo que dices en voz alta se queda mejor en la memoria.",
+    "La serie que más me gusta es de 2019."
+   ],
+   "items": [
+    {
+     "a": 4,
+     "e": "总起句。"
+    },
+    {
+     "a": 0,
+     "e": "解释为什么选已看过的剧。"
+    },
+    {
+     "a": 3,
+     "e": "解释为什么记重复的表达。"
+    },
+    {
+     "a": 5,
+     "e": "解释大声重复的好处。"
+    },
+    {
+     "a": 2,
+     "e": "解释与粉丝交流的好处。"
+    }
+   ],
+   "p": [
+    1,
+    6,
+    4,
+    2,
+    0,
+    3,
+    5
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "que",
+    "quien",
+    "donde",
+    "lo que",
+    "el que",
+    "la que",
+    "los que",
+    "cuando"
+   ],
+   "items": [
+    {
+     "s": "El pueblo ___ nació mi abuelo está en la montaña.",
+     "a": [
+      "donde"
+     ]
+    },
+    {
+     "s": "No me gusta ___ estás haciendo.",
+     "a": [
+      "lo que"
+     ]
+    },
+    {
+     "s": "La profesora ___ nos enseña español es de Perú.",
+     "a": [
+      "que"
+     ]
+    },
+    {
+     "s": "El chico con ___ salgo se llama Mateo.",
+     "a": [
+      "el que",
+      "quien"
+     ]
+    },
+    {
+     "s": "___ quiera participar debe apuntarse antes del lunes.",
+     "a": [
+      "Quien"
+     ]
+    },
+    {
+     "s": "La película de ___ te hablé ya está en el cine.",
+     "a": [
+      "la que"
+     ]
+    },
+    {
+     "s": "Los amigos con ___ viajé eran muy divertidos.",
+     "a": [
+      "los que",
+      "quienes"
+     ]
+    },
+    {
+     "s": "Recuerdo el día ___ te conocí.",
+     "a": [
+      "cuando",
+      "en que",
+      "que"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Hola, soy Iker. Mi tía, que vive en Pekín, es maquilladora y trabaja en rodajes de series. Lo que más me sorprende de su trabajo es el horario: a veces empieza a las cuatro de la mañana.",
+    "El verano pasado me invitó a pasar un día en el set. Vi a actores que solo conocía por la pantalla y descubrí que una escena de dos minutos puede tardar toda una tarde en grabarse.",
+    "El momento que nunca olvidaré fue cuando un actor famoso, con quien mi tía trabaja desde hace años, me saludó y me preguntó de dónde era. ¡Casi me desmayo!",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿En qué trabaja la tía de Iker?",
+     "a": "Es maquilladora en rodajes de series."
+    },
+    {
+     "s": "¿Qué le sorprende más de su trabajo?",
+     "a": "El horario: a veces empieza a las cuatro de la mañana."
+    },
+    {
+     "s": "¿Qué descubrió Iker en el set?",
+     "a": "Que una escena de dos minutos puede tardar una tarde en grabarse."
+    },
+    {
+     "s": "¿Qué momento nunca olvidará?",
+     "a": "Cuando un actor famoso lo saludó y le preguntó de dónde era."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "请写一篇短文,介绍一位你欣赏的演员,内容包括:<br>(1) 他/她是谁,演过哪些角色;<br>(2) 他/她让你印象最深的一个角色或一部剧;<br>(3) 你从他/她身上学到了什么。<br>请至少使用五个关系代词(que, quien, donde, lo que, el/la que…)。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Un actor / una actriz que admiro",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "que / quien",
+   "q": "1、2、5、6、9、14、15、16、17、22",
+   "r": "que 可指人也可指物；quien 只指人，多用于介词后或非限定从句。",
+   "l": []
+  },
+  {
+   "t": "介词 + 冠词 + que",
+   "q": "7、10、12、18、19、23、46、48、49",
+   "r": "en la que, con el que, de la que, por el que：冠词与先行词性数一致。",
+   "l": []
+  },
+  {
+   "t": "lo que",
+   "q": "4、8、13、20、21、44",
+   "r": "中性，指代“……的事/东西”或前面整句话：No entiendo lo que dices。",
+   "l": []
+  },
+  {
+   "t": "donde / quien 泛指",
+   "q": "3、11、43、47",
+   "r": "donde = en el que（地点）；Quien quiera… = 任何想……的人。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "protagonizar",
+   "v.",
+   "主演",
+   "Protagoniza la serie."
+  ],
+  [
+   "la sangre",
+   "n.f.",
+   "血缘",
+   "No son familia de sangre."
+  ],
+  [
+   "cotidiano, -a",
+   "adj.",
+   "日常的",
+   "La vida cotidiana."
+  ],
+  [
+   "la reproducción",
+   "n.f.",
+   "播放量；复制品",
+   "Más reproducciones del año."
+  ],
+  [
+   "la naturalidad",
+   "n.f.",
+   "自然",
+   "Valoran su naturalidad."
+  ],
+  [
+   "crecer",
+   "v.",
+   "成长",
+   "Un actor con el que creces."
+  ],
+  [
+   "la química",
+   "n.f.",
+   "（演员间）化学反应",
+   "Tienen mucha química."
+  ],
+  [
+   "rodar",
+   "v.",
+   "拍摄",
+   "Aquí se ruedan series."
+  ],
+  [
+   "el extra",
+   "n.m.",
+   "群演",
+   "Trabajan como extras."
+  ],
+  [
+   "el apellido",
+   "n.m.",
+   "姓",
+   "Compartir apellido."
+  ],
+  [
+   "el consuelo",
+   "n.m.",
+   "安慰",
+   "Un consuelo emocional."
+  ],
+  [
+   "la trama",
+   "n.f.",
+   "情节",
+   "Ya conoces la trama."
+  ],
+  [
+   "la maquilladora",
+   "n.f.",
+   "化妆师",
+   "Mi tía es maquilladora."
+  ],
+  [
+   "desmayarse",
+   "v.",
+   "晕倒",
+   "¡Casi me desmayo!"
+  ]
+ ],
+ "ver": 2,
+ "les": 3,
+ "li": 2
+}

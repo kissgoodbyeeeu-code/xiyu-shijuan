@@ -1,0 +1,981 @@
+{
+ "id": "b2-05",
+ "level": "B2",
+ "no": 9,
+ "title": "侯明昊与《入青云》：一部仙侠剧的诞生",
+ "theme": "明星",
+ "focus": "转述引语进阶：时态、指示词与命令的转换",
+ "minutes": 90,
+ "units": [
+  "b2-08",
+  "b2-04",
+  "b2-13",
+  "b2-06"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "El director dijo: «Rodaremos la escena mañana». → Dijo que rodarían la escena ___.",
+     "o": [
+      "ayer",
+      "al día siguiente",
+      "hoy mismo",
+      "mañana"
+     ],
+     "a": 1,
+     "e": "mañana → al día siguiente。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "«He leído la novela tres veces», afirmó la actriz. → Afirmó que ___ la novela tres veces.",
+     "o": [
+      "ha leído",
+      "leyera",
+      "leerá",
+      "había leído"
+     ],
+     "a": 3,
+     "e": "现在完成时 → 过去完成时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "«Ojalá os guste», dijo el actor. → Dijo que ojalá nos ___.",
+     "o": [
+      "gustaba",
+      "gustará",
+      "gustara",
+      "guste"
+     ],
+     "a": 2,
+     "e": "虚拟式现在时 → 虚拟式过去时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "«No toquéis el decorado», nos pidieron. → Nos pidieron que no ___ el decorado.",
+     "o": [
+      "tocaremos",
+      "tocáramos",
+      "tocamos",
+      "toquemos"
+     ],
+     "a": 1,
+     "e": "否定命令 → que + 虚拟式过去时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "«¿Habéis visto el primer episodio?», nos preguntó. → Nos preguntó ___ el primer episodio.",
+     "o": [
+      "si habíamos visto",
+      "si hemos visto",
+      "qué habíamos visto",
+      "que habíamos visto"
+     ],
+     "a": 0,
+     "e": "一般疑问 → si + 时态后移。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "«Este papel es el más difícil de mi carrera», declaró. → Declaró que ___ papel era el más difícil de su carrera.",
+     "o": [
+      "este",
+      "aquello",
+      "esto",
+      "aquel"
+     ],
+     "a": 3,
+     "e": "este → aquel/ese。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "«Volveré aquí el año que viene», prometió. → Prometió que volvería ___ al año siguiente.",
+     "o": [
+      "aquí",
+      "acá",
+      "allí",
+      "ahí mismo"
+     ],
+     "a": 2,
+     "e": "aquí → allí。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "«Estoy muy nervioso», confesó. → Confesó que ___ muy nervioso.",
+     "o": [
+      "estaba",
+      "está",
+      "esté",
+      "estará"
+     ],
+     "a": 0,
+     "e": "现在时 → 未完成过去时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "«Cuando termine el rodaje, descansaré», dijo. → Dijo que cuando ___ el rodaje, descansaría.",
+     "o": [
+      "terminará",
+      "terminara",
+      "termine",
+      "terminaba"
+     ],
+     "a": 1,
+     "e": "虚拟式现在时 → 虚拟式过去时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "«Si tuviera tiempo, aprendería a montar a caballo», comentó. → Comentó que si ___ tiempo, aprendería a montar a caballo.",
+     "o": [
+      "tendría",
+      "tenía",
+      "tuviera",
+      "tenga"
+     ],
+     "a": 2,
+     "e": "虚拟式过去时在转述中保持不变。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Me aconsejó que ___ la novela antes de ver la serie.",
+     "o": [
+      "lea ya",
+      "leo",
+      "leeré",
+      "leyera"
+     ],
+     "a": 3,
+     "e": "aconsejar（过去）+ que + 虚拟式过去时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Le preguntaron ___ había sido lo más complicado.",
+     "o": [
+      "cuál que",
+      "qué",
+      "si",
+      "que"
+     ],
+     "a": 1,
+     "e": "特殊疑问转述保留疑问词：qué。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "«Ayer me caí del caballo», contó. → Contó que el día ___ se había caído del caballo.",
+     "o": [
+      "después",
+      "anterior",
+      "mismo",
+      "siguiente"
+     ],
+     "a": 1,
+     "e": "ayer → el día anterior。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Negó que la serie ___ a tener una segunda temporada.",
+     "o": [
+      "irá",
+      "iba",
+      "fuera",
+      "va"
+     ],
+     "a": 2,
+     "e": "negar（过去）+ que + 虚拟式过去时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Insistió en que todos ___ puntuales al día siguiente.",
+     "o": [
+      "son",
+      "serán",
+      "eran",
+      "fueran"
+     ],
+     "a": 3,
+     "e": "insistir en que（命令意义）+ 虚拟式过去时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "«入青云» se estrenó el 8 de octubre de 2025 en la plataforma Youku. La serie, de 36 episodios, está protagonizada por Hou Minghao y Lu Yuxiao, y combina fantasía, romance y aventuras en un mundo de inspiración mitológica.",
+    "Este tipo de series exige mucho trabajo técnico. En un reportaje sobre producciones de fantasía, un técnico contaba que en su último proyecto la mayoría de los decorados {0} construidos a mano y que muchas escenas de vuelo se {1} con cables, lo que exigía una gran preparación física.",
+    "Mi amiga Wen, que es fan de la serie desde el primer día, me escribió un largo mensaje después de verla. Me dijo que {2} terminado el último episodio la noche anterior y que todavía {3} emocionada. Me preguntó si yo {4} la serie y me aconsejó que {5} con calma, porque «los primeros episodios presentan muchos personajes».",
+    "También me contó que en su universidad {6} creado un club de fans y que la semana {7} iban a organizar un maratón para ver los episodios favoritos. Me pidió que {8} con ellas y que {9} algo de comida española para compartir.",
+    "Le contesté que me encantaría, aunque le advertí de que probablemente me quedaría dormida a mitad del maratón."
+   ],
+   "items": [
+    {
+     "o": [
+      "han sido",
+      "fueron",
+      "serán",
+      "habían sido"
+     ],
+     "a": 3,
+     "e": "转述中的过去之前：habían sido construidos。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "han rodado",
+      "ruedan",
+      "rodarán",
+      "habían rodado"
+     ],
+     "a": 3,
+     "e": "时态后移：过去完成时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "había",
+      "habría",
+      "haya",
+      "ha"
+     ],
+     "a": 0,
+     "e": "原话 he terminado → había terminado。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "estaba",
+      "esté",
+      "estará",
+      "está"
+     ],
+     "a": 0,
+     "e": "原话 estoy → estaba。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "vea",
+      "he visto",
+      "había visto",
+      "vi"
+     ],
+     "a": 2,
+     "e": "原话 ¿has visto? → si había visto。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "la vea ya",
+      "la veré",
+      "la veo",
+      "la viera"
+     ],
+     "a": 3,
+     "e": "aconsejar que + 虚拟式过去时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "habrían",
+      "hayan",
+      "habían",
+      "han"
+     ],
+     "a": 2,
+     "e": "原话 han creado → habían creado。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "siguiente",
+      "pasada",
+      "que viene",
+      "anterior"
+     ],
+     "a": 0,
+     "e": "la semana que viene → la semana siguiente。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "voy",
+      "iré",
+      "fuera",
+      "vaya"
+     ],
+     "a": 2,
+     "e": "原话 ven / vente → que fuera（venir → ir）。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "llevara",
+      "llevo",
+      "llevaré",
+      "lleve"
+     ],
+     "a": 0,
+     "e": "pedir que + 虚拟式过去时；traer → llevar。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "仙侠云海",
+     "imgQuery": "fantasy mountains clouds mist",
+     "body": [
+      "«入青云», estrenada en Youku el 8 de octubre de 2025, pertenece al género conocido como «xianxia», que mezcla elementos de la mitología china, artes marciales y fantasía. Consta de 36 episodios y está protagonizada por Hou Minghao y Lu Yuxiao.",
+      "Este tipo de producciones exige un enorme trabajo de diseño: vestuario, maquillaje, decorados y efectos visuales deben crear un mundo coherente que el espectador acepte como real.",
+      "Según algunos críticos, el reto principal de estas series es equilibrar el espectáculo visual con una historia emocionalmente creíble. Cuando lo consiguen, el resultado puede atraer tanto a los fans del género como a nuevos espectadores."
+     ],
+     "items": [
+      {
+       "s": "¿Qué mezcla el género «xianxia»?",
+       "o": [
+        "Ciencia ficción y deporte.",
+        "Comedia y música.",
+        "Historia moderna y política.",
+        "Mitología china, artes marciales y fantasía."
+       ],
+       "a": 3,
+       "e": "第一段。",
+       "ev": "mezcla elementos de la mitología china, artes marciales y fantasía",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿Cuántos episodios tiene la serie?",
+       "o": [
+        "30.",
+        "40.",
+        "36.",
+        "24."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "Consta de 36 episodios",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué exige este tipo de producciones?",
+       "o": [
+        "Rodar en el extranjero.",
+        "Pocos actores.",
+        "Un enorme trabajo de diseño.",
+        "Mucha improvisación."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "exige un enorme trabajo de diseño",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "Según algunos críticos, ¿cuál es el principal reto?",
+       "o": [
+        "Equilibrar el espectáculo visual con una historia creíble.",
+        "Traducir los subtítulos.",
+        "Encontrar actores jóvenes.",
+        "Conseguir financiación."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "equilibrar el espectáculo visual con una historia emocionalmente creíble",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "吊威亚拍摄",
+     "imgQuery": "film set wire stunt rehearsal",
+     "body": [
+      "En una entrevista concedida a una revista de cine, una coordinadora de especialistas explicó cómo se preparan las escenas de vuelo en las series de fantasía. Según contó, los actores ensayan durante semanas con arneses y cables antes de rodar.",
+      "Añadió que la mayor dificultad no era la altura, sino mantener una expresión natural mientras el cuerpo está suspendido en el aire. «Les pido que piensen en la emoción de la escena, no en los cables», declaró.",
+      "También reconoció que, en los últimos años, los efectos digitales habían reducido algunos riesgos, aunque insistió en que nada sustituía al trabajo físico de los intérpretes.",
+      "<span style=\"float:right\">（根据行业访谈综合改写）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué hacen los actores antes de rodar escenas de vuelo?",
+       "o": [
+        "Nada especial.",
+        "Toman clases de canto.",
+        "Ven películas.",
+        "Ensayan durante semanas con arneses y cables."
+       ],
+       "a": 3,
+       "e": "第一段。",
+       "ev": "los actores ensayan durante semanas con arneses y cables",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Cuál era la mayor dificultad, según la coordinadora?",
+       "o": [
+        "Mantener una expresión natural suspendidos en el aire.",
+        "Memorizar el guion.",
+        "La altura.",
+        "El frío."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "mantener una expresión natural mientras el cuerpo está suspendido",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué les pide a los actores?",
+       "o": [
+        "Que piensen en la emoción de la escena.",
+        "Que no hablen.",
+        "Que cierren los ojos.",
+        "Que miren los cables."
+       ],
+       "a": 0,
+       "e": "第二段引语。",
+       "ev": "Les pido que piensen en la emoción de la escena",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué reconoció sobre los efectos digitales?",
+       "o": [
+        "Que son inútiles.",
+        "Que han reducido algunos riesgos.",
+        "Que lo sustituyen todo.",
+        "Que son muy baratos."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "los efectos digitales habían reducido algunos riesgos",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "粉丝翻译小组",
+     "imgQuery": "fans translating laptop group",
+     "body": [
+      "Durante años, muchos fans de las series chinas fuera de China dependían de grupos de voluntarios que traducían los episodios a otros idiomas. Estos grupos trabajaban de forma gratuita y, a menudo, subían los subtítulos pocas horas después del estreno.",
+      "Con la llegada de las plataformas internacionales, la situación ha cambiado: muchas series se estrenan ya con subtítulos oficiales. Sin embargo, algunos fans afirman que las traducciones voluntarias explicaban mejor las referencias culturales, gracias a notas adicionales.",
+      "Para los especialistas, lo ideal sería que las plataformas aprendieran de la experiencia de estas comunidades e incorporaran más contexto cultural en sus subtítulos."
+     ],
+     "items": [
+      {
+       "s": "¿Qué hacían los grupos de voluntarios?",
+       "o": [
+        "Organizaban conciertos.",
+        "Traducían episodios gratuitamente.",
+        "Vendían series.",
+        "Producían series."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "traducían los episodios a otros idiomas",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué ha cambiado con las plataformas internacionales?",
+       "o": [
+        "Las series son más cortas.",
+        "Muchas series se estrenan con subtítulos oficiales.",
+        "Ya no hay series chinas.",
+        "Los subtítulos son de pago."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "muchas series se estrenan ya con subtítulos oficiales",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué ventaja tenían las traducciones voluntarias, según algunos fans?",
+       "o": [
+        "Explicaban mejor las referencias culturales.",
+        "Eran más rápidas que todo.",
+        "No tenían errores.",
+        "Tenían doblaje."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "explicaban mejor las referencias culturales",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué sería lo ideal, según los especialistas?",
+       "o": [
+        "Eliminar los subtítulos.",
+        "Que las plataformas incorporaran más contexto cultural.",
+        "Que todos aprendieran chino.",
+        "Prohibir las traducciones de fans."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "incorporaran más contexto cultural en sus subtítulos",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Ayer entrevisté para la revista del instituto a una estudiante de Traducción que subtitula series chinas como voluntaria. {0}",
+    "Le pregunté cuánto tiempo tardaba en traducir un episodio. {1}",
+    "Después quise saber cuál era la parte más difícil de su trabajo. {2}",
+    "También le pregunté si pensaba dedicarse a ello profesionalmente. {3}",
+    "Al final, me pidió que animara a los lectores a aprender idiomas. {4}"
+   ],
+   "options": [
+    "Según ella, cada idioma nuevo es como abrir una puerta a otra forma de ver el mundo.",
+    "Me recibió en la biblioteca de su facultad y respondió a todas mis preguntas con mucha paciencia.",
+    "No quiso responder a ninguna pregunta.",
+    "Me dijo que le encantaría, aunque reconoció que todavía le quedaba mucho por aprender.",
+    "Me explicó que, dependiendo de la dificultad, podía tardar entre cuatro y ocho horas.",
+    "Me contestó que lo más complicado eran los juegos de palabras y los poemas antiguos.",
+    "Me dijo que odiaba las series chinas."
+   ],
+   "items": [
+    {
+     "a": 1,
+     "e": "采访的开场。"
+    },
+    {
+     "a": 4,
+     "e": "回答“翻译一集要多久”。"
+    },
+    {
+     "a": 5,
+     "e": "回答“最难的部分”。"
+    },
+    {
+     "a": 3,
+     "e": "回答“是否以此为职业”。"
+    },
+    {
+     "a": 0,
+     "e": "与“鼓励读者学语言”呼应。"
+    }
+   ],
+   "p": [
+    4,
+    0,
+    6,
+    3,
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "había",
+    "habían",
+    "fuera",
+    "tuviera",
+    "estaba",
+    "allí",
+    "aquel",
+    "si",
+    "qué",
+    "siguiente"
+   ],
+   "items": [
+    {
+     "s": "«Mañana iré al rodaje», dijo. → Dijo que al día ___ iría al rodaje.",
+     "a": [
+      "siguiente"
+     ]
+    },
+    {
+     "s": "«¿Te gusta la serie?», me preguntó. → Me preguntó ___ me gustaba la serie.",
+     "a": [
+      "si"
+     ]
+    },
+    {
+     "s": "«¿Qué piensas del final?», me preguntó. → Me preguntó ___ pensaba del final.",
+     "a": [
+      "qué"
+     ]
+    },
+    {
+     "s": "«He visto todos los episodios», dijo. → Dijo que ___ visto todos los episodios.",
+     "a": [
+      "había"
+     ]
+    },
+    {
+     "s": "«Estoy cansada», dijo. → Dijo que ___ cansada.",
+     "a": [
+      "estaba"
+     ]
+    },
+    {
+     "s": "«Vive aquí», me dijo. → Me dijo que vivía ___.",
+     "a": [
+      "allí"
+     ]
+    },
+    {
+     "s": "«Me encanta este capítulo», dijo. → Dijo que le encantaba ___ capítulo.",
+     "a": [
+      "aquel"
+     ]
+    },
+    {
+     "s": "«Ve al estreno», me dijo. → Me dijo que ___ al estreno.",
+     "a": [
+      "fuera"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "La semana pasada, nuestra profesora de español nos pidió que entrevistáramos a alguien de nuestro entorno y escribiéramos la entrevista en estilo indirecto. Yo entrevisté a mi tía, que trabaja como diseñadora de vestuario para series de televisión.",
+    "Me contó que, para una serie de fantasía, había tenido que diseñar más de doscientos trajes en solo cuatro meses. Me explicó que primero dibujaba los bocetos y que después elegía las telas junto con el director. Le pregunté qué era lo más difícil y me respondió que conseguir que los trajes fueran bonitos y, a la vez, cómodos para las escenas de acción.",
+    "Al final me dijo que, si quería dedicarme a algo parecido, empezara a dibujar todos los días.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Qué les pidió la profesora?",
+     "a": "Que entrevistaran a alguien de su entorno y escribieran la entrevista en estilo indirecto."
+    },
+    {
+     "s": "¿Cuántos trajes tuvo que diseñar la tía para una serie de fantasía?",
+     "a": "Más de doscientos (en cuatro meses)."
+    },
+    {
+     "s": "¿Qué es lo más difícil de su trabajo, según ella?",
+     "a": "Conseguir que los trajes sean bonitos y, a la vez, cómodos para las escenas de acción."
+    },
+    {
+     "s": "¿Qué le aconsejó al final?",
+     "a": "Que empezara a dibujar todos los días."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "请采访一位你身边的人(家人、老师或朋友),话题是“他/她喜欢的一部剧或一位演员”,然后用转述引语写成一篇报道,内容包括:<br>(1) 被采访者是谁;<br>(2) 至少五个问题和回答(用转述形式);<br>(3) 你的感想。<br>注意转述时的时态、人称、时间地点词的变化。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Entrevista con…",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "转述的时态后移",
+   "q": "2、3、8、9、10、16、17、18、19、20、22、47、48",
+   "r": "现在 → 未完成过去时；现在完成/简单过去 → 过去完成时；将来 → 条件式；虚拟式现在 → 虚拟式过去；虚拟式过去保持不变。",
+   "l": []
+  },
+  {
+   "t": "疑问句与命令的转述",
+   "q": "4、5、11、12、14、15、20、21、24、25、44、45、50",
+   "r": "si / 疑问词 + 时态后移；命令与请求：pedir / aconsejar / insistir en que + 虚拟式过去时。",
+   "l": []
+  },
+  {
+   "t": "指示词、地点、时间与动词的转换",
+   "q": "1、6、7、13、22、24、25、43、49",
+   "r": "mañana → al día siguiente；ayer → el día anterior；aquí → allí；este → aquel；venir → ir；traer → llevar。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la mitología",
+   "n.f.",
+   "神话"
+  ],
+  [
+   "el reportaje",
+   "n.m.",
+   "报道"
+  ],
+  [
+   "el decorado",
+   "n.m.",
+   "布景"
+  ],
+  [
+   "exigir",
+   "v.",
+   "要求"
+  ],
+  [
+   "el maratón",
+   "n.m.",
+   "马拉松；连续观看"
+  ],
+  [
+   "constar de",
+   "v.",
+   "由……组成"
+  ],
+  [
+   "el vestuario",
+   "n.m.",
+   "服装"
+  ],
+  [
+   "creíble",
+   "adj.",
+   "可信的"
+  ],
+  [
+   "el especialista",
+   "n.m.",
+   "特技演员；专家"
+  ],
+  [
+   "el arnés",
+   "n.m.",
+   "安全背带，威亚背带"
+  ],
+  [
+   "suspendido, -a",
+   "adj.",
+   "悬着的"
+  ],
+  [
+   "el intérprete",
+   "n.m.",
+   "演员；口译员"
+  ],
+  [
+   "la referencia",
+   "n.f.",
+   "参照，典故"
+  ],
+  [
+   "el boceto",
+   "n.m.",
+   "草图"
+  ],
+  [
+   "la tela",
+   "n.f.",
+   "布料"
+  ],
+  [
+   "el entorno",
+   "n.m.",
+   "周围环境"
+  ]
+ ],
+ "ver": 2,
+ "les": 3,
+ "li": 3
+}

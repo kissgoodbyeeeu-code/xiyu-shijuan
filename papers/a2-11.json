@@ -1,0 +1,610 @@
+{
+ "id": "a2-11",
+ "level": "A2",
+ "no": 16,
+ "title": "LE SSERAFIM 特辑",
+ "theme": "女团",
+ "focus": "不规则简单过去时与 ser / estar",
+ "minutes": 60,
+ "units": [
+  "a2-11",
+  "a2-08",
+  "a2-12",
+  "a2-10"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "LE SSERAFIM ___ su primer mini álbum en mayo de 2022.",
+     "o": [
+      "sacaba",
+      "sacó",
+      "saca",
+      "ha sacado"
+     ],
+     "a": 1,
+     "e": "具体时间，简单过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "Kazuha ___ bailarina de ballet antes de entrar en el grupo.",
+     "o": [
+      "fue",
+      "estuvo",
+      "iba",
+      "es"
+     ],
+     "a": 0,
+     "e": "过去的身份（一段已结束的经历）：fue。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "El año pasado mis amigas y yo ___ a su concierto en París.",
+     "o": [
+      "vamos",
+      "fuimos",
+      "estuvimos a",
+      "íbamos"
+     ],
+     "a": 1,
+     "e": "ir 的简单过去时 fuimos。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Cuando ___ (yo) la noticia de su gira, grité de alegría.",
+     "o": [
+      "supe",
+      "sé",
+      "he sabido",
+      "sabía"
+     ],
+     "a": 0,
+     "e": "saber 的简单过去时 supe = 得知。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Huh Yunjin ___ en Estados Unidos durante su infancia.",
+     "o": [
+      "vivirá",
+      "vivió",
+      "vive",
+      "ha vivido"
+     ],
+     "a": 1,
+     "e": "有明确时段（durante su infancia）的过去，简单过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "El concierto de anoche ___ increíble.",
+     "o": [
+      "ha sido ayer",
+      "estuvo a",
+      "era siendo",
+      "fue"
+     ],
+     "a": 3,
+     "e": "ser 的简单过去时 fue。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Las chicas ___ muy cansadas después de la gira.",
+     "o": [
+      "son",
+      "eran",
+      "estaban",
+      "fueron"
+     ],
+     "a": 2,
+     "e": "暂时的状态用 estar。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Sakura es la ___ del grupo.",
+     "o": [
+      "mayor",
+      "tan mayor",
+      "más mayor",
+      "mejor mayor"
+     ],
+     "a": 0,
+     "e": "“年纪最大的”：la mayor（不说 más mayor）。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "LE SSERAFIM {0} el 2 de mayo de 2022 con «FEARLESS». El nombre del grupo es un anagrama (变位词) de «I'm fearless», que significa «no tengo miedo».",
+    "Sus cinco miembros son Kim Chaewon, Sakura, Huh Yunjin, Kazuha y Hong Eunchae. Chaewon {1} la líder y Eunchae, la más joven. Antes de debutar, Kazuha {2} ballet durante muchos años en Europa.",
+    "Mi canción favorita es «ANTIFRAGILE». La {3} por primera vez en un vídeo de baile y al día siguiente ya {4} la coreografía de memoria. Cuando la bailé en clase, mis compañeros {5} sorprendidos.",
+    "El año pasado {6} a verlas en concierto. Antes de empezar, yo {7} nerviosísima, pero cuando salieron al escenario, se me olvidó todo."
+   ],
+   "items": [
+    {
+     "o": [
+      "debutaba",
+      "ha debutado",
+      "debuta",
+      "debutó"
+     ],
+     "a": 3,
+     "e": "具体日期，简单过去时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "era siendo",
+      "hay",
+      "está",
+      "es"
+     ],
+     "a": 3,
+     "e": "身份：es la líder。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "estudiaba ya",
+      "estudió",
+      "estudia",
+      "ha estudiado"
+     ],
+     "a": 1,
+     "e": "durante muchos años（已结束的时段），简单过去时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "vio",
+      "vi",
+      "he visto",
+      "veía"
+     ],
+     "a": 1,
+     "e": "por primera vez 一次性，ver 的 yo 形式 vi。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "me supe",
+      "sé me",
+      "me sabía",
+      "supe me"
+     ],
+     "a": 2,
+     "e": "saberse algo de memoria = 背会了（状态）。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "estaban",
+      "estuvieron a",
+      "eran",
+      "son"
+     ],
+     "a": 0,
+     "e": "惊讶是暂时状态 + 背景，用 estaban。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "fui",
+      "voy",
+      "he ido",
+      "iba"
+     ],
+     "a": 0,
+     "e": "el año pasado 的一次性事件。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "era",
+      "estuve a",
+      "soy",
+      "estaba"
+     ],
+     "a": 3,
+     "e": "开始前的心情是背景，用 estaba。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "团体舞台照",
+     "imgQuery": "LE SSERAFIM stage",
+     "body": [
+      "LE SSERAFIM es un grupo de Source Music, una agencia de HYBE. Sus fans se llaman FEARNOT. El grupo es famoso por sus coreografías potentes y por su mensaje: no tener miedo a lo que piensan los demás.",
+      "Las miembros vienen de lugares diferentes. Sakura y Kazuha son japonesas. Sakura ya era una idol famosa en Japón y Corea antes de unirse al grupo. Huh Yunjin creció en Estados Unidos y escribe letras para el grupo. Kazuha estudió ballet en los Países Bajos.",
+      "Canciones como «ANTIFRAGILE», «EASY» y «CRAZY» las han convertido en uno de los grupos más conocidos de su generación."
+     ],
+     "items": [
+      {
+       "s": "¿Cómo se llaman los fans del grupo?",
+       "o": [
+        "BLINK.",
+        "ARMY.",
+        "FEARNOT.",
+        "MIDZY."
+       ],
+       "a": 2,
+       "e": "Sus fans se llaman FEARNOT。",
+       "ev": "Sus fans se llaman FEARNOT",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Cuál es el mensaje del grupo?",
+       "o": [
+        "Estudiar mucho.",
+        "Comer sano.",
+        "No tener miedo a lo que piensan los demás.",
+        "Viajar por el mundo."
+       ],
+       "a": 2,
+       "e": "no tener miedo a lo que piensan los demás。",
+       "ev": "no tener miedo a lo que piensan los demás",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Quién creció en Estados Unidos?",
+       "o": [
+        "Kazuha.",
+        "Sakura.",
+        "Hong Eunchae.",
+        "Huh Yunjin."
+       ],
+       "a": 3,
+       "e": "Huh Yunjin creció en Estados Unidos。",
+       "ev": "Huh Yunjin creció en Estados Unidos",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Dónde estudió ballet Kazuha?",
+       "o": [
+        "En Corea.",
+        "En los Países Bajos.",
+        "En Francia.",
+        "En Japón."
+       ],
+       "a": 1,
+       "e": "estudió ballet en los Países Bajos。",
+       "ev": "estudió ballet en los Países Bajos",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "旅行照片",
+     "imgQuery": "Paris concert trip friends",
+     "body": [
+      "En agosto fui a París con mi mejor amiga para ver a LE SSERAFIM. Fue mi primer viaje sin mis padres. Cogimos el tren a las seis de la mañana y llegamos a mediodía.",
+      "Por la tarde visitamos la torre Eiffel. Hacía mucho calor y había muchísimos turistas. Después fuimos al estadio. La cola era enorme, pero todos estaban muy simpáticos: cambiamos pulseras y fotos con fans de Alemania y de Italia.",
+      "El concierto fue increíble. Al final, Yunjin dijo unas palabras en inglés y muchas personas lloraron. Volvimos al hotel a la una y media. Estábamos agotadas, pero muy felices.",
+      "<span style=\"float:right\">—Ainhoa（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Cómo viajaron a París?",
+       "o": [
+        "En avión.",
+        "En autobús.",
+        "En coche.",
+        "En tren."
+       ],
+       "a": 3,
+       "e": "Cogimos el tren。",
+       "ev": "Cogimos el tren",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué tiempo hacía por la tarde?",
+       "o": [
+        "Hacía mucho calor.",
+        "Hacía frío.",
+        "Llovía.",
+        "Nevaba."
+       ],
+       "a": 0,
+       "e": "Hacía mucho calor。",
+       "ev": "Hacía mucho calor",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué hicieron en la cola?",
+       "o": [
+        "Compraron entradas.",
+        "Comieron.",
+        "Cambiaron pulseras y fotos.",
+        "Durmieron."
+       ],
+       "a": 2,
+       "e": "cambiamos pulseras y fotos。",
+       "ev": "cambiamos pulseras y fotos",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Cómo estaban al volver al hotel?",
+       "o": [
+        "Tristes.",
+        "Enfermas.",
+        "Agotadas pero muy felices.",
+        "Enfadadas."
+       ],
+       "a": 2,
+       "e": "Estábamos agotadas, pero muy felices。",
+       "ev": "Estábamos agotadas, pero muy felices",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "El sábado {0} el cumpleaños de mi hermana. Mis padres y yo le {1} una sorpresa: entradas para el concierto de su grupo favorito.",
+    "Cuando abrió el sobre, se {2} a llorar de alegría. El concierto {3} en un estadio enorme. Nosotras {4} allí cinco horas, porque llegamos muy pronto. Al final del día mi hermana me dijo: «Es el mejor regalo que me han {5} nunca»."
+   ],
+   "words": [
+    "fue",
+    "dimos",
+    "puso",
+    "fue",
+    "estuvimos",
+    "hecho"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "假如你叫 Mario,上个月第一次独自(或和朋友)去另一个城市旅行。请给西班牙朋友 Lola 写一封邮件,内容包括:<br>(1) 你去了哪里、和谁、怎么去的;<br>(2) 你们做了什么;<br>(3) 当时的天气和你的心情。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 至少使用四个不规则简单过去时动词(fui, estuve, hice, pude…),并正确使用 ser 和 estar。",
+   "opening": "Hola, Lola:",
+   "closing": "Un beso,<br>Mario"
+  }
+ ],
+ "points": [
+  {
+   "t": "不规则简单过去时",
+   "q": "2、3、4、6、9、10、11、15、25、26、27、29、30",
+   "r": "ser/ir: fui；estar: estuve；saber: supe（得知）；dar: di；poner: puse；decir: dije；hacer: hice（hecho 是分词）。",
+   "l": []
+  },
+  {
+   "t": "ser vs estar",
+   "q": "7、10、14、28",
+   "r": "身份、事件用 ser（el concierto fue）；状态、心情用 estar（estaban sorprendidos, estaba nerviosísima）。",
+   "l": []
+  },
+  {
+   "t": "mayor / menor",
+   "q": "8",
+   "r": "年龄的比较：la mayor, la más joven / la menor。",
+   "l": []
+  },
+  {
+   "t": "saberse algo de memoria",
+   "q": "13",
+   "r": "背熟某物：me sabía la coreografía de memoria。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el anagrama",
+   "n.m.",
+   "变位词",
+   "El nombre es un anagrama."
+  ],
+  [
+   "el miedo",
+   "n.m.",
+   "恐惧",
+   "No tengo miedo."
+  ],
+  [
+   "de memoria",
+   "短语",
+   "凭记忆，背下来",
+   "Me sé la coreografía de memoria."
+  ],
+  [
+   "sorprendido, -a",
+   "adj.",
+   "惊讶的",
+   "Mis compañeros estaban sorprendidos."
+  ],
+  [
+   "unirse a",
+   "v.",
+   "加入",
+   "Se unió al grupo en 2022."
+  ],
+  [
+   "crecer",
+   "v.",
+   "长大",
+   "Creció en Estados Unidos."
+  ],
+  [
+   "la pulsera",
+   "n.f.",
+   "手环",
+   "Cambiamos pulseras."
+  ],
+  [
+   "coger",
+   "v.",
+   "乘坐；拿",
+   "Cogimos el tren."
+  ],
+  [
+   "la sorpresa",
+   "n.f.",
+   "惊喜",
+   "Le dimos una sorpresa."
+  ],
+  [
+   "el sobre",
+   "n.m.",
+   "信封",
+   "Abrió el sobre."
+  ],
+  [
+   "ponerse a + inf.",
+   "短语",
+   "开始（突然）",
+   "Se puso a llorar."
+  ],
+  [
+   "olvidarse",
+   "v.",
+   "忘记",
+   "Se me olvidó todo."
+  ]
+ ],
+ "ver": 2,
+ "les": 6,
+ "li": 1
+}
