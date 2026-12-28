@@ -1,0 +1,72 @@
+# A2 · 第四单元 La salud
+la salud|n.f.|健康|Comer fruta es bueno para la salud.|吃水果对健康有好处。|c
+decidir|v.|决定|He decidido descansar hoy.|我决定今天休息。|c
+traducir|v.|翻译|Estoy traduciendo un artículo.|我正在翻译一篇文章。|c
+el consejo|n.m.|建议|Te doy un consejo: duerme más.|给你一个建议：多睡觉。|c
+apagar|v.|关掉，熄灭|Apaga la luz, por favor.|请关灯。|c
+encender|v.|打开（电器）；点燃|Enciende el ordenador.|打开电脑。|c
+apuntar(se)|v.|记下；报名|Apunta mi número.|记一下我的号码。|c
+firmar|v.|签名|Firme aquí, por favor.|请在这里签字。|c
+la actuación|n.f.|表演，演出|Están preparando la actuación.|她们正在准备演出。|c
+el punto|n.m.|点；分数|Son las tres en punto.|三点整。|c
+extranjero, -a|adj./n.|外国的；外国人|Estudio dos lenguas extranjeras.|我学两门外语。|c
+disfrutar (de)|v.|享受|Disfruta del fin de semana.|周末玩得开心。|c
+la atención|n.f.|注意；关注|Presta atención a la profesora.|注意听老师讲。|c
+reunir(se)|v.|聚集；见面，开会|Nos reunimos a las cinco.|我们五点碰头。|c
+el estreno|n.m.|首映，首播|El estreno es mañana.|首映在明天。|e
+bajo, -a|adj./prep.|矮的，低的；在……下|Habla en voz baja.|小声说话。|c
+avisar|v.|通知，提醒|Avísame cuando llegues.|你到了告诉我一声。|c
+valer|v.|值；有用；vale 好的|¿Cuánto vale? — Diez euros.|多少钱？——十欧元。|c
+sentarse|v.|坐下|Siéntate aquí conmigo.|坐我旁边。|c
+mezclar|v.|混合，搅拌|Mezcla los huevos con la leche.|把鸡蛋和牛奶搅在一起。|e
+el autor / la autora|n.|作者|La autora está firmando libros.|作者正在签书。|c
+el partido|n.m.|比赛；政党|Estamos viendo el partido.|我们在看比赛。|c
+prestar|v.|借出|Préstame un boli, por favor.|借我一支笔。|c
+el seguidor / la seguidora|n.|粉丝，关注者|Tiene un millón de seguidores.|她有一百万粉丝。|c
+recuperar(se)|v.|恢复；找回|Ya me estoy recuperando.|我正在恢复。|c
+la web|n.f.|网站|Mira la web oficial.|看看官网。|c
+preparado, -a|adj.|准备好的|¿Estás preparada para el examen?|你准备好考试了吗？|c
+sonreír|v.|微笑|Sonríe para la foto.|笑一个，拍照。|c
+equivocarse|v.|弄错|Me he equivocado de número.|我打错电话了。|c
+los apuntes|n.m.pl.|笔记|¿Me dejas tus apuntes?|能借我看看你的笔记吗？|c
+entero, -a|adj.|整个的|Estuve en la cama un día entero.|我在床上躺了一整天。|c
+misterioso, -a|adj.|神秘的|Es un personaje misterioso.|这是个神秘的角色。|e
+notar|v.|察觉，感到|¿Notas algún dolor?|你觉得哪里疼吗？|e
+el paso|n.m.|步；步骤|Sigue estos pasos.|按这些步骤做。|c
+el dolor|n.m.|疼痛|Tengo dolor de cabeza.|我头疼。|c
+la fiebre|n.f.|发烧|El niño tiene fiebre.|孩子发烧了。|c
+el gerundio|n.m.|副动词（现在分词）|«Comiendo» es un gerundio.|“comiendo”是副动词。|e
+mover(se)|v.|移动|No muevas el pie.|脚别动。|c
+envenenar|v.|下毒|Alguien quiere envenenar al rey.|有人想给国王下毒。|e
+emocionante|adj.|激动人心的|Fue un partido emocionante.|那是一场激动人心的比赛。|c
+el hielo|n.m.|冰|Ponte hielo en el tobillo.|在脚踝上敷点冰。|c
+caer(se)|v.|掉；摔倒|Me caí por las escaleras.|我从楼梯上摔下来了。|c
+los auriculares|n.m.pl.|耳机|No oigo nada con los auriculares.|我戴着耳机什么也听不见。|c
+arrepentirse (de)|v.|后悔|No me arrepiento de nada.|我什么都不后悔。|e
+lamentar|v.|遗憾，抱歉|Lamento llegar tarde.|抱歉我迟到了。|e
+la supervivencia|n.f.|生存|Es un programa de supervivencia.|这是一档生存类节目。|e
+la garganta|n.f.|喉咙|Me duele la garganta.|我喉咙疼。|c
+el grado|n.m.|度|Tiene 39 grados de fiebre.|他发烧三十九度。|c
+la gripe|n.f.|流感|Estoy en casa con gripe.|我得了流感在家。|c
+el resfriado|n.m.|感冒|Tengo un resfriado muy fuerte.|我感冒很重。|c
+recetar|v.|开药方|El médico me recetó unas pastillas.|医生给我开了些药片。|e
+la pastilla|n.f.|药片|Tómate una pastilla después de comer.|饭后吃一片药。|c
+el jarabe|n.m.|糖浆药水|Este jarabe es para la tos.|这个糖浆是治咳嗽的。|e
+la tos|n.f.|咳嗽|Tengo tos desde el lunes.|我从星期一开始咳嗽。|c
+la farmacia|n.f.|药店|Hay una farmacia en la esquina.|拐角有一家药店。|c
+el tobillo|n.m.|脚踝|Me he torcido el tobillo.|我扭到脚踝了。|c
+el esguince|n.m.|扭伤|Es solo un esguince.|只是扭伤。|e
+hinchar(se)|v.|肿起来|El pie se me ha hinchado.|我的脚肿了。|e
+completamente|adv.|完全地|Está completamente recuperada.|她完全康复了。|c
+el guerrero / la guerrera|n.|战士|Es la historia de una guerrera.|这是一位女战士的故事。|e
+el pañuelo|n.m.|手帕，纸巾；头巾|¿Tienes un pañuelo?|你有纸巾吗？|e
+acercarse (a)|v.|靠近|No te acerques, tengo gripe.|别靠近，我得了流感。|c
+el fotógrafo / la fotógrafa|n.|摄影师|El fotógrafo está trabajando.|摄影师正在工作。|e
+despacio|adv.|慢慢地|Habla más despacio, por favor.|请说慢一点。|c
+la espalda|n.f.|背|Me duele la espalda.|我背疼。|c
+el estómago|n.m.|胃，肚子|Tengo dolor de estómago.|我肚子疼。|c
+la pierna|n.f.|腿|Me duelen las piernas de bailar.|我跳舞跳得腿疼。|c
+el brazo|n.m.|手臂|Levanta el brazo derecho.|抬起右臂。|c
+la cita|n.f.|预约；约会|Tengo cita con el médico a las diez.|我十点约了医生。|c
+urgente|adj.|紧急的|No es urgente.|不急。|c
+la baja|n.f.|病假|Está de baja esta semana.|她这周请病假。|e

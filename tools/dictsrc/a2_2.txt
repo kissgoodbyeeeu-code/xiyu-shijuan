@@ -1,0 +1,87 @@
+# A2 · 第二单元 Cuando era pequeña
+cambiar|v.|改变；换|Mi barrio cambió mucho.|我住的街区变化很大。|c
+parecer(se)|v.|好像，看起来；相像|Me parece una buena idea.|我觉得这是个好主意。|c
+mientras|conj.|当……的时候，一边|Mientras cenábamos, veíamos la tele.|我们一边吃晚饭一边看电视。|c
+sin embargo|conj.|然而，但是|Es joven; sin embargo, trabaja mucho.|她很年轻，但工作很努力。|c
+recomendar|v.|推荐|Te recomiendo esta serie.|我推荐你看这部剧。|c
+el puesto|n.m.|摊位；职位；名次|Quedó en el segundo puesto.|她得了第二名。|c
+la red|n.f.|网；网络|La foto está en todas las redes sociales.|这张照片在所有社交平台上都有。|c
+todavía|adv.|还，仍然|Todavía no he comido.|我还没吃饭。|c
+aquel, aquella|adj.|那个（远处的）|En aquella época no había internet.|那个年代没有网络。|c
+llover|v.|下雨|Llovía mucho cuando salimos.|我们出门时雨下得很大。|c
+la red social|n.f.|社交网络|Casi no uso las redes sociales.|我几乎不用社交软件。|c
+social|adj.|社会的，社交的|Es un problema social.|这是一个社会问题。|c
+la mezcla|n.f.|混合|Es una mezcla de comedia y drama.|是喜剧和剧情的混合。|e
+sorprender|v.|使惊讶|El final me sorprendió.|结局让我很吃惊。|c
+soñar (con)|v.|做梦，梦想|De niña soñaba con ser cantante.|小时候我梦想当歌手。|c
+echar|v.|扔；倒，加|Echa un poco de sal a la sopa.|往汤里加点盐。|c
+echar de menos|expr.|想念|Te echo mucho de menos.|我很想你。|c
+emitir|v.|播出|Emiten la serie los sábados.|这部剧每周六播出。|e
+siguiente|adj.|下一个的|Al día siguiente nos fuimos.|第二天我们就走了。|c
+histórico, -a|adj.|历史的|Me encantan los dramas históricos.|我很喜欢古装剧。|c
+probar(se)|v.|尝试；品尝；试穿|¿Has probado el kimchi?|你尝过泡菜吗？|c
+dedicar(se)|v.|献给；从事|Le dedicó la canción a su madre.|她把这首歌献给妈妈。|c
+próximo, -a|adj.|下一个的，即将到来的|El próximo concierto es en junio.|下一场演唱会在六月。|c
+el capítulo|n.m.|集；章|Cada capítulo dura una hora.|每集一个小时。|c
+el abrazo|n.m.|拥抱|Me dio un abrazo muy fuerte.|她紧紧地抱了我一下。|c
+romper(se)|v.|打破，弄坏|He roto un vaso.|我打碎了一个杯子。|c
+la traducción|n.f.|翻译，译文|La traducción no era buena.|翻译得不好。|c
+pues|conj.|那么；嗯|Pues yo no lo sabía.|嗯，我当时不知道。|c
+la comedia|n.f.|喜剧|Prefiero las comedias románticas.|我更喜欢浪漫喜剧。|c
+asiático, -a|adj.|亚洲的|Comemos en un restaurante asiático.|我们在一家亚洲餐厅吃饭。|c
+incluso|adv.|甚至|Incluso mi abuelo vio la serie.|连我爷爷都看了这部剧。|c
+el género|n.m.|类型；性别；（语法）性|¿Qué género de películas te gusta?|你喜欢什么类型的电影？|e
+el resultado|n.m.|结果|El resultado fue muy bueno.|结果很好。|c
+cumplir|v.|满（岁）；完成，实现|Ha cumplido su sueño.|她实现了梦想。|c
+cancelar|v.|取消|Han cancelado el vuelo.|航班取消了。|c
+la década|n.f.|十年，年代|Fue famoso en la década de los 80.|他在八十年代很有名。|e
+el pueblo|n.m.|村镇；人民|Mis abuelos vivían en un pueblo.|我爷爷奶奶以前住在村子里。|c
+invitar|v.|邀请；请客|Me ha invitado a su boda.|她邀请我参加她的婚礼。|c
+la infancia|n.f.|童年|Tuve una infancia feliz.|我有一个快乐的童年。|c
+la juventud|n.f.|青年时期|En su juventud era cantante.|她年轻时是歌手。|c
+la vejez|n.f.|老年|La serie habla de la vejez.|这部剧讲到了老年生活。|e
+el rey|n.m.|国王|El rey vivía en este palacio.|国王以前住在这座宫殿里。|c
+la ficción|n.f.|虚构；影视剧|Es una historia de ficción.|这是一个虚构的故事。|e
+total|adj./n.m.|总的；总数|Son veinte euros en total.|一共二十欧元。|c
+el disco|n.m.|唱片，专辑|Tengo todos sus discos.|她所有的专辑我都有。|c
+la prueba|n.f.|测试；试镜；证据|Hizo una prueba y la aceptaron.|她参加了试镜，被录取了。|c
+el silencio|n.m.|安静，沉默|Había un silencio total.|当时一片寂静。|c
+parecido, -a|adj.|相似的|Mi hermana y yo somos muy parecidas.|我和姐姐长得很像。|c
+ochenta|num.|八十|Mi abuelo tiene ochenta años.|我爷爷八十岁。|c
+sesenta|num.|六十|Una hora tiene sesenta minutos.|一小时有六十分钟。|c
+protagonizar|v.|主演|Ha protagonizado tres series.|她主演过三部剧。|e
+el calor|n.m.|热|En verano hacía mucho calor.|夏天那时候很热。|c
+el hambre|n.f.|饥饿|Tenía hambre y comí una tortilla.|我饿了，就吃了个土豆饼。|c
+especialmente|adv.|尤其|Me gusta la fruta, especialmente las fresas.|我喜欢水果，尤其是草莓。|c
+barato, -a|adj.|便宜的|Antes la vida era más barata.|以前生活花费更低。|c
+el poeta / la poeta|n.|诗人|Quería ser poeta.|她以前想当诗人。|e
+el poema|n.m.|诗|Escribía poemas en su cuaderno.|她常在本子上写诗。|e
+exacto, -a|adj.|准确的|No recuerdo la fecha exacta.|我不记得确切日期。|c
+el plato|n.m.|盘子；一道菜|Es un plato típico de Corea.|这是韩国的特色菜。|c
+la acción|n.f.|动作；行动|No me gustan las películas de acción.|我不喜欢动作片。|c
+la ciencia|n.f.|科学|Me encanta la ciencia ficción.|我很喜欢科幻。|c
+corriente|adj./n.f.|普通的；水流，电流|Era una chica normal y corriente.|她是个普普通通的女孩。|e
+el río|n.m.|河|Nadábamos en el río.|我们以前常在河里游泳。|c
+el volumen|n.m.|音量|Baja el volumen, por favor.|请把音量调小。|e
+el chef / la chef|n.|主厨|La chef prepara platos nuevos.|主厨在准备新菜。|e
+el cocinero / la cocinera|n.|厨师|Mi padre es cocinero.|我爸爸是厨师。|c
+la receta|n.f.|食谱；药方|Es la receta de mi abuela.|这是我奶奶的食谱。|c
+el ingrediente|n.m.|食材，配料|¿Qué ingredientes lleva?|里面有什么配料？|e
+picante|adj.|辣的|La comida coreana es picante.|韩国菜很辣。|c
+el romance|n.m.|恋情；爱情故事|Es una serie de romance.|这是一部爱情剧。|e
+el misterio|n.m.|谜，悬疑|Siempre leía novelas de misterio.|我以前总看悬疑小说。|e
+saltar|v.|跳|Los niños saltaban en la cama.|孩子们在床上蹦跳。|c
+semanal|adj.|每周的|Tenemos una reunión semanal.|我们每周开一次会。|e
+inolvidable|adj.|难忘的|Fue un verano inolvidable.|那是一个难忘的夏天。|c
+el ídolo|n.m.|偶像|Ha conocido a su ídolo.|她见到了自己的偶像。|e
+confesar|v.|承认；告白|Le confesó su amor.|他向她告白了。|e
+la muestra|n.f.|样品；证明|Es una muestra de amor.|这是爱的证明。|e
+surcoreano, -a|adj.|韩国的|Es una actriz surcoreana.|她是一位韩国演员。|c
+encabezar|v.|位居榜首，领头|La canción encabezó las listas.|这首歌登上了榜首。|e
+especializarse (en)|v.|专攻|Se ha especializado en cocina china.|她专攻中国菜。|e
+la vaca|n.f.|奶牛|En el pueblo había muchas vacas.|村里有很多奶牛。|c
+la cuerda|n.f.|绳子|Saltábamos a la cuerda.|我们以前常跳绳。|e
+guay|adj.|（口语）酷的，很棒的|¡Qué guay tu camiseta!|你的T恤真酷！|c
+el matrimonio|n.m.|婚姻；夫妻|Es un matrimonio feliz.|这是一对幸福的夫妻。|e
+de repente|expr.|突然|De repente se fue la luz.|突然停电了。|c
+alguna vez|expr.|曾经，有没有……过|¿Has estado alguna vez en Corea?|你去过韩国吗？|c

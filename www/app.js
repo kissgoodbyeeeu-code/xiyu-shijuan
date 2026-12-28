@@ -1616,7 +1616,7 @@ const vday = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4
 const vKnown = s => s && (s.n >= 4 && s.iv >= 14);
 const vstate = k => { const s = S.srs[k]; return !s ? 0 : vKnown(s) ? 3 : s.n >= 1 ? 2 : 1; };   // 0 新 1 学习中 2 复习中 3 已掌握
 const VST = ['未学', '刚学', '复习中', '已掌握'];
-const headOf = w => w.split('/')[0].replace(/^(el|la|los|las|un|una)\s+/i, '').replace(/,\s*-\w+$/, '').split(',')[0].trim();
+const headOf = w => w.replace(/\s*\([^)]*\)/g, '').replace(/[¡!¿?]/g, '').split('/')[0].replace(/^(el|la|los|las|un|una)\s+/i, '').replace(/,\s*-\w+$/, '').split(',')[0].trim();
 function srsGrade(k, ok) {
   const t = vday(), s = S.srs[k] ??= { n: 0, iv: 0, ef: 2.5, due: t };
   if (ok) { s.n++; s.iv = s.n === 1 ? 1 : s.n === 2 ? 3 : Math.max(s.iv + 1, Math.round(s.iv * s.ef)); s.ef = Math.min(3, s.ef + 0.05); }
@@ -1790,7 +1790,7 @@ function studyAnswer(ok, D) {
   document.querySelectorAll('[data-sopt],[data-scheck]').forEach(b => b.disabled = true);
   if (ok) sayText(SAY.wordSay(e.w));
 }
-const vNorm = s => s.toLowerCase().replace(/^(el|la|los|las|un|una)\s+/, '').trim();
+const vNorm = s => s.toLowerCase().replace(/,\s*-\w+/g, '').replace(/\s*\([^)]*\)/g, '').replace(/[¡!¿?]/g, '').replace(/^(el|la|los|las|un|una)\s+/, '').trim();
 const vStrip = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 document.addEventListener('click', async ev => {
   const t = ev.target, c = sel => t.closest(sel);

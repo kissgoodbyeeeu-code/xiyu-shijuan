@@ -262,3 +262,10 @@ ruidoso, -a|adj.|吵闹的|Mi hermano es ruidoso.|我弟弟很吵。|c
 el lápiz|n.m.|铅笔|¿Tienes un lápiz?|你有铅笔吗？|c
 la goma|n.f.|橡皮|Necesito una goma.|我需要一块橡皮。|c
 el llavero|n.m.|钥匙扣|Es un llavero de BTS.|这是一个 BTS 的钥匙扣。|e
+el móvil|n.m.|手机|¿Dónde está mi móvil?|我的手机在哪儿？|c
+el teléfono|n.m.|电话|¿Cuál es tu número de teléfono?|你的电话号码是多少？|c
+así|adv.|这样|Se escribe así.|是这样写的。|c
+la edad|n.f.|年龄|Tenemos la misma edad.|我们同岁。|c
+el ejemplo|n.m.|例子|Aquí tienes un ejemplo.|这里有个例子。|c
+la frase|n.f.|句子|Lee la frase en voz alta.|大声读这个句子。|c
+la forma|n.f.|形状；方式|Hay muchas formas de aprender.|学习的方式有很多。|c

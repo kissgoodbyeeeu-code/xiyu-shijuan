@@ -21,6 +21,8 @@ for line in open(os.path.join(SRC, 'irr.txt'), encoding='utf-8'):
 def heads(w):
     """'el actor / la actriz' -> {actor, actriz}; 'chino, -a' -> {chino, china}; 'el, la' -> {el, la}"""
     out = set()
+    if '(se)' in w: return heads(w.replace('(se)', '')) | heads(w.replace('(se)', 'se'))
+    w = re.sub(r'\s*\([^)]*\)', '', w).strip('¡!¿? ')
     for part in re.split(r'\s*/\s*', w):
         part = part.strip()
         m = re.match(r'^(.+?),\s*-(\w+)$', part)

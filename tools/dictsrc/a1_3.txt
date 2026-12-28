@@ -26,7 +26,6 @@ usar|v.|使用|Uso el móvil.|我用手机。|c
 el sábado|n.m.|星期六|El sábado voy al cine.|周六我去看电影。|c
 el festival|n.m.|音乐节；节|Es un festival de música.|这是一个音乐节。|c
 el equipo|n.m.|团队；队|Trabajamos en equipo.|我们团队合作。|c
-la lista|n.f.|名单；榜单|Es número uno en la lista.|它在榜单上排第一。|c
 preparar|v.|准备|Preparo la cena.|我在准备晚饭。|c
 buscar|v.|寻找|Busco mi móvil.|我在找手机。|c
 costar|v.|花费，值|¿Cuánto cuesta?|多少钱？|c
@@ -129,3 +128,12 @@ el zumo|n.m.|果汁|Un zumo de naranja.|一杯橙汁。|c
 animado, -a|adj.|活泼的；动画的|Es una serie animada.|这是一部动画剧。|c
 el genio|n.m.|天才|Es un genio.|他是个天才。|c
 el edificio|n.m.|大楼|Es un edificio alto.|这是一栋高楼。|c
+fácil|adj.|容易的|El examen es muy fácil.|考试很容易。|c
+explicar|v.|解释，讲解|La profesora explica la gramática.|老师讲解语法。|c
+preguntar|v.|问|Si no entiendes, pregunta.|你不懂就问。|c
+la respuesta|n.f.|回答，答案|No sé la respuesta.|我不知道答案。|c
+la tarea|n.f.|作业，任务|Hoy tengo mucha tarea.|我今天作业很多。|c
+el club|n.m.|社团，俱乐部|Estoy en el club de baile.|我在舞蹈社。|c
+abril|n.m.|四月|Mi cumpleaños es en abril.|我的生日在四月。|c
+el diario|n.m.|日记；日报|Escribo mi diario en español.|我用西语写日记。|e
+la lista|n.f.|名单；榜单|Es número uno en la lista.|它在榜单上排第一。|c

@@ -71,3 +71,11 @@ el bar|n.m.|酒吧；小餐馆|Desayunamos en un bar.|我们在小餐馆吃早�
 la paella|n.f.|西班牙海鲜饭|La paella es un plato español.|海鲜饭是西班牙菜。|c
 caliente|adj.|热的|El café está caliente.|咖啡很烫。|c
 el reloj|n.m.|手表；钟|Mi reloj es nuevo.|我的手表是新的。|c
+donde|adv.|……的地方（关系副词）|Esta es la tienda donde compro discos.|这就是我买唱片的店。|c
+quien|pron.|……的人（关系代词）|Ella es la chica con quien estudio.|她就是和我一起学习的女孩。|e
+el sitio|n.m.|地方，位置|Es un sitio muy tranquilo.|这是个很安静的地方。|c
+el tren|n.m.|火车|Voy a Toledo en tren.|我坐火车去托莱多。|c
+el puente|n.m.|桥|Cruza el puente y sigue recto.|过桥然后直走。|e
+detrás (de)|adv.|在……后面|El banco está detrás de la plaza.|银行在广场后面。|c
+delante (de)|adv.|在……前面|Te espero delante del cine.|我在电影院前面等你。|c
+dentro (de)|adv.|在……里面|El móvil está dentro del bolso.|手机在包里。|c

@@ -45,3 +45,6 @@ la libertad|n.f.|自由|Es una canción sobre la libertad.|这是一首关于自
 el zombi|n.m.|僵尸|Es una serie de zombis.|这是一部丧尸剧。|e
 el violín|n.m.|小提琴|Toca el violín.|她拉小提琴。|c
 colorido, -a|adj.|色彩丰富的|Es un vídeo muy colorido.|这个视频色彩很丰富。|e
+la voz|n.f.|声音，嗓音|Tiene una voz preciosa.|她的嗓音很美。|c
+unirse (a)|v.|加入|Me uno al club de fans.|我加入粉丝会。|e
+emocionar(se)|v.|使感动，激动|Esta canción me emociona.|这首歌让我很感动。|e

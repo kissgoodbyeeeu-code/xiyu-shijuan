@@ -1126,3 +1126,6 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 @media (min-width:900px){.tscg{grid-template-columns:repeat(3,1fr)}.tm{max-width:70%}.tm:has(.tcq){width:70%;max-width:70%}}
 .tcd,.tcqi,.tmini button{backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
 #tsend .i,.tsend .i{color:#fff;stroke:#fff}#tmic.on .i{stroke:#fff}
+body.inchat{padding-bottom:0}
+.wfoot .wtag{position:static}
+.wfoot .wtag{background:none;padding:0;backdrop-filter:none;-webkit-backdrop-filter:none}

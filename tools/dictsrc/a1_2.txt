@@ -163,3 +163,10 @@ el castillo|n.m.|城堡|Visitamos un castillo.|我们参观了一座城堡。|c
 el aire acondicionado|n.m.|空调|Pon el aire acondicionado.|开空调吧。|c
 tuyo, -a|pron.|你的|¿Es tuyo?|这是你的吗？|c
 el aula|n.f.|教室|El aula es grande.|教室很大。|c
+alguien|pron.|某人，有人|¿Hay alguien en casa?|家里有人吗？|c
+algo|pron.|某物，一些东西|¿Quieres algo de beber?|你想喝点什么吗？|c
+alguno, -a|adj./pron.|某个，一些|¿Tienes alguna pregunta?|你有什么问题吗？|c
+malo, -a|adj.|坏的，不好的|Hoy hace mal tiempo.|今天天气不好。|c
+tan|adv.|这么，如此|¡Eres tan simpática!|你真是太可爱了！|c
+el vecino / la vecina|n.|邻居|Mi vecina tiene dos gatos.|我的邻居有两只猫。|c
+viejo, -a|adj.|老的，旧的|Es una casa muy vieja.|这是一栋很老的房子。|c

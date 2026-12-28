@@ -63,3 +63,7 @@ el pijama|n.m.|睡衣|Llevo el pijama.|我穿着睡衣。|c
 el / la rival|n.|对手|Es su rival en la serie.|她是剧中的对手。|e
 tierno, -a|adj.|温柔的；可爱的|Es un personaje tierno.|这是个温柔的角色。|c
 la residencia|n.f.|宿舍；住所|Vive en una residencia.|她住在宿舍。|c
+los demás|pron.|其他人|Los demás llegan más tarde.|其他人晚点到。|e
+dormir(se)|v.|睡觉；睡着|Duermo ocho horas.|我睡八个小时。|c
+entonces|adv.|那么；那时|Entonces, ¿a qué hora quedamos?|那我们几点见？|c
+cansar(se)|v.|使累；感到累|Me canso mucho en clase de baile.|舞蹈课上我很累。|e

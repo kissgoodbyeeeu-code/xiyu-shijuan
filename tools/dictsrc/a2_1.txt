@@ -1,0 +1,102 @@
+# A2 · 第一单元 El fin de semana pasado
+ayer|adv.|昨天|Ayer fui al cine con Ana.|昨天我和安娜去看电影了。|c
+anoche|adv.|昨晚|Anoche me acosté muy tarde.|昨晚我睡得很晚。|c
+anteayer|adv.|前天|Anteayer llovió todo el día.|前天下了一整天雨。|c
+pasado, -a|adj.|过去的，上一个的|El sábado pasado comimos paella.|上周六我们吃了海鲜饭。|c
+último, -a|adj.|最后的；最近的|Es el último capítulo de la serie.|这是这部剧的最后一集。|c
+anterior|adj.|之前的，上一个的|El disco anterior me gustó más.|我更喜欢上一张专辑。|c
+aunque|conj.|虽然，尽管|Aunque es caro, lo quiero comprar.|虽然贵，我还是想买。|c
+publicar|v.|发布，出版|El grupo publicó un disco en mayo.|组合五月发了一张专辑。|c
+anunciar|v.|宣布|Ayer anunciaron la fecha del concierto.|昨天宣布了演唱会日期。|c
+el hecho|n.m.|事实，事件|Es un hecho muy importante.|这是一件很重要的事。|c
+el subtítulo|n.m.|字幕|Vi la película con subtítulos en español.|我看的是带西语字幕的电影。|c
+la cuenta|n.f.|账单；账号|La cuenta, por favor.|请结账。|c
+olvidar|v.|忘记|Olvidé las llaves en casa.|我把钥匙忘在家里了。|c
+perder|v.|丢失；错过；输|Perdí el autobús por un minuto.|我差一分钟没赶上公交。|c
+llorar|v.|哭|Lloré con el final de la serie.|这部剧的结局把我看哭了。|c
+recibir|v.|收到|Recibí un paquete de Corea.|我收到一个从韩国寄来的包裹。|c
+ensayar|v.|排练|Ensayaron la coreografía durante meses.|她们排练了好几个月舞蹈。|e
+mundial|adj.|世界的，全球的|La gira mundial empezó en Seúl.|世界巡演从首尔开始。|c
+agotar(se)|v.|用尽；售罄|Las entradas se agotaron en diez minutos.|门票十分钟就卖光了。|e
+elegir|v.|选择|Elegimos un hotel cerca de la playa.|我们选了一家离海滩近的酒店。|c
+descubrir|v.|发现|Descubrí este grupo el año pasado.|我去年发现了这个组合。|c
+lanzar|v.|推出，发行；扔|Lanzaron la canción a medianoche.|歌曲在午夜发布。|e
+conocido, -a|adj.|知名的，熟知的|Es una actriz muy conocida.|她是一位很有名的演员。|c
+querido, -a|adj.|亲爱的；受喜爱的|Querida Marta: ¿cómo estás?|亲爱的玛尔塔：你好吗？|c
+organizar|v.|组织，安排|Organizamos una fiesta para Leo.|我们给莱奥办了一个聚会。|c
+oír|v.|听见|Oí un ruido en la calle.|我听见街上有声音。|c
+el momento|n.m.|时刻，时候|Fue el mejor momento del día.|那是一天中最棒的时刻。|c
+seguro, -a|adj.|确定的；安全的|No estoy segura de la hora.|我不确定时间。|c
+cuanto|conj./adv.|在 en cuanto 中表示“一……就”|En cuanto llegué, te llamé.|我一到就给你打了电话。|e
+el debut|n.m.|出道，首次亮相|Su debut fue un gran éxito.|她们的出道非常成功。|e
+intentar|v.|尝试，试图|Intenté comprar entradas, pero no pude.|我试着买票，但没买到。|c
+reír(se)|v.|笑|Nos reímos mucho con la película.|这部电影让我们笑个不停。|c
+el concurso|n.m.|比赛，选秀|Ganó un concurso de canto.|她赢了一场歌唱比赛。|c
+la noticia|n.f.|消息，新闻|Leí la noticia en internet.|我在网上看到这条消息。|c
+la razón|n.f.|理由；道理|Tienes razón, fue el martes.|你说得对，是星期二。|c
+increíble|adj.|难以置信的，太棒的|¡El concierto fue increíble!|演唱会太棒了！|c
+el regalo|n.m.|礼物|Compré un regalo para mi madre.|我给妈妈买了礼物。|c
+mandar|v.|寄，发送|Te mandé un mensaje anoche.|我昨晚给你发了消息。|c
+la oportunidad|n.f.|机会|Fue una oportunidad única.|那是一次难得的机会。|c
+profesional|adj.|专业的，职业的|Quiere ser bailarina profesional.|她想当职业舞者。|c
+traer|v.|带来|Traje fotos del viaje.|我带来了旅行的照片。|c
+común|adj.|共同的；常见的|Tenemos muchas cosas en común.|我们有很多共同点。|c
+el movimiento|n.m.|动作；运动|Los movimientos del baile son difíciles.|舞蹈动作很难。|e
+la amistad|n.f.|友谊|La serie habla de la amistad.|这部剧讲的是友谊。|c
+femenino, -a|adj.|女性的；阴性的|Es un grupo femenino muy famoso.|这是一个很有名的女团。|c
+masculino, -a|adj.|男性的；阳性的|«Problema» es una palabra masculina.|“problema”是阳性词。|e
+cultural|adj.|文化的|Visitamos un centro cultural.|我们参观了一个文化中心。|e
+sonar|v.|响；听起来|El teléfono sonó a las seis.|电话六点响了。|c
+aconsejar|v.|建议|Te aconsejo llegar pronto.|我建议你早点到。|c
+el palacio|n.m.|宫殿|Vimos el Palacio Real de Madrid.|我们看了马德里王宫。|e
+la física|n.f.|物理|Aprobé el examen de física.|我物理考试及格了。|e
+la práctica|n.f.|练习，实践|Con la práctica todo es más fácil.|多练习，一切都会更容易。|c
+acompañar|v.|陪伴，陪同|Mi hermana me acompañó al médico.|我姐姐陪我去看了医生。|c
+el vino|n.m.|葡萄酒|Mis padres tomaron vino con la cena.|我爸妈晚饭喝了葡萄酒。|c
+grave|adj.|严重的；低沉的|No fue un problema grave.|不是什么严重的问题。|c
+tradicional|adj.|传统的|Llevaban ropa tradicional.|他们穿着传统服装。|c
+el oído|n.m.|听力；（内）耳|Tiene buen oído para la música.|她对音乐很有听力天赋。|e
+caminar|v.|走路|Caminamos por el centro.|我们在市中心散步。|c
+quedarse|v.|留下，待在|El domingo me quedé en casa.|星期天我待在家里。|c
+la energía|n.f.|精力，能量|Bailó con mucha energía.|她跳得很有活力。|c
+obligatorio, -a|adj.|必须的，强制的|El uniforme es obligatorio.|校服是必须穿的。|c
+la fuerza|n.f.|力量|No tengo fuerza para subir.|我没有力气爬上去。|c
+la sonrisa|n.f.|微笑|Tiene una sonrisa muy bonita.|她的笑容很美。|c
+setenta|num.|七十|Mi abuela tiene setenta años.|我奶奶七十岁。|c
+parar|v.|停|El autobús para aquí.|公交车停在这里。|c
+potente|adj.|有力的，强劲的|Tiene una voz muy potente.|她的嗓音很有力量。|e
+el beso|n.m.|吻|Dale un beso a tu abuela.|亲奶奶一下。|c
+verdadero, -a|adj.|真的，真正的|Es una historia verdadera.|这是一个真实的故事。|c
+animar(se)|v.|鼓励，使振奋|Mis amigos me animaron mucho.|朋友们给了我很多鼓励。|c
+pegadizo, -a|adj.|（歌曲）洗脑的，朗朗上口的|El estribillo es muy pegadizo.|副歌特别洗脑。|e
+el servicio|n.m.|服务；洗手间|El servicio fue muy bueno.|服务很好。|c
+alquilar|v.|租|Alquilamos unas bicicletas.|我们租了几辆自行车。|c
+aplaudir|v.|鼓掌|El público aplaudió diez minutos.|观众鼓了十分钟的掌。|e
+perfectamente|adv.|完美地，完全|Lo entendí perfectamente.|我完全听懂了。|c
+la información|n.f.|信息|Busqué información en la web.|我在网上查了信息。|c
+la inscripción|n.f.|报名，注册|La inscripción termina el viernes.|报名星期五截止。|e
+inscribirse (en)|v.|报名|Me inscribí en un curso de baile.|我报名了舞蹈班。|e
+séptimo, -a|num.|第七|Vivo en el séptimo piso.|我住七楼。|e
+el reencuentro|n.m.|重逢|El reencuentro fue muy emotivo.|重逢非常感人。|e
+el centro comercial|n.m.|购物中心|Pasamos la tarde en el centro comercial.|我们整个下午都在购物中心。|c
+máximo, -a|adj.|最大的，最高的|La temperatura máxima fue de 30 grados.|最高气温是三十度。|e
+el participante / la participante|n.|参赛者，参加者|Hubo cien participantes.|有一百名参赛者。|e
+la distancia|n.f.|距离|La distancia no es un problema.|距离不是问题。|c
+la separación|n.f.|分离，解散|La separación del grupo fue triste.|组合解散让人难过。|e
+militar|adj.|军队的|Hizo el servicio militar.|他服了兵役。|e
+fatal|adj./adv.|糟透的；很糟|Ayer me sentí fatal.|昨天我难受极了。|c
+el lago|n.m.|湖|Dimos un paseo por el lago.|我们在湖边散了步。|c
+la barca|n.f.|小船|Alquilamos una barca en el parque.|我们在公园租了一条小船。|e
+remar|v.|划船|Remamos durante una hora.|我们划了一个小时船。|e
+el césped|n.m.|草坪|Comimos en el césped.|我们在草坪上吃了饭。|e
+el cristal|n.m.|玻璃；水晶|El Palacio de Cristal está en el Retiro.|水晶宫在丽池公园里。|e
+la postal|n.f.|明信片|Mandé una postal a mis abuelos.|我给爷爷奶奶寄了一张明信片。|c
+¡qué rollo!|expr.|真无聊！|¡Qué rollo de película!|这电影真无聊！|e
+adictivo, -a|adj.|让人上瘾的|Esta serie es adictiva.|这部剧让人上瘾。|e
+peor|adj./adv.|更差的，最差的|Fue el peor día del viaje.|那是旅行中最糟的一天。|c
+la seguridad|n.f.|安全|Pasamos el control de seguridad.|我们过了安检。|e
+loco, -a|adj.|疯狂的|El público se volvió loco.|观众都疯狂了。|c
+la casualidad|n.f.|巧合|¡Qué casualidad! Yo también fui.|真巧！我也去了。|c
+el karaoke|n.m.|卡拉OK|Cantamos tres horas en el karaoke.|我们在 KTV 唱了三个小时。|e
+rápidamente|adv.|很快地|Todo pasó muy rápidamente.|一切发生得很快。|e
+hace (tiempo)|expr.|（一段时间）以前|Llegué hace dos días.|我两天前到的。|c

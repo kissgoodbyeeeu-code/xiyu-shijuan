@@ -1,0 +1,77 @@
+# A2 · 第三单元 De compras
+real|adj.|真实的；皇家的|La historia es real.|这个故事是真实的。|c
+convertir(se) (en)|v.|变成|Se ha convertido en una estrella.|她成了明星。|c
+acabar|v.|结束；acabar de 刚刚|Acabo de llegar a casa.|我刚到家。|c
+demasiado, -a|adj./adv.|太，过多|Estos zapatos son demasiado caros.|这双鞋太贵了。|c
+enseñar|v.|教；给……看|¿Me enseña esa camisa, por favor?|能给我看看那件衬衫吗？|c
+aceptar|v.|接受|¿Aceptan tarjeta?|可以刷卡吗？|c
+la versión|n.f.|版本|Compré la versión limitada.|我买了限量版。|c
+el acuerdo|n.m.|协议；de acuerdo 同意|Estoy de acuerdo contigo.|我同意你的看法。|c
+físico, -a|adj.|身体的；实体的|Prefiero comprar en la tienda física.|我更喜欢在实体店买。|e
+subir|v.|上升；上去；上传|Los precios suben cada año.|价格每年都涨。|c
+bajar|v.|下降；下去|¿Bajamos por la escalera?|我们走楼梯下去吗？|c
+tocar|v.|触摸；演奏；轮到|Ahora me toca a mí.|现在轮到我了。|c
+la tarjeta|n.f.|卡|¿Paga con tarjeta o en efectivo?|您刷卡还是付现金？|c
+el efectivo|n.m.|现金|Solo aceptan efectivo.|只收现金。|c
+dulce|adj./n.m.|甜的；甜食|Le compré unos dulces.|我给她买了些甜点。|c
+proponer|v.|提议|Te propongo un plan.|我给你提个计划。|c
+regalar|v.|赠送|Se lo regalé por su cumpleaños.|我把它作为生日礼物送给他了。|c
+la copia|n.f.|复制品；册，份|Vendieron un millón de copias.|卖出了一百万张。|e
+falso, -a|adj.|假的|El bolso era falso.|那个包是假的。|c
+la fama|n.f.|名气|La fama no le importa.|她不在乎名气。|c
+dirigir|v.|导演；领导|Él dirigió la película.|这部电影是他导演的。|c
+admirar|v.|钦佩，仰慕|La admiro mucho.|我很佩服她。|c
+tratar (de)|v.|对待；关于；尽力|La película trata de una familia.|这部电影讲的是一个家庭。|c
+el récord|n.m.|纪录|Ha batido un récord.|她打破了纪录。|e
+batir|v.|打破（纪录）；搅打|Batieron el récord de ventas.|他们打破了销售纪录。|e
+el adolescente / la adolescente|n.|青少年|Es una tienda para adolescentes.|这是一家面向青少年的店。|c
+igual|adj./adv.|一样的；也许|Mi camiseta es igual que la tuya.|我的T恤和你的一样。|c
+el sentido|n.m.|意义；感觉|Eso no tiene sentido.|那说不通。|c
+la pulsera|n.f.|手环，手链|Llevo la pulsera del concierto.|我戴着演唱会的手环。|e
+la carne|n.f.|肉|No como carne.|我不吃肉。|c
+la carnicería|n.f.|肉店|Compro la carne en la carnicería.|我在肉店买肉。|c
+el carnicero / la carnicera|n.|肉店老板|El carnicero es muy simpático.|肉店老板人很好。|e
+obligar (a)|v.|强迫|Nadie te obliga a comprarlo.|没人逼你买。|e
+el dependiente / la dependienta|n.|店员|Pregúntale a la dependienta.|去问问店员。|c
+por ciento|expr.|百分之|Hay un descuento del veinte por ciento.|打八折。|c
+por supuesto|expr.|当然|¿Puedo probármelo? — ¡Por supuesto!|我可以试试吗？——当然！|c
+el aspecto|n.m.|外表；方面|Tiene un aspecto muy elegante.|她看起来很优雅。|e
+la competición|n.f.|比赛，竞赛|Ganó la competición de natación.|她赢了游泳比赛。|e
+la guerra|n.f.|战争|Es una serie sobre la guerra.|这是一部关于战争的剧。|c
+general|adj.|总的；en general 一般来说|En general, me gusta todo.|总的来说，我都喜欢。|c
+el saludo|n.m.|问候|Un saludo a tu familia.|代我问候你的家人。|c
+nevar|v.|下雪|En enero nieva mucho.|一月经常下雪。|c
+coger|v.|拿；乘坐|Cojo el metro todos los días.|我每天坐地铁。|c
+débil|adj.|虚弱的，弱的|Parecía débil, pero no lo era.|她看似柔弱，其实不是。|e
+frágil|adj.|易碎的，脆弱的|Cuidado, es frágil.|小心，易碎。|e
+esconder|v.|藏|Escondió el regalo en el armario.|他把礼物藏在衣柜里。|e
+la falda|n.f.|裙子|Busco una falda negra.|我想找一条黑色裙子。|c
+la talla|n.f.|（衣服）尺码|¿Qué talla usa?|您穿什么码？|c
+actual|adj.|现在的，目前的|El precio actual es más bajo.|现在的价格更低。|c
+el creador / la creadora|n.|创作者|Es la creadora de la marca.|她是品牌创始人。|e
+el nadador / la nadadora|n.|游泳运动员|Es el mejor nadador del equipo.|他是队里最好的游泳运动员。|e
+el valor|n.m.|价值；勇气|Tiene mucho valor para mí.|它对我来说很有价值。|c
+la rebaja|n.f.|减价；(pl.) 打折季|Las rebajas empiezan en enero.|打折季一月开始。|c
+rebajado, -a|adj.|打折的|Estos zapatos están rebajados.|这双鞋在打折。|c
+el descuento|n.m.|折扣|¿Hay descuento para estudiantes?|学生有折扣吗？|c
+la chaqueta|n.f.|外套，夹克|Me llevo la chaqueta azul.|我要这件蓝色外套。|c
+los vaqueros|n.m.pl.|牛仔裤|Me he comprado unos vaqueros.|我买了一条牛仔裤。|c
+la ganga|n.f.|便宜货，划算的东西|¡Diez euros! Es una ganga.|十欧元！太划算了。|e
+la zapatilla|n.f.|运动鞋；拖鞋|Necesito unas zapatillas nuevas.|我需要一双新运动鞋。|c
+la bolsa|n.f.|袋子|¿Quiere una bolsa?|您要袋子吗？|c
+suyo, -a|adj./pron.|他/她/您的|Este abrigo es suyo.|这件大衣是她的。|c
+la llamada|n.f.|电话，呼叫|Tengo tres llamadas perdidas.|我有三个未接来电。|c
+la creación|n.f.|创造，作品|Es una creación original.|这是原创作品。|e
+el batido|n.m.|奶昔|Quiero un batido de fresa.|我要一杯草莓奶昔。|e
+la tarjeta de crédito|n.f.|信用卡|He perdido la tarjeta de crédito.|我把信用卡丢了。|c
+la banda|n.f.|乐队|Toca la guitarra en una banda.|他在乐队里弹吉他。|e
+bastante|adv./adj.|相当；足够的|El vestido es bastante caro.|这条裙子挺贵的。|c
+el enemigo / la enemiga|n.|敌人|Al principio eran enemigos.|他们一开始是敌人。|e
+enterarse (de)|v.|得知，了解到|Me enteré de la noticia ayer.|我昨天才知道这个消息。|c
+el ejército|n.m.|军队|Su hermano está en el ejército.|她哥哥在军队里。|e
+adelgazar|v.|变瘦|Esta ropa me queda grande; he adelgazado.|这衣服我穿着大了，我瘦了。|e
+herido, -a|adj.|受伤的|El soldado estaba herido.|士兵受伤了。|e
+el probador|n.m.|试衣间|Los probadores están al fondo.|试衣间在最里面。|c
+quedar bien|v.|（衣服）合身，好看|Te queda muy bien.|你穿这个很好看。|c
+devolver|v.|退还，归还|Quiero devolver esta camisa.|我想退这件衬衫。|c
+gastar|v.|花（钱）；用掉|He gastado demasiado dinero.|我花了太多钱。|c
