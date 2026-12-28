@@ -1,0 +1,61 @@
+f|tener … años|……岁|[Tengo veinte años].|我二十岁。|¿Cuántos [años tienes]?|你几岁？|年龄用 tener，不用 ser
+f|tener hambre / sed|饿 / 渴|[Tengo hambre], ¿comemos?|我饿了，我们吃饭吧？|¿[Tienes sed]?|你渴吗？|西语说「有饿」
+f|tener frío / calor|觉得冷 / 热|[Tengo frío].|我冷。|¿No [tienes calor]?|你不热吗？|
+f|tener sueño|困|Tao [tiene sueño].|涛困了。|[Tengo] mucho [sueño] hoy.|我今天很困。|
+f|tener prisa|赶时间|Perdona, [tengo prisa].|不好意思，我赶时间。|Hoy no [tenemos prisa].|我们今天不赶时间。|
+f|tener miedo de|害怕……|[Tengo miedo del] examen.|我害怕考试。|¿[Tienes miedo de] los perros?|你怕狗吗？|
+f|tener ganas de + 原形|想做……，很期待……|[Tengo ganas de] ver la serie.|我很想看这部剧。|No [tengo ganas de] salir.|我不想出门。|
+f|ir a + 地方|去……|Los sábados [voy al] mercado.|我每周六去市场。|¿[Vamos a] la heladería?|我们去冰淇淋店吧？|a + el = al
+f|ir en metro / autobús|坐地铁 / 公交|[Voy en metro] al centro.|我坐地铁去市中心。|¿[Vamos en autobús]?|我们坐公交去吗？|走路去是 ir a pie
+f|salir con + 人|和……出去玩|Por la noche [salgo con] Lucía.|晚上我和露西亚出去玩。|¿[Sales con] tus amigos?|你和朋友出去玩吗？|
+f|jugar a + 运动/游戏|玩……|Mi hermano [juega al] fútbol.|我弟弟踢足球。|¿[Jugamos a] las cartas?|我们打牌吧？|
+f|hacer la compra|买菜，日常采购|Mi madre [hace la compra] los sábados.|我妈妈每周六去采购。|Hoy [hago la compra] yo.|今天我去买菜。|
+p|querer + 原形|想要……|[Quiero ver] los álbumes nuevos.|我想看新专辑。|¿[Quieres ir] ahora?|你想现在去吗？|
+p|poder + 原形|能，可以……|¿[Puedo entrar]?|我可以进来吗？|Hoy no [puedo salir].|我今天不能出门。|
+s|¿Dónde está …?|……在哪里？|Perdona, [¿dónde está] la biblioteca?|请问，图书馆在哪里？|[¿Dónde está] el baño?|洗手间在哪里？|
+f|todo recto|一直往前|Sigue [todo recto].|一直往前走。|Es [todo recto], cinco minutos.|一直走，五分钟。|
+f|a la derecha / a la izquierda|向右 / 向左|Gira [a la derecha].|向右转。|El metro está [a la izquierda].|地铁在左边。|
+s|De nada.|不客气。|¡Gracias! — ¡[De nada]!|谢谢！——不客气！|[De nada], hasta luego.|不客气，再见。|
+P|Tengo hambre.|我饿了。|身体感觉都用 tener
+=|Tengo hambre.|我饿了。
+-|困|Tengo sueño.|我困了。
+-|很困|Tengo mucho sueño.|我很困。
+-|涛|Tao tiene mucho sueño.|涛很困。
+-|问「你」：冷|¿Tienes frío?|你冷吗？
+-|我们，否定，赶时间|No tenemos prisa.|我们不赶时间。
+?|你现在感觉怎么样？饿、困、还是冷？|Ahora tengo…
+P|Tengo ganas de…|我很想……|de 后面用动词原形
+=|Tengo ganas de comer.|我很想吃东西。
+-|看一部剧|Tengo ganas de ver una serie.|我很想看一部剧。
+-|不想|No tengo ganas de ver una serie.|我不想看剧。
+-|问「你」：出门|¿Tienes ganas de salir?|你想出门吗？
+-|我们，去市中心|Tenemos ganas de ir al centro.|我们很想去市中心。
+?|你今天很想做什么？不想做什么？|Tengo ganas de…
+P|Voy a + 地方|我去……|voy vas va vamos vais van；a + el = al
+=|Voy al mercado.|我去市场。
+-|图书馆|Voy a la biblioteca.|我去图书馆。
+-|我们|Vamos a la biblioteca.|我们去图书馆。
+-|坐地铁|Vamos a la biblioteca en metro.;;Vamos en metro a la biblioteca.|我们坐地铁去图书馆。
+-|问「你」：怎么去|¿Cómo vas a la biblioteca?|你怎么去图书馆？
+-|她，周六，公园|Los sábados va al parque.;;Va al parque los sábados.|她每周六去公园。
+?|你周末常去哪里？怎么去？|Los sábados voy…
+P|Quiero + 原形|我想……|quiero quieres quiere queremos queréis quieren
+=|Quiero comprar fruta.|我想买水果。
+-|看新专辑|Quiero ver el álbum nuevo.;;Quiero ver el nuevo álbum.|我想看新专辑。
+-|妈妈，买水果|Mi madre quiere comprar fruta.|我妈妈想买水果。
+-|问「你」：跟我来|¿Quieres venir conmigo?|你想和我一起来吗？
+-|我们，否定，出门|No queremos salir.|我们不想出门。
+?|这个周末你想做什么？|Quiero…
+P|¿Puedo + 原形?|我可以……吗？|请求许可最好用的句型
+=|¿Puedo entrar?|我可以进来吗？
+-|去洗手间|¿Puedo ir al baño?|我可以去洗手间吗？
+-|问个问题|¿Puedo hacer una pregunta?;;¿Puedo preguntar una cosa?;;¿Puedo preguntar algo?|我可以问个问题吗？
+-|我们|¿Podemos hacer una pregunta?;;¿Podemos preguntar una cosa?;;¿Podemos preguntar algo?|我们可以问个问题吗？
+-|你能说慢一点吗|¿Puedes hablar más despacio?|你能说慢一点吗？
+?|在商店或课堂上，你想请求什么？|¿Puedo…?
+C|我饿了，但是不想出门。|Tengo hambre, / pero / no tengo ganas de / salir.|Tengo hambre, pero no quiero salir.
+C|每周六我和朋友去市中心玩。|Los sábados / salgo con mis amigos / al centro.|Los sábados voy al centro con mis amigos.;;Los sábados salgo al centro con mis amigos.;;Los sábados salgo con mis amigas al centro.
+C|一直往前走，然后右转，图书馆在左边。|Sigue todo recto / y luego / gira a la derecha. / La biblioteca está / a la izquierda.|Sigue todo recto y después gira a la derecha. La biblioteca está a la izquierda.;;Sigue todo recto y gira a la derecha. La biblioteca está a la izquierda.
+C|我不能去，因为我赶时间。|No puedo ir / porque / tengo prisa.|
+C|我弟弟八岁，每天踢足球。|Mi hermano / tiene ocho años / y / juega al fútbol / todos los días.|Mi hermano tiene ocho años y todos los días juega al fútbol.
+C|我想坐地铁去图书馆。你想和我一起来吗？|Quiero ir / a la biblioteca / en metro. / ¿Quieres venir / conmigo?|Quiero ir en metro a la biblioteca. ¿Quieres venir conmigo?

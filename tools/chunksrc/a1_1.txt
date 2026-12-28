@@ -1,0 +1,63 @@
+# f 固定搭配 / p 句型 / c 连接 / s 救场： 类|句块|中文|例1|译1|例2|译2|提示
+# P 句型替换： P|名称|中文|提示   =|原句|译   -|换什么|新句(;;别的说法)|译   ?|自己说一句|开头
+# C 组合： C|中文|块 / 块 / 块|别的说法;;…      {a/o} 两种都算对
+f|llamarse + 名字|叫……|[Me llamo] Mei.|我叫梅。|Mi hermano [se llama] Tao.|我弟弟叫涛。|西语说「我叫自己……」，me 不能漏
+p|ser de + 地方|来自……|[Soy de] China.|我来自中国。|¿[Eres de] Madrid?|你是马德里人吗？|
+s|¿Cómo te llamas?|你叫什么名字？|Hola, [¿cómo te llamas?]|你好，你叫什么名字？|Yo soy Leo. Y tú, [¿cómo te llamas?]|我是莱奥。你呢，叫什么？|
+s|¿De dónde eres?|你是哪里人？|[¿De dónde eres?] — De Shanghái.|你是哪里人？——上海人。|Mei, [¿de dónde eres?]|梅，你是哪里人？|
+s|encantado / encantada|很高兴认识你|Hola, Leo. ¡[Encantada]!|你好，莱奥。很高兴认识你！|[Encantado], soy Tao.|很高兴认识你，我是涛。|女生说 encantada，男生说 encantado
+s|¿Y tú?|你呢？|Soy de China. [¿Y tú?]|我来自中国。你呢？|Estoy bien. [¿Y tú?]|我很好。你呢？|
+s|¿Qué tal?|最近怎么样？|¡Hola, Lucía! [¿Qué tal?]|你好，露西亚！最近怎么样？|[¿Qué tal] la clase?|课上得怎么样？|后面可以直接加名词
+s|hasta luego|回头见|Gracias. ¡[Hasta luego]!|谢谢。回头见！|[Hasta luego], Leo.|回头见，莱奥。|
+f|ser estudiante de + 专业/阶段|是……的学生|[Soy estudiante de] secundaria.|我是中学生。|Ella [es estudiante de] español.|她是学西语的学生。|前面不加 un/una
+f|compañero / compañera de clase|同班同学|Lucía es mi [compañera de clase].|露西亚是我的同班同学。|Leo y Mei son [compañeros de clase].|莱奥和梅是同班同学。|
+p|mi … favorito / favorita|我最喜欢的……|[Mi canción favorita] es de IVE.|我最喜欢的歌是 IVE 的。|[Mi color favorito] es el azul.|我最喜欢的颜色是蓝色。|favorito 跟着名词变阴阳性
+f|un poco de + 名词|一点……|Hablo [un poco de] español.|我会说一点西语。|Con [un poco de] leche, por favor.|请加一点牛奶。|
+s|¿Cómo se dice … en español?|……用西语怎么说？|[¿Cómo se dice] «hello» [en español?]|“hello”用西语怎么说？|Perdona, [¿cómo se dice] «K-drama» [en español?]|请问，“K-drama”用西语怎么说？|
+s|¿Qué significa …?|……是什么意思？|[¿Qué significa] «guay»?|“guay”是什么意思？|[¿Qué significa] esta palabra?|这个词是什么意思？|
+s|No entiendo.|我没听懂。|Perdona, [no entiendo].|不好意思，我没听懂。|[No entiendo] esta frase.|我不懂这个句子。|
+s|¿Puedes repetir?|你能再说一遍吗？|[¿Puedes repetir], por favor?|你能再说一遍吗？|No entiendo. [¿Puedes repetir?]|我没听懂。能再说一遍吗？|对长辈或陌生人说 ¿Puede repetir?
+s|más despacio|慢一点|[Más despacio], por favor.|请慢一点。|¿Puedes hablar [más despacio]?|你能说慢一点吗？|
+s|Yo también.|我也是。|Soy fan de IVE. — [Yo también].|我是 IVE 的粉丝。——我也是。|Lucía es de Madrid y [yo también].|露西亚是马德里人，我也是。|
+P|Soy de…|我来自……|人变了，ser 也要变：soy / eres / es / somos / sois / son
+=|Soy de China.|我来自中国。
+-|上海|Soy de Shanghái.|我来自上海。
+-|他|Es de Shanghái.|他来自上海。
+-|我们|Somos de Shanghái.|我们来自上海。
+-|问「你」|¿Eres de Shanghái?|你是上海人吗？
+-|我，否定|No soy de Shanghái.|我不是上海人。
+?|说说你是哪里人、现在住在哪里|Soy de…
+P|Me llamo…|我叫……|me llamo / te llamas / se llama
+=|Me llamo Mei.|我叫梅。
+-|她|Se llama Mei.|她叫梅。
+-|我弟弟，涛|Mi hermano se llama Tao.|我弟弟叫涛。
+-|问「你」|¿Cómo te llamas?|你叫什么？
+-|问「你的（女）老师」|¿Cómo se llama tu profesora?|你的老师叫什么？
+?|介绍一个你的朋友：叫什么、哪里人|Mi amiga se llama…
+P|Mi … favorito es…|我最喜欢的……是……|阴性名词用 favorita
+=|Mi color favorito es el azul.|我最喜欢的颜色是蓝色。
+-|城市，马德里|Mi ciudad favorita es Madrid.|我最喜欢的城市是马德里。
+-|课，音乐|Mi clase favorita es Música.|我最喜欢的课是音乐。
+-|她的|Su clase favorita es Música.|她最喜欢的课是音乐。
+-|问「你最喜欢的课是哪门」|¿Cuál es tu clase favorita?|你最喜欢的课是哪门？
+?|说你最喜欢的组合或剧|Mi grupo favorito es…
+P|Es un chico simpático.|他是个……的……|冠词、名词、形容词三个一起变
+=|Es un chico simpático.|他是个可爱的男孩。
+-|女孩|Es una chica simpática.|她是个可爱的女孩。
+-|女孩们（她们）|Son unas chicas simpáticas.|她们是些可爱的女孩。
+-|（单数）女老师|Es una profesora simpática.|她是位亲切的老师。
+-|否定|No es una profesora simpática.|她不是位亲切的老师。
+?|用一句话形容你的一个同学或朋友|Es…
+P|¿Eres…?|你是……吗？|问句语序不变，语调上扬就行
+=|¿Eres estudiante?|你是学生吗？
+-|中国人|¿Eres chin{a/o}?|你是中国人吗？
+-|他|¿Es chino?|他是中国人吗？
+-|你们，同班同学|¿Sois compañeros de clase?;;¿Sois compañeras de clase?|你们是同班同学吗？
+-|陈述：我们是|Somos compañeros de clase.;;Somos compañeras de clase.|我们是同班同学。
+?|想一个认识新朋友时会问的问题|¿Eres…?
+C|我叫梅，来自上海。|Me llamo Mei / y / soy de Shanghái.|Me llamo Mei, soy de Shanghái.;;Soy de Shanghái y me llamo Mei.
+C|她是我的同班同学，也是中国人。|Es mi compañera de clase / y / también / es china.|Es mi compañera de clase y es china también.
+C|我最喜欢的城市是马德里。你呢？|Mi ciudad favorita / es Madrid. / ¿Y tú?|
+C|他是新来的，但是很可爱。|Es nuevo, / pero / es muy simpático.|
+C|不好意思，我没听懂。能再说一遍吗？|Perdona, / no entiendo. / ¿Puedes repetir, / por favor?|Perdona, no entiendo. ¿Puedes repetir?;;Perdón, no entiendo. ¿Puedes repetir?;;Perdón, no entiendo. ¿Puedes repetir, por favor?
+C|我会说一点西语，但请说慢一点。|Hablo / un poco de español, / pero / más despacio, / por favor.|Hablo un poco de español, pero más despacio.

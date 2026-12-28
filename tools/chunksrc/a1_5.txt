@@ -1,0 +1,62 @@
+p|me gusta + 单数 / 原形|我喜欢……|[Me gusta] esta canción.|我喜欢这首歌。|[Me gusta] bailar.|我喜欢跳舞。|喜欢多样东西用 me gustan
+p|me encanta|我超喜欢……|[Me encanta] el K-pop.|我超喜欢 K-pop。|[Me encantan] tus zapatos.|我超喜欢你的鞋。|已经很强了，不再加 mucho
+f|a mí también / tampoco|我也喜欢 / 我也不喜欢|Me gusta esta serie. — [A mí también].|我喜欢这部剧。——我也是。|No me gusta el café. — [A mí tampoco].|我不喜欢咖啡。——我也不喜欢。|gustar 类要说 a mí，不说 yo
+p|me interesa|我对……感兴趣|[Me interesa] la historia.|我对历史感兴趣。|[Me interesan] las series coreanas.|我对韩剧感兴趣。|
+p|preferir + 名词 / 原形|更喜欢……|[Prefiero] los videojuegos.|我更喜欢电子游戏。|¿[Prefieres] ir en metro?|你更想坐地铁去吗？|
+p|ir a + 原形|打算……，要……|[Voy a ir] al concierto.|我要去演唱会。|¿Qué [vas a hacer] mañana?|你明天打算做什么？|
+p|tener que + 原形|得……，必须……|[Tengo que estudiar].|我得学习。|Mañana [tenemos que salir] a las ocho.|明天我们得八点出门。|que 不能漏
+p|hay que + 原形|应该……（不说是谁）|[Hay que comprar] las entradas.|得买票了。|No [hay que tener] miedo.|不用害怕。|
+f|quedar a las … en …|约……点在……见|[Quedamos a las] seis [en] el metro.|我们六点在地铁见。|¿Dónde [quedamos]?|我们在哪儿见？|
+s|¡Buena idea!|好主意！|¿Vamos al cine? — ¡[Buena idea]!|去看电影吗？——好主意！|Es una [buena idea].|这是个好主意。|
+s|¿Quieres venir?|你想来吗？|Voy al concierto. [¿Quieres venir?]|我要去演唱会。你想来吗？|[¿Quieres venir] conmigo?|你想和我一起来吗？|
+f|primero … después …|先……然后……|[Primero] estudio y [después] salgo.|我先学习再出去玩。|[Primero] comemos y [después] vamos al cine.|我们先吃饭，然后去看电影。|
+f|ver un episodio / una serie|看一集 / 一部剧|¿[Vemos un episodio] juntos?|我们一起看一集吧？|Por la noche [veo una serie].|晚上我看剧。|
+f|escuchar música|听音乐|En el metro [escucho música].|我在地铁上听音乐。|Me gusta [escuchar música].|我喜欢听音乐。|不加 a，不加冠词
+f|el fin de semana|周末|¿Qué haces [el fin de semana]?|你周末做什么？|[El fin de semana] voy a descansar.|周末我要休息。|
+f|me apetece + 名词 / 原形|我想（吃、做）……|[Me apetece] un café.|我想喝杯咖啡。|¿Te [apetece] ir al cine?|你想去看电影吗？|西班牙人天天用，和 gustar 一样变
+c|la verdad es que|其实，说实话|[La verdad es que] no me gusta.|说实话我不喜欢。|[La verdad es que] tengo sueño.|其实我困了。|开口前争取时间也好用
+s|Vale.|好的，行。|¿A las seis? — [Vale].|六点？——行。|[Vale], nos vemos mañana.|好，明天见。|
+P|Me gusta…|我喜欢……|喜欢的东西是复数，就用 gustan；人变的是前面的小词
+=|Me gusta esta canción.|我喜欢这首歌。
+-|这些歌|Me gustan estas canciones.|我喜欢这些歌。
+-|跳舞|Me gusta bailar.|我喜欢跳舞。
+-|露西亚|A Lucía le gusta bailar.|露西亚喜欢跳舞。
+-|我们|Nos gusta bailar.;;A nosotros nos gusta bailar.;;A nosotras nos gusta bailar.|我们喜欢跳舞。
+-|问「你」：韩剧|¿Te gustan las series coreanas?|你喜欢韩剧吗？
+?|说一样你喜欢的、一样你不喜欢的|Me gusta…, pero no me gusta…
+P|Me apetece…|我想……|apetece 跟后面的东西变，动词原形算单数
+=|Me apetece un café.|我想喝杯咖啡。
+-|冰茶|Me apetece un té frío.|我想喝杯冰茶。
+-|看电影（在家看）|Me apetece ver una película.|我想看部电影。
+-|我们|Nos apetece ver una película.|我们想看部电影。
+-|否定|No nos apetece ver una película.|我们不想看电影。
+-|问「你」：出去玩|¿Te apetece salir?|你想出去玩吗？
+?|你现在最想吃什么、做什么？|Me apetece…
+P|Voy a + 原形|我打算……|只变 ir，后面的动词用原形
+=|Voy a estudiar.|我要学习。
+-|明天|Voy a estudiar mañana.;;Mañana voy a estudiar.|我明天要学习。
+-|我们，去演唱会|Vamos a ir al concierto.|我们要去演唱会。
+-|他，带门票|Va a llevar las entradas.|他会带门票。
+-|否定，我，出门|No voy a salir.|我不打算出门。
+-|问「你」：做什么，周末|¿Qué vas a hacer el fin de semana?;;¿Qué vas a hacer este fin de semana?|你周末打算做什么？
+?|你这个周末打算做什么？|El fin de semana voy a…
+P|Tengo que + 原形|我得……|tener 变位，que 不能漏
+=|Tengo que estudiar.|我得学习。
+-|打扫房间|Tengo que limpiar mi habitación.;;Tengo que limpiar la habitación.|我得打扫房间。
+-|你|Tienes que limpiar tu habitación.;;Tienes que limpiar la habitación.|你得打扫房间。
+-|我们，八点出门|Tenemos que salir a las ocho.|我们得八点出门。
+-|否定，今天，我，学习|Hoy no tengo que estudiar.;;No tengo que estudiar hoy.|我今天不用学习。
+?|你明天必须做什么？|Mañana tengo que…
+P|Prefiero…|我更喜欢……|比较两样：prefiero A a B
+=|Prefiero el té.|我更喜欢茶。
+-|茶多过咖啡|Prefiero el té al café.|比起咖啡，我更喜欢茶。
+-|我弟弟，电子游戏|Mi hermano prefiere los videojuegos.|我弟弟更喜欢电子游戏。
+-|问「你」：电影还是剧|¿Prefieres las películas o las series?;;¿Prefieres películas o series?;;¿Prefieres ver películas o series?|你更喜欢电影还是剧？
+-|我们，在家看剧|Preferimos ver series en casa.;;Preferimos ver una serie en casa.|我们更喜欢在家看剧。
+?|K-pop 和华语歌，你更喜欢哪个？|Prefiero…
+C|我想去演唱会，但是得先学习。|Quiero ir al concierto, / pero / primero / tengo que estudiar.|Quiero ir al concierto, pero tengo que estudiar primero.;;Me apetece ir al concierto, pero primero tengo que estudiar.
+C|说实话，我不想出门。我们看一集吧？|La verdad es que / no me apetece salir. / ¿Vemos un episodio?|La verdad es que no quiero salir. ¿Vemos un episodio?;;La verdad es que no tengo ganas de salir. ¿Vemos un episodio?
+C|周末我打算和朋友去看电影。|El fin de semana / voy a ir al cine / con mis amigos.|El fin de semana voy a ir con mis amigos al cine.;;El fin de semana voy a ir al cine con mis amigas.;;Voy a ir al cine con mis amigos el fin de semana.
+C|我们六点在地铁口见，行吗？|Quedamos / a las seis / en la puerta del metro, / ¿vale?|Quedamos en la puerta del metro a las seis, ¿vale?;;¿Quedamos a las seis en la puerta del metro?
+C|我喜欢跳舞，但是我更喜欢唱歌。|Me gusta bailar, / pero / prefiero cantar.|
+C|露西亚超喜欢这个组合，我也是。|A Lucía / le encanta / este grupo / y / a mí también.|

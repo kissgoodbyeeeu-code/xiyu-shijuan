@@ -1,0 +1,61 @@
+p|estar en + 地方|在……|Mis abuelos [están en] Shanghái.|我爷爷奶奶在上海。|Mi ordenador [está en] la mesa.|我的电脑在桌上。|说位置一律用 estar
+f|estar en casa|在家|Hoy [estoy en casa].|我今天在家。|¿[Estás en casa]?|你在家吗？|「在家」不加冠词
+p|hay + 东西|（某处）有……|En mi habitación [hay] una cama.|我房间里有一张床。|¿[Hay] un parque por aquí?|这附近有公园吗？|单复数都用 hay
+f|cerca de|离……近|Mi casa está [cerca de] un parque.|我家离一个公园很近。|El metro está [cerca de] aquí.|地铁离这里很近。|de + el 要写成 del
+f|lejos de|离……远|Shanghái está [lejos de] Madrid.|上海离马德里很远。|No está [lejos de] mi casa.|离我家不远。|
+f|al lado de|在……旁边|La cama está [al lado de] la mesa.|床在桌子旁边。|Vivo [al lado de] una tienda.|我住在一家商店旁边。|
+f|en el centro de|在……的中心|El piso está [en el centro de] Madrid.|公寓在马德里市中心。|Trabaja [en el centro de] la ciudad.|他在市中心工作。|
+f|en el suelo|在地上|Mis libros están [en el suelo].|我的书在地上。|¿Por qué está [en el suelo]?|它怎么在地上？|
+s|¿Cómo estás?|你怎么样？|Hola, abuela. [¿Cómo estás?]|奶奶好。你身体怎么样？|[¿Cómo estás] hoy?|你今天怎么样？|
+f|estar bien / mal|好 / 不好|[Estoy bien], gracias.|我很好，谢谢。|Hoy [estoy] un poco [mal].|我今天有点不舒服。|
+f|estar cansado / cansada|累|[Estoy cansada] hoy.|我今天很累。|Tao [está cansado].|涛累了。|状态用 estar
+f|estar enfermo / enferma|生病|Mi hermano [está enfermo].|我弟弟生病了。|¿[Estás enferma]?|你生病了吗？|
+f|un poco + 形容词|有点……|Mi madre es [un poco] seria.|我妈妈有点严肃。|La casa es [un poco] pequeña.|房子有点小。|后面直接跟形容词，不加 de
+f|somos + 数字|我们有……口人|En mi familia [somos cuatro].|我家四口人。|Hoy [somos tres] en clase.|今天课上我们三个人。|说家里几口人用 somos，比 hay cuatro personas 自然
+f|hermano pequeño / hermana mayor|弟弟 / 姐姐|Tao es mi [hermano pequeño].|涛是我弟弟。|Mi [hermana mayor] es profesora.|我姐姐是老师。|
+c|porque|因为|Estoy en casa [porque] estoy enferma.|我在家，因为我病了。|No está en clase [porque] está cansado.|他没来上课，因为他累了。|
+c|por eso|所以|Está enfermo, [por eso] está en la cama.|他病了，所以在床上。|Es nueva, [por eso] está nerviosa.|她是新来的，所以很紧张。|
+s|No pasa nada.|没关系。|Perdona. — [No pasa nada].|对不起。——没关系。|Tranquila, [no pasa nada].|别担心，没事。|
+P|… está en …|……在……|东西是复数就用 están
+=|Mi móvil está en la mesa.|我的手机在桌上。
+-|床上|Mi móvil está en la cama.|我的手机在床上。
+-|我的书（复数）|Mis libros están en la cama.|我的书在床上。
+-|问：我的书在哪|¿Dónde están mis libros?|我的书在哪儿？
+-|我，在家|Estoy en casa.|我在家。
+-|我们，否定|No estamos en casa.|我们不在家。
+?|说说你的手机、书现在在哪里|Mi móvil está…
+P|En … hay …|……里有……|没有就说 no hay
+=|En mi habitación hay una mesa.|我房间里有一张桌子。
+-|两张床|En mi habitación hay dos camas.|我房间里有两张床。
+-|很多照片|En mi habitación hay muchas fotos.|我房间里有很多照片。
+-|没有照片|En mi habitación no hay fotos.|我房间里没有照片。
+-|客厅里|En el salón no hay fotos.|客厅里没有照片。
+?|说你房间里有什么、没有什么|En mi habitación hay…
+P|… está cerca de …|……离……近|de + el = del
+=|Mi casa está cerca del parque.|我家离公园很近。
+-|图书馆|Mi casa está cerca de la biblioteca.|我家离图书馆很近。
+-|离得远|Mi casa está lejos de la biblioteca.|我家离图书馆很远。
+-|我们的学校|Nuestro instituto está lejos de la biblioteca.|我们学校离图书馆很远。
+-|否定|Nuestro instituto no está lejos de la biblioteca.|我们学校离图书馆不远。
+?|你家附近有什么？离什么比较远？|Mi casa está cerca de…
+P|ser 还是 estar|他高 / 他累|天生的样子用 ser，今天的状态用 estar
+=|Mi hermano es alto.|我弟弟很高。
+-|我妈妈|Mi madre es alta.|我妈妈很高。
+-|累了|Mi madre está cansada.|我妈妈累了。
+-|我|Estoy cansad{a/o}.|我累了。
+-|有点|Estoy un poco cansad{a/o}.|我有点累。
+-|我们，否定|No estamos cansad{as/os}.|我们不累。
+?|说说你是个什么样的人、今天状态怎么样|Soy… y hoy estoy…
+P|…, por eso …|……，所以……|por eso 前面有逗号；porque 反过来说原因
+=|Estoy enferma, por eso estoy en casa.|我病了，所以在家。
+-|累，床上|Estoy cansad{a/o}, por eso estoy en la cama.|我累了，所以在床上。
+-|他病了，不在课上|Está enfermo, por eso no está en clase.|他病了，所以不在课上。
+-|改用 porque|No está en clase porque está enfermo.|他不在课上，因为他病了。
+-|我|No estoy en clase porque estoy enferm{a/o}.|我不在课上，因为我病了。
+?|用 por eso 或 porque 说一件今天的事|Hoy estoy…, por eso…
+C|我家四口人，住在马德里市中心。|En mi familia / somos cuatro / y / estamos / en el centro de Madrid.|En mi familia somos cuatro y vivimos en el centro de Madrid.;;Somos cuatro en mi familia y estamos en el centro de Madrid.;;Somos cuatro en mi familia y vivimos en el centro de Madrid.
+C|我弟弟病了，所以今天在家。|Mi hermano / está enfermo, / por eso / hoy / está en casa.|Mi hermano está enfermo, por eso está en casa hoy.
+C|我的房间有点小，但是很漂亮。|Mi habitación / es un poco pequeña, / pero / es muy bonita.|
+C|公寓旁边有一个公园。|Al lado del piso / hay / un parque.|Hay un parque al lado del piso.
+C|我家离学校很远，但离地铁很近。|Mi casa / está lejos del instituto, / pero / cerca del metro.|Mi casa está lejos del instituto, pero está cerca del metro.
+C|我今天有点累，因为在新学校里很紧张。|Hoy / estoy un poco cansada / porque / estoy nerviosa / en el nuevo instituto.|Hoy estoy un poco cansado porque estoy nervioso en el nuevo instituto.;;Estoy un poco cansada hoy porque estoy nerviosa en el nuevo instituto.

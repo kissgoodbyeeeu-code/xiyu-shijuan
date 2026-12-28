@@ -1130,3 +1130,26 @@ body.inchat{padding-bottom:0}
 .wfoot .wtag{position:static}
 .wfoot .wtag{background:none;padding:0;backdrop-filter:none;-webkit-backdrop-filter:none}
 .tmark{align-self:center;max-width:90%;margin:4px 0;padding:5px 12px;border-radius:999px;font:500 12px/1.5 var(--ui);color:var(--mute);background:var(--glass);text-align:center}
+
+/* 表达 */
+.tabbar.six a{min-width:0}
+.ckbars{padding:16px 18px 14px;display:grid;gap:10px}.ckbars>div{display:grid;grid-template-columns:2.6em 1fr auto;gap:12px;align-items:center;font-size:14.5px;font-weight:600}.ckbars i{height:10px;border-radius:5px;background:color-mix(in srgb,var(--ink) 9%,transparent);position:relative;overflow:hidden}.ckbars i::after{content:"";position:absolute;inset:0;width:var(--w);border-radius:5px;background:color-mix(in srgb,var(--lv) 45%,transparent)}.ckbars .u i::after{background:var(--lv)}.ckbars b{font-size:17px;min-width:1.6em;text-align:right}.ckbars p{margin:0;font-size:13px;color:var(--mute);line-height:1.5}
+.ckcs{display:grid;gap:10px}.ckc{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:20px;color:inherit;text-decoration:none}.ckc .tk b{font-size:17px}.ckc .tk small{white-space:normal}.ckc>em{flex:none;min-width:28px;height:28px;padding:0 8px;border-radius:14px;background:var(--lv);color:#fff;font:700 14px/28px var(--ui);text-align:center}
+.ckr{width:100%;border:0;background:none;text-align:left;font:inherit;color:inherit}.ckr .vd{flex:none}
+.ckm{background:color-mix(in srgb,var(--lv) 20%,transparent);color:inherit;border-radius:5px;padding:1px 3px;font-weight:700}
+.wex .sayw{flex:none}
+.ckpt{margin:12px 4px 0;font-size:13.5px;line-height:1.5;color:var(--mute)}.ckpt b{display:block;color:var(--ink);font-size:16px}
+.ckch{margin:10px 4px 0}.ckch p{margin:2px 0;font-size:14.5px;color:var(--mute)}.ckch .n,.ckans .n,.ckall .n{color:var(--lv);font-weight:700}
+.ckq{text-align:left}.ckz{font:750 21px/1.45 var(--ui);margin:12px 0 4px;text-wrap:pretty}.ckq .sh{margin-bottom:8px}
+.ckprev{display:flex;align-items:center;gap:8px;font:600 19px/1.4 var(--ui);margin:12px 0 10px}.ckcue{margin:0;font-size:17px}.ckcue b{color:var(--lv)}.ckzs{margin:4px 0 8px;font-size:14px;color:var(--mute)}
+.ckline{min-height:58px;display:flex;flex-wrap:wrap;gap:7px;align-content:flex-start;padding:10px 0;border-bottom:2px solid var(--line);margin-bottom:14px}.ckline span{color:var(--mute);font-size:14px;line-height:38px}
+.ckline button,.cktl button{border:0;border-radius:12px;min-height:42px;padding:0 13px;font:600 16px var(--ui);color:var(--ink);background:color-mix(in srgb,var(--ink) 7%,transparent)}.ckline button{background:color-mix(in srgb,var(--lv) 18%,transparent)}.cktl{display:flex;flex-wrap:wrap;gap:8px}.cktl button:disabled{opacity:.18}
+.ckok{width:100%;justify-content:center;height:50px;font-size:16px;margin-top:16px}
+.ckta{width:100%;box-sizing:border-box;font:500 18px/1.45 var(--ui);border:2px solid var(--line);border-radius:16px;padding:11px 14px;background:transparent;color:var(--ink);margin:8px 0;resize:none}.ckta:focus{border-color:var(--lv);outline:0}
+.ckgap{font:600 19px/1.7 var(--ui);margin:8px 0 2px}
+.cksay{font-size:15px;color:var(--mute);margin:12px 0 0}.ckheard{min-height:1.5em;text-align:center;font-size:16px;margin:0}.ckmic.on{background:var(--red)}
+.ckalt{display:flex;justify-content:center;gap:16px;margin-top:10px}.ckalt button{border:0;background:none;min-height:40px;font:500 13.5px var(--ui);color:var(--mute)}
+.ckans{display:flex;align-items:center;gap:8px;font:650 19px/1.45 var(--ui);color:var(--ink);margin:8px 0 4px}.ckans .sayw{flex:none}.ckans .ckm{font-weight:750}.ckmine{margin:8px 0 0;font-size:16px;font-weight:500;color:var(--mute)}.ckmine .w{color:var(--red);text-decoration:underline wavy 1px;text-underline-offset:4px}
+.sfb small{display:block;font-weight:500;font-size:13.5px;line-height:1.6;color:var(--mute);margin-top:4px}.ckfb,#ckfb .tex{color:var(--ink)}#ckfb .tex{margin-top:10px;font-size:16px}
+.ckall{padding:14px 16px;margin-top:14px;border-radius:20px}.ckall p{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;padding:7px 0;font-size:16px}.ckall p>.sayw{flex:none}
+.ckme{margin-bottom:12px}.ckme>small{display:block;margin:0 4px 4px;font-size:12.5px;color:var(--mute)}.ckme .tex{background:var(--glass);padding:12px 14px;border-radius:16px;font-size:16px}

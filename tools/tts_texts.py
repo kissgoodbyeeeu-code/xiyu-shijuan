@@ -100,6 +100,16 @@ def collect_dict(www):
         x = word_say(e['w'])
         if x and not CJK.search(x): S.append(x)
         S.extend(sentences(e['e'][0]))
+    f = os.path.join(www, 'chunk', 'chunk.json')
+    if os.path.exists(f):   # 句块、替换、组合（表达训练）
+        d = json.load(open(f, encoding='utf-8'))
+        for b in d['b']:
+            S.append(clean(b['s']))
+            for x in b['x']: S.extend(sentences(re.sub(r'[\[\]]', '', x[0])))
+        for p in d['p']:
+            S.extend(sentences(p['b'][0]))
+            for x in p['s']: S.extend(sentences(x[1][0]))
+        for c in d['c']: S.extend(sentences(c['a'][0]))
     seen = {}
     for x in S:
         if not CJK.search(x) and x not in seen: seen[x] = key(x)

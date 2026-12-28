@@ -1,0 +1,61 @@
+f|ir de compras|去逛街|El sábado [fui de compras].|周六我去逛街了。|¿[Vamos de compras]?|我们去逛街吧？|买菜是 hacer la compra
+p|busco + 东西|我想找……|[Busco] unas zapatillas blancas.|我想找一双白色运动鞋。|Hola, [busco] un regalo para mi madre.|你好，我想给妈妈买份礼物。|进店第一句，不用 quiero comprar
+s|¿Me lo puedo probar?|我可以试穿吗？|Me gusta este abrigo. [¿Me lo puedo probar?]|我喜欢这件大衣。可以试穿吗？|Perdone, [¿me lo puedo probar?]|请问，我可以试试吗？|裙子用 la，鞋用 los/las
+f|quedar bien / mal / grande|合身 / 不合适 / 太大|Esta falda te [queda] muy [bien].|这条裙子你穿很好看。|Me [quedan grandes].|（鞋）我穿着大了。|和 gustar 一样变
+s|¿Cuánto cuesta?|多少钱？|Perdona, [¿cuánto cuesta] esta camiseta?|请问，这件T恤多少钱？|[¿Cuánto cuestan] estas zapatillas?|这双运动鞋多少钱？|复数 cuestan
+f|pagar con tarjeta / en efectivo|刷卡 / 付现金|¿Puedo [pagar con tarjeta]?|可以刷卡吗？|Prefiero [pagar en efectivo].|我更想付现金。|
+f|estar de rebajas / rebajado|打折|Estas camisas [están rebajadas].|这些衬衫在打折。|La tienda [está de rebajas].|这家店在打折。|
+f|una talla más grande / pequeña|大一码 / 小一码|¿Tiene [una talla más grande]?|有大一码的吗？|Necesito [una talla más pequeña].|我需要小一码。|
+s|Me lo llevo.|我要这个了。|Me queda perfecto. [Me lo llevo].|很合身，我要了。|Es un poco caro, pero [me lo llevo].|有点贵，但我要了。|东西是阴性用 la，复数用 los/las
+s|Solo estoy mirando.|我只是看看。|¿Te ayudo? — No, gracias, [solo estoy mirando].|需要帮忙吗？——不用，谢谢，我只是看看。|Gracias, [solo estoy mirando].|谢谢，我随便看看。|
+f|acabar de + 原形|刚刚……|[Acabo de comprar] esta pulsera.|我刚买了这个手环。|El concierto [acaba de empezar].|演唱会刚开始。|
+f|estar de acuerdo|同意|[Estoy de acuerdo] contigo.|我同意你的看法。|No [estoy de acuerdo].|我不同意。|
+p|demasiado + 形容词|太……了|Es [demasiado caro].|太贵了。|Son [demasiado grandes].|太大了。|这里 demasiado 不变形
+p|se lo / se la …|把它……给他|[Se la] regalé a mi madre.|我把它送给妈妈了。|[Se lo] digo mañana.|我明天告诉他。|le + lo 变成 se lo
+f|dar igual|无所谓，都行|¿Cine o parque? — [Me da igual].|电影院还是公园？——都行。|[Me da igual] el color.|颜色无所谓。|
+f|en general|总的来说|[En general], me gusta la moda coreana.|总的来说，我喜欢韩国时尚。|[En general], las tiendas cierran a las nueve.|商店一般九点关门。|
+c|así que|所以|Era muy caro, [así que] no lo compré.|太贵了，所以我没买。|No tengo dinero, [así que] me voy.|我没钱了，所以我走了。|口语里比 por eso 更常用
+s|Por supuesto.|当然。|¿Puedo pagar con tarjeta? — [Por supuesto].|可以刷卡吗？——当然。|¡[Por supuesto] que sí!|当然可以！|
+P|Busco…|我想找……|un / una / unos / unas 跟着东西变
+=|Busco una falda negra.|我想找一条黑色裙子。
+-|外套|Busco una chaqueta negra.|我想找一件黑色外套。
+-|白色运动鞋（复数）|Busco unas zapatillas blancas.|我想找一双白色运动鞋。
+-|送我妈妈的礼物|Busco un regalo para mi madre.|我想找一份送妈妈的礼物。
+-|我们|Buscamos un regalo para nuestra madre.|我们想找一份送妈妈的礼物。
+-|问：有没有更大一码|¿Tiene una talla más grande?;;¿Hay una talla más grande?;;¿Tienen una talla más grande?;;¿Tienes una talla más grande?|有大一码的吗？
+?|你最近想买什么？什么颜色？|Busco…
+P|Me queda…|我穿着……|穿的东西单数 queda，复数 quedan
+=|Me queda bien.|我穿着合适。
+-|太大|Me queda grande.;;Me queda demasiado grande.|我穿着大。
+-|有点小|Me queda un poco pequeñ{a/o}.|我穿着有点小。
+-|这双鞋（zapatos）|Estos zapatos me quedan un poco pequeños.;;Me quedan un poco pequeños estos zapatos.|这双鞋我穿着有点小。
+-|夸「你」：这条裙子，很好看|Esta falda te queda muy bien.;;Te queda muy bien esta falda.|这条裙子你穿很好看。
+?|说说你现在穿的衣服合不合身|Esta camiseta me queda…
+P|Lo compré ayer.|我昨天买了它。|lo / la / los / las 代替东西，放在变位动词前
+=|Compré el libro ayer.|我昨天买了那本书。
+-|用「它」代替书|Lo compré ayer.;;Ayer lo compré.|我昨天买了它。
+-|换成那条裙子（它）|La compré ayer.;;Ayer la compré.|我昨天买了它（裙子）。
+-|票（复数，它们）|Las compré ayer.;;Ayer las compré.|我昨天买了它们（票）。
+-|我想买（它们）|Quiero comprarlas.;;Las quiero comprar.|我想买它们。
+-|否定|No quiero comprarlas.;;No las quiero comprar.|我不想买它们。
+?|想一样你买过的东西，用 lo / la 说你什么时候买的|Lo / La compré…
+P|Se lo regalé.|我把它送给他了。|顺序：给谁（me te se）+ 东西（lo la los las）
+=|Le regalé un libro.|我送了他一本书。
+-|书换成「它」|Se lo regalé.|我把它送给他了。
+-|裙子（它）|Se la regalé.|我把它（裙子）送给她了。
+-|露西亚送给我|Lucía me la regaló.;;Me la regaló Lucía.|露西亚把它送给我了。
+-|问「你」：能借给我吗（它，阳性，prestar）|¿Me lo prestas?;;¿Me lo puedes prestar?;;¿Puedes prestármelo?|你能把它借给我吗？
+?|你收到过什么礼物？谁送的？|Me lo / la regaló…
+P|Es demasiado…, así que…|太……了，所以……|así que 后面接结果
+=|Es demasiado caro, así que no lo compro.|太贵了，所以我不买。
+-|小|Es demasiado pequeño, así que no lo compro.|太小了，所以我不买。
+-|这条裙子|Esta falda es demasiado pequeña, así que no la compro.|这条裙子太小了，所以我不买。
+-|很便宜，我要了|Es muy barata, así que me la llevo.|很便宜，所以我要了。
+-|（复数，鞋）我要了|Son muy baratos, así que me los llevo.;;Son muy baratas, así que me las llevo.|很便宜，所以我要了（这双）。
+?|用 así que 说一次你买或没买东西的原因|Era…, así que…
+C|你好，我想找一双白色运动鞋，三十七码。|Hola, / busco / unas zapatillas blancas / de la talla treinta y siete.|Hola, busco unas zapatillas blancas del número treinta y siete.;;Hola, busco unas zapatillas blancas, de la talla treinta y siete.
+C|这条裙子很好看，但是我穿着有点大。|Esta falda / es muy bonita, / pero / me queda / un poco grande.|
+C|太贵了，所以最后我没买。|Era demasiado cara, / así que / al final / no la compré.|Era demasiado caro, así que al final no lo compré.;;Era demasiado cara, así que no la compré al final.
+C|我刚给妈妈买了礼物。明天送给她。|Acabo de comprar / un regalo / para mi madre. / Se lo doy mañana.|Acabo de comprar un regalo para mi madre. Mañana se lo doy.;;Acabo de comprarle un regalo a mi madre. Se lo doy mañana.
+C|我要这件了。可以刷卡吗？|Me lo llevo. / ¿Puedo pagar / con tarjeta?|Me la llevo. ¿Puedo pagar con tarjeta?
+C|我不同意，我觉得黑色的更好看。|No estoy de acuerdo, / creo que / la negra / es más bonita.|No estoy de acuerdo, me parece que la negra es más bonita.;;No estoy de acuerdo, creo que el negro es más bonito.

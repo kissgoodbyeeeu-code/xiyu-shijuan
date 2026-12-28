@@ -1,0 +1,61 @@
+f|un billete de ida y vuelta|往返票|Quería [un billete de ida y vuelta] a Toledo.|我想要一张去托莱多的往返票。|¿Cuánto cuesta [un billete de ida y vuelta]?|往返票多少钱？|
+p|quería + 名词 / 原形|我想要……（礼貌）|[Quería] un café, por favor.|我想要一杯咖啡，谢谢。|[Quería reservar] una mesa.|我想订一张桌子。|买东西、点单比 quiero 客气
+f|tardar + 时间|要花……（时间）|El tren [tarda] dos horas.|火车要两个小时。|¿Cuánto [tardas en] llegar?|你多久能到？|
+f|lo antes posible|尽快|Quiero salir [lo antes posible].|我想尽早出发。|Llámame [lo antes posible].|尽快打给我。|
+f|hacer la maleta|收拾行李|Todavía no he [hecho la maleta].|我还没收拾行李。|Tengo que [hacer la maleta].|我得收拾行李。|
+f|hacer una foto|拍照|Mei [hizo] cientos de [fotos].|梅拍了几百张照片。|¿Nos [haces una foto]?|你能给我们拍张照吗？|西班牙更常说 hacer una foto
+f|perder el tren / el autobús|没赶上车|[Perdimos el tren] por un minuto.|我们差一分钟没赶上火车。|¡Corre, vamos a [perder el autobús]!|快跑，要赶不上公交了！|
+f|olvidarse de|忘记……|[Me olvidé de] comer.|我忘了吃饭。|No [te olvides de] llamar.|别忘了打电话。|
+f|acordarse de|记得……|No [me acuerdo de] su nombre.|我不记得他的名字了。|¿[Te acuerdas de] Leo?|你记得莱奥吗？|
+f|quedarse sin + 名词|用光……，没有……了|[Me quedé sin] batería.|我手机没电了。|[Nos quedamos sin] entradas.|我们没买到票。|
+f|ponerse nervioso / contento|变得紧张 / 高兴|[Me pongo nerviosa] en los exámenes.|我一考试就紧张。|[Se puso] muy [contento].|他特别高兴。|情绪变化用 ponerse
+f|darse cuenta de|意识到，发现|No [me di cuenta de] la hora.|我没注意时间。|[Se dio cuenta de] que no tenía el pasaporte.|她发现自己没带护照。|
+f|irse de vacaciones / de viaje|去度假 / 去旅行|En agosto [nos vamos de vacaciones].|八月我们去度假。|El viernes [me voy de viaje].|周五我去旅行。|
+f|llevarse bien con|和……处得好|[Me llevo bien con] mi hermana.|我和姐姐关系很好。|No [se lleva bien con] Leo.|他和莱奥处不来。|
+s|¿A qué hora sale?|几点出发？|El tren a Barcelona, [¿a qué hora sale?]|去巴塞罗那的火车几点开？|[¿A qué hora sale] el próximo autobús?|下一班公交几点开？|
+s|¿Me puedes ayudar?|你能帮我吗？|Perdona, [¿me puedes ayudar?]|打扰一下，你能帮我吗？|No encuentro el andén. [¿Me puedes ayudar?]|我找不到站台。你能帮我吗？|
+c|por cierto|对了，顺便说一下|[Por cierto], ¿el tren es directo?|对了，火车是直达的吗？|[Por cierto], mañana no hay clase.|对了，明天没课。|
+c|es que|（解释原因）因为……嘛|No voy, [es que] estoy cansada.|我不去了，我有点累嘛。|[Es que] no me acuerdo.|我就是想不起来了。|西班牙人解释原因的口头禅
+P|Quería…|我想要……（礼貌）|去窗口、餐厅、商店都能用
+=|Quería un café.|我想要一杯咖啡。
+-|一张票，去巴塞罗那|Quería un billete a Barcelona.;;Quería un billete para Barcelona.|我想要一张去巴塞罗那的票。
+-|往返|Quería un billete de ida y vuelta a Barcelona.;;Quería un billete a Barcelona de ida y vuelta.;;Quería un billete de ida y vuelta para Barcelona.|我想要一张去巴塞罗那的往返票。
+-|两张|Quería dos billetes de ida y vuelta a Barcelona.;;Quería dos billetes a Barcelona de ida y vuelta.;;Quería dos billetes de ida y vuelta para Barcelona.|我想要两张去巴塞罗那的往返票。
+-|订一间房，两晚|Quería reservar una habitación para dos noches.|我想订一间房，住两晚。
+?|你在车站窗口，说出你要的票|Quería…
+P|Me olvidé de…|我忘了……|me / te / se；de 后面接原形或名词
+=|Me olvidé de comer.|我忘了吃饭。
+-|打电话|Me olvidé de llamar.|我忘了打电话。
+-|梅|Mei se olvidó de llamar.|梅忘了打电话。
+-|护照|Mei se olvidó del pasaporte.|梅忘带护照了。
+-|我，不记得（acordarse，现在），他的名字|No me acuerdo de su nombre.|我不记得他的名字。
+-|问「你」：记得……吗，我|¿Te acuerdas de mí?|你记得我吗？
+?|你最近忘了什么？|Me olvidé de…
+P|Me pongo + 形容词|我变得……|情绪变化用 ponerse，形容词跟人变
+=|Me pongo nervios{a/o}.|我会紧张。
+-|考试时|Me pongo nervios{a/o} en los exámenes.;;En los exámenes me pongo nervios{a/o}.|我考试时会紧张。
+-|莱奥，高兴，看到你（cuando）|Leo se pone contento cuando te ve.;;Leo se pone contento al verte.|莱奥一看到你就高兴。
+-|我们，昨天，难过|Ayer nos pusimos tristes.;;Nos pusimos tristes ayer.|昨天我们很难过。
+-|叫「你」别紧张|No te pongas nervios{a/o}.|你别紧张。
+?|什么时候你会紧张？什么时候特别高兴？|Me pongo… cuando…
+P|El tren sale / tarda / llega…|火车……出发 / 要……/ ……到|salir de，llegar a
+=|El tren sale a las siete.|火车七点出发。
+-|到（llegar），九点半|El tren llega a las nueve y media.|火车九点半到。
+-|要两个半小时|El tren tarda dos horas y media.|火车要两个半小时。
+-|从三号站台出发|El tren sale del andén tres.;;El tren sale del andén número tres.|火车从三号站台出发。
+-|问：几点出发|¿A qué hora sale el tren?|火车几点出发？
+-|我们没赶上|Perdimos el tren.;;Hemos perdido el tren.|我们没赶上火车。
+?|说说你上次坐火车或飞机：几点出发、要多久|El tren…
+P|ser 还是 estar（进阶）|是什么 / 在哪、怎么样|地点在哪 estar；活动在哪举行 ser
+=|La catedral está en el centro.|大教堂在市中心。
+-|很老（antiguo）|La catedral es muy antigua.|大教堂很古老。
+-|今天关门|Hoy la catedral está cerrada.;;La catedral está cerrada hoy.;;La catedral hoy está cerrada.|大教堂今天关门。
+-|演唱会，在体育馆（estadio）举行|El concierto es en el estadio.|演唱会在体育馆举行。
+-|我们，累但高兴|Estamos cansad{as/os} pero content{as/os}.|我们累但是很高兴。
+?|形容一个你去过的地方：是什么样、在哪里|… es… y está en…
+C|您好，我想要一张周五去巴塞罗那的往返票。|Buenos días. / Quería / un billete de ida y vuelta / a Barcelona / para el viernes.|Buenos días. Quería un billete a Barcelona de ida y vuelta para el viernes.
+C|对了，火车几点出发？要多久？|Por cierto, / ¿a qué hora sale el tren? / ¿Cuánto tarda?|
+C|我们没赶上火车，因为涛忘带护照了。|Perdimos el tren / porque / Tao / se olvidó del pasaporte.|Perdimos el tren porque Tao se olvidó el pasaporte.;;Perdimos el tren porque Tao olvidó el pasaporte.;;Hemos perdido el tren porque Tao se ha olvidado del pasaporte.
+C|我没回你，是因为我手机没电了。|No te contesté, / es que / me quedé sin batería.|No te contesté porque me quedé sin batería.;;No te respondí, es que me quedé sin batería.
+C|八月我和家人去度假，我们处得很好。|En agosto / me voy de vacaciones / con mi familia. / Nos llevamos muy bien.|En agosto me voy con mi familia de vacaciones. Nos llevamos muy bien.
+C|打扰一下，你能给我们拍张照吗？|Perdona, / ¿nos puedes hacer / una foto?|Perdona, ¿puedes hacernos una foto?;;Perdona, ¿nos haces una foto?

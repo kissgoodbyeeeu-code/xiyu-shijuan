@@ -127,7 +127,7 @@ async function route() {
   if (document.body.classList.contains('inchat')) tRemember();
   tMicStop();
   document.body.classList.toggle('inchat', v === 'tchat' || (['tclass', 'tscene'].includes(v) && arg === 'go'));
-  const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt' || v === 'wu' || v === 'les') ? 'learn' : v === 'wall' ? 'settings' : ['vocab', 'vlib', 'vlist', 'study'].includes(v) ? 'words' : ['teach', 'tchat', 'tprac', 'trev', 'tclass', 'tscene', 'tplan', 'tme', 'tnotes'].includes(v) ? 'wrong' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
+  const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt' || v === 'wu' || v === 'les') ? 'learn' : v === 'wall' ? 'settings' : ['vocab', 'vlib', 'vlist', 'study'].includes(v) ? 'words' : ['ck', 'cku', 'ckme', 'ckb', 'ckp', 'ckc'].includes(v) ? 'ck' : ['teach', 'tchat', 'tprac', 'trev', 'tclass', 'tscene', 'tplan', 'tme', 'tnotes'].includes(v) ? 'wrong' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
   document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.t === tv));
   $('#tind').style.transform = `translateX(${tn * 100}%)`;
   scrollTo(0, 0);
@@ -143,6 +143,10 @@ async function route() {
     else if (v === 'tchat') await vChat();
     else if (v === 'tprac') await vPrac(arg);
     else if (v === 'trev') await vPrac('', 'rev');
+    else if (v === 'ck') await vCk();
+    else if (v === 'cku') await vCkUnit(arg);
+    else if (v === 'ckme') vCkMe();
+    else if (['ckb', 'ckp', 'ckc'].includes(v)) await vCkRun(v[2], arg ? decodeURIComponent(arg) : '');
     else if (v === 'tclass') await vClass(arg);
     else if (v === 'tscene') await vScene(arg);
     else if (v === 'tplan') await vPlan();
@@ -417,7 +421,8 @@ async function vLesson(key) {
     <div class="sec-h"><h2><span class="stepn">2</span>语法</h2><span>${gs.length ? `小测通过即掌握 · ${st.g}/${gs.length}` : '本单元是总复习'}</span></div>
     ${gs.length ? '' : `<div class="glass empty2 st" style="--i:2"><b>没有新语法</b><span>本单元复习前面所有单元的内容，可以回到前面的语法点查漏补缺</span></div>`}
     <div class="glass list st" style="--i:2"${gs.length ? '' : ' hidden'}>${gs.map(u => `<button class="row rowbtn" data-unit="${u.id}"><span class="ic" style="background:${learned(u.id) ? 'var(--green)' : 'var(--lv)'}">${ic(learned(u.id) ? 'check' : 'layers')}</span><span class="lb">${esc(u.title)}<small>${esc(u.es)}${learned(u.id) ? ' · 已掌握' : ''}</small></span>${ic('chev')}</button>`).join('')}</div>
-    <div class="sec-h"><h2><span class="stepn">3</span>单元试卷</h2><span>完成 ${st.p}/${ps.length}</span></div>
+    ${await (async () => { try { const C = await getCk(), u = `${lv}-${c.n}`; if (!C.us.includes(u)) return ''; const x = ckUnit(C, u); return `<div class="sec-h"><h2><span class="stepn">3</span>表达</h2><span>把学过的说出来</span></div><button class="glass wunit press st${x.done ? ' ok' : ''}" data-go="#cku/${u}" style="--i:2"><span class="wnum"><small>Frases</small><b>${x.b.length}</b></span><span class="wt2"><em>固定搭配 · 句型替换 · 组合</em><b>${x.n ? `认得 ${x.n}/${x.b.length}，替换练过 ${x.q}/${x.p.length}` : '先练说，再做卷子'}</b></span>${ic('chev')}</button>`; } catch { return ''; } })()}
+    <div class="sec-h"><h2><span class="stepn">${lv < 'B' ? 4 : 3}</span>单元试卷</h2><span>完成 ${st.p}/${ps.length}</span></div>
     <div class="shelf st" style="--i:3">${books.join('')}</div>
     <div class="unav">${prev ? `<button class="sbtn" data-les="${lv}-${prev.n}">${ic('back')}第${CNN[prev.n]}单元</button>` : '<span></span>'}${next ? `<button class="sbtn" data-les="${lv}-${next.n}">第${CNN[next.n]}单元${ic('chev')}</button>` : ''}</div>
   </div></div>`;
@@ -1970,6 +1975,7 @@ async function collectMistakes(sc = 'all') {
   }
   for (const [id, r] of Object.entries(S.rec)) if (!ids || ids.has(id)) (r.eg?.errors || []).filter(x => !x.minor).forEach(x => es.push({ src: '作文 ' + id, orig: x.orig, fix: x.fix, why: x.why }));
   if (!ids) S.tch.scnH.slice(0, 8).forEach(h => (h.rep?.fixes || []).forEach(x => es.push({ src: '情景对话', orig: x.orig, fix: x.fix, why: x.why })));
+  if (!ids) S.ck.me.slice(0, 15).filter(x => !x.ok).forEach(x => es.push({ src: '造句', orig: x.es, fix: x.fix, why: x.why }));
   try {
     const D = await getDict(); const inSc = k => { if (!ids) return true; const e = D.byK[k]; if (!e) return false; if (sc[0] === 'u') return `${e.l}-${e.u}` === sc.slice(2); return [...ids].some(id => (D.pw?.[id] || []).includes(e.i)); };
     Object.entries(S.srs).filter(([k]) => inSc(k)).filter(([k, s]) => (s.lp || 0) >= 2 || (s.n === 0 && s.last)).sort((a, b) => (b[1].lp || 0) - (a[1].lp || 0)).slice(0, 30)
@@ -2039,6 +2045,7 @@ async function tProfile() {
     `做过的试卷（共 ${done.length} 张，最近在前，方括号里是试卷 id）：\n` + (papers.slice(0, 25).join('\n') || '还没做过'),
     `各题型正确率：` + (Object.entries(secAgg).map(([t, [a, n]]) => `${t} ${Math.round(a / n * 100)}%`).join('，') || '无'),
     `错题本（${Object.keys(S.wrong).length} 道）：` + (Object.entries(wrongBy).slice(0, 20).map(([id, l]) => `${id} ${l.slice(0, 8).join(' ')}`).join('；') || '无'),
+    await (async () => { try { const C = await getCk(), kn = C.b.filter(b => ckSt('srs', b.k)), us = kn.filter(b => ckSt('srs', b.k) === 2), hard = kn.filter(b => (S.ck.srs[b.k].lp || 0) >= 2); return `表达训练：句块认得 ${kn.length}/${C.b.length} 个，能自己用出来 ${us.length} 个${kn.length ? `；最近学的：${kn.slice(-10).map(b => b.w).join('、')}` : ''}${hard.length ? `；总卡住的：${hard.slice(0, 8).map(b => b.w).join('、')}` : ''}；句型替换练过 ${C.p.filter(p => S.ck.pt[p.k]).length}/${C.p.length} 组。TA 的主要困难是「认得但组不成句」，讲解后多让 TA 自己说整句。`; } catch { return ''; } })(),
     essays.length ? '作文常见错误：' + essays.join(' | ') : '', vocab,
     kps.length ? '知识点台账：' + kps.map(([k]) => `${k}（${TST[tStat(k)]}，${tDueTxt(k)}）`).join('；') : '',
     S.tch.notes.length ? `上过的课（共 ${S.tch.notes.length} 节）：` + S.tch.notes.slice(0, 10).map(n => `${new Date(n.t).toLocaleDateString('zh-CN')} ${n.kp}${n.n ? ` ${n.ok}/${n.n}` : ''}`).join('；') : '',
@@ -2179,7 +2186,7 @@ async function tLesSys() {
 【上课流程】现在在「${TPH[L0.ph]}」环节。
 1. 摸底：一句话说今天学什么、为什么，然后立刻用 quiz 出 1-2 题看 TA 会不会。
 2. 讲解（先调用 next_phase）：根据摸底的答案，只讲 TA 不会的部分。先用一个问题或一组对比例句引导 TA 自己发现规律，等 TA 回答，再点破规则。不要一上来把规则全倒出来。全对就跳过基础，直接讲容易混的地方。
-3. 练习（先调用 next_phase）：用 quiz 出 3 题，由易到难。做错了先给提示、问 TA 为什么这样选，再讲，然后换一道同类的新题。
+3. 练习（先调用 next_phase）：用 quiz 出 3 题，由易到难。做错了先给提示、问 TA 为什么这样选，再讲，然后换一道同类的新题。TA 的难点是「认得但组不成句」：题卡之外，至少让 TA 自己写两次整句，比如给一个句型，让 TA 换人称、换内容、变否定或问句。
 4. 总结（先调用 next_phase）：让 TA 用自己的话说一遍规则或造一个句子，你点评后调用 finish_lesson。
 接着已有的进度上：上面的聊天、笔记里已经讲懂的不要从头再讲，摸底直接考还没稳的地方；刚在「问老师」里问过或做错过的，优先拿来用。
 每次只推进一小步，说完就停下来等学生。问学生的题一律用 quiz 题卡；开放问题（说规律、造句）用文字问。学生跑题就简短回应再带回来；学生说累了或想停，就直接总结下课。\n
@@ -2390,13 +2397,15 @@ async function tMicTap() {
 }
 
 /* ----- plan ----- */
-const tIso = d => new Date((d + .5) * 864e5).toISOString().slice(0, 10), tFromIso = s => Math.floor(Date.parse(s + 'T12:00:00Z') / 864e5), tWk = d => Math.floor((d + 3) / 7), TMIN = { t: 25, g: 15, p: 45 };
+const tIso = d => new Date((d + .5) * 864e5).toISOString().slice(0, 10), tFromIso = s => Math.floor(Date.parse(s + 'T12:00:00Z') / 864e5), tWk = d => Math.floor((d + 3) / 7), TMIN = { t: 25, g: 15, x: 20, p: 45 };
 async function tSteps(goal) {
+  let CK0 = null; try { CK0 = await getCk(); } catch {}
   const out = []; for (const lv of LV.slice(0, LV.indexOf(goal) + 1)) {
     const d = await getLearn(lv), ix = await tScopeInfo();
     for (const c of d.course || []) {
       const u = `${lv} 第${CNN[c.n]}单元`; out.push({ key: `t:${lv}-${c.n}`, k: 't', u, name: `课文《${c.title}》和单词自测`, go: `#wu/${lv}-${c.n}`, done: wuOk(lv, c.n) });
       c.g.forEach(g => out.push({ key: 'g:' + g, k: 'g', u, name: `语法：${d.units.find(x => x.id === g)?.title || g}`, go: '#unit/' + g, done: learned(g) }));
+      if (CK0?.us.includes(`${lv}-${c.n}`)) out.push({ key: `x:${lv}-${c.n}`, k: 'x', u, name: '表达：句块和句型替换', go: `#cku/${lv}-${c.n}`, done: ckUnit(CK0, `${lv}-${c.n}`).done });
       c.p.forEach(p => out.push({ key: 'p:' + p, k: 'p', u, name: `试卷：${ix[p]?.name.split(' · ').pop() || p}`, go: '#paper/' + p, done: !!S.rec[p]?.done }));
     }
   }
@@ -2420,7 +2429,7 @@ async function vPlan(edit) {
     <label for="pend">希望什么时候学完</label><input type="date" id="pend" class="tfill" value="${dflt}" min="${tIso(vday() + 7)}">
     <button class="bigbtn" data-tpsave>${ic('cal')}排计划</button></div></div></div>`; return;
   }
-  const x = await tPlanCalc(), row = s => `<a class="trow${s.done ? ' done' : ''}" href="${s.go}">${ic(s.done ? 'check' : s.k === 'p' ? 'edit' : s.k === 'g' ? 'layers' : 'book')}<span class="tk"><b>${esc(s.name)}</b><small>${esc(s.u)} · 约 ${TMIN[s.k]} 分钟</small></span>${ic('fwd')}</a>`;
+  const x = await tPlanCalc(), row = s => `<a class="trow${s.done ? ' done' : ''}" href="${s.go}">${ic(s.done ? 'check' : s.k === 'p' ? 'edit' : s.k === 'g' ? 'layers' : s.k === 'x' ? 'swap' : 'book')}<span class="tk"><b>${esc(s.name)}</b><small>${esc(s.u)} · 约 ${TMIN[s.k]} 分钟</small></span>${ic('fwd')}</a>`;
   app.innerHTML = `<div class="view">${tHead('学习计划', `<button class="kbtn" data-tpedit>修改</button>`)}<div class="wrapc">
   <div class="glass tcls st"><small>目标</small><h2>${tDay(tFromIso(x.end))} 前学完 ${x.goal}</h2><div class="tbar"><i style="width:${Math.round((x.all.length - x.rest.length) / x.all.length * 100)}%"></i></div><p>${x.rest.length ? `已完成 ${x.all.length - x.rest.length} 项，还有 ${x.rest.length} 项。每天 ${p.min} 分钟，每周 ${p.days} 天，预计 ${tDay(x.fin)} 学完。` : '全部学完了！可以把目标改成下一级。'}</p>
     ${x.late > 3 ? `<div class="tlate"><p>按这个时间会晚大约 ${x.late} 天。每天 ${x.want} 分钟能赶上，或者把日期往后放。</p><div class="acts"><button class="sbtn pri" data-tpfix="min-${x.want}">每天 ${x.want} 分钟</button><button class="sbtn" data-tpfix="end-${tIso(x.fin + 3)}">改到 ${tDay(x.fin + 3)}</button></div></div>` : ''}</div>
@@ -2483,6 +2492,7 @@ async function tToday(D) {
   const out = [], p = plan(D), n = p.due.length + p.fresh.length, due = tDue();
   if (due.length) out.push({ ic: 'again', t: `复习 ${due.length} 个知识点`, s: due.slice(0, 2).map(x => x[0]).join('、'), go: '#trev' });
   if (n) out.push({ ic: 'star', t: `背单词 ${n} 个`, s: `复习 ${p.due.length} · 新词 ${p.fresh.length}`, go: '#study' });
+  try { const C = await getCk(), k = ckPlan(C), m = k.b.due.length + k.b.fresh.length; if (m) out.push({ ic: 'layers', t: `固定搭配 ${m} 个`, s: `复习 ${k.b.due.length} · 新的 ${k.b.fresh.length}`, go: '#ckb' }); if (k.p.length) out.push({ ic: 'swap', t: '句型替换', s: `${k.p[0].n} · 约 3 分钟`, go: '#ckp' }); } catch {}
   let nx = null; if (S.tch.plan) nx = (await tPlanCalc()).week.find(x => !x.done); else nx = (await tSteps(LV[Math.max(1, LV.indexOf(S.lv))])).find(x => !x.done);
   if (nx) out.push({ ic: 'book', t: nx.name, s: `${nx.u} · 约 ${TMIN[nx.k]} 分钟`, go: nx.go });
   const wn = Object.keys(S.wrong).length; if (wn && out.length < 4) out.push({ ic: 'bookmark', t: `回看错题`, s: `错题本里有 ${wn} 道`, go: '#wrong' });
@@ -2600,6 +2610,227 @@ document.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isCompos
 (() => { const a = document.querySelector('.tabbar [data-t="wrong"]'); if (a) { a.href = '#teach'; a.querySelector('svg').innerHTML = '<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.8V16h0A1.5 1.5 0 0 1 4 14.5z"/><path d="M8.5 9h7M8.5 12h4.5"/>'; a.lastChild.nodeValue = '老师'; } })();
 tInit();
 
+/* ---------- 表达：固定搭配 / 句型替换 / 组合成句 ---------- */
+let CKD = null;
+const getCk = async () => CKD ??= (() => { const p = getFile('chunk/chunk.json').then(t => { const d = JSON.parse(t); d.nm = new Set(d.nm); d.bk = Object.fromEntries([...d.b, ...d.p, ...d.c].map(x => [x.k, x])); d.us = [...new Set(d.b.map(b => `${b.l}-${b.u}`))]; return d; }); p.catch(() => { CKD = null; }); return p; })();
+function ckInit() { const C = S.ck ??= {}; C.srs ??= {}; C.pt ??= {}; C.cb ??= {}; C.me ??= []; C.log ??= {}; C.alt ??= {}; C.daily ??= 5; C.mode ??= 'auto'; }
+const CKT = { f: '固定搭配', p: '万能句型', c: '连接用语', s: '救场句' }, CKM = { auto: '自动', tile: '拼', type: '打', say: '说' };
+const ckPlain = x => x.replace(/[\[\]]/g, '');
+/* spaced repetition shared by the three trainings: only producing Spanish counts */
+function ckGrade(box, k, ok) {
+  const t = vday(), s = S.ck[box][k] ??= { n: 0, iv: 0, ef: 2.4, due: t };
+  if (ok) { if (s.last !== t || !s.n) { s.n++; s.iv = s.n === 1 ? 1 : s.n === 2 ? 3 : Math.max(s.iv + 1, Math.round(s.iv * s.ef)); } }
+  else { s.n = Math.max(0, Math.min(s.n, 2) - 1); s.iv = 1; s.ef = Math.max(1.4, s.ef - .15); s.lp = (s.lp || 0) + 1; }
+  s.due = t + s.iv; s.last = t; return s;
+}
+const ckSt = (box, k) => { const s = S.ck[box][k]; return !s ? 0 : s.n >= 3 ? 2 : 1; };   // 0 没学 1 认得 2 会用
+const ckLog = f => { const o = S.ck.log[vday()] ??= { b: 0, p: 0, c: 0 }; o[f]++; };
+const ckDay = () => S.ck.log[vday()] || { b: 0, p: 0, c: 0 };
+const ckDue = (D, box, list) => list.filter(x => S.ck[box][x.k] && S.ck[box][x.k].due <= vday()).sort((a, b) => S.ck[box][a.k].due - S.ck[box][b.k].due);
+function ckFrom(D) { const i = D.us.indexOf(S.ck.from); return i < 0 ? 0 : i; }
+const ckOrd = (D, list) => { const f = ckFrom(D), ix = x => D.us.indexOf(`${x.l}-${x.u}`); return list.filter(x => ix(x) >= f); };
+function ckPlan(D) {
+  const L0 = ckDay(), fr = (box, list) => ckOrd(D, list).filter(x => !S.ck[box][x.k]);
+  const b = { due: ckDue(D, 'srs', D.b).slice(0, 40), fresh: fr('srs', D.b).slice(0, Math.max(0, S.ck.daily - L0.b)) };
+  const pq = [...ckDue(D, 'pt', D.p), ...fr('pt', D.p)], cq = [...ckDue(D, 'cb', D.c), ...fr('cb', D.c)];
+  return { b, p: pq.slice(0, Math.max(0, 2 - L0.p)), c: cq.slice(0, Math.max(0, 3 - L0.c)), pn: pq[0], cn: cq.slice(0, 3), log: L0 };
+}
+const ckUnit = (D, u) => { const f = x => `${x.l}-${x.u}` === u, b = D.b.filter(f), p = D.p.filter(f), c = D.c.filter(f), n = b.filter(x => ckSt('srs', x.k)).length, q = p.filter(x => S.ck.pt[x.k]?.n).length; return { b, p, c, n, q, use: b.filter(x => ckSt('srs', x.k) === 2).length, done: n >= b.length * .8 && q === p.length }; };
+
+/* ----- comparing answers ----- */
+const ckN = s => fnorm(String(s || '').replace(/[—–…·]/g, ' ').replace(/(^|[.,;:!¡?¿]\s*|\s(?:porque|pero|cuando|que|mientras)\s+)(yo|tú|él|ella|nosotros|nosotras|vosotros|vosotras|ellos|ellas|usted|ustedes)\s+(?=\p{L})(?!tambi[eé]n|tampoco)/giu, '$1 '));
+const ckBare = s => ckN(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/^(el|tu) (?=\w)/, '').replace(/\s+/g, ' ');
+function ckCmp(val, answers, key) {   // 1 right, .5 only accents, 0 wrong
+  const v = ckN(val); if (!v) return 0; const as = [...answers, ...(S.ck.alt[key] || [])];
+  if (as.some(a => ckN(a) === v)) return 1; const b = ckBare(val); return as.some(a => ckBare(a) === b) ? .5 : 0;
+}
+const ckWords = (D, s) => s.replace(/[«»"“”]/g, '').split(/(?<=[.!?])\s+/).flatMap(x => { const w = x.split(/\s+/).map(y => y.replace(/^[¡¿(]+|[.,;:!?)]+$/g, '')).filter(y => /\p{L}|\d/u.test(y)); if (w[0] && !D.nm.has(w[0])) w[0] = w[0][0].toLowerCase() + w[0].slice(1); return w; });
+/* mark what changed against another sentence */
+function ckDiff(D, s, ref, cls) { const R = ckWords(D, ref).map(ckN), left = [...R]; return s.split(/(\s+)/).map(w => { const n = ckN(w); if (!n) return esc(w); const i = left.indexOf(n); if (i >= 0) { left.splice(i, 1); return esc(w); } return `<b class="${cls}">${esc(w)}</b>`; }).join(''); }
+
+/* ----- home ----- */
+async function vCk(still) {
+  setLv(S.lv);
+  const D = await getCk(), y = scrollY, p = ckPlan(D), n = D.b.length, kn = D.b.filter(b => ckSt('srs', b.k)).length, use = D.b.filter(b => ckSt('srs', b.k) === 2).length, bn = p.b.due.length + p.b.fresh.length;
+  const from = D.us[ckFrom(D)];
+  const card = (go, icn, t, s, num) => `<a class="glass ckc press" href="${go}"><span class="tav">${ic(icn)}</span><span class="tk"><b>${t}</b><small>${s}</small></span>${num ? `<em>${num}</em>` : ic('fwd')}</a>`;
+  app.innerHTML = `<div class="view${still ? ' still' : ''}"><header class="ph"><div class="tt"><small>Exprésate</small><h1>表达</h1></div><button class="hb" data-go="#ckme" aria-label="我的句子">${ic('note')}</button></header><div class="wrapc">
+  <div class="glass ckbars st"><div><span>认得</span><i style="--w:${kn / n * 100}%"></i><b>${kn}</b></div><div class="u"><span>会用</span><i style="--w:${use / n * 100}%"></i><b>${use}</b></div><p>共 ${n} 个句块。隔几天还能自己说出来，才算「会用」。</p></div>
+  <div class="sec-h"><h2>今天练什么</h2><span>约 10 分钟</span></div>
+  <div class="ckcs st">
+    ${card('#ckb', 'layers', '固定搭配', bn ? `复习 ${p.b.due.length} · 新的 ${p.b.fresh.length}` : `今天的练完了 · 点开可以多练 5 个`, bn)}
+    ${card('#ckp', 'swap', '句型替换', p.pn ? `一个句型换着说：${esc(p.pn.n)}` : '全部练过一遍了', p.p.length)}
+    ${card('#ckc', 'join', '组合成句', p.cn.length ? '把学过的句块拼成长句' : '全部练过一遍了', p.c.length)}
+  </div>
+  ${S.vset.daily > 5 ? `<div class="glass tnote st" style="margin-top:12px"><span>你现在每天背 ${S.vset.daily} 个新单词。想把时间留给「说出来」，可以减到 5 个。</span><button class="sbtn" data-ckless>减到 5 个</button></div>` : ''}
+  <div class="sec-h"><h2>怎么练</h2></div>
+  <div class="glass list st"><div class="row"><span class="lb">练习方式<small>${{ auto: '第一次拼，熟了打字，再熟就开口说', tile: '点词块拼成句子', type: '自己打字', say: '先大声说，再对答案' }[S.ck.mode]}</small></span><div class="seg3">${Object.entries(CKM).map(([k, t]) => `<button data-ckmode="${k}" aria-pressed="${S.ck.mode === k}">${t}</button>`).join('')}</div></div>
+    <div class="row"><span class="lb">每天新搭配</span><div class="seg3">${[3, 5, 10].map(k => `<button data-ckday="${k}" aria-pressed="${S.ck.daily === k}">${k}</button>`).join('')}</div></div></div>
+  <div class="sec-h"><h2>全部单元</h2><span>从 ${from.slice(0, 2)} 第${CNN[+from.slice(3)]}单元开始</span></div>
+  <div class="lesl st">${await (async () => { const out = []; for (const u of D.us) { const x = ckUnit(D, u), c = ((await getLearn(u.slice(0, 2))).course || []).find(c => c.n === +u.slice(3)); out.push(`<button class="glass lesc press" data-go="#cku/${u}" style="--lv:var(--${u.slice(0, 2)})"><span class="wnum"><small>${u.slice(0, 2)}</small><b>${u.slice(3)}</b></span><span class="lsc"><em>第${CNN[+u.slice(3)]}单元</em><b>${esc(c?.title || '')}</b><i>${x.b.length} 个句块 · ${x.p.length} 组替换</i><i class="lbar" style="--w:${x.n / x.b.length * 100}%"></i></span><span class="vkn">${x.done ? ic('check') : `${x.n}/${x.b.length}`}</span></button>`); } return out.join(''); })()}</div>
+  </div></div>`;
+  if (still) scrollTo(0, y);
+}
+async function vCkUnit(u) {
+  const D = await getCk(), [lv, n] = u.split('-'), x = ckUnit(D, u), c = ((await getLearn(lv)).course || []).find(c => c.n === +n); if (!x.b.length) { location.hash = '#ck'; return; } setLv(lv);
+  const cur = D.us[ckFrom(D)] === u, dot = (box, k) => `<span class="vd t${[0, 2, 3][ckSt(box, k)]}"></span>`;
+  app.innerHTML = `<div class="view"><header class="top"><div class="row"><button class="back" data-go="#ck" aria-label="返回">${ic('back')}</button><span class="chip" style="background:var(--${lv})">${lv}</span><h1>第${CNN[+n]}单元 · 表达</h1></div></header><div class="wrapc">
+  <div class="uhero"><em>${esc(c?.title || '')}</em><h2>${x.b.length} 个句块</h2><i>认得 ${x.n} · 会用 ${x.use} · 替换练过 ${x.q}/${x.p.length}</i></div>
+  <div class="acts"><button class="sbtn pri" data-ckgo="b|${u}">${ic('play')}练固定搭配</button><button class="sbtn" data-ckgo="c|${u}">${ic('join')}组合成句</button>${cur ? '' : `<button class="sbtn" data-ckfrom="${u}">从这个单元开始学</button>`}</div>
+  <div class="sec-h"><h2>句型替换</h2><span>一个句型，换着说</span></div>
+  <div class="glass tlist">${x.p.map(p => `<button class="trow ckr" data-ckgo="p|${esc(p.k)}">${dot('pt', p.k)}<span class="tk"><b>${esc(p.n)}</b><small>${esc(p.z)} · ${p.s.length} 次替换</small></span>${ic('fwd')}</button>`).join('')}</div>
+  ${['p', 'f', 'c', 's'].map(t => { const l = x.b.filter(b => b.t === t); return l.length ? `<div class="sec-h"><h2>${CKT[t]}</h2><span>${l.length}</span></div><div class="glass vlist">${l.map(b => `<div class="vrow" data-ckb="${esc(b.k)}">${dot('srs', b.k)}<b>${esc(b.w)}</b><span class="vz">${esc(b.z)}</span>${sayW(b.s)}</div>`).join('')}</div>` : ''; }).join('')}
+  </div></div>`;
+}
+const ckHl = x => esc(x).replace(/\[/g, '<mark class="ckm">').replace(/\]/g, '</mark>');
+const ckCard = b => `<div class="wh"><div><b class="ww">${esc(b.w)}</b><span class="wp">${CKT[b.t]}</span></div>${sayW(b.s)}</div><p class="wz">${esc(b.z)}</p>${b.tip ? `<p class="wv"><b>注意</b>${esc(b.tip)}</p>` : ''}${b.x.map(([e, z]) => `<div class="wex"><p>${ckHl(e)}</p><button class="sayw" data-tsay="${esc(ckPlain(e))}" aria-label="朗读">${ic('vol')}</button><i>${esc(z)}</i></div>`).join('')}`;
+
+/* ----- the exercise engine ----- */
+let CQ = null;
+const ckMode = n => S.ck.mode !== 'auto' ? S.ck.mode : n <= 0 ? 'tile' : n === 1 ? 'type' : 'say';
+async function vCkRun(kind, arg) {
+  const D = await getCk(), want = kind + '|' + (arg || '');
+  if (!CQ || CQ.want !== want) {
+    const pl = ckPlan(D); let q;
+    if (kind === 'b') {
+      let l; if (arg) { const ub = ckUnit(D, arg).b; l = ub.filter(b => !S.ck.srs[b.k] || S.ck.srs[b.k].due <= vday()); if (!l.length) l = ub.filter(b => ckSt('srs', b.k) < 2); l = l.slice(0, 8); } else { l = [...pl.b.due, ...pl.b.fresh]; if (!l.length) l = ckOrd(D, D.b).filter(b => !S.ck.srs[b.k]).slice(0, 5); if (!l.length) l = vPick(D.b, 10); }
+      if (arg && !l.length) l = vPick(ckUnit(D, arg).b, 8); q = l.slice(0, 40).map(b => ({ b, step: S.ck.srs[b.k] ? 'quiz' : 'intro', tries: 0 }));
+    } else if (kind === 'c') { const l = arg ? ckUnit(D, arg).c : pl.cn.length ? pl.cn : vPick(D.c, 3); q = l.map(c => ({ c, tries: 0 })); }
+    else { const p = D.bk[arg] || pl.p[0] || pl.pn || vPick(D.p, 1)[0]; q = [...p.s.map((s, i) => ({ p, i, tries: 0 })), { p, own: 1 }]; }
+    CQ = { want, kind, q, i: 0, total: q.length, done: 0, ok: 0, first: 0, graded: new Set(), chain: [] };
+  }
+  ckRender(D);
+}
+function ckTask(D, it) {   // -> what to show and what counts as right
+  if (CQ.kind === 'b') {
+    const s = S.ck.srs[it.b.k], n = s?.n || 0; it.x ??= it.b.x[(n + it.tries) % 2]; it.m ??= it.tries ? (it.pm === 'say' ? 'type' : it.pm) : ckMode(n);
+    const full = ckPlain(it.x[0]), gaps = [...it.x[0].matchAll(/\[([^\]]+)\]/g)].map(m => m[1]);
+    if (it.m === 'type') return { m: 'type', zh: it.x[1], gap: it.x[0], ans: [gaps.join(' ')], full, tag: CKT[it.b.t] + ' · 填完整', hint: it.b.z, key: it.b.k + '#' + it.x[0] };
+    return { m: it.m, zh: it.x[1], ans: [full], full, tag: CKT[it.b.t] + (it.m === 'tile' ? ' · 拼句子' : ' · 说出来'), hint: `用上：${it.b.z}`, key: it.b.k + '#' + it.x[0], extra: 2, pool: full };
+  }
+  if (CQ.kind === 'c') { it.m ??= it.tries ? 'tile' : ckMode(S.ck.cb[it.c.k]?.n || 0); return { m: it.m, zh: it.c.z, ans: it.c.a, full: it.c.a[0], tag: '组合成句', key: it.c.k, pieces: it.m === 'tile' ? it.c.p : null }; }
+  const s = it.p.s[it.i], prev = it.i ? it.p.s[it.i - 1][1][0] : it.p.b[0]; it.m ??= it.tries ? 'tile' : ckMode(S.ck.pt[it.p.k]?.n || 0);
+  return { m: it.m, zh: s[2], cue: s[0], prev, ans: s[1], full: s[1][0], tag: `替换 ${it.i + 1} / ${it.p.s.length}`, key: it.p.k + '#' + it.i, extra: 0, pool: prev };
+}
+function ckTiles(D, T) {
+  if (T.pieces) return vPick(T.pieces.map(x => { const y = x.replace(/^[¡¿—\s]+|[.,;:!?\s]+$/g, ''), w = y.split(' ')[0]; return D.nm.has(w) || /^[«A-ZÁÉÍÓÚ]{2}/.test(y) ? y : y[0].toLowerCase() + y.slice(1); }), 99);
+  const w = ckWords(D, T.full), have = new Set(w.map(ckN)); let ex = [];
+  if (T.prev) ex = [...new Set(ckWords(D, T.prev))].filter(x => !have.has(ckN(x))).slice(0, 3);
+  else if (T.extra) ex = vPick([...new Set(vPick(D.b, 6).flatMap(b => ckWords(D, ckPlain(b.x[0][0]))))].filter(x => !have.has(ckN(x)) && !D.nm.has(x)), T.extra);
+  return vPick([...w, ...ex], 99);
+}
+function ckRender(D) {
+  const it = CQ.q[CQ.i], back = CQ.want.split('|')[1] ? `#cku/${CQ.kind === 'p' ? `${CQ.q[0].p.l}-${CQ.q[0].p.u}` : CQ.want.split('|')[1]}` : '#ck', ttl = { b: '固定搭配', p: '句型替换', c: '组合成句' }[CQ.kind];
+  if (!it) return ckEnd(D, back);
+  const hd = `<header class="top"><div class="row"><button class="back" data-ckx="${back}" aria-label="退出">${ic('x')}</button><div class="sprog"><i style="--w:${CQ.done / CQ.total * 100}%"></i></div><span class="scount">${CQ.done}/${CQ.total}</span></div></header>`;
+  let body;
+  if (it.step === 'intro') {
+    body = `<div class="glass scard intro"><span class="stag">新的${CKT[it.b.t]}</span>${ckCard(it.b)}</div><div class="sbar"><button class="sbtn" data-ckknow>${ic('check')}已经会用</button><button class="sbtn pri" data-cknext>跟读一遍，下一个</button></div>`;
+    setTimeout(() => sayText(it.b.s), 250);
+  } else if (it.own) {
+    body = `${ckChain(D)}<div class="glass scard ckq"><span class="stag">说你自己的</span><p class="ckz">${esc(it.p.q)}</p><textarea id="ckin" class="ckta" rows="3" placeholder="${esc(it.p.h)}" autocapitalize="sentences" spellcheck="false">${esc(it.val || '')}</textarea>${ckKeys()}
+      <div id="ckfb">${it.fb || ''}</div><div class="sbar">${it.fb ? '<button class="sbtn pri" data-ckn2>完成</button>' : `<button class="sbtn" data-ckn2>跳过</button><button class="sbtn pri" data-ckown>让老师看看</button>`}</div></div>`;
+  } else {
+    const T = it.T = ckTask(D, it);
+    const ask = CQ.kind === 'p' ? `<p class="ckprev">${esc(T.prev)}<button class="sayw" data-tsay="${esc(T.prev)}" aria-label="朗读">${ic('vol')}</button></p><p class="ckcue">换成：<b>${esc(T.cue)}</b></p><p class="ckzs">${esc(T.zh)}</p>` : `<p class="ckz">${esc(T.zh)}</p>${T.hint ? `<small class="sh">${esc(T.hint)}</small>` : ''}`;
+    let inp;
+    if (T.m === 'tile') { it.tl ??= ckTiles(D, T); it.pk ??= []; inp = `<div class="ckline" id="ckline"></div><div class="cktl" id="cktl"></div><button class="sbtn pri ckok" data-ckcheck>检查</button>`; }
+    else if (T.m === 'type') inp = `${T.gap ? `<p class="ckgap">${esc(T.gap).replace(/\[[^\]]+\]/g, '<span class="ul"></span>')}</p>${(T.gap.match(/\[/g) || []).length > 1 ? '<small class="sh">有两个空，按顺序写，用空格隔开</small>' : ''}` : ''}<textarea id="ckin" class="ckta" rows="${T.gap ? 1 : 2}" placeholder="${T.gap ? '填空' : '写出整句西语'}" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false"></textarea>${ckKeys()}<button class="sbtn pri ckok" data-ckcheck>检查</button>`;
+    else inp = `<p class="cksay">先大声说出来，再看答案</p>${tMicOk() ? `<button class="slis ckmic" id="tmic" data-ckmic aria-label="说话">${ic('mic')}</button><p class="ckheard" id="ckheard"></p>` : ''}<button class="sbtn pri ckok" data-ckshow>说完了，看答案</button>`;
+    body = `${CQ.kind === 'p' ? `<div class="ckpt"><b>${esc(it.p.n)}</b><span>${esc(it.p.tip)}</span></div>${ckChain(D)}` : ''}<div class="glass scard ckq"><span class="stag">${esc(T.tag)}</span>${ask}${inp}<div id="ckfb"></div><div class="ckalt">${['tile', 'type', 'say'].filter(m => m !== T.m).map(m => `<button data-cksw="${m}">改成${CKM[m]}</button>`).join('')}</div></div>`;
+  }
+  app.innerHTML = `<div class="view still">${hd}<div class="wrapc study">${body}</div></div>`;
+  if (it.T?.m === 'tile' && !it.own && it.step !== 'intro') ckPaint(it);
+  if (matchMedia('(pointer:fine)').matches) $('#ckin')?.focus();
+}
+const ckKeys = () => `<div class="acc">${'áéíóúñ¿¡'.split('').map(c => `<button data-ckkey="${c}">${c}</button>`).join('')}</div>`;
+const ckChain = D => CQ.chain.length ? `<div class="ckch">${CQ.chain.slice(-3).map((c, i, a) => `<p>${ckDiff(D, c[0], c[1], 'n')}</p>`).join('')}</div>` : '';
+function ckPaint(it) {
+  $('#ckline').innerHTML = it.pk.map((i, j) => `<button data-ckun="${j}">${esc(it.tl[i])}</button>`).join('') || '<span>点下面的词块，拼成句子</span>';
+  $('#cktl').innerHTML = it.tl.map((w, i) => `<button data-ckpk="${i}" ${it.pk.includes(i) ? 'disabled' : ''}>${esc(w)}</button>`).join('');
+}
+function ckAnswer(D, sc, mine) {
+  const it = CQ.q[CQ.i], T = it.T, ok = sc > 0, box = { b: 'srs', p: 'pt', c: 'cb' }[CQ.kind], id = (it.b || it.c || it.p).k; it.lock = 1; it.mine = mine;
+  if (CQ.kind !== 'p') { if (!CQ.graded.has(id)) { CQ.graded.add(id); const nw = !S.ck[box][id]?.n && !S.ck[box][id]?.last; ckGrade(box, id, ok); if (nw || CQ.kind === 'c') ckLog(CQ.kind); } else if (!ok) ckGrade(box, id, false); }
+  if (ok) { CQ.done++; if (!it.tries) CQ.first++; hapOk(); if (CQ.kind === 'p') CQ.chain.push([T.full, T.prev]); }
+  else { hap(); const nx = { ...it, tries: it.tries + 1, pm: T.m, m: undefined, x: undefined, tl: undefined, pk: undefined, lock: 0, T: undefined }; if (CQ.kind === 'p') CQ.q.splice(CQ.i + 1, 0, nx); else CQ.q.splice(Math.min(CQ.i + 3, CQ.q.length), 0, nx); it.nx = nx; }
+  markDay(); save();
+  const others = T.ans.slice(1, 3).filter(a => ckBare(a) !== ckBare(T.full));
+  $('#ckfb').innerHTML = `<div class="sfb ${ok ? 'ok' : 'bad'}">${ok ? ic('check') + (sc === 1 ? '对了' : '对了，注意重音') : ic('x') + '再看一眼'}
+    ${!ok && mine && T.m !== 'say' ? `<p class="ckmine">${ckDiff(D, mine, T.gap ? T.ans[0] : T.full, 'w')}</p>` : ''}<p class="ckans"><span>${T.gap ? ckHl(T.gap) : CQ.kind === 'p' ? ckDiff(D, T.full, T.prev, 'n') : esc(T.full)}</span><button class="sayw" data-tsay="${esc(T.full)}" aria-label="朗读">${ic('vol')}</button></p>${others.length ? `<small>也可以说：${others.map(esc).join('　')}</small>` : ''}${!ok && it.b?.tip ? `<small>${esc(it.b.tip)}</small>` : ''}
+    <div class="sbar">${!ok && mine && T.m !== 'tile' && T.m !== 'say' ? `<button class="sbtn" data-ckjudge>我的也对？</button>` : ''}<button class="sbtn pri" data-ckn2>${ok ? '继续' : '记住了，再来'}</button></div></div>`;
+  document.querySelectorAll('[data-ckcheck],[data-ckshow],[data-ckpk],[data-ckun],.ckalt,.ckmic,.cksay').forEach(b => b.classList.contains('ckalt') || b.matches('.ckok,.ckmic,.cksay') ? b.remove() : b.disabled = true); $('#ckin')?.setAttribute('readonly', '');
+  sayAny(T.full); requestAnimationFrame(() => $('#ckfb')?.scrollIntoView({ block: 'nearest', behavior: RM ? 'auto' : 'smooth' }));
+}
+function ckEnd(D, back) {
+  const K0 = CQ.kind; let more = '', msg = '';
+  if (K0 === 'p') { const p = CQ.q[0].p, n = p.s.length, pass = CQ.first >= Math.ceil(n * .6); const s = ckGrade('pt', p.k, pass); ckLog('p'); save(); msg = `${CQ.first}/${n} 次一遍就对${pass ? `，${s.iv <= 1 ? '明天' : s.iv + ' 天后'}再练一次` : '。明天再来一遍会顺很多'}`; const nx = ckPlan(D).p[0]; more = nx && nx.k !== p.k ? `<button class="sbtn pri" data-ckgo="p|">下一组：${esc(nx.n)}</button>` : ''; }
+  else msg = K0 === 'b' ? `练了 ${CQ.graded.size} 个，${CQ.first} 个一遍就对` : `${CQ.total} 句，${CQ.first} 句一遍就对`;
+  const pl = ckPlan(D), nxt = K0 === 'b' && pl.p.length ? ['p|', '接着练句型替换'] : K0 === 'p' && !more && pl.c.length ? ['c|', '接着练组合成句'] : null; if (nxt) more = `<button class="sbtn pri" data-ckgo="${nxt[0]}">${nxt[1]}</button>`;
+  const ch = K0 === 'p' ? `<div class="glass ckall">${[[CQ.q[0].p.b[0], CQ.q[0].p.b[0]], ...CQ.chain].map(([a, b]) => `<p><span>${ckDiff(D, a, b, 'n')}</span><button class="sayw" data-tsay="${esc(a)}" aria-label="朗读">${ic('vol')}</button></p>`).join('')}</div>` : '';
+  CQ = null; app.innerHTML = `<div class="view"><header class="top"><div class="row"><button class="back" data-go="${back}">${ic('back')}</button><h1>完成</h1></div></header><div class="wrapc"><div class="glass vend"><b>${ic('check')}</b><h2>练完了</h2><p>${esc(msg)}</p><div class="acts" style="justify-content:center">${more}<button class="sbtn" data-go="${back}">返回</button></div></div>${ch}</div></div>`;
+  hapOk(); try { confetti(); } catch {}
+}
+async function ckOwn(D, btn) {
+  const it = CQ.q[CQ.i], v = $('#ckin').value.trim(); if (!v) return $('#ckin').focus(); if (!S.set.key) return toast('这一步要用 DeepSeek，先到「设置」里填 key，或者点跳过');
+  it.val = v; btn.disabled = true; btn.innerHTML = '<span class="spin"></span> 老师在看…';
+  try {
+    const r = await ai([{ role: 'system', content: `你是西班牙语老师，批改学生自己造的句子。${tWho()} 只输出 json。` }, { role: 'user', content: `练的句型：${it.p.n}（${it.p.z}）。题目：${it.p.q}\n学生写：${v}\n输出 {"ok":true,"fix":"改正后的整句（没错就原样）","why":"一两句中文：错在哪、为什么；没错就说哪里用得好","better":"更地道的说法，没有就空字符串"}\n只漏重音或标点算 ok:true，但在 why 里提醒。不要改掉学生的意思。` }]);
+    S.ck.me.unshift({ t: Date.now(), p: it.p.n, es: v, ok: !!r.ok, fix: r.fix || v, why: r.why || '', better: r.better || '' }); S.ck.me = S.ck.me.slice(0, 200); save(); r.ok ? hapOk() : hap();
+    it.fb = ckMine(S.ck.me[0]); if (location.hash.startsWith('#ckp') && CQ?.q[CQ.i] === it) ckRender(D);
+  } catch (e) { toast(e.message); btn.disabled = false; btn.textContent = '让老师看看'; }
+}
+const ckMine = m => `<div class="tex"><div>${m.ok ? `<b>${esc(m.fix)}</b>` : `<s>${esc(m.es)}</s><ins>${esc(m.fix)}</ins>`} <button class="sayw" data-tsay="${esc(m.fix)}" aria-label="朗读">${ic('vol')}</button></div><small>${esc(m.why)}</small>${m.better ? `<small>更地道：<span class="tsay" data-tsay="${esc(m.better)}">${esc(m.better)}</span></small>` : ''}</div>`;
+async function ckJudge(D, btn) {
+  const it = CQ.q[CQ.i], T = it.T; if (!S.set.key) return toast('要用 DeepSeek，先到「设置」里填 key'); btn.disabled = true; btn.innerHTML = '<span class="spin"></span>';
+  try {
+    const r = await ai([{ role: 'system', content: '你是严谨的西班牙语（西班牙）母语老师。只输出 json。' }, { role: 'user', content: `中文意思：${T.zh}\n${T.gap ? `句子：${T.gap.replace(/\[[^\]]+\]/g, '___')}（空格按顺序）\n` : ''}参考答案：${J(T.ans)}\n学生写：${it.mine}\n学生的写法语法正确、意思也符合吗？有任何语法错误就是 false。输出 {"ok":true,"why":"一句中文"}` }]);
+    if (r.ok) { (S.ck.alt[T.key] ??= []).push(it.mine); const i = CQ.q.indexOf(it.nx); if (i > 0) CQ.q.splice(i, 1); if (CQ.kind !== 'p') { const s = S.ck[CQ.kind === 'b' ? 'srs' : 'cb'][(it.b || it.c).k]; if (s) { s.n = Math.max(1, s.n + 1); s.lp = Math.max(0, (s.lp || 1) - 1); } } else CQ.chain.push([T.full, T.prev]); CQ.done++; if (!it.tries) CQ.first++; save(); hapOk(); $('#ckfb').innerHTML = `<div class="sfb ok">${ic('check')}你的也对<p class="ckans">${esc(it.mine)}</p><small>${esc(r.why || '')}</small><div class="sbar"><button class="sbtn pri" data-ckn2>继续</button></div></div>`; }
+    else { btn.remove(); $('#ckfb .sfb').insertAdjacentHTML('beforeend', `<small class="ckwhy">${esc(r.why || '还是参考答案更对')}</small>`); }
+  } catch (e) { toast(e.message); btn.disabled = false; btn.textContent = '我的也对？'; }
+}
+function vCkMe() {
+  app.innerHTML = `<div class="view"><header class="top"><div class="row"><button class="back" data-go="#ck" aria-label="返回">${ic('back')}</button><h1>我的句子</h1></div></header><div class="wrapc">${S.ck.me.length ? `<p class="tlead">都是你自己造的句子，改好以后可以点着听、跟着读。</p>${S.ck.me.map(m => `<div class="ckme"><small>${new Date(m.t).toLocaleDateString('zh-CN')} · ${esc(m.p)}</small>${ckMine(m)}</div>`).join('')}` : `<div class="glass tdiag0 st"><b>还没有句子</b><p>每组句型替换的最后一步，是说一句你自己的真实情况。老师改完会收在这里。</p><a class="sbtn pri" href="#ckp">去练一组</a></div>`}</div></div>`;
+}
+document.addEventListener('click', async e => {
+  const t = e.target, c = s => t.closest(s); let el;
+  if ((el = c('[data-ckb]')) && !c('[data-sayw]')) { const D = await getCk(); sheet(ckCard(D.bk[el.dataset.ckb]) + `<div class="wfoot"><button class="sbtn" data-ask="${esc(`固定搭配：${D.bk[el.dataset.ckb].w}（${D.bk[el.dataset.ckb].z}）\n怎么用？再给我两个例子。`)}">${ic('chat')}问老师</button></div>`); return; }
+  if ((el = c('[data-ckgo]'))) { hap(); const [k, ...a] = el.dataset.ckgo.split('|'); CQ = null; const h = `#ck${k}${a.join('|') ? '/' + encodeURIComponent(a.join('|')) : ''}`; if (location.hash === h) route(); else location.hash = h; return; }
+  if ((el = c('[data-ckfrom]'))) { S.ck.from = el.dataset.ckfrom; save(); hap(); toast('好，新的句块从这个单元开始'); route(); return; }
+  if ((el = c('[data-ckmode]'))) { S.ck.mode = el.dataset.ckmode; save(); hap(); vCk(true); return; }
+  if ((el = c('[data-ckday]'))) { S.ck.daily = +el.dataset.ckday; save(); hap(); vCk(true); return; }
+  if (c('[data-ckless]')) { S.vset.daily = 5; save(); hap(); toast('每天新单词改成 5 个了'); vCk(true); return; }
+  if ((el = c('[data-ckkey]'))) { const i = $('#ckin'); i.setRangeText(el.dataset.ckkey, i.selectionStart, i.selectionEnd, 'end'); i.focus(); return; }
+  if (!CQ) return; const D = await getCk(), it = CQ.q[CQ.i];
+  if ((el = c('[data-ckx]'))) { const g = el.dataset.ckx; CQ = null; save(); location.hash = g; return; }
+  if (c('[data-ckknow]')) { const d = vday(); S.ck.srs[it.b.k] = { n: 3, iv: 10, ef: 2.4, due: d + 10, last: d }; ckLog('b'); CQ.done++; CQ.i++; save(); ckRender(D); return; }
+  if (c('[data-cknext]')) { S.ck.srs[it.b.k] ??= { n: 0, iv: 0, ef: 2.4, due: vday() }; CQ.q.splice(CQ.i, 1); CQ.q.splice(Math.min(CQ.i + 2, CQ.q.length), 0, { ...it, step: 'quiz' }); save(); ckRender(D); return; }
+  if ((el = c('[data-cksw]'))) { it.m = el.dataset.cksw; it.tl = it.pk = undefined; ckRender(D); return; }
+  if ((el = c('[data-ckpk]'))) { it.pk.push(+el.dataset.ckpk); hap(); ckPaint(it); return; }
+  if ((el = c('[data-ckun]'))) { it.pk.splice(+el.dataset.ckun, 1); hap(); ckPaint(it); return; }
+  if (c('[data-ckcheck]')) { if (it.lock) return; const v = it.T.m === 'tile' ? it.pk.map(i => it.tl[i]).join(' ') : $('#ckin').value.trim(); if (!v) return it.T.m === 'tile' ? toast('先点词块拼句子') : $('#ckin').focus(); ckAnswer(D, ckCmp(v, it.T.gap ? [...it.T.ans, it.T.full] : it.T.ans, it.T.key), v); return; }
+  if (c('[data-ckshow]')) { tMicStop(); const T = it.T; $('#ckfb').innerHTML = `<div class="sfb"><p class="ckans"><span>${CQ.kind === 'p' ? ckDiff(D, T.full, T.prev, 'n') : esc(T.full)}</span><button class="sayw" data-tsay="${esc(T.full)}" aria-label="朗读">${ic('vol')}</button></p>${T.ans.length > 1 ? `<small>也可以说：${T.ans.slice(1, 3).map(esc).join('　')}</small>` : ''}<div class="sbar"><button class="sbtn" data-ckself="0">没说对</button><button class="sbtn pri" data-ckself="1">说对了</button></div></div>`; document.querySelectorAll('[data-ckshow],.ckalt').forEach(b => b.remove()); sayAny(T.full); return; }
+  if ((el = c('[data-ckself]'))) { if (it.lock) return; ckAnswer(D, +el.dataset.ckself, ''); if (+el.dataset.ckself) { sayStop(); CQ.i++; ckRender(D); } return; }
+  if (c('[data-ckmic]')) { ckMic(D); return; }
+  if (c('[data-ckjudge]')) { ckJudge(D, c('[data-ckjudge]')); return; }
+  if ((el = c('[data-ckown]'))) { ckOwn(D, el); return; }
+  if (c('[data-ckn2]')) { if (it.own) CQ.done++; sayStop(); CQ.i++; ckRender(D); scrollTo(0, 0); return; }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && e.target.id === 'ckin' && CQ) { const b = $('[data-ckn2].pri') || $('[data-ckcheck]'); if (b) { e.preventDefault(); b.click(); } } });
+async function ckMic(D) {
+  if (tRec) return tMicStop(); const R0 = tSR(), it = CQ?.q[CQ.i]; if (!R0 || !it) return; sayStop();
+  try {
+    const p = await R0.requestPermissions(); if (p.speechRecognition !== 'granted') return toast('先在 iPhone 设置里允许「西语试卷」使用麦克风和语音识别');
+    const hs = [], end = () => { tRec = null; tMicPaint(); setTimeout(() => hs.forEach(x => { try { x.remove(); } catch {} }), 600); };
+    hs.push(await R0.addListener('partialResults', d => { const v = d.matches?.[0]; if (!v || it.lock || CQ?.q[CQ.i] !== it) return; const h = $('#ckheard'); if (h) h.textContent = v; if (it.T.ans.some(a => ckBare(a) === ckBare(v))) { tMicStop(); ckAnswer(D, 1, v); } }));
+    hs.push(await R0.addListener('listeningState', d => { if (d.status === 'stopped' && tRec === hs) end(); }));
+    tRec = hs; tMicPaint(); hap(); await R0.start({ language: 'es-ES', maxResults: 1, partialResults: true, popup: false });
+  } catch { tRec = null; tMicPaint(); toast('没听到，再试一次'); }
+}
+Object.assign(I, { swap: '<path d="M4 8.5h13M13.5 5l3.5 3.5L13.5 12M20 15.5H7M10.5 12L7 15.5l3.5 3.5"/>', join: '<rect x="3" y="8.5" width="7" height="7" rx="1.8"/><rect x="14" y="8.5" width="7" height="7" rx="1.8"/><path d="M10 12h4"/>' });
+(() => { const b = document.querySelector('.tabbar [data-t="words"]'); if (!b || document.querySelector('.tabbar [data-t="ck"]')) return; const a = b.cloneNode(true); a.dataset.t = 'ck'; a.href = '#ck'; a.classList.remove('on'); a.querySelector('svg').innerHTML = I.swap; a.lastChild.nodeValue = '表达'; b.after(a); document.getElementById('tabbar').classList.add('six'); })();
+ckInit();
+
 /* ---------- sync (GitHub Gist) ---------- */
 const SYNC_FILE = 'xiyu-sync.json', SYNC_DESC = '西语试卷 · 同步数据（请勿删除）', NOSYNC = ['ap', 'set', 'sync'];
 const DEVICE = /Electron/.test(navigator.userAgent) ? 'Windows 电脑' : /iPad/.test(navigator.userAgent) ? 'iPad' : 'iPhone';
@@ -2623,7 +2854,7 @@ function merge3(b, l, r, deep) {
     if (J(lv) === J(rv)) v = lv;
     else if (J(lv) === J(bv)) v = rv;
     else if (J(rv) === J(bv)) v = lv;
-    else if (deep && isMap(lv) && isMap(rv) && !('t' in lv && 't' in rv)) v = merge3(isMap(bv) ? bv : {}, lv, rv, k === 'tch' || k === 'kps' ? true : false);
+    else if (deep && isMap(lv) && isMap(rv) && !('t' in lv && 't' in rv)) v = merge3(isMap(bv) ? bv : {}, lv, rv, k === 'tch' || k === 'kps' || k === 'ck');
     else v = winOf(lv, rv);
     if (v !== undefined) out[k] = v;
   }
@@ -2643,7 +2874,7 @@ let syncing = null, syncAgain = false, syncT = null;
 const syncSoon = (ms = 6000) => { if (!SY.token) return; clearTimeout(syncT); syncT = setTimeout(() => syncNow(), ms); };
 function syncNow(manual) {
   if (!SY.token) return Promise.resolve();
-  if ((P || tStream) && !manual) { syncSoon(); return Promise.resolve(); }
+  if ((P || tStream || /^#(ck[bpc]|study)/.test(location.hash)) && !manual) { syncSoon(); return Promise.resolve(); }
   if (syncing) { syncAgain = true; return syncing; }
   clearTimeout(syncT);
   syncing = (async () => {
@@ -2677,7 +2908,7 @@ function syncNow(manual) {
   })();
   return syncing;
 }
-function fillDefaults() { S.rec ??= {}; S.wrong ??= {}; S.words ??= {}; S.days ??= {}; S.learn ??= {}; S.wu ??= {}; S.lv ??= 'A2'; S.srs ??= {}; S.look ??= {}; S.vpri ??= {}; S.vlog ??= {}; tInit(); }
+function fillDefaults() { S.rec ??= {}; S.wrong ??= {}; S.words ??= {}; S.days ??= {}; S.learn ??= {}; S.wu ??= {}; S.lv ??= 'A2'; S.srs ??= {}; S.look ??= {}; S.vpri ??= {}; S.vlog ??= {}; tInit(); ckInit(); }
 const ago = t => { const s = (Date.now() - t) / 1000; return s < 60 ? '刚刚' : s < 3600 ? Math.floor(s / 60) + ' 分钟前' : s < 86400 ? Math.floor(s / 3600) + ' 小时前' : new Date(t).toLocaleDateString(); };
 function syncState() { return SY.busy ? '<span class="spin"></span> 同步中…' : SY.err ? '⚠️ ' + esc(SY.err) : SY.at ? '上次同步：' + ago(SY.at) : '尚未同步'; }
 function syncHtml() {

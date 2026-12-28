@@ -1,0 +1,60 @@
+s|¡Feliz cumpleaños! / ¡Feliz Año Nuevo!|生日快乐！/ 新年快乐！|[¡Feliz cumpleaños], Lucía!|生日快乐，露西亚！|[¡Feliz Año Nuevo] a todos!|祝大家新年快乐！|
+s|¡Enhorabuena!|恭喜！|He aprobado. — [¡Enhorabuena!]|我考过了。——恭喜！|¡[Enhorabuena] por el premio!|恭喜你得奖！|
+f|tener suerte|运气好|¡Qué [suerte tienes]!|你运气真好！|Nunca [tengo suerte] en los sorteos.|我抽奖从来没好运。|
+f|hacer ilusión|让人期待、高兴|Me [hace] mucha [ilusión] verte.|能见到你我特别开心。|¿Te [hace ilusión] la fiesta?|你期待这次聚会吗？|和 gustar 一样变
+p|soler + 原形|通常……|[Suelo cenar] a las nueve.|我通常九点吃晚饭。|¿Qué [sueles hacer] en Navidad?|你圣诞节通常做什么？|比 normalmente 更地道
+f|pasar la Navidad con …|和……过圣诞|[Pasamos la Navidad con] mis abuelos.|我们和爷爷奶奶过圣诞。|¿Con quién [pasas] el Año Nuevo?|你和谁过新年？|
+f|invitar a + 人 + a …|邀请……去……|Mei [invitó a] Leo [a] su casa.|梅邀请莱奥去她家。|Te [invito a] un café.|我请你喝咖啡。|请客也用它
+f|quedar en + 原形|说好了……|[Quedamos en] vernos a las ocho.|我们说好八点见。|[Quedamos en] llevar comida.|我们说好带吃的。|
+f|dar las gracias|道谢|Quiero [darte las gracias].|我想谢谢你。|[Le di las gracias] a su madre.|我向他妈妈道了谢。|
+f|traer buena suerte|带来好运|Los sobres rojos [traen buena suerte].|红包带来好运。|Dicen que las uvas [traen buena suerte].|据说葡萄带来好运。|
+f|a medianoche|在午夜|Comemos las uvas [a medianoche].|我们在午夜吃葡萄。|[A medianoche] hay fuegos artificiales.|午夜有烟花。|
+f|cada año|每年|[Cada año] celebramos el Año Nuevo chino.|我们每年庆祝春节。|El desfile es más grande [cada año].|游行一年比一年大。|
+f|el año que viene|明年|[El año que viene] quiero ir a Corea.|明年我想去韩国。|Nos vemos [el año que viene].|明年见。|
+p|creo que …|我觉得……|[Creo que] va a venir.|我觉得他会来。|[Creo que] es una buena idea.|我觉得这是个好主意。|
+p|me parece + 形容词|我觉得……|[Me parece] muy interesante.|我觉得很有意思。|¿Qué [te parece]?|你觉得怎么样？|
+p|lo que más me gusta es …|我最喜欢的是……|[Lo que más me gusta es] la comida.|我最喜欢的是吃的。|[Lo que más me gusta] de Madrid [es] la gente.|马德里我最喜欢的是人。|作文、口试都好用
+c|por ejemplo|比如|Hay muchas fiestas; [por ejemplo], las Fallas.|节日很多，比如法雅节。|Me gustan los dulces, [por ejemplo], el turrón.|我喜欢甜食，比如杏仁糖。|
+c|por un lado … por otro …|一方面……另一方面……|[Por un lado] quiero ir, [por otro] estoy cansada.|一方面我想去，另一方面我累了。|[Por un lado] es caro, [por otro] es muy bueno.|一方面贵，另一方面很好。|
+P|Suelo + 原形|我通常……|suelo sueles suele solemos soléis suelen
+=|Suelo cenar a las nueve.|我通常九点吃晚饭。
+-|在家|Suelo cenar en casa.|我通常在家吃晚饭。
+-|我们，和爷爷奶奶|Solemos cenar con mis abuelos.;;Solemos cenar con nuestros abuelos.|我们通常和爷爷奶奶吃晚饭。
+-|问「你」：圣诞节做什么|¿Qué sueles hacer en Navidad?|你圣诞节通常做什么？
+-|以前（未完成过去时），我，待在家|Antes solía quedarme en casa.;;Antes me solía quedar en casa.|以前我通常待在家。
+?|过年的时候你家通常做什么？|En Año Nuevo solemos…
+P|Creo que…|我觉得……|后面直接接完整句子
+=|Creo que es una buena idea.|我觉得这是个好主意。
+-|很贵|Creo que es muy caro.;;Creo que es muy cara.|我觉得很贵。
+-|他会来（ir a）|Creo que va a venir.|我觉得他会来。
+-|我们觉得|Creemos que va a venir.|我们觉得他会来。
+-|问「你」：觉得怎么样|¿Qué te parece?;;¿Qué crees?;;¿Tú qué crees?|你觉得怎么样？
+?|对你最近看的剧或听的歌，说你的看法|Creo que…
+P|Lo que más me gusta es…|我最喜欢的是……|es 后面接名词或原形
+=|Lo que más me gusta es la comida.|我最喜欢的是吃的。
+-|和家人吃晚饭|Lo que más me gusta es cenar con mi familia.|我最喜欢的是和家人吃晚饭。
+-|关于马德里，人|Lo que más me gusta de Madrid es la gente.|马德里我最喜欢的是人。
+-|露西亚|Lo que más le gusta a Lucía de Madrid es la gente.;;A Lucía lo que más le gusta de Madrid es la gente.;;Lo que más le gusta de Madrid a Lucía es la gente.|马德里露西亚最喜欢的是人。
+-|最不喜欢，天气热|Lo que menos me gusta es el calor.|我最不喜欢的是天热。
+?|你最喜欢你的城市的什么？|Lo que más me gusta de…
+P|Te invito a…|我邀请你……|人放在前面：me te le nos os les
+=|Te invito a mi fiesta.|我邀请你来我的聚会。
+-|喝咖啡（请客）|Te invito a un café.|我请你喝咖啡。
+-|梅邀请了我（过去）|Mei me invitó a un café.;;Mei me ha invitado a un café.|梅请我喝了咖啡。
+-|我们邀请了露西亚，来家里吃晚饭|Invitamos a Lucía a cenar en casa.;;Invitamos a Lucía a cenar a casa.;;Hemos invitado a Lucía a cenar en casa.|我们邀请了露西亚来家里吃晚饭。
+-|问「你」：来……好吗（te apetece）|¿Te apetece venir a mi fiesta?|你想来我的聚会吗？
+?|写一句话邀请朋友参加你的生日聚会|Te invito a…
+P|过去 / 现在 / 将来 一句三变|昨天 / 每天 / 明天|A2 最后一关：同一句话换时间
+=|Todos los días practico español.;;Practico español todos los días.|我每天练西语。
+-|昨天|Ayer practiqué español.;;Practiqué español ayer.|昨天我练了西语。
+-|以前（习惯）|Antes practicaba español todos los días.;;Antes todos los días practicaba español.|以前我每天练西语。
+-|今天已经……了|Hoy ya he practicado español.;;Ya he practicado español hoy.;;Hoy he practicado español ya.|今天我已经练过西语了。
+-|现在正在|Ahora estoy practicando español.;;Estoy practicando español ahora.|我现在正在练西语。
+-|明天要|Mañana voy a practicar español.;;Voy a practicar español mañana.|明天我要练西语。
+?|选一个动词，自己做一次「一句三变」|Ayer…, ahora…, mañana…
+C|圣诞节我们通常和爷爷奶奶吃晚饭。|En Navidad / solemos cenar / con mis abuelos.|En Navidad solemos cenar con nuestros abuelos.;;Solemos cenar con mis abuelos en Navidad.
+C|我觉得他不会来，因为他得工作。|Creo que / no va a venir / porque / tiene que trabajar.|
+C|去年我和朋友过新年，玩得很开心。|El año pasado / pasé el Año Nuevo / con mis amigos / y / lo pasamos muy bien.|El año pasado pasé el Año Nuevo con mis amigas y lo pasamos muy bien.;;El año pasado celebré el Año Nuevo con mis amigos y lo pasamos muy bien.
+C|一方面我想家，另一方面我很喜欢住在这里。|Por un lado / echo de menos mi casa, / por otro / me encanta vivir aquí.|Por un lado echo de menos a mi familia, por otro me encanta vivir aquí.;;Por un lado echo de menos mi casa y por otro me encanta vivir aquí.;;Por un lado echo de menos mi casa, por otro me gusta mucho vivir aquí.
+C|我最喜欢的是午夜的烟花。|Lo que más me gusta / son / los fuegos artificiales / de medianoche.|Lo que más me gusta son los fuegos artificiales a medianoche.
+C|我请你喝咖啡吧，我想谢谢你。|Te invito a un café, / quiero / darte las gracias.|Te invito a un café, te quiero dar las gracias.

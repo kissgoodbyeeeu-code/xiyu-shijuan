@@ -1,0 +1,60 @@
+f|levantarse a las …|……点起床|[Me levanto a las] siete.|我七点起床。|¿A qué hora [te levantas]?|你几点起床？|me 跟着人变：me / te / se / nos
+f|acostarse tarde / temprano|睡得晚 / 早|Siempre [te acuestas tarde].|你总是睡得很晚。|Hoy [me acuesto temprano].|我今天早睡。|
+f|darse prisa|赶快|¡[Date prisa], Tao!|快点，涛！|[Me doy prisa] porque es tarde.|我赶紧，因为晚了。|
+s|¡Ya voy!|来了来了！|Tao, ¡a cenar! — ¡[Ya voy]!|涛，吃晚饭了！——来了！|¡[Ya voy], un minuto!|来了，等我一分钟！|
+f|hacer los deberes|写作业|Por la tarde [hago los deberes].|我下午写作业。|¿Ya [haces los deberes]?|你在写作业了吗？|
+f|lavarse los dientes / las manos|刷牙 / 洗手|[Me lavo los dientes] después de cenar.|我晚饭后刷牙。|Tao, ¿[te lavas las manos]?|涛，你洗手了吗？|身体部位用 los/las，不用 mis
+f|ducharse por la noche|晚上洗澡|[Me ducho por la noche].|我晚上洗澡。|Mi hermana [se ducha por la mañana].|我姐姐早上洗澡。|
+f|ponerse + 衣服|穿上……|[Me pongo] los zapatos.|我穿上鞋。|¿Qué [te pones] hoy?|你今天穿什么？|
+f|estar listo / lista|准备好了|Tu hermana ya [está lista].|你姐姐已经准备好了。|¿[Estás listo]?|你准备好了吗？|ser listo 是「聪明」
+f|llegar tarde / a tiempo|迟到 / 准时到|Siempre [llego tarde].|我总是迟到。|Hoy vamos a [llegar a tiempo].|今天我们会准时到。|
+f|antes de + 原形|……之前|[Antes de] dormir leo un poco.|睡前我读一会儿书。|Me ducho [antes de] cenar.|我晚饭前洗澡。|
+f|después de + 原形|……之后|[Después de] comer estudio.|吃完饭我学习。|Salgo [después de] desayunar.|我吃完早饭出门。|
+f|normalmente|通常|[Normalmente] ceno a las nueve.|我通常九点吃晚饭。|[Normalmente] voy en metro.|我通常坐地铁去。|
+f|casi siempre / casi nunca|几乎总是 / 几乎从不|[Casi siempre] desayuno en casa.|我几乎总在家吃早饭。|[Casi nunca] me levanto temprano.|我几乎从不早起。|
+f|una vez / dos veces a la semana|每周一次 / 两次|Practico baile [dos veces a la semana].|我每周练两次舞。|Voy al cine [una vez] al mes.|我每月去看一次电影。|
+f|quedarse en casa|待在家里|Los domingos [me quedo en casa].|我每周日待在家里。|¿Hoy [te quedas en casa]?|你今天待在家吗？|
+c|después / luego|然后|Ceno y [luego] me ducho.|我吃晚饭，然后洗澡。|[Después] leo un poco.|之后我读一会儿书。|
+s|Un momento, por favor.|请等一下。|[Un momento, por favor], ya voy.|请等一下，我马上来。|[Un momento], ¿qué hora es?|等一下，几点了？|
+P|Me levanto a las…|我……点起床|me / te / se / nos / os / se 跟着人变
+=|Me levanto a las siete.|我七点起床。
+-|睡觉，十一点|Me acuesto a las once.|我十一点睡。
+-|你|Te acuestas a las once.|你十一点睡。
+-|我弟弟，晚|Mi hermano se acuesta tarde.|我弟弟睡得晚。
+-|我们，早起|Nos levantamos temprano.;;Nos levantamos pronto.|我们起得早。
+-|问「你」几点起床|¿A qué hora te levantas?|你几点起床？
+?|你平时几点起床、几点睡？|Normalmente me levanto…
+P|Antes de…, …|……之前，我……|antes de / después de 后面用原形
+=|Antes de dormir leo un poco.|睡前我读一会儿书。
+-|洗澡|Antes de dormir me ducho.|睡前我洗澡。
+-|吃完晚饭之后|Después de cenar me ducho.|吃完晚饭后我洗澡。
+-|写作业|Después de cenar hago los deberes.|吃完晚饭后我写作业。
+-|我们|Después de cenar hacemos los deberes.|吃完晚饭后我们写作业。
+?|你睡前会做什么？|Antes de dormir…
+P|Tengo que + me …|我得（自己）……|原形后面的 me 也要跟人变，也可以放到最前面
+=|Tengo que levantarme temprano.|我得早起。
+-|明天，六点|Mañana tengo que levantarme a las seis.;;Tengo que levantarme mañana a las seis.;;Mañana me tengo que levantar a las seis.;;Tengo que levantarme a las seis mañana.|明天我得六点起床。
+-|你|Mañana tienes que levantarte a las seis.;;Tienes que levantarte mañana a las seis.;;Mañana te tienes que levantar a las seis.;;Tienes que levantarte a las seis mañana.|明天你得六点起床。
+-|快一点（你）|Tienes que darte prisa.;;Te tienes que dar prisa.|你得快点。
+-|我想早睡|Quiero acostarme temprano.;;Quiero acostarme pronto.;;Me quiero acostar temprano.;;Me quiero acostar pronto.|我想早点睡。
+?|明天你得几点起床？为什么？|Mañana tengo que…
+P|… veces a la semana|每周……次|频率放在句尾最顺
+=|Practico español dos veces a la semana.|我每周练两次西语。
+-|三次|Practico español tres veces a la semana.|我每周练三次西语。
+-|每天|Practico español todos los días.;;Todos los días practico español.|我每天练西语。
+-|几乎从不，做运动|Casi nunca hago deporte.;;Casi nunca practico deporte.;;No hago deporte casi nunca.|我几乎从不运动。
+-|问「你」：多久一次，运动|¿Cuántas veces a la semana haces deporte?;;¿Cuántas veces a la semana practicas deporte?;;¿Cuántas veces haces deporte a la semana?|你每周运动几次？
+?|你每周做几次运动、看几集剧？|… veces a la semana
+P|Me quedo en casa.|我待在家。|quedarse 是「留下」，quedar 是「约见」
+=|Los domingos me quedo en casa.|我每周日待在家。
+-|因为累|Me quedo en casa porque estoy cansad{a/o}.|我待在家，因为我累了。
+-|今天，我们|Hoy nos quedamos en casa.;;Nos quedamos en casa hoy.|我们今天待在家。
+-|我打算|Voy a quedarme en casa.;;Me voy a quedar en casa.|我打算待在家。
+-|问「你」：想……吗|¿Quieres quedarte en casa?;;¿Te quieres quedar en casa?|你想待在家吗？
+?|哪一天你喜欢待在家？做什么？|Los … me quedo en casa…
+C|我通常七点起床，但是周日起得晚。|Normalmente / me levanto a las siete, / pero / los domingos / me levanto tarde.|Me levanto normalmente a las siete, pero los domingos me levanto tarde.
+C|吃完晚饭我写作业，然后洗澡。|Después de cenar / hago los deberes / y luego / me ducho.|Después de cenar hago los deberes y después me ducho.
+C|快点！我们不想迟到。|¡Date prisa! / No queremos / llegar tarde.|
+C|我今天得早点睡，因为明天有考试。|Hoy / tengo que acostarme temprano / porque / mañana / tengo un examen.|Hoy me tengo que acostar temprano porque mañana tengo un examen.;;Hoy tengo que acostarme pronto porque mañana tengo un examen.;;Hoy tengo que acostarme temprano porque mañana tengo examen.
+C|我每周练两次舞，几乎总是和露西亚一起。|Practico baile / dos veces a la semana, / casi siempre / con Lucía.|
+C|睡前我刷牙，看一集剧。|Antes de dormir / me lavo los dientes / y / veo un episodio.|Antes de dormir me lavo los dientes y veo una serie.

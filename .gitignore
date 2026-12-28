@@ -7,3 +7,4 @@ ios/
 node_modules
 node_modules/
 www/audio/
+__pycache__/

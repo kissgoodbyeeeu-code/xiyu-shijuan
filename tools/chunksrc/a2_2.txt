@@ -1,0 +1,60 @@
+p|cuando era pequeño / pequeña|我小时候|[Cuando era pequeña], vivía en Shanghái.|我小时候住在上海。|[Cuando era pequeño], jugaba al fútbol.|我小时候踢足球。|后面接未完成过去时
+p|antes … ahora …|以前……现在……|[Antes] era tímida, [ahora] soy más abierta.|我以前害羞，现在开朗多了。|[Antes] no me gustaba, [ahora] me encanta.|以前不喜欢，现在超喜欢。|
+f|echar de menos|想念|[Echo de menos] a mi familia.|我想念家人。|¿[Echas de menos] tu ciudad?|你想念你的城市吗？|想念人要加 a
+f|todos los veranos / los domingos|每个夏天 / 每个周日|[Todos los veranos] íbamos a la playa.|以前每个夏天我们都去海边。|Comíamos juntos [todos los domingos].|以前每个周日我们一起吃饭。|过去的习惯用 -aba / -ía
+f|de joven / de pequeño|年轻时 / 小时候|Mi abuela era muy moderna [de joven].|我奶奶年轻时很时髦。|[De pequeña] leía mucho.|我小时候读很多书。|
+f|en aquella época|那个时候|[En aquella época] no había móviles.|那时候没有手机。|[En aquella época] vivíamos en un piso pequeño.|那时我们住在一个小公寓。|
+p|¿Has … alguna vez?|你……过吗？|[¿Has estado alguna vez] en Corea?|你去过韩国吗？|[¿Has probado alguna vez] la paella?|你吃过海鲜饭吗？|
+p|nunca he …|我从没……过|[Nunca he estado] en Barcelona.|我从没去过巴塞罗那。|[Nunca he visto] esa serie.|我从没看过那部剧。|
+p|todavía no|还没有|[Todavía no] he cenado.|我还没吃晚饭。|¿Has terminado? — [Todavía no].|你做完了吗？——还没有。|
+p|ya he …|我已经……了|[Ya he visto] ese capítulo.|那一集我已经看过了。|[Ya hemos comido].|我们已经吃过了。|
+f|desde que|自从……|[Desde que] llegué, he aprendido mucho.|自从来了以后，我学到了很多。|Bailo [desde que] era pequeña.|我从小就跳舞。|
+f|empezar a + 原形|开始……|He [empezado a bailar] en un grupo.|我开始在一个团里跳舞了。|[Empecé a estudiar] español el año pasado.|我去年开始学西语。|a 不能漏
+f|hacer amigos|交朋友|Este año he [hecho amigos] nuevos.|今年我交了新朋友。|Es difícil [hacer amigos] aquí.|在这里交朋友很难。|
+f|una vez|有一次|[Una vez] vi a un actor en el metro.|有一次我在地铁上看到一个演员。|[Una vez] me perdí en el centro.|有一次我在市中心迷路了。|
+f|de repente|突然|[De repente] empezó a llover.|突然下起雨来。|Estábamos cenando y [de repente] sonó el teléfono.|我们正在吃晚饭，突然电话响了。|
+p|mientras|当……的时候|[Mientras] cenábamos, veíamos la tele.|我们一边吃晚饭一边看电视。|Llamó [mientras] me duchaba.|他打来时我正在洗澡。|
+f|llevar + 时间 + 地点/活动|已经……多久了|[Llevo tres años] en Madrid.|我在马德里三年了。|[Llevo un año] estudiando español.|我学西语一年了。|比 desde hace 更口语
+c|sin embargo|然而|Es caro; [sin embargo], me gusta.|很贵，然而我喜欢。|Estudié mucho; [sin embargo], fue difícil.|我学得很努力，但还是很难。|写作文好用，口语多用 pero
+P|Cuando era pequeña…|我小时候……|-ar：-aba；-er/-ir：-ía；ser → era，ir → iba
+=|Cuando era pequeña, vivía en un pueblo.;;Cuando era pequeño, vivía en un pueblo.|我小时候住在村子里。
+-|在公园玩|Cuando era pequeña, jugaba en el parque.;;Cuando era pequeño, jugaba en el parque.|我小时候在公园玩。
+-|我哥哥|Cuando mi hermano era pequeño, jugaba en el parque.;;Cuando era pequeño, mi hermano jugaba en el parque.|我哥哥小时候在公园玩。
+-|我们，每个夏天去海边|Cuando éramos pequeños, íbamos a la playa todos los veranos.;;Cuando éramos pequeñas, íbamos a la playa todos los veranos.;;Cuando éramos pequeños, todos los veranos íbamos a la playa.;;Cuando éramos pequeñas, todos los veranos íbamos a la playa.|我们小时候每个夏天去海边。
+-|问「你」：住在哪|¿Dónde vivías cuando eras pequeña?;;¿Dónde vivías cuando eras pequeño?|你小时候住在哪？
+?|说说你小时候的一个习惯|Cuando era pequeñ…, siempre…
+P|Antes…, ahora…|以前……，现在……|antes 用未完成过去时，ahora 用现在时
+=|Antes no me gustaba el café, ahora me encanta.|以前我不喜欢咖啡，现在超喜欢。
+-|K-pop|Antes no me gustaba el K-pop, ahora me encanta.|以前我不喜欢 K-pop，现在超喜欢。
+-|住上海 / 住马德里|Antes vivía en Shanghái, ahora vivo en Madrid.|以前我住上海，现在住马德里。
+-|我们|Antes vivíamos en Shanghái, ahora vivimos en Madrid.|以前我们住上海，现在住马德里。
+-|我，害羞 / 更开朗|Antes era tímid{a/o}, ahora soy más abiert{a/o}.|以前我害羞，现在更开朗。
+?|你有什么变化？|Antes…, ahora…
+P|¿Has … alguna vez?|你……过吗？|haber + -ado / -ido；ver → visto，hacer → hecho
+=|¿Has estado alguna vez en Corea?|你去过韩国吗？
+-|吃过海鲜饭（probar）|¿Has probado alguna vez la paella?;;¿Has probado la paella alguna vez?|你吃过海鲜饭吗？
+-|回答：我从没吃过|Nunca he probado la paella.;;No he probado nunca la paella.|我从没吃过海鲜饭。
+-|我们已经吃过了|Ya hemos probado la paella.|我们已经吃过海鲜饭了。
+-|看过这部剧，问「你们」|¿Habéis visto alguna vez esta serie?;;¿Habéis visto esta serie alguna vez?|你们看过这部剧吗？
+-|回答：我们还没看|Todavía no hemos visto esta serie.;;No hemos visto esta serie todavía.;;Aún no hemos visto esta serie.|我们还没看过这部剧。
+?|说一件你做过的、一件从没做过的事|He…, pero nunca he…
+P|Estaba … cuando …|我正在……，这时……|背景用未完成过去时，突然发生的用简单过去时
+=|Estaba en casa cuando llamaste.|你打来时我在家。
+-|睡觉（正在）|Estaba durmiendo cuando llamaste.;;Dormía cuando llamaste.|你打来时我正在睡觉。
+-|妈妈到了|Estaba durmiendo cuando llegó mi madre.;;Estaba durmiendo cuando mi madre llegó.;;Dormía cuando llegó mi madre.|妈妈到的时候我正在睡觉。
+-|我们，看剧（正在）|Estábamos viendo una serie cuando llegó mi madre.;;Estábamos viendo una serie cuando mi madre llegó.;;Veíamos una serie cuando llegó mi madre.|妈妈到的时候我们正在看剧。
+-|开始下雨|Estábamos viendo una serie cuando empezó a llover.;;Veíamos una serie cuando empezó a llover.|开始下雨时我们正在看剧。
+?|昨晚八点你在做什么？发生了什么？|Estaba… cuando…
+P|Llevo … en …|我在……多久了|llevar 用现在时；后接动词用 -ando / -iendo
+=|Llevo tres años en Madrid.|我在马德里三年了。
+-|两个月|Llevo dos meses en Madrid.|我在马德里两个月了。
+-|学西语|Llevo dos meses estudiando español.;;Llevo estudiando español dos meses.|我学西语两个月了。
+-|她，一年|Lleva un año estudiando español.;;Lleva estudiando español un año.|她学西语一年了。
+-|问「你」：多久|¿Cuánto tiempo llevas estudiando español?;;¿Cuánto llevas estudiando español?|你学西语多久了？
+?|你学西语多久了？喜欢你喜欢的组合多久了？|Llevo…
+C|我小时候住在上海，每个周日去奶奶家。|Cuando era pequeña, / vivía en Shanghái / y / todos los domingos / iba a casa de mi abuela.|Cuando era pequeño, vivía en Shanghái y todos los domingos iba a casa de mi abuela.;;Cuando era pequeña, vivía en Shanghái e iba a casa de mi abuela todos los domingos.;;Cuando era pequeño, vivía en Shanghái e iba a casa de mi abuela todos los domingos.
+C|以前我不喜欢跳舞，但是去年开始练习了。|Antes / no me gustaba bailar, / pero / el año pasado / empecé a practicar.|Antes no me gustaba bailar, pero empecé a practicar el año pasado.
+C|我想念家人，不过在这里我交了新朋友。|Echo de menos a mi familia, / pero / aquí / he hecho amigos nuevos.|Echo de menos a mi familia, pero aquí he hecho nuevos amigos.;;Echo de menos a mi familia, pero he hecho amigos nuevos aquí.
+C|我从没去过韩国，但是明年想去。|Nunca he estado en Corea, / pero / quiero ir / el año que viene.|Nunca he estado en Corea, pero el año que viene quiero ir.;;Nunca he ido a Corea, pero quiero ir el año que viene.
+C|我们正在公园散步，突然下雨了。|Estábamos paseando / por el parque / y de repente / empezó a llover.|Paseábamos por el parque y de repente empezó a llover.;;Estábamos dando un paseo por el parque y de repente empezó a llover.
+C|我学西语一年了，已经看过三部西班牙剧。|Llevo un año / estudiando español / y / ya he visto / tres series españolas.|Llevo estudiando español un año y ya he visto tres series españolas.

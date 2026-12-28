@@ -1,0 +1,62 @@
+p|me duele + 单数|我……疼|[Me duele] la cabeza.|我头疼。|[Me duelen] los pies.|我脚疼。|疼的部位是复数用 duelen
+f|tener dolor de …|……疼|[Tengo dolor de] cabeza.|我头疼。|Ayer [tenía dolor de] estómago.|昨天我肚子疼。|
+f|tener fiebre / gripe / tos|发烧 / 得流感 / 咳嗽|[Tengo] un poco de [fiebre].|我有点发烧。|Mei [tiene gripe].|梅得了流感。|
+f|encontrarse mal / bien|感觉不舒服 / 舒服|Hoy [me encuentro mal].|我今天不舒服。|¿[Te encuentras] mejor?|你好点了吗？|
+s|¿Qué te pasa?|你怎么了？|Tienes mala cara. [¿Qué te pasa?]|你脸色不好。怎么了？|[¿Qué te pasa], Leo?|你怎么了，莱奥？|
+f|ponerse enfermo / bueno|生病了 / 康复|El lunes [me puse enferma].|周一我生病了。|¡[Ponte buena] pronto!|早日康复！|
+f|ir al médico|去看医生|Tienes que [ir al médico].|你得去看医生。|Ayer [fui al médico].|昨天我去看了医生。|
+p|estar + -ando / -iendo|正在……|[Estoy descansando].|我正在休息。|¿Qué [estás haciendo]?|你在做什么？|
+p|deberías + 原形|你应该……|[Deberías descansar].|你应该休息。|[Deberías beber] más agua.|你应该多喝水。|给建议最礼貌的说法，整块背
+p|¿Por qué no …?|你怎么不……呢？（建议）|[¿Por qué no] te quedas en casa?|你怎么不待在家呢？|[¿Por qué no] vas al médico?|你怎么不去看医生？|
+f|tomar + 药 / 喝的|吃药，喝……|[Toma] esta pastilla después de comer.|饭后吃这片药。|He [tomado] un café.|我喝了一杯咖啡。|吃药不说 comer
+f|hacer deporte|做运动|[Hago deporte] tres veces a la semana.|我每周运动三次。|Es bueno [hacer deporte].|做运动很好。|
+f|dejar de + 原形|停止……|Tienes que [dejar de gritar].|你不要再喊了。|Ha [dejado de llover].|雨停了。|
+f|seguir + -ando / -iendo|继续……，还在……|[Sigo estudiando] español.|我还在学西语。|¿[Sigues viendo] esa serie?|你还在看那部剧吗？|
+f|prestar atención|注意，专心|[Presta atención] a la profesora.|注意听老师讲。|No [prestas atención].|你没专心。|
+s|Lo siento.|对不起，很遗憾。|[Lo siento], no puedo ir.|对不起，我不能去。|Estoy enferma. — ¡[Lo siento]!|我生病了。——真遗憾！|
+s|No te preocupes.|别担心。|[No te preocupes], no es grave.|别担心，不严重。|He olvidado el libro. — [No te preocupes].|我忘带书了。——没事。|整句背，先不用管语法
+s|¡Que te mejores!|祝你早日康复！|Tengo gripe. — [¡Que te mejores!]|我得了流感。——祝你早日康复！|Hasta luego, [¡que te mejores!]|回头见，早点好起来！|整句背，先不用管语法
+P|Me duele…|我……疼|身体部位前用 el / la，不用 mi
+=|Me duele la cabeza.|我头疼。
+-|喉咙|Me duele la garganta.|我喉咙疼。
+-|脚（复数）|Me duelen los pies.|我脚疼。
+-|莱奥，脚踝|A Leo le duele el tobillo.|莱奥脚踝疼。
+-|昨天（当时）|Ayer a Leo le dolía el tobillo.;;A Leo le dolía el tobillo ayer.|昨天莱奥脚踝疼。
+-|问「你」：哪里疼|¿Qué te duele?;;¿Dónde te duele?|你哪里疼？
+?|上次生病时你哪里不舒服？|Me dolía…
+P|Estoy + -ando / -iendo|我正在……|leer → leyendo，dormir → durmiendo
+=|Estoy estudiando.|我正在学习。
+-|看剧|Estoy viendo una serie.|我正在看剧。
+-|他们|Están viendo una serie.|他们正在看剧。
+-|睡觉，涛|Tao está durmiendo.|涛正在睡觉。
+-|问「你」：做什么|¿Qué estás haciendo?|你在做什么？
+-|还在（seguir），我，学习|Sigo estudiando.|我还在学习。
+?|你现在在做什么？家里人呢？|Ahora estoy…
+P|¡Descansa!|休息吧！（对「你」）|规则命令式 = 他/她的现在时；不规则：pon ven haz di ten sal
+=|Descansa un poco.|休息一会儿。
+-|喝水，很多|Bebe mucha agua.|多喝水。
+-|来这里|Ven aquí.|来这里。
+-|做作业|Haz los deberes.|做作业。
+-|敷冰（ponerse）|Ponte hielo.|敷点冰。
+-|告诉我（真相）|Dime la verdad.|告诉我真相。
+?|朋友感冒了，给两个建议|Descansa y…
+P|Deberías + 原形|你应该……|建议别人时比 tienes que 温和
+=|Deberías descansar.|你应该休息。
+-|去看医生|Deberías ir al médico.|你应该去看医生。
+-|早点睡|Deberías acostarte temprano.;;Deberías acostarte pronto.;;Te deberías acostar pronto.;;Te deberías acostar temprano.;;Deberías acostarte antes.|你应该早点睡。
+-|你们|Deberíais acostaros temprano.;;Deberíais acostaros pronto.;;Os deberíais acostar pronto.;;Os deberíais acostar temprano.|你们应该早点睡。
+-|换成 ¿Por qué no…?（你）|¿Por qué no te acuestas temprano?;;¿Por qué no te acuestas pronto?|你怎么不早点睡？
+?|朋友说西语太难了，你给什么建议？|Deberías…
+P|No puedo … porque …|我不能……，因为……|拒绝时先说 Lo siento
+=|No puedo salir porque tengo fiebre.|我不能出门，因为我发烧。
+-|去上课|No puedo ir a clase porque tengo fiebre.|我不能去上课，因为我发烧。
+-|肚子疼|No puedo ir a clase porque me duele el estómago.;;No puedo ir a clase porque tengo dolor de estómago.|我不能去上课，因为肚子疼。
+-|昨天（没能去，当时疼）|Ayer no pude ir a clase porque me dolía el estómago.;;Ayer no pude ir a clase porque tenía dolor de estómago.|昨天我没能去上课，因为肚子疼。
+-|莱奥，踢足球，脚踝|Leo no puede jugar al fútbol porque le duele el tobillo.|莱奥不能踢足球，因为脚踝疼。
+?|找个理由礼貌拒绝一次邀请|Lo siento, no puedo… porque…
+C|对不起，我今天不能去上课，因为我发烧了。|Lo siento, / hoy / no puedo ir a clase / porque / tengo fiebre.|Lo siento, no puedo ir a clase hoy porque tengo fiebre.
+C|我头疼，喉咙也有点疼。|Me duele la cabeza / y / también / me duele / un poco la garganta.|Me duele la cabeza y también un poco la garganta.;;Me duele la cabeza y también me duele la garganta un poco.
+C|你应该待在家，多喝水。|Deberías / quedarte en casa / y / beber mucha agua.|Te deberías quedar en casa y beber mucha agua.
+C|别担心，我已经好多了，正在看剧。|No te preocupes, / ya me encuentro mejor. / Estoy viendo una serie.|No te preocupes, ya estoy mejor. Estoy viendo una serie.;;No te preocupes, ya me encuentro mucho mejor. Estoy viendo una serie.
+C|昨天我生病了，所以没能去演唱会。|Ayer / me puse enferma, / así que / no pude ir / al concierto.|Ayer me puse enfermo, así que no pude ir al concierto.;;Ayer estaba enferma, así que no pude ir al concierto.;;Ayer estaba enfermo, así que no pude ir al concierto.
+C|如果你还疼，怎么不去看医生？|Si te sigue doliendo, / ¿por qué no / vas al médico?|Si todavía te duele, ¿por qué no vas al médico?;;Si aún te duele, ¿por qué no vas al médico?

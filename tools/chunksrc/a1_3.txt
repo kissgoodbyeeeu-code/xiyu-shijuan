@@ -1,0 +1,60 @@
+s|¿Qué hora es?|几点了？|Perdona, [¿qué hora es?]|请问，几点了？|Leo, [¿qué hora es?]|莱奥，几点了？|
+p|Son las … / Es la una|现在……点|[Son las] nueve y media.|九点半。|[Es la] una y diez.|一点十分。|只有一点用 es la
+p|a las + 时间|在……点|El examen es [a las] nueve.|考试在九点。|¿Comemos [a la] una?|我们一点吃饭？|「在几点」用 a，不用 en
+f|de … a …|从……到……|Las clases son [de] lunes [a] viernes.|从周一到周五上课。|Estudio [de] cuatro [a] seis.|我从四点学到六点。|时间点前可加冠词：de las cuatro a las seis
+f|por la mañana / tarde / noche|在上午 / 下午 / 晚上|Estudio [por la tarde].|我下午学习。|[Por la mañana] tengo clase.|我上午有课。|
+p|los lunes / los sábados|每周一 / 每周六|[Los lunes] estudio Historia.|我每周一上历史。|[Los sábados] no hay clase.|每周六没有课。|los + 星期 = 每个；el lunes = 这周一
+f|después de clase|下课后|[Después de clase] practico baile.|下课后我练舞。|¿Hablamos [después de clase]?|我们下课后聊？|
+f|hablar de + 话题|聊……|[Hablamos de] series.|我们聊剧。|¿[De] qué [habláis]?|你们在聊什么？|
+f|hablar con + 人|和……说话|Por la noche [hablo con] mi abuela.|晚上我和奶奶通话。|¿Puedo [hablar con] Lucía?|我能和露西亚说话吗？|
+f|escribir los deberes|写作业|En casa [escribo los deberes].|我在家写作业。|Tao no [escribe los deberes].|涛不写作业。|更常说 hacer los deberes
+f|estudiar mucho|学习很努力|[Estudio mucho] para el examen.|我为考试努力学习。|Tú [estudias mucho].|你学习很努力。|
+p|necesitar + 动词原形|需要……|[Necesito repasar] los números.|我需要复习数字。|[Necesitamos hablar].|我们需要谈谈。|第二个动词用原形，不变位
+f|practicar + 活动|练习……|[Practico] español todos los días.|我每天练西语。|¿[Practicas] deporte?|你做运动吗？|
+f|todos los días|每天|Leo un poco [todos los días].|我每天读一点书。|[Todos los días] como en casa.|我每天在家吃饭。|
+f|a veces|有时候|[A veces] comemos en el patio.|我们有时候在院子里吃。|Estudio en la biblioteca [a veces].|我有时在图书馆学习。|
+c|es verdad|确实，没错|¡[Es verdad]! Hoy es lunes.|对哦！今天是周一。|Sí, [es verdad].|是的，没错。|
+s|Tranquilo / Tranquila.|别紧张。|[Tranquila], el examen es fácil.|别紧张，考试很简单。|[Tranquilo], son las ocho.|别急，才八点。|对女生用 tranquila
+c|además|而且|Es listo y, [además], estudia mucho.|他聪明，而且很努力。|No tengo tiempo. [Además], estoy cansada.|我没时间。而且我累了。|
+P|Son las…|现在……点|y 是过，menos 是差
+=|Son las nueve.|九点了。
+-|九点半|Son las nueve y media.|九点半。
+-|十一点一刻|Son las once y cuarto.|十一点一刻。
+-|差十分九点|Son las nueve menos diez.|差十分九点。
+-|一点|Es la una.|一点了。
+-|问几点|¿Qué hora es?|几点了？
+?|现在几点？你今天几点吃饭？|Son las…
+P|… es a las …|……在……点|说「在几点」用 a las
+=|La clase es a las ocho.|课在八点。
+-|考试|El examen es a las ocho.|考试在八点。
+-|九点半|El examen es a las nueve y media.|考试在九点半。
+-|周一|El examen es el lunes a las nueve y media.|考试在周一九点半。
+-|问几点|¿A qué hora es el examen?|考试是几点？
+?|你明天有什么安排？几点？|Mi clase es a las…
+P|Los lunes estudio…|每周……我……|-ar 动词：-o -as -a -amos -áis -an
+=|Los lunes estudio Historia.|我每周一学历史。
+-|周六|Los sábados estudio Historia.|我每周六学历史。
+-|练吉他|Los sábados practico la guitarra.;;Los sábados practico guitarra.;;Los sábados practico con la guitarra.|我每周六练吉他。
+-|我们|Los sábados practicamos la guitarra.;;Los sábados practicamos guitarra.;;Los sábados practicamos con la guitarra.|我们每周六练吉他。
+-|否定，周日|Los domingos no practicamos la guitarra.;;Los domingos no practicamos guitarra.;;Los domingos no practicamos con la guitarra.|我们每周日不练吉他。
+?|你每周固定做什么？|Los sábados…
+P|Necesito + 原形|我需要……|necesitar 变位，后面的动词用原形
+=|Necesito estudiar.|我需要学习。
+-|复习数字|Necesito repasar los números.|我需要复习数字。
+-|你|Necesitas repasar los números.|你需要复习数字。
+-|我们，说西语|Necesitamos hablar español.|我们需要说西语。
+-|他，否定|No necesita hablar español.|他不需要说西语。
+?|你这周需要做什么？|Necesito…
+P|Como en casa.|我在家吃饭。|-er / -ir 动词：-o -es -e -emos/-imos -éis/-ís -en
+=|Como en casa.|我在家吃饭。
+-|每天|Como en casa todos los días.;;Todos los días como en casa.|我每天在家吃饭。
+-|有时候|A veces como en casa.;;Como en casa a veces.|我有时在家吃饭。
+-|露西亚和我|Lucía y yo comemos en casa a veces.;;A veces Lucía y yo comemos en casa.;;Lucía y yo a veces comemos en casa.|露西亚和我有时在家吃饭。
+-|问「你」：在学校|¿Comes en el instituto?|你在学校吃饭吗？
+?|你每天、有时候分别在哪里吃饭？|Todos los días…
+C|每周一从八点到两点我有课。|Los lunes / tengo clase / de ocho a dos.|Los lunes tengo clase de las ocho a las dos.;;Tengo clase los lunes de ocho a dos.;;Tengo clase los lunes de las ocho a las dos.
+C|下课后我和露西亚聊剧。|Después de clase / hablo con Lucía / de series.|Después de clase hablo de series con Lucía.;;Hablo con Lucía de series después de clase.
+C|我需要学习，因为考试在周五。|Necesito estudiar / porque / el examen / es el viernes.|
+C|下午我在家写作业，读一点书。|Por la tarde, / en casa, / escribo los deberes / y / leo un poco.|Por la tarde escribo los deberes en casa y leo un poco.;;Por la tarde, en casa, hago los deberes y leo un poco.;;Por la tarde hago los deberes en casa y leo un poco.
+C|他学习很努力，而且每天练西语。|Estudia mucho / y, / además, / practica español / todos los días.|Estudia mucho y, además, todos los días practica español.
+C|别紧张，现在差十分九点，考试在九点半。|Tranquila, / son las nueve menos diez / y / el examen es / a las nueve y media.|Tranquilo, son las nueve menos diez y el examen es a las nueve y media.

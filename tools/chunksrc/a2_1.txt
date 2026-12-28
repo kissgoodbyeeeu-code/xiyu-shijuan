@@ -1,0 +1,63 @@
+f|el fin de semana pasado|上个周末|[El fin de semana pasado] fui al parque.|上周末我去了公园。|¿Qué hiciste [el fin de semana pasado]?|你上周末做了什么？|
+f|pasarlo bien|玩得开心|[Lo pasamos] muy [bien] en la fiesta.|我们在聚会上玩得很开心。|¿[Lo pasaste bien]?|你玩得开心吗？|lo 固定不变
+s|¿Qué tal el fin de semana?|周末过得怎么样？|¡Hola, Mei! [¿Qué tal el fin de semana?]|嗨，梅！周末过得怎么样？|[¿Qué tal el fin de semana?] — Genial.|周末怎么样？——棒极了。|
+f|hace dos días / una semana|两天前 / 一周前|Compré las entradas [hace una semana].|我一周前买的票。|Llegó [hace dos días].|他两天前到的。|hace + 时间 =「……前」，不用 antes
+f|dar un paseo|散步|[Dimos un paseo] por el Retiro.|我们在丽池公园散了步。|¿[Damos un paseo]?|我们去散散步吧？|
+f|quedar con + 人|和……约见|El sábado [quedé con] Lucía.|周六我和露西亚见面了。|Hoy [he quedado con] mis amigas.|我今天约了朋友。|「约」不说 encontrar
+f|volver a casa|回家|[Volvimos a casa] a las diez.|我们十点回的家。|¿A qué hora [volviste a casa]?|你几点回的家？|
+f|tener que + 原形（过去）|不得不……|[Tuve que] estudiar todo el día.|我不得不学了一整天。|[Tuvimos que] volver en taxi.|我们只好打车回去。|
+f|por fin|终于|[Por fin] terminé los exámenes.|我终于考完试了。|El domingo [por fin] descansé.|周日我终于休息了。|
+f|al final|最后，结果|[Al final] no fuimos.|结果我们没去。|[Al final] compré la negra.|最后我买了黑的那件。|
+s|¡Qué rollo!|真无聊！|Tuve que limpiar. — [¡Qué rollo!]|我不得不打扫。——真没劲！|[¡Qué rollo] de película!|这电影真无聊！|
+s|¡Qué envidia!|真羡慕！|Fui al concierto. — [¡Qué envidia!]|我去了演唱会。——真羡慕！|¡Una semana en Corea! [¡Qué envidia!]|在韩国一周！真羡慕！|
+p|más … que …|比……更……|Este disco es [más] caro [que] el otro.|这张专辑比那张贵。|Es [más] alta [que] yo.|她比我高。|
+p|mejor / peor que|比……好 / 差|Fue [mejor que] el sábado anterior.|比上个周六好。|Bailo [peor que] tú.|我跳得比你差。|不说 más bueno
+p|es para + 人|是给……的|[Es para] ti, abuela.|这是给你的，奶奶。|El regalo [es para] mi madre.|礼物是给我妈妈的。|给人、目的用 para
+f|gracias por|谢谢你的……|[Gracias por] las entradas.|谢谢你的票。|[Gracias por] venir.|谢谢你来。|
+f|durante + 时间|……期间，持续……|Estudié [durante] tres horas.|我学了三个小时。|Hablamos [durante] la cena.|我们晚饭时聊了天。|
+c|entonces|那么，于是|Llovía, [entonces] nos quedamos en casa.|在下雨，于是我们待在家。|[Entonces], ¿no vienes?|那你不来了？|
+c|primero … luego … al final …|先……然后……最后……|[Primero] comimos, [luego] fuimos al cine y [al final] dimos un paseo.|我们先吃饭，然后看电影，最后散步。|[Primero] estudié, [luego] descansé y [al final] salí.|我先学习，然后休息，最后出门了。|讲经历的骨架，直接背
+P|Ayer fui a…|昨天我去了……|fui fuiste fue fuimos fuisteis fueron
+=|Ayer fui al cine.|昨天我去了电影院。
+-|公园|Ayer fui al parque.|昨天我去了公园。
+-|上周六|El sábado pasado fui al parque.;;Fui al parque el sábado pasado.|上周六我去了公园。
+-|我们|El sábado pasado fuimos al parque.;;Fuimos al parque el sábado pasado.|上周六我们去了公园。
+-|否定，他们|El sábado pasado no fueron al parque.;;No fueron al parque el sábado pasado.|上周六他们没去公园。
+-|问「你」：昨天去哪了|¿Adónde fuiste ayer?;;¿Dónde fuiste ayer?;;¿A dónde fuiste ayer?|你昨天去哪了？
+?|上周末你去了哪里？和谁？|El fin de semana pasado fui…
+P|Vi / Compré / Comí…|我看了 / 买了 / 吃了……|-ar：-é -aste -ó；-er/-ir：-í -iste -ió
+=|Ayer compré un disco.|昨天我买了一张专辑。
+-|看了一部剧|Ayer vi una serie.|昨天我看了一部剧。
+-|露西亚|Ayer Lucía vio una serie.;;Lucía vio una serie ayer.|昨天露西亚看了一部剧。
+-|吃了海鲜饭，我们|Ayer comimos paella.|昨天我们吃了海鲜饭。
+-|问「你」：吃了什么|¿Qué comiste ayer?|你昨天吃了什么？
+-|否定，我，什么都没做|Ayer no hice nada.;;No hice nada ayer.|昨天我什么都没做。
+?|说三件你昨天做的事|Ayer…
+P|Tuve que + 原形|我不得不……|tuve tuviste tuvo tuvimos tuvisteis tuvieron
+=|Tuve que estudiar.|我不得不学习。
+-|整个周末|Tuve que estudiar todo el fin de semana.|我不得不学了一整个周末。
+-|莱奥|Leo tuvo que estudiar todo el fin de semana.|莱奥不得不学了一整个周末。
+-|我们，待在家|Tuvimos que quedarnos en casa.;;Nos tuvimos que quedar en casa.|我们只好待在家。
+-|问「你」：几点起床|¿A qué hora tuviste que levantarte?;;¿A qué hora te tuviste que levantar?|你当时得几点起床？
+?|最近有什么事是你不得不做的？|Tuve que…
+P|… es más … que …|……比……更……|形容词跟着第一个东西变
+=|Esta serie es más divertida que la otra.|这部剧比那部有意思。
+-|贵，这条裙子|Esta falda es más cara que la otra.|这条裙子比那条贵。
+-|没那么贵|Esta falda es menos cara que la otra.|这条裙子没那条贵。
+-|更好|Esta falda es mejor que la otra.|这条裙子比那条好。
+-|我姐姐比我高|Mi hermana es más alta que yo.|我姐姐比我高。
+-|一样高|Mi hermana es tan alta como yo.|我姐姐和我一样高。
+?|比较你喜欢的两个组合或两部剧|… es más … que …
+P|hace + 时间|……前|放句尾或句首都行
+=|Llegué hace dos días.|我两天前到的。
+-|一周|Llegué hace una semana.|我一周前到的。
+-|买了票|Compré las entradas hace una semana.;;Hace una semana compré las entradas.|我一周前买的票。
+-|三个月，来了西班牙|Llegué a España hace tres meses.;;Hace tres meses llegué a España.;;Vine a España hace tres meses.|我三个月前来的西班牙。
+-|问「你」：什么时候|¿Cuándo llegaste a España?;;¿Cuándo viniste a España?|你什么时候来西班牙的？
+?|用 hace 说一件你以前做的事|Hace…
+C|上周末我和露西亚去了公园，玩得很开心。|El fin de semana pasado / fui al parque / con Lucía / y / lo pasamos muy bien.|El fin de semana pasado fui con Lucía al parque y lo pasamos muy bien.
+C|我想去，但是最后不得不待在家学习。|Quería ir, / pero / al final / tuve que quedarme en casa / para estudiar.|Quería ir, pero al final tuve que quedarme en casa y estudiar.;;Quería ir, pero al final me tuve que quedar en casa para estudiar.
+C|我们先吃了晚饭，然后散步，最后十一点回家。|Primero cenamos, / luego dimos un paseo / y al final / volvimos a casa / a las once.|Primero cenamos, después dimos un paseo y al final volvimos a casa a las once.
+C|我一周前买了票，但是演唱会取消了。|Compré las entradas / hace una semana, / pero / cancelaron el concierto.|Hace una semana compré las entradas, pero cancelaron el concierto.
+C|昨天的电影比上周的好。|La película de ayer / fue mejor que / la de la semana pasada.|
+C|谢谢你的礼物！是给我的吗？|¡Gracias por el regalo! / ¿Es para mí?|
