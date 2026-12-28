@@ -91,6 +91,10 @@ jobs:
           pod --version
           if [ ! -d ios ]; then npx cap add ios --packagemanager CocoaPods; fi
           npx cap sync ios
+          PL=ios/App/App/Info.plist
+          for kv in "NSMicrophoneUsageDescription=和老师练口语时，用来听你说西班牙语。" "NSSpeechRecognitionUsageDescription=把你说的话转成文字发给老师。"; do
+            /usr/libexec/PlistBuddy -c "Add :${kv%%=*} string ${kv#*=}" "$PL" || /usr/libexec/PlistBuddy -c "Set :${kv%%=*} ${kv#*=}" "$PL"
+          done
           ICON=$(find ios/App/App/Assets.xcassets/AppIcon.appiconset -name '*.png' | head -1); if [ -n "$ICON" ]; then cp resources/icon.png "$ICON"; fi
           ls ios/App; du -sh ios/App/App/public
       - name: Build unsigned IPA
