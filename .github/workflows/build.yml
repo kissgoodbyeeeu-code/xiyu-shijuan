@@ -8,15 +8,12 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: build
-  cancel-in-progress: false
-
 env:
   REPO_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
 
 jobs:
   audio:
+    concurrency: { group: pub-audio, cancel-in-progress: false }
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -51,6 +48,7 @@ jobs:
           du -sh */ | cat
 
   web:
+    concurrency: { group: pub-web, cancel-in-progress: false }
     needs: audio
     runs-on: ubuntu-latest
     steps:
@@ -67,9 +65,10 @@ jobs:
         with: { name: www, path: www }
 
   ios:
+    concurrency: { group: build-ios, cancel-in-progress: true }
     needs: web
-    runs-on: macos-15
-    timeout-minutes: 60
+    runs-on: macos-15-intel   # arm64 queue is often full
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: Use built web files
@@ -98,7 +97,7 @@ jobs:
           ICON=$(find ios/App/App/Assets.xcassets/AppIcon.appiconset -name '*.png' | head -1); if [ -n "$ICON" ]; then cp resources/icon.png "$ICON"; fi
           ls ios/App; du -sh ios/App/App/public
       - name: Build unsigned IPA
-        timeout-minutes: 40
+        timeout-minutes: 70
         run: |
           cd ios/App
           if [ -d App.xcworkspace ]; then TARGET="-workspace App.xcworkspace"; else TARGET="-project App.xcodeproj"; fi
@@ -121,6 +120,7 @@ jobs:
           git init -q -b log && git add . && git -c user.name=ci -c user.email=ci@local commit -qm log && git push -qf "$REPO_URL" log
 
   windows:
+    concurrency: { group: build-win, cancel-in-progress: true }
     needs: web
     runs-on: windows-latest
     defaults: { run: { shell: bash } }

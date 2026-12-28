@@ -1129,3 +1129,4 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 body.inchat{padding-bottom:0}
 .wfoot .wtag{position:static}
 .wfoot .wtag{background:none;padding:0;backdrop-filter:none;-webkit-backdrop-filter:none}
+.tmark{align-self:center;max-width:90%;margin:4px 0;padding:5px 12px;border-radius:999px;font:500 12px/1.5 var(--ui);color:var(--mute);background:var(--glass);text-align:center}
