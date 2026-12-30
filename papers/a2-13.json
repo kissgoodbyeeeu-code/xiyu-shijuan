@@ -1,0 +1,611 @@
+{
+ "id": "a2-13",
+ "level": "A2",
+ "no": 12,
+ "title": "ILLIT 特辑",
+ "theme": "女团",
+ "focus": "宾语代词与肯定命令式",
+ "minutes": 60,
+ "units": [
+  "a2-12",
+  "a2-10",
+  "a2-06",
+  "a2-05"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "—¿Conoces «Magnetic»? —Sí, ___ escucho todos los días.",
+     "o": [
+      "la",
+      "lo",
+      "le",
+      "las"
+     ],
+     "a": 0,
+     "e": "la canción → la。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "¡Escucha esta canción y ___ (decirme) qué piensas!",
+     "o": [
+      "dime",
+      "di me",
+      "me dices",
+      "dímelo"
+     ],
+     "a": 0,
+     "e": "decir 的 tú 命令式 di + me。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "—¿Le has enseñado el vídeo a tu madre? —Sí, ___ he enseñado.",
+     "o": [
+      "se le",
+      "lo le",
+      "se lo",
+      "le lo"
+     ],
+     "a": 2,
+     "e": "le + lo → se lo。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "¡___ (ponerse) los auriculares y baila conmigo!",
+     "o": [
+      "Ponse",
+      "Te pones",
+      "Ponte",
+      "Pon te"
+     ],
+     "a": 2,
+     "e": "poner → pon + te = ponte。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "Las chicas ganaron el concurso y los fans ___ felicitaron.",
+     "o": [
+      "las",
+      "la",
+      "los",
+      "les"
+     ],
+     "a": 0,
+     "e": "直接宾语指 las chicas：las felicitaron。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Si ves a Moka, ___ que soy su fan.",
+     "o": [
+      "di le",
+      "dila",
+      "dile",
+      "le di"
+     ],
+     "a": 2,
+     "e": "di + le（对她说）= dile。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "ILLIT ___ en marzo de 2024.",
+     "o": [
+      "debuta",
+      "debutaba",
+      "debutó",
+      "ha debutado ya"
+     ],
+     "a": 2,
+     "e": "具体时间，简单过去时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "Este es ___ primer álbum que compro.",
+     "o": [
+      "el",
+      "un",
+      "la",
+      "lo"
+     ],
+     "a": 0,
+     "e": "álbum 阳性：el primer álbum。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "ILLIT es un grupo de cinco chicas de Belift Lab: Yunah, Minju, Moka, Wonhee e Iroha. Las miembros {0} conocieron en el programa de supervivencia «R U Next?» en 2023.",
+    "El grupo {1} el 25 de marzo de 2024 con «Magnetic». La canción fue un éxito enorme: millones de personas la {2} en las redes sociales y muchas bailaron su coreografía.",
+    "Yo la descubrí gracias a mi amiga Mei. Un día me mandó un vídeo y me escribió: «¡{3} ya! Te va a encantar». Lo vi y tenía razón. Desde entonces escucho la canción en el autobús y la {4} con mis compañeras en el recreo.",
+    "La semana pasada le regalé a Mei una foto firmada de Wonhee. {5} la di en su cumpleaños y se puso a gritar. Luego me dijo: «¡{6} un abrazo!». Y yo le contesté: «Vale, pero {7} más bajo, ¡que todo el mundo nos mira!»."
+   ],
+   "items": [
+    {
+     "o": [
+      "las",
+      "se",
+      "lo",
+      "les"
+     ],
+     "a": 1,
+     "e": "conocerse = 相识，相互动词带 se。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "ha debutado",
+      "debuta",
+      "debutó",
+      "debutaba"
+     ],
+     "a": 2,
+     "e": "具体日期，简单过去时。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "bailan",
+      "bailar",
+      "bailaba",
+      "bailaron"
+     ],
+     "a": 3,
+     "e": "指 la canción，过去一次性事件，复数主语。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "Lo mira",
+      "Míralo",
+      "Mírale",
+      "Mírala"
+     ],
+     "a": 1,
+     "e": "mira + lo（指视频）= míralo，加重音。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "he bailado",
+      "bailo",
+      "bailé",
+      "bailaba"
+     ],
+     "a": 1,
+     "e": "与 escucho 并列，现在的习惯。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "Se",
+      "La",
+      "Le",
+      "Lo"
+     ],
+     "a": 0,
+     "e": "le + la → se la di。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "Da me",
+      "Me das",
+      "Dámelo",
+      "Dame"
+     ],
+     "a": 3,
+     "e": "dar 的 tú 命令式 da + me = dame。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "hablas",
+      "hable",
+      "hablar",
+      "habla"
+     ],
+     "a": 3,
+     "e": "hablar 的 tú 命令式 = 第三人称单数现在时 habla。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "出道曲 MV 截图",
+     "imgQuery": "ILLIT Magnetic music video",
+     "body": [
+      "ILLIT es un grupo de Belift Lab, una agencia de HYBE. Sus miembros se eligieron en el programa «R U Next?», que se emitió en 2023.",
+      "El grupo debutó en marzo de 2024 con «Magnetic». La canción tuvo un éxito muy rápido en las listas coreanas y en las redes sociales. Su estilo es dulce, alegre y un poco misterioso.",
+      "Dos de las miembros, Moka e Iroha, son japonesas. Iroha es la más joven del grupo. Los fans de ILLIT se llaman GLLIT."
+     ],
+     "items": [
+      {
+       "s": "¿Cómo se eligieron las miembros?",
+       "o": [
+        "En el programa «R U Next?».",
+        "Por internet.",
+        "En un concurso de belleza.",
+        "En una escuela de baile."
+       ],
+       "a": 0,
+       "e": "se eligieron en el programa «R U Next?»。",
+       "ev": "se eligieron en el programa «R U Next?»",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Con qué canción debutaron?",
+       "o": [
+        "«Easy».",
+        "«Wannabe».",
+        "«Supernova».",
+        "«Magnetic»."
+       ],
+       "a": 3,
+       "e": "debutó en marzo de 2024 con «Magnetic»。",
+       "ev": "con «Magnetic»",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "¿Cómo es su estilo?",
+       "o": [
+        "Oscuro y triste.",
+        "Clásico.",
+        "Dulce, alegre y un poco misterioso.",
+        "Muy agresivo."
+       ],
+       "a": 2,
+       "e": "Su estilo es dulce, alegre y un poco misterioso。",
+       "ev": "Su estilo es dulce, alegre y un poco misterioso",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Quién es la más joven?",
+       "o": [
+        "Minju.",
+        "Yunah.",
+        "Moka.",
+        "Iroha."
+       ],
+       "a": 3,
+       "e": "Iroha es la más joven del grupo。",
+       "ev": "Iroha es la más joven del grupo",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "手机备忘录",
+     "imgQuery": "phone note list",
+     "body": [
+      "Cómo grabar un buen vídeo de baile (consejos de mi prima, que tiene un canal con 20.000 seguidores):",
+      "1. Busca un lugar con mucha luz. Si es de día, ponte delante de una ventana. 2. No uses el zoom: acércate al móvil. 3. Aprende la coreografía antes de grabar; no la aprendas mientras grabas. 4. Graba el vídeo varias veces y elige el mejor.",
+      "5. Y lo más importante: diviértete. Si te equivocas, no pasa nada. ¡Sonríe y sigue bailando!"
+     ],
+     "items": [
+      {
+       "s": "¿Quién da estos consejos?",
+       "o": [
+        "Una profesora.",
+        "Un fotógrafo.",
+        "Una idol.",
+        "La prima de la autora."
+       ],
+       "a": 3,
+       "e": "consejos de mi prima。",
+       "ev": "consejos de mi prima",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "Si grabas de día, ¿dónde debes ponerte?",
+       "o": [
+        "En el baño.",
+        "Delante de una ventana.",
+        "Debajo de una lámpara.",
+        "Detrás de una puerta."
+       ],
+       "a": 1,
+       "e": "ponte delante de una ventana。",
+       "ev": "ponte delante de una ventana",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué NO debes hacer?",
+       "o": [
+        "Grabar varias veces.",
+        "Usar el zoom.",
+        "Sonreír.",
+        "Aprender la coreografía antes."
+       ],
+       "a": 1,
+       "e": "No uses el zoom。",
+       "ev": "No uses el zoom",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué es lo más importante según el texto?",
+       "o": [
+        "Tener muchos seguidores.",
+        "Divertirse.",
+        "No equivocarse nunca.",
+        "Tener un móvil caro."
+       ],
+       "a": 1,
+       "e": "lo más importante: diviértete。",
+       "ev": "lo más importante: diviértete",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Ayer mi hermano me pidió ayuda con su vídeo de baile. Le dije: «Primero, {0} la canción tres veces. Después, {1} los pasos uno a uno».",
+    "Él no {2} hacía bien, así que yo le enseñé la coreografía despacio. Cuando por fin le salió, me dijo: «¡Grábame ahora!». Cogí su móvil y lo {3}. Luego subimos el vídeo a internet y {4} mandamos a nuestra madre. Ella nos contestó: «¡{5} bailando así, sois geniales!»."
+   ],
+   "words": [
+    "escucha",
+    "practica",
+    "lo",
+    "grabé",
+    "se lo",
+    "Seguid"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "你的西班牙朋友 Pau 想学跳 K-pop 舞。请给他写一封邮件,内容包括:<br>(1) 推荐一首适合初学者的歌并说明理由;<br>(2) 给他至少四条具体建议;<br>(3) 约他周末一起练习。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用 tú 的肯定命令式,并至少用两个宾语代词。",
+   "opening": "Hola, Pau:",
+   "closing": "¡Nos vemos!<br>(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "宾语代词",
+   "q": "1、3、5、14、15、16、27、29",
+   "r": "lo/la/los/las（直接）、le/les（间接）；le + lo/la → se lo/se la。",
+   "l": []
+  },
+  {
+   "t": "肯定命令式 + 代词",
+   "q": "2、4、6、12、15、16、25、26、30",
+   "r": "代词连写在命令式后：dime, ponte, dile, míralo, dame；多音节时加重音。",
+   "l": [
+    "不规则：di, pon, ven, haz, sal, ten, ve, sé"
+   ]
+  },
+  {
+   "t": "相互动词",
+   "q": "9",
+   "r": "conocerse, quererse：se conocieron（他们相识了）。",
+   "l": []
+  },
+  {
+   "t": "阅读：指南类文章",
+   "q": "23、24",
+   "r": "否定命令（no uses）表示“不要做”，lo más importante 指出重点。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el programa de supervivencia",
+   "n.m.",
+   "选秀节目",
+   "Se conocieron en un programa de supervivencia."
+  ],
+  [
+   "elegir",
+   "v.",
+   "选择",
+   "Se eligieron en un programa."
+  ],
+  [
+   "misterioso, -a",
+   "adj.",
+   "神秘的",
+   "Su estilo es un poco misterioso."
+  ],
+  [
+   "las redes sociales",
+   "n.f.pl.",
+   "社交网络",
+   "Fue un éxito en las redes sociales."
+  ],
+  [
+   "firmado, -a",
+   "adj.",
+   "签名的",
+   "Le regalé una foto firmada."
+  ],
+  [
+   "el abrazo",
+   "n.m.",
+   "拥抱",
+   "¡Dame un abrazo!"
+  ],
+  [
+   "el canal",
+   "n.m.",
+   "频道",
+   "Tiene un canal de baile."
+  ],
+  [
+   "la luz",
+   "n.f.",
+   "光线",
+   "Busca un lugar con mucha luz."
+  ],
+  [
+   "equivocarse",
+   "v.",
+   "出错",
+   "Si te equivocas, no pasa nada."
+  ],
+  [
+   "el recreo",
+   "n.m.",
+   "课间休息",
+   "Bailamos en el recreo."
+  ],
+  [
+   "tener razón",
+   "短语",
+   "说得对",
+   "Tenía razón."
+  ],
+  [
+   "el paso",
+   "n.m.",
+   "舞步；步",
+   "Practica los pasos uno a uno."
+  ]
+ ],
+ "ver": 2,
+ "les": 4,
+ "li": 3
+}

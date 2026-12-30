@@ -1,0 +1,987 @@
+{
+ "id": "b2-08",
+ "level": "B2",
+ "no": 10,
+ "title": "IVE：张员瑛与“名气”的另一面",
+ "theme": "女团",
+ "focus": "时间从句中的虚拟式（进阶）：en cuanto, una vez que, hasta que, antes de que",
+ "minutes": 90,
+ "units": [
+  "b2-09",
+  "b2-05",
+  "b2-03",
+  "b2-08"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "En cuanto ___ las fechas de la gira, compraré las entradas.",
+     "o": [
+      "anunciarán",
+      "anuncian",
+      "anuncien",
+      "anunciaron"
+     ],
+     "a": 2,
+     "e": "指将来：en cuanto + 虚拟式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "En cuanto ___ las fechas, compré las entradas.",
+     "o": [
+      "anunciarán",
+      "anunciaron",
+      "anuncien",
+      "anunciaran"
+     ],
+     "a": 1,
+     "e": "指过去事实：陈述式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Una vez que ___ el álbum, podrás opinar.",
+     "o": [
+      "hayas escuchado",
+      "escucharás",
+      "escuchaste",
+      "has escuchado"
+     ],
+     "a": 0,
+     "e": "将来完成意义：una vez que + 虚拟式现在完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "No saldremos del estadio hasta que ___ la última canción.",
+     "o": [
+      "terminará",
+      "termine",
+      "termina",
+      "terminó"
+     ],
+     "a": 1,
+     "e": "hasta que 指将来 + 虚拟式。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Las chicas siempre ensayan hasta que ___ agotadas.",
+     "o": [
+      "quedarán",
+      "quedaran",
+      "quedan",
+      "queden"
+     ],
+     "a": 2,
+     "e": "习惯性动作：陈述式。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "Tenemos que irnos antes de que ___ a llover.",
+     "o": [
+      "empiece",
+      "empezará",
+      "empieza",
+      "empezó"
+     ],
+     "a": 0,
+     "e": "antes de que + 虚拟式。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Me llamó después de que ___ el concierto.",
+     "o": [
+      "termina",
+      "terminara",
+      "termine",
+      "terminará"
+     ],
+     "a": 1,
+     "e": "过去语境：después de que + 虚拟式过去时（也常用陈述式）。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Mientras ___ en el grupo, no podrá hacer otros proyectos.",
+     "o": [
+      "está",
+      "estará",
+      "esté",
+      "estuvo"
+     ],
+     "a": 2,
+     "e": "mientras 指将来的一段时间 + 虚拟式。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Cada vez que ___ esa canción, me acuerdo de ti.",
+     "o": [
+      "escucho",
+      "escuchara",
+      "escucharé",
+      "escuche"
+     ],
+     "a": 0,
+     "e": "习惯：陈述式。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Dijo que nos avisaría tan pronto como ___ noticias.",
+     "o": [
+      "tendrá",
+      "tenga ya",
+      "tiene",
+      "tuviera"
+     ],
+     "a": 3,
+     "e": "过去转述中的将来：虚拟式过去时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Apenas ___ el escenario, el público empezó a gritar.",
+     "o": [
+      "pisarán",
+      "pisen",
+      "pisaron",
+      "pisaran"
+     ],
+     "a": 2,
+     "e": "过去事实：陈述式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Cuando ___ mayor, quiero trabajar en televisión.",
+     "o": [
+      "soy",
+      "sea",
+      "seré",
+      "fuera"
+     ],
+     "a": 1,
+     "e": "指将来：cuando + 虚拟式。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Espera aquí hasta que yo ___.",
+     "o": [
+      "vuelva",
+      "vuelvo",
+      "volveré",
+      "volví"
+     ],
+     "a": 0,
+     "e": "hasta que 指将来 + 虚拟式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Antes de ___ al escenario, siempre respiran hondo.",
+     "o": [
+      "salen",
+      "saldrán",
+      "salgan",
+      "salir"
+     ],
+     "a": 3,
+     "e": "主语相同：antes de + 原形。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Desde que ___ el grupo, no he faltado a ningún concierto en Europa.",
+     "o": [
+      "debute",
+      "debutará",
+      "debutara",
+      "debutó"
+     ],
+     "a": 3,
+     "e": "desde que + 陈述式（过去起点）。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "IVE es un grupo de seis integrantes de la agencia Starship: An Yujin, Gaeul, Rei, Jang Wonyoung, Liz y Leeseo. En febrero de 2026 publicaron su segundo álbum completo, «REVIVE+», y poco después iniciaron su segunda gira mundial, «SHOW WHAT I AM».",
+    "Antes de que {0} el álbum, el grupo participó en un conocido programa de noticias. Jang Wonyoung, que de niña soñaba con ser presentadora, comentó que estar allí era una experiencia nueva y emocionante. En cuanto {1} la entrevista, los fragmentos se difundieron por todas las redes.",
+    "Wonyoung es una de las figuras más mediáticas de su generación. Desde que {2} con apenas catorce años en otro grupo, su imagen ha sido analizada constantemente. Muchos jóvenes la admiran por su actitud positiva; otros, sin embargo, se preguntan cuánto tiempo podrá mantenerla mientras {3} sometida a tanta presión.",
+    "Mi prima, que estudia Periodismo, dice que le encantaría entrevistarla algún día. «Cuando {4} la carrera, haré prácticas en una revista de música», me explicó. «Y no pararé hasta que {5} hablar con ella».",
+    "Le pregunté qué le preguntaría. «Primero, qué hace para desconectar una vez que {6} los focos», respondió. «Y después, qué le diría a una chica que quisiera ser idol antes de que {7} a una agencia». Yo le dije que, tan pronto como {8} la entrevista, me la {9}."
+   ],
+   "items": [
+    {
+     "o": [
+      "sale",
+      "salga",
+      "saliera",
+      "saldrá"
+     ],
+     "a": 2,
+     "e": "antes de que + 虚拟式（过去语境 → 虚拟式过去时）。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "terminará",
+      "terminó",
+      "termine",
+      "terminara"
+     ],
+     "a": 1,
+     "e": "过去已发生的事实：陈述式。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "debutara",
+      "debutará",
+      "debute",
+      "debutó"
+     ],
+     "a": 3,
+     "e": "desde que + 陈述式（过去起点）。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "estará",
+      "está",
+      "esté",
+      "estuvo"
+     ],
+     "a": 2,
+     "e": "mientras 指将来：虚拟式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "terminaré",
+      "terminé",
+      "termino",
+      "termine"
+     ],
+     "a": 3,
+     "e": "cuando 指将来 + 虚拟式。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "consiga",
+      "conseguiré",
+      "consigo",
+      "conseguí"
+     ],
+     "a": 0,
+     "e": "hasta que 指将来 + 虚拟式。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "se apaguen",
+      "se apagaron",
+      "se apagarán",
+      "se apagan"
+     ],
+     "a": 3,
+     "e": "惯常情况（每次下台后）：陈述式。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "entra",
+      "entre",
+      "entrará",
+      "entrara"
+     ],
+     "a": 3,
+     "e": "antes de que（主句为条件式）+ 虚拟式过去时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "la hará",
+      "la hace",
+      "la haga ya",
+      "la hiciera"
+     ],
+     "a": 3,
+     "e": "过去转述中的将来：tan pronto como + 虚拟式过去时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "enseñara",
+      "enseña",
+      "enseñe",
+      "enseñará"
+     ],
+     "a": 0,
+     "e": "转述请求：que me la enseñara（这里省略了 le dije que）。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "新闻演播厅",
+     "imgQuery": "tv news studio anchor desk",
+     "body": [
+      "El 23 de febrero de 2026, IVE lanzó «REVIVE+», su segundo álbum completo, con las canciones «Bang Bang» y «Blackhole». El disco llegó al primer puesto de varias listas en Corea y en otros países.",
+      "Un mes antes, el grupo había ganado dos premios en la 40.ª edición de los Golden Disc Awards. Además, sus mini álbumes «IVE EMPATHY» e «IVE SECRET», ambos de 2025, habían superado el millón de copias vendidas cada uno.",
+      "La segunda gira mundial del grupo comenzó en abril de 2026 en Kuala Lumpur y, a lo largo del año, visitó ciudades de Asia, Oceanía y Norteamérica."
+     ],
+     "items": [
+      {
+       "s": "¿Cuándo se lanzó «REVIVE+»?",
+       "o": [
+        "En 2025.",
+        "El 23 de febrero de 2026.",
+        "En abril de 2026.",
+        "En enero de 2026."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "El 23 de febrero de 2026",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué ocurrió un mes antes del lanzamiento?",
+       "o": [
+        "Ganó dos premios en los Golden Disc Awards.",
+        "Hizo una gira por Europa.",
+        "Cambió de agencia.",
+        "El grupo se separó."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "había ganado dos premios en la 40.ª edición de los Golden Disc Awards",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué consiguieron «IVE EMPATHY» e «IVE SECRET»?",
+       "o": [
+        "Nada especial.",
+        "Ser número uno en España.",
+        "Ganar un Grammy.",
+        "Superar el millón de copias cada uno."
+       ],
+       "a": 3,
+       "e": "第二段。",
+       "ev": "habían superado el millón de copias vendidas cada uno",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Dónde comenzó la segunda gira mundial?",
+       "o": [
+        "En Tokio.",
+        "En Kuala Lumpur.",
+        "En Seúl.",
+        "En Sídney."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "comenzó en abril de 2026 en Kuala Lumpur",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "摄影闪光灯",
+     "imgQuery": "paparazzi camera flashes",
+     "body": [
+      "Ser famoso a una edad temprana tiene ventajas evidentes, pero también riesgos. Los psicólogos explican que, cuando la identidad de una persona todavía se está formando, la exposición pública constante puede generar ansiedad y una necesidad excesiva de aprobación.",
+      "Por eso recomiendan que, antes de que un adolescente se exponga a una gran audiencia, cuente con una red de apoyo sólida: familia, amigos fuera de la industria y profesionales de la salud mental.",
+      "«Hasta que no aprendemos a separar la imagen pública de la persona real, es fácil perderse», resume una especialista."
+     ],
+     "items": [
+      {
+       "s": "¿Qué riesgo tiene la fama temprana, según los psicólogos?",
+       "o": [
+        "Aprender idiomas.",
+        "Viajar mucho.",
+        "Generar ansiedad y necesidad de aprobación.",
+        "Ganar demasiado dinero."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "puede generar ansiedad y una necesidad excesiva de aprobación",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué recomiendan antes de que un adolescente se exponga a una gran audiencia?",
+       "o": [
+        "Que tenga una red de apoyo sólida.",
+        "Que viva solo.",
+        "Que no use redes sociales nunca.",
+        "Que deje de estudiar."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "cuente con una red de apoyo sólida",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué tipo de amigos se mencionan?",
+       "o": [
+        "Amigos de la industria.",
+        "Periodistas.",
+        "Amigos fuera de la industria.",
+        "Fans."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "amigos fuera de la industria",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "Según la especialista, ¿qué es necesario aprender?",
+       "o": [
+        "A separar la imagen pública de la persona real.",
+        "A cantar mejor.",
+        "A bailar.",
+        "A hablar inglés."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "separar la imagen pública de la persona real",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "梦想职业",
+     "imgQuery": "childhood dream jobs drawing",
+     "body": [
+      "Según una encuesta realizada a jóvenes españoles, muchos de ellos cambian de «profesión soñada» varias veces antes de cumplir los dieciocho años. Las más citadas en la infancia son futbolista, veterinaria y cantante; en la adolescencia aparecen otras como diseñador de videojuegos o psicóloga.",
+      "Los orientadores escolares consideran que estos cambios son positivos. «Hasta que no prueban cosas diferentes, los jóvenes no descubren qué les apasiona de verdad», explica una orientadora.",
+      "Su consejo es no tomar decisiones definitivas antes de tiempo y aprovechar cada experiencia —un voluntariado, unas prácticas, un club del instituto— para conocerse mejor.",
+      "<span style=\"float:right\">（根据多项调查综合改写）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué hacen muchos jóvenes antes de los dieciocho años?",
+       "o": [
+        "Viajar al extranjero.",
+        "Cambiar varias veces de profesión soñada.",
+        "Dejar los estudios.",
+        "Trabajar."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "cambian de «profesión soñada» varias veces",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué profesiones aparecen en la adolescencia?",
+       "o": [
+        "Diseñador de videojuegos y psicóloga.",
+        "Cantante y actor.",
+        "Médico y abogado.",
+        "Futbolista y veterinaria."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "diseñador de videojuegos o psicóloga",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Cómo ven los orientadores estos cambios?",
+       "o": [
+        "Como algo negativo.",
+        "Les da igual.",
+        "Como algo positivo.",
+        "Como algo peligroso."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "consideran que estos cambios son positivos",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué aconsejan?",
+       "o": [
+        "Elegir lo que digan los padres.",
+        "No tomar decisiones definitivas antes de tiempo.",
+        "No hacer prácticas.",
+        "Decidir pronto."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "no tomar decisiones definitivas antes de tiempo",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Muchos fans sueñan con ver a su grupo favorito en directo, pero pocos saben cómo prepararse. {0}",
+    "En cuanto se anuncien las fechas, conviene registrarse en la web oficial. {1}",
+    "Antes de que empiece la venta, comprueba que tus datos y tu método de pago están actualizados. {2}",
+    "Una vez que tengas tu entrada, guárdala en un lugar seguro. {3}",
+    "Por último, el día del concierto, no te vayas hasta que hayas disfrutado del último minuto. {4}"
+   ],
+   "options": [
+    "Las entradas siempre son gratuitas para los fans.",
+    "Es mejor llegar cuando el concierto ya ha terminado.",
+    "Nunca compartas el código QR en redes sociales, porque alguien podría usarlo antes que tú.",
+    "Muchas veces solo los usuarios registrados pueden participar en la preventa.",
+    "A menudo el grupo prepara una sorpresa para despedirse.",
+    "Así evitarás perder tu oportunidad por un error técnico de última hora.",
+    "Estos consejos te ayudarán a vivir la experiencia sin estrés."
+   ],
+   "items": [
+    {
+     "a": 6,
+     "e": "总起：这些建议帮你轻松体验。"
+    },
+    {
+     "a": 3,
+     "e": "解释为什么要注册。"
+    },
+    {
+     "a": 5,
+     "e": "解释为什么要提前检查。"
+    },
+    {
+     "a": 2,
+     "e": "与“妥善保存门票”呼应。"
+    },
+    {
+     "a": 4,
+     "e": "与“别提前离开”呼应。"
+    }
+   ],
+   "p": [
+    5,
+    6,
+    3,
+    1,
+    4,
+    2,
+    0
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "termine",
+    "terminó",
+    "llegues",
+    "llegaste",
+    "salga",
+    "vuelvas",
+    "hayas",
+    "empezó",
+    "sea",
+    "tengas"
+   ],
+   "items": [
+    {
+     "s": "Llámame en cuanto ___ a casa.",
+     "a": [
+      "llegues"
+     ]
+    },
+    {
+     "s": "Cuando ___ al instituto ayer, ya había empezado la clase.",
+     "a": [
+      "llegaste"
+     ]
+    },
+    {
+     "s": "No te levantes hasta que ___ la película.",
+     "a": [
+      "termine"
+     ]
+    },
+    {
+     "s": "Una vez que ___ leído el libro, te lo pido prestado.",
+     "a": [
+      "hayas"
+     ]
+    },
+    {
+     "s": "Quiero llegar a la playa antes de que ___ el sol.",
+     "a": [
+      "salga"
+     ]
+    },
+    {
+     "s": "Te esperaré aquí hasta que ___.",
+     "a": [
+      "vuelvas"
+     ]
+    },
+    {
+     "s": "En cuanto ___ el concierto, todos empezaron a cantar.",
+     "a": [
+      "empezó"
+     ]
+    },
+    {
+     "s": "Cuando ___ tiempo, ven a verme.",
+     "a": [
+      "tengas"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Irene trabaja como estilista en una agencia de entretenimiento de Seúl. Llegó desde Valencia hace cuatro años, en cuanto terminó sus estudios de Moda, y al principio no hablaba ni una palabra de coreano.",
+    "Su jornada empieza antes de que amanezca. Una vez que llega a la agencia, revisa la ropa preparada para cada miembro del grupo y la ajusta hasta que todo queda perfecto. Mientras los artistas actúan, ella espera detrás del escenario con agujas e hilo por si algo se rompe.",
+    "«Hasta que no lo vives, no imaginas cuánto trabajo hay detrás de tres minutos de actuación», dice. Su sueño es abrir algún día su propia marca de ropa.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Cuándo llegó Irene a Seúl?",
+     "a": "Hace cuatro años, en cuanto terminó sus estudios de Moda."
+    },
+    {
+     "s": "¿Qué hace en cuanto llega a la agencia?",
+     "a": "Revisa la ropa preparada para cada miembro y la ajusta."
+    },
+    {
+     "s": "¿Qué hace mientras los artistas actúan?",
+     "a": "Espera detrás del escenario con agujas e hilo por si algo se rompe."
+    },
+    {
+     "s": "¿Cuál es su sueño?",
+     "a": "Abrir algún día su propia marca de ropa."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "你认为年轻人过早成名是好事还是坏事?请写一篇议论文,内容包括:<br>(1) 你的观点;<br>(2) 至少两个论据或例子;<br>(3) 给想当偶像的年轻人的建议。<br>请至少使用四个时间从句(cuando, en cuanto, hasta que, antes de que, una vez que, mientras…),注意语式的选择。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "¿Fama a los dieciséis?",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "时间从句：指将来用虚拟式",
+   "q": "1、3、4、6、8、12、13、16、20、21、43、45、46、48、50",
+   "r": "cuando, en cuanto, tan pronto como, una vez que, hasta que, mientras + 虚拟式（指将来）。",
+   "l": []
+  },
+  {
+   "t": "时间从句：过去或习惯用陈述式",
+   "q": "2、5、9、11、15、17、18、22、44、49",
+   "r": "叙述过去或习惯时用陈述式：En cuanto anunciaron…；Siempre ensayan hasta que quedan agotadas。",
+   "l": []
+  },
+  {
+   "t": "antes de que + 虚拟式",
+   "q": "6、16、23、47",
+   "r": "antes de que 永远接虚拟式；主语相同用 antes de + 原形。",
+   "l": []
+  },
+  {
+   "t": "过去语境中的时间从句",
+   "q": "7、10、16、23、24、25",
+   "r": "主句为过去时或条件式时，用虚拟式过去时：tan pronto como la hiciera。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la figura mediática",
+   "n.f.",
+   "媒体焦点人物"
+  ],
+  [
+   "someter",
+   "v.",
+   "使承受"
+  ],
+  [
+   "desconectar",
+   "v.",
+   "放松，断开"
+  ],
+  [
+   "los focos",
+   "n.m.pl.",
+   "聚光灯"
+  ],
+  [
+   "el fragmento",
+   "n.m.",
+   "片段"
+  ],
+  [
+   "difundirse",
+   "v.",
+   "传播"
+  ],
+  [
+   "la exposición",
+   "n.f.",
+   "曝光"
+  ],
+  [
+   "la aprobación",
+   "n.f.",
+   "认可"
+  ],
+  [
+   "la red de apoyo",
+   "n.f.",
+   "支持网络"
+  ],
+  [
+   "el orientador",
+   "n.m.",
+   "学业/职业指导老师"
+  ],
+  [
+   "apasionar",
+   "v.",
+   "使热爱"
+  ],
+  [
+   "la preventa",
+   "n.f.",
+   "预售"
+  ],
+  [
+   "la estilista",
+   "n.f.",
+   "造型师"
+  ],
+  [
+   "amanecer",
+   "v.",
+   "天亮"
+  ],
+  [
+   "ajustar",
+   "v.",
+   "调整"
+  ],
+  [
+   "la aguja",
+   "n.f.",
+   "针"
+  ]
+ ],
+ "ver": 2,
+ "les": 4,
+ "li": 1
+}

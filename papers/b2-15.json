@@ -1,0 +1,978 @@
+{
+ "id": "b2-15",
+ "level": "B2",
+ "no": 3,
+ "title": "赵今麦：从童星到“时间循环”女主",
+ "theme": "明星",
+ "focus": "过去时态综合：简单过去 / 未完成 / 过去完成 / 时间表达 (llevar, hace, desde)",
+ "minutes": 90,
+ "units": [
+  "b2-12",
+  "b2-02",
+  "b2-01"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Zhao Jinmai ___ a actuar cuando todavía era una niña.",
+     "o": [
+      "empieza",
+      "había empezado",
+      "empezó",
+      "empezaba"
+     ],
+     "a": 2,
+     "e": "过去的一次性动作：简单过去时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "Cuando se estrenó «La Tierra errante», ___ solo dieciséis años.",
+     "o": [
+      "tuvo",
+      "tiene",
+      "tenía",
+      "había tenido"
+     ],
+     "a": 2,
+     "e": "背景（年龄）：过去未完成时。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Antes de hacerse famosa, ya ___ en muchas series infantiles.",
+     "o": [
+      "había trabajado",
+      "ha trabajado",
+      "trabaja",
+      "trabajó"
+     ],
+     "a": 0,
+     "e": "过去之前的过去：过去完成时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "___ muchos años que se dedica a la interpretación.",
+     "o": [
+      "Desde",
+      "Hacía que",
+      "Hace",
+      "Lleva"
+     ],
+     "a": 2,
+     "e": "hace + 时间 + que + 现在时。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "___ muchos años actuando.",
+     "o": [
+      "Lleva",
+      "Desde",
+      "Está",
+      "Hace"
+     ],
+     "a": 0,
+     "e": "llevar + 时间 + 副动词。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Actúa ___ que era pequeña.",
+     "o": [
+      "durante",
+      "lleva",
+      "hace",
+      "desde"
+     ],
+     "a": 3,
+     "e": "desde que + 从句。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Mientras ___ «Reset», se publicaban teorías sobre el final cada día.",
+     "o": [
+      "se emitía",
+      "se emite",
+      "se emitió",
+      "se había emitido"
+     ],
+     "a": 0,
+     "e": "mientras + 过去未完成时（同时进行的背景）。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Cuando terminé el primer episodio, ya ___ de la serie.",
+     "o": [
+      "me había enamorado",
+      "me enamoraba",
+      "me enamoro",
+      "me enamoré"
+     ],
+     "a": 0,
+     "e": "先于另一个过去动作：过去完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "La serie se estrenó en 2022 y ___ un gran éxito.",
+     "o": [
+      "era",
+      "fue",
+      "es",
+      "había sido"
+     ],
+     "a": 1,
+     "e": "对过去事件的总体评价：简单过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "De pequeña, Zhao ___ ir al set con su madre.",
+     "o": [
+      "soló",
+      "solía",
+      "había solido",
+      "suele"
+     ],
+     "a": 1,
+     "e": "soler 的过去未完成时：过去习惯。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "___ dos años que no veía una serie tan buena.",
+     "o": [
+      "Llevaba",
+      "Hace",
+      "Hacía",
+      "Desde"
+     ],
+     "a": 2,
+     "e": "过去语境：hacía + 时间 + que + 过去未完成时。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Cuando la conocí, ella ___ diez años en el mundo del espectáculo.",
+     "o": [
+      "llevaba",
+      "había llevado",
+      "lleva",
+      "llevó"
+     ],
+     "a": 0,
+     "e": "llevaba + 时间：过去某时刻之前持续的时间。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Ayer vi «Cherry Amber» de un tirón: ___ seis episodios seguidos.",
+     "o": [
+      "vi",
+      "veía",
+      "había visto",
+      "veo"
+     ],
+     "a": 0,
+     "e": "完整的过去动作：简单过去时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "El año pasado, ___ la serie en Youku, buscaba información del rodaje.",
+     "o": [
+      "cuando había terminado",
+      "terminando",
+      "cuando terminé",
+      "cada vez que terminaba"
+     ],
+     "a": 3,
+     "e": "习惯性重复：cada vez que + 过去未完成时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Me dijo que ya ___ el libro antes de ver la serie.",
+     "o": [
+      "había leído",
+      "leyó",
+      "ha leído",
+      "leía"
+     ],
+     "a": 0,
+     "e": "间接引语中的“更早的过去”：过去完成时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "Zhao Jinmai {0} a trabajar como actriz cuando todavía era una niña. Durante su infancia {1} en numerosas series y películas, de modo que, cuando llegó a la adolescencia, ya {2} una experiencia que muchos adultos envidiarían.",
+    "En 2019 interpretó a Han Duoduo en «La Tierra errante», una de las películas de ciencia ficción más taquilleras de la historia de China, y ese mismo año {3} a Lin Miaomiao en la serie juvenil «Growing Pain». Sin embargo, el papel que la {4} definitivamente fue el de Li Shiqing en «Reset» (开端), estrenada en 2022.",
+    "En esa serie, Li Shiqing {5} atrapada en un bucle temporal: cada vez que el autobús en el que {6} explotaba, ella despertaba de nuevo en el mismo momento. Mientras los episodios {7}, los espectadores comentaban en las redes cada pista del misterio.",
+    "Desde entonces {8} protagonizando series muy distintas, como «Cherry Amber» (樱桃琥珀, 2025) y «Jiao Yang Si Wo» (骄阳似我), que terminó en enero de 2026. {9} muchos años ante las cámaras, y todavía no ha cumplido los veinticinco."
+   ],
+   "items": [
+    {
+     "o": [
+      "empieza",
+      "empezaba",
+      "empezó",
+      "había empezado"
+     ],
+     "a": 2,
+     "e": "一次性开始：简单过去时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "había participado",
+      "participa",
+      "participó",
+      "participaba"
+     ],
+     "a": 2,
+     "e": "童年期间整体完成的事实：简单过去时（也可接受未完成时，但此处强调总结）。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "tuvo",
+      "tiene",
+      "tendría",
+      "tenía"
+     ],
+     "a": 3,
+     "e": "状态描写：过去未完成时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "daba vida",
+      "dio vida",
+      "había dado vida",
+      "da vida"
+     ],
+     "a": 1,
+     "e": "具体角色：简单过去时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "consagraba",
+      "consagra",
+      "había consagrado",
+      "consagró"
+     ],
+     "a": 3,
+     "e": "一次性的结果：简单过去时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "queda",
+      "quedaba",
+      "había quedado",
+      "quedó"
+     ],
+     "a": 1,
+     "e": "剧情设定（持续状态）：过去未完成时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "había viajado",
+      "viajaba",
+      "viajó",
+      "viaja"
+     ],
+     "a": 1,
+     "e": "背景：过去未完成时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "se emiten",
+      "se habían emitido",
+      "se emitían",
+      "se emitieron"
+     ],
+     "a": 2,
+     "e": "mientras + 过去未完成时。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "había seguido",
+      "ha seguido",
+      "siguió",
+      "seguía"
+     ],
+     "a": 1,
+     "e": "desde entonces（到现在）：现在完成时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "Desde",
+      "Llevaba",
+      "Lleva",
+      "Hace"
+     ],
+     "a": 2,
+     "e": "llevar + 时间（到现在）。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "公交车时间循环",
+     "imgQuery": "bus time loop clock concept",
+     "body": [
+      "«Reset» (开端), estrenada en 2022, cuenta la historia de Li Shiqing, una estudiante universitaria que viaja en un autobús que explota. Tras la explosión, ella despierta una y otra vez en el mismo momento, poco antes del accidente, y descubre que está atrapada en un bucle temporal junto con otro pasajero.",
+      "Cada vez que el bucle se reinicia, los dos protagonistas recuerdan lo que había ocurrido en los intentos anteriores, lo cual les permite reunir pistas e intentar evitar la tragedia.",
+      "La serie fue un fenómeno: mientras se emitía, miles de espectadores compartían sus teorías en las redes. El papel convirtió a Zhao Jinmai, que hasta entonces era conocida sobre todo por sus trabajos de juventud, en una de las actrices más populares de su generación."
+     ],
+     "items": [
+      {
+       "s": "¿Qué le ocurre a Li Shiqing en la serie?",
+       "o": [
+        "Se convierte en otra persona.",
+        "Queda atrapada en un bucle temporal.",
+        "Viaja al pasado lejano.",
+        "Pierde la memoria."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "está atrapada en un bucle temporal",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué recuerdan los protagonistas cada vez que el bucle se reinicia?",
+       "o": [
+        "El futuro.",
+        "Solo su nombre.",
+        "Nada.",
+        "Lo ocurrido en los intentos anteriores."
+       ],
+       "a": 3,
+       "e": "第二段。",
+       "ev": "recuerdan lo que había ocurrido en los intentos anteriores",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué hacían los espectadores mientras se emitía la serie?",
+       "o": [
+        "Compartían teorías en las redes.",
+        "Escribían cartas.",
+        "Viajaban en autobús.",
+        "Apagaban la tele."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "miles de espectadores compartían sus teorías en las redes",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué efecto tuvo el papel en la carrera de Zhao Jinmai?",
+       "o": [
+        "La convirtió en una de las actrices más populares de su generación.",
+        "La llevó a Hollywood.",
+        "La alejó de la interpretación.",
+        "Ninguno."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "en una de las actrices más populares de su generación",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "Y2K 怀旧风",
+     "imgQuery": "y2k nostalgia 2000s aesthetic",
+     "body": [
+      "«Cherry Amber» (樱桃琥珀) se estrenó en Youku el 14 de julio de 2025. Protagonizada por Zhao Jinmai y Zhang Linghe, la serie está ambientada a principios de los años 2000 y recupera la estética de aquella época: teléfonos con tapa, reproductores de MP3 y ropa de colores vivos.",
+      "No era la primera vez que los dos actores trabajaban juntos: ya habían coincidido en «Love Game in Eastern Fantasy» (度华年), una serie de época estrenada en 2024.",
+      "Para muchos espectadores jóvenes, que no vivieron aquellos años, la serie despertó curiosidad por la vida de sus padres; para otros, fue un viaje nostálgico a su propia adolescencia."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde se estrenó «Cherry Amber»?",
+       "o": [
+        "En Netflix.",
+        "En el cine.",
+        "En la radio.",
+        "En Youku."
+       ],
+       "a": 3,
+       "e": "第一段。",
+       "ev": "se estrenó en Youku el 14 de julio de 2025",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿En qué época está ambientada la serie?",
+       "o": [
+        "En los años sesenta.",
+        "A principios de los años 2000.",
+        "En el futuro.",
+        "En la antigua China."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "ambientada a principios de los años 2000",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿Dónde habían coincidido antes los dos protagonistas?",
+       "o": [
+        "En «La Tierra errante».",
+        "En «Love Game in Eastern Fantasy».",
+        "En «Reset».",
+        "En ninguna otra obra."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "ya habían coincidido en «Love Game in Eastern Fantasy»",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué despertó la serie en los espectadores más jóvenes?",
+       "o": [
+        "Interés por la ciencia.",
+        "Aburrimiento.",
+        "Curiosidad por la vida de sus padres.",
+        "Miedo."
+       ],
+       "a": 2,
+       "e": "第三段。",
+       "ev": "despertó curiosidad por la vida de sus padres",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "童星成长",
+     "imgQuery": "child actor growing up film set",
+     "body": [
+      "Crecer delante de las cámaras no es fácil. Muchos actores que empiezan de niños tienen dificultades para que el público los vea como adultos, y algunos abandonan la profesión al llegar a la adolescencia.",
+      "Según los expertos, los que logran mantenerse suelen compartir varias características: una familia que protege su vida privada, una formación sólida y, sobre todo, la capacidad de elegir papeles que les permitan mostrar nuevas facetas.",
+      "Una psicóloga que lleva años trabajando con jóvenes artistas lo resume así: «El talento abre la puerta, pero lo que te mantiene dentro es la paciencia y la capacidad de cambiar sin perderte a ti mismo»."
+     ],
+     "items": [
+      {
+       "s": "¿Qué dificultad tienen muchos actores que empiezan de niños?",
+       "o": [
+        "Ganar poco dinero.",
+        "Aprender idiomas.",
+        "Viajar mucho.",
+        "Que el público los vea como adultos."
+       ],
+       "a": 3,
+       "e": "第一段。",
+       "ev": "tienen dificultades para que el público los vea como adultos",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "Según los expertos, ¿qué NO es una característica de los que se mantienen?",
+       "o": [
+        "Mostrar nuevas facetas.",
+        "Una formación sólida.",
+        "Una familia que protege su vida privada.",
+        "Elegir siempre el mismo tipo de papel."
+       ],
+       "a": 3,
+       "e": "第二段。",
+       "ev": "la capacidad de elegir papeles que les permitan mostrar nuevas facetas",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué significa «lleva años trabajando»?",
+       "o": [
+        "Trabaja desde hace años y sigue haciéndolo.",
+        "Trabajará durante años.",
+        "Trabajó hace años.",
+        "Dejó de trabajar."
+       ],
+       "a": 0,
+       "e": "llevar + 时间 + 副动词。",
+       "ev": "lleva años trabajando con jóvenes artistas",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "Según la psicóloga, ¿qué te mantiene en la profesión?",
+       "o": [
+        "La suerte.",
+        "La fama.",
+        "El dinero.",
+        "La paciencia y la capacidad de cambiar sin perderte."
+       ],
+       "a": 3,
+       "e": "第三段引语。",
+       "ev": "lo que te mantiene dentro es la paciencia y la capacidad de cambiar",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "La primera vez que vi «Reset» fue durante unas vacaciones de invierno. {0}",
+    "Al principio pensaba que sería una serie más de misterio. {1}",
+    "Cuando terminé el último episodio, ya eran las tres de la madrugada. {2}",
+    "Desde entonces he visto casi todas las series de Zhao Jinmai. {3}",
+    "Llevo años recomendándola a mis amigos, y todavía no se ha quejado nadie. {4}"
+   ],
+   "options": [
+    "Nunca he visto una serie china.",
+    "Hace dos años que odio las series de misterio.",
+    "Mi hermana mayor la había visto antes y no paraba de hablar de ella.",
+    "Había visto quince episodios seguidos y no me sentía nada cansada.",
+    "Al contrario: algunos me han dado las gracias.",
+    "La que más me gustó fue «Cherry Amber», porque me recordaba a las fotos de mis padres.",
+    "Sin embargo, después del tercer bucle ya no podía dejar de verla."
+   ],
+   "items": [
+    {
+     "a": 2,
+     "e": "与“第一次看”呼应：姐姐先看过（过去完成时）。"
+    },
+    {
+     "a": 6,
+     "e": "与“原以为普通”形成转折。"
+    },
+    {
+     "a": 3,
+     "e": "与“凌晨三点”呼应。"
+    },
+    {
+     "a": 5,
+     "e": "与“看了她几乎所有剧”呼应。"
+    },
+    {
+     "a": 4,
+     "e": "与“没人抱怨”呼应。"
+    }
+   ],
+   "p": [
+    5,
+    6,
+    0,
+    2,
+    4,
+    3,
+    1
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "empezó",
+    "era",
+    "había rodado",
+    "hace",
+    "lleva",
+    "desde",
+    "llevaba",
+    "solía",
+    "fue",
+    "ha seguido"
+   ],
+   "items": [
+    {
+     "s": "Cuando yo nací, ella ya ___ dos películas.",
+     "a": [
+      "había rodado"
+     ]
+    },
+    {
+     "s": "___ tres años que estudio español.",
+     "a": [
+      "Hace"
+     ]
+    },
+    {
+     "s": "Mi abuela ___ contarnos cuentos antes de dormir.",
+     "a": [
+      "solía"
+     ]
+    },
+    {
+     "s": "Ana ___ una hora esperando cuando por fin llegó el autobús.",
+     "a": [
+      "llevaba"
+     ]
+    },
+    {
+     "s": "Vivo en Madrid ___ 2020.",
+     "a": [
+      "desde"
+     ]
+    },
+    {
+     "s": "Cuando ___ pequeña, quería ser actriz.",
+     "a": [
+      "era"
+     ]
+    },
+    {
+     "s": "La película se estrenó en 2019 y ___ un éxito enorme.",
+     "a": [
+      "fue"
+     ]
+    },
+    {
+     "s": "Mi hermano ___ dos meses aprendiendo a tocar la guitarra.",
+     "a": [
+      "lleva"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Clara es una estudiante de diecisiete años de Zaragoza. Hace dos años, una compañera de clase le enseñó un vídeo con escenas de «Reset» con subtítulos en español. «Nunca había visto una serie china y pensaba que no me iba a gustar», recuerda.",
+    "Aquella misma noche vio los cinco primeros episodios. Desde entonces lleva un cuaderno en el que apunta las palabras en chino que aprende con cada serie. Ya ha llenado tres.",
+    "El verano pasado se apuntó a un curso de chino en el Instituto Confucio de su ciudad. «Antes solo quería entender las series sin subtítulos; ahora sueño con viajar a China», dice.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Cómo conoció Clara la serie «Reset»?",
+     "a": "Una compañera de clase le enseñó un vídeo con escenas subtituladas en español."
+    },
+    {
+     "s": "¿Qué pensaba antes de verla?",
+     "a": "Que no le iba a gustar, porque nunca había visto una serie china."
+    },
+    {
+     "s": "¿Qué hace desde entonces?",
+     "a": "Lleva un cuaderno en el que apunta las palabras en chino que aprende."
+    },
+    {
+     "s": "¿Qué hizo el verano pasado?",
+     "a": "Se apuntó a un curso de chino en el Instituto Confucio de su ciudad."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "请写一篇短文,讲述一部改变了你某个习惯或兴趣的作品(剧、电影、书或歌曲),内容包括:<br>(1) 你是如何接触到它的;<br>(2) 当时的情况和你的感受;<br>(3) 从那以后发生的变化。<br>请正确使用简单过去时、过去未完成时、过去完成时,以及 llevar / hace / desde 的时间表达。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "La serie que lo cambió todo",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "简单过去时 vs 过去未完成时",
+   "q": "1、2、7、9、10、13、14、16、17、19、20、21、22、23",
+   "r": "简单过去时：完整、一次性的事件；未完成时：背景、描写、习惯、同时进行。",
+   "l": []
+  },
+  {
+   "t": "过去完成时",
+   "q": "3、8、15、18、43、46",
+   "r": "表示发生在另一过去动作之前的动作。",
+   "l": []
+  },
+  {
+   "t": "时间表达",
+   "q": "4、5、6、11、12、25、44、47、48、50",
+   "r": "hace + 时间 + que；llevar + 时间 + 副动词；desde (que)；过去语境中用 hacía / llevaba。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la infancia",
+   "n.f.",
+   "童年"
+  ],
+  [
+   "taquillero, -a",
+   "adj.",
+   "票房高的"
+  ],
+  [
+   "dar vida a",
+   "短语",
+   "饰演"
+  ],
+  [
+   "consagrar",
+   "v.",
+   "使成名"
+  ],
+  [
+   "el bucle temporal",
+   "n.m.",
+   "时间循环"
+  ],
+  [
+   "la pista",
+   "n.f.",
+   "线索"
+  ],
+  [
+   "reiniciarse",
+   "v.",
+   "重启"
+  ],
+  [
+   "la estética",
+   "n.f.",
+   "美学风格"
+  ],
+  [
+   "el teléfono con tapa",
+   "n.m.",
+   "翻盖手机"
+  ],
+  [
+   "coincidir",
+   "v.",
+   "同时出现；合作"
+  ],
+  [
+   "nostálgico, -a",
+   "adj.",
+   "怀旧的"
+  ],
+  [
+   "la faceta",
+   "n.f.",
+   "方面，侧面"
+  ],
+  [
+   "de un tirón",
+   "短语",
+   "一口气"
+  ],
+  [
+   "el rodaje",
+   "n.m.",
+   "拍摄"
+  ],
+  [
+   "soler",
+   "v.",
+   "惯常"
+  ],
+  [
+   "apuntarse a",
+   "v.",
+   "报名参加"
+  ]
+ ],
+ "ver": 2,
+ "les": 1,
+ "li": 3
+}

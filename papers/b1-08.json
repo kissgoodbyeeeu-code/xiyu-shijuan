@@ -1,0 +1,994 @@
+{
+ "id": "b1-08",
+ "level": "B1",
+ "no": 11,
+ "title": "CORTIS：从新人到大赏",
+ "theme": "男团",
+ "focus": "转述引语（基础）",
+ "minutes": 90,
+ "units": [
+  "b1-16",
+  "b1-11",
+  "b1-10",
+  "b1-09"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Martin dice: «Estamos muy contentos». → Martin dice que ___ muy contentos.",
+     "o": [
+      "estén",
+      "están",
+      "estaban",
+      "estamos"
+     ],
+     "a": 1,
+     "e": "现在时转述：人称变化 estamos → están。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "James dijo: «Escribimos las canciones juntos». → James dijo que ___ las canciones juntos.",
+     "o": [
+      "escribimos",
+      "escribirán",
+      "escriban",
+      "escribían"
+     ],
+     "a": 3,
+     "e": "过去时转述：现在时 → 未完成过去时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Dijeron: «Lanzaremos un álbum en abril». → Dijeron que ___ un álbum en abril.",
+     "o": [
+      "lanzarían",
+      "lanzaremos",
+      "lanzaran",
+      "lanzarán"
+     ],
+     "a": 0,
+     "e": "过去转述：将来时 → 条件式。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "El presentador me preguntó: «¿Eres fan de CORTIS?» → Me preguntó ___ fan de CORTIS.",
+     "o": [
+      "si soy",
+      "que era",
+      "si era",
+      "qué era"
+     ],
+     "a": 2,
+     "e": "一般疑问句转述用 si，时态后移：si era。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Mi amiga me preguntó: «¿Dónde compraste el álbum?» → Me preguntó dónde ___ el álbum.",
+     "o": [
+      "compraba",
+      "compraste",
+      "había comprado",
+      "compre"
+     ],
+     "a": 2,
+     "e": "简单过去时 → 过去完成时（也可保留简单过去时，这里选规范答案）。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Mi madre me dijo: «Haz los deberes». → Mi madre me dijo que ___ los deberes.",
+     "o": [
+      "haré",
+      "haz",
+      "hago",
+      "hiciera"
+     ],
+     "a": 3,
+     "e": "命令式转述：que + 虚拟式（过去转述用虚拟式过去时）。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Keonho dice: «Me gusta bailar». → Keonho dice que le ___ bailar.",
+     "o": [
+      "guste",
+      "gustaba",
+      "gustaría",
+      "gusta"
+     ],
+     "a": 3,
+     "e": "现在时转述，时态不变，代词 me → le。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Dijo: «Ayer actuamos en Los Ángeles». → Dijo que el día anterior ___ en Los Ángeles.",
+     "o": [
+      "actuarán",
+      "actuamos",
+      "habían actuado",
+      "actúan"
+     ],
+     "a": 2,
+     "e": "ayer → el día anterior；简单过去时 → 过去完成时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "«Aquí hay mucha gente», dijo. → Dijo que ___ había mucha gente.",
+     "o": [
+      "ahí mismo",
+      "acá",
+      "aquí",
+      "allí"
+     ],
+     "a": 3,
+     "e": "地点状语变化：aquí → allí。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "«Mañana grabamos el vídeo», dijeron. → Dijeron que ___ grababan el vídeo.",
+     "o": [
+      "al día siguiente",
+      "ayer",
+      "hoy",
+      "mañana"
+     ],
+     "a": 0,
+     "e": "mañana → al día siguiente。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Seonghyeon me pidió: «Ven al concierto». → Me pidió que ___ al concierto.",
+     "o": [
+      "ven",
+      "fuera",
+      "iba",
+      "iré"
+     ],
+     "a": 1,
+     "e": "请求转述：que + 虚拟式过去时；venir 在转述中常变为 ir。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Le pregunté: «¿Cuándo empieza la gira?» → Le pregunté cuándo ___ la gira.",
+     "o": [
+      "empezará",
+      "empieza ya",
+      "empezaba",
+      "empiece"
+     ],
+     "a": 2,
+     "e": "特殊疑问句转述：疑问词保留，时态后移。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "«Este premio es para vosotros», dijeron a los fans. → Dijeron que ___ premio era para ellos.",
+     "o": [
+      "esto",
+      "ese",
+      "este",
+      "aquel mismo"
+     ],
+     "a": 1,
+     "e": "指示词变化：este → ese / aquel。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Juhoon comentó que ___ un año muy intenso.",
+     "o": [
+      "sea",
+      "había sido",
+      "será",
+      "ha sido ya"
+     ],
+     "a": 1,
+     "e": "过去转述：现在完成时 → 过去完成时。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Nos aseguraron que nunca ___ ese momento.",
+     "o": [
+      "olvidan",
+      "olviden",
+      "olvidarían",
+      "olvidarán"
+     ],
+     "a": 2,
+     "e": "过去转述：将来时 → 条件式。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "CORTIS es un grupo de cinco chicos de BigHit Music: Martin, James, Juhoon, Seonghyeon y Keonho. Debutaron en agosto de 2025 y desde el principio se presentaron como un «equipo de jóvenes creadores»: ellos mismos escriben la letra, componen la música y crean las coreografías.",
+    "En marzo de 2026 ganaron el premio a Mejor Artista Nuevo de K-pop en los iHeartRadio Music Awards, su primer premio en Estados Unidos. En un vídeo, los chicos dijeron que {0} muy orgullosos y que nunca lo {1}. También explicaron que, como dice su nombre, «Color Outside the Lines», {2} seguir rompiendo las reglas.",
+    "En abril {3} su segundo mini álbum, «GREENGREEN», con la canción principal «REDRED». En julio, solo once meses después de su debut, recibieron su primer gran premio en Corea. Los miembros comentaron que todavía no {4} ni un año desde su debut y que se sentían muy felices.",
+    "En diciembre, en los Asia Artist Awards, celebrados en Kaohsiung, volvieron a ganar. Dijeron que {5} un premio con mucho significado y prometieron que {6} avanzando sin descanso.",
+    "Mi primo, que es un gran fan, me contó que {7} la ceremonia en directo a las tres de la mañana. Me dijo que {8} llorado de emoción y me pidió que {9} el álbum. ¡Ahora lo escucho todos los días!"
+   ],
+   "items": [
+    {
+     "o": [
+      "estaban",
+      "estuvieran",
+      "estamos",
+      "están"
+     ],
+     "a": 0,
+     "e": "dijeron que + 未完成过去时：estaban（原话 estamos）。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "olvidarían",
+      "olvidarán",
+      "olvidaran",
+      "olvidan"
+     ],
+     "a": 0,
+     "e": "原话将来时 → 条件式。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "querían",
+      "quisieran",
+      "quieren",
+      "queremos"
+     ],
+     "a": 0,
+     "e": "原话 queremos → querían。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "lanzaran",
+      "lanzaban",
+      "lanzaron",
+      "lanzarían"
+     ],
+     "a": 2,
+     "e": "叙述过去事件：简单过去时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "ha pasado",
+      "pase",
+      "pasó",
+      "había pasado"
+     ],
+     "a": 3,
+     "e": "原话 no ha pasado → 过去完成时 no había pasado。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "era",
+      "será",
+      "es",
+      "sea"
+     ],
+     "a": 0,
+     "e": "原话 es → era。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "siguen",
+      "seguirán",
+      "sigan",
+      "seguirían"
+     ],
+     "a": 3,
+     "e": "承诺：将来时 → 条件式。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "ha visto",
+      "había visto",
+      "veía",
+      "vea"
+     ],
+     "a": 1,
+     "e": "原话 vi → había visto。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "había",
+      "haya",
+      "hubo",
+      "ha"
+     ],
+     "a": 0,
+     "e": "原话 he llorado → había llorado。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "escuchaba",
+      "escuchara",
+      "escucho",
+      "escucharé"
+     ],
+     "a": 1,
+     "e": "请求转述：que + 虚拟式过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "颁奖典礼",
+     "imgQuery": "award ceremony trophy stage",
+     "body": [
+      "Pocos grupos han tenido un primer año como el de CORTIS. En 2025 ganaron numerosos premios a mejor artista nuevo, en Corea y en el extranjero, y los medios empezaron a llamarlos «súper novatos».",
+      "En 2026, su segundo mini álbum, «GREENGREEN», con la canción «REDRED», los convirtió en uno de los grupos más importantes del año. En julio recibieron en Seúl el premio a Grabación del Año, y a finales de noviembre ya habían ganado cuatro grandes premios, entre ellos el de los MAMA Awards.",
+      "Los miembros explicaron que estos premios tenían un significado especial porque habían escrito las canciones ellos mismos."
+     ],
+     "items": [
+      {
+       "s": "¿Cómo llamaban los medios a CORTIS en 2025?",
+       "o": [
+        "«Grupo virtual».",
+        "«Reyes del pop».",
+        "«Leyendas».",
+        "«Súper novatos»."
+       ],
+       "a": 3,
+       "e": "第一段。",
+       "ev": "los medios empezaron a llamarlos «súper novatos»",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué canción acompañaba a «GREENGREEN»?",
+       "o": [
+        "«APT.».",
+        "«Bang Bang».",
+        "«Whiplash».",
+        "«REDRED»."
+       ],
+       "a": 3,
+       "e": "第二段。",
+       "ev": "con la canción «REDRED»",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Cuántos grandes premios habían ganado a finales de noviembre?",
+       "o": [
+        "Cuatro.",
+        "Uno.",
+        "Dos.",
+        "Diez."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "ya habían ganado cuatro grandes premios",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "¿Por qué los premios eran especiales para ellos?",
+       "o": [
+        "Porque eran de oro.",
+        "Porque eran los primeros de BigHit.",
+        "Porque los votaron sus padres.",
+        "Porque habían escrito las canciones ellos mismos."
+       ],
+       "a": 3,
+       "e": "第三段。",
+       "ev": "porque habían escrito las canciones ellos mismos",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "采访笔记",
+     "imgQuery": "interview notebook microphone",
+     "body": [
+      "Entrevista a Lucía, 17 años, presidenta del club de fans de CORTIS en Sevilla.",
+      "Le preguntamos cuándo había descubierto al grupo. Nos contó que lo había visto por primera vez en un vídeo de baile en 2025 y que se había quedado impresionada porque los chicos creaban sus propias coreografías.",
+      "También le preguntamos qué hacía el club. Nos explicó que se reunían una vez al mes, que organizaban concursos de baile y que traducían al español las entrevistas del grupo. Al final, nos dijo que su sueño era ver a CORTIS en Sevilla y nos pidió que escribiéramos sobre el club para encontrar nuevos miembros.",
+      "<span style=\"float:right\">（虚构采访）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Quién es Lucía?",
+       "o": [
+        "Una periodista.",
+        "La presidenta de un club de fans.",
+        "Una bailarina de CORTIS.",
+        "Una profesora."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "presidenta del club de fans de CORTIS en Sevilla",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿Por qué se quedó impresionada?",
+       "o": [
+        "Porque eran muy jóvenes.",
+        "Porque cantaban en español.",
+        "Porque creaban sus propias coreografías.",
+        "Porque vivían en Sevilla."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "porque los chicos creaban sus propias coreografías",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué hace el club?",
+       "o": [
+        "Organiza concursos y traduce entrevistas.",
+        "Graba canciones.",
+        "Vende álbumes.",
+        "Viaja a Corea cada mes."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "organizaban concursos de baile y que traducían al español las entrevistas",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué pidió Lucía al final?",
+       "o": [
+        "Que escribieran sobre el club.",
+        "Entradas.",
+        "Dinero.",
+        "Una foto."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "nos pidió que escribiéramos sobre el club",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "传话游戏",
+     "imgQuery": "whisper game friends",
+     "body": [
+      "¿Has jugado alguna vez al «teléfono roto»? Un grupo de personas se sienta en fila. La primera le dice una frase al oído a la segunda, esta a la tercera, y así sucesivamente. Al final, la última persona dice en voz alta lo que ha oído.",
+      "Casi siempre la frase final es muy diferente de la original. Los lingüistas dicen que este juego demuestra algo importante: cuando repetimos lo que otros han dicho, cambiamos detalles sin darnos cuenta.",
+      "Por eso los periodistas tienen una regla de oro: comprobar siempre la fuente original. En la era de las redes sociales, donde una noticia se comparte millones de veces, esta regla es más necesaria que nunca."
+     ],
+     "items": [
+      {
+       "s": "¿Cómo se juega al «teléfono roto»?",
+       "o": [
+        "Se escribe una carta.",
+        "Se pasa una frase al oído de persona en persona.",
+        "Se canta una canción.",
+        "Se llama por teléfono."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "La primera le dice una frase al oído a la segunda",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué pasa casi siempre al final?",
+       "o": [
+        "La frase es igual.",
+        "La frase es muy diferente.",
+        "Gana la primera persona.",
+        "Nadie habla."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "la frase final es muy diferente de la original",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "Según los lingüistas, ¿qué demuestra el juego?",
+       "o": [
+        "Que oímos mal siempre.",
+        "Que el juego es aburrido.",
+        "Que cambiamos detalles sin darnos cuenta.",
+        "Que mentimos a propósito."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "cambiamos detalles sin darnos cuenta",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Cuál es la «regla de oro» de los periodistas?",
+       "o": [
+        "Escribir rápido.",
+        "Publicar en redes.",
+        "Comprobar siempre la fuente original.",
+        "Usar muchas fotos."
+       ],
+       "a": 2,
+       "e": "第三段。",
+       "ev": "comprobar siempre la fuente original",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Ayer entrevisté a mi abuela para un trabajo del instituto sobre la música de su juventud. {0}",
+    "Le pregunté qué música escuchaba a mi edad. {1} Me explicó que entonces no había internet y que las canciones se escuchaban en la radio.",
+    "Después le pregunté si había ido a algún concierto. {2} Me contó que había ahorrado durante tres meses para comprar la entrada.",
+    "Al final, le pregunté qué pensaba del K-pop. {3} Dijo que le parecía muy energético, aunque no entendía la letra.",
+    "Cuando terminamos, me pidió que le enseñara una canción de CORTIS. {4} ¡Creo que ya tengo una nueva fan en casa!"
+   ],
+   "options": [
+    "Nunca pensé que fuera a aprender tantas cosas en una hora.",
+    "Me respondió que le encantaban los grupos de pop de los años setenta.",
+    "Me dijo que sí, que había visto a su cantante favorito en 1978.",
+    "Le dije que no me gustaba la música.",
+    "Se rio y me dijo que lo había descubierto gracias a mí.",
+    "Mi abuela nunca ha salido de su pueblo.",
+    "Al día siguiente me dijo que se había aprendido el estribillo."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "总起：采访很有收获。"
+    },
+    {
+     "a": 1,
+     "e": "回答“听什么音乐”。"
+    },
+    {
+     "a": 2,
+     "e": "回答“是否看过演唱会”。"
+    },
+    {
+     "a": 4,
+     "e": "回答“怎么看 K-pop”。"
+    },
+    {
+     "a": 6,
+     "e": "与“教她一首歌”呼应。"
+    }
+   ],
+   "p": [
+    0,
+    1,
+    2,
+    6,
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "decir",
+    "preguntar",
+    "pedir",
+    "contestar",
+    "explicar",
+    "prometer",
+    "contar",
+    "querer",
+    "estar",
+    "ir"
+   ],
+   "items": [
+    {
+     "s": "El profesor nos ___ que el examen sería el lunes.",
+     "a": [
+      "dijo"
+     ]
+    },
+    {
+     "s": "Mi hermano me ___ si quería ir al cine.",
+     "a": [
+      "preguntó"
+     ]
+    },
+    {
+     "s": "Ana nos ___ que la ayudáramos con la mudanza.",
+     "a": [
+      "pidió"
+     ]
+    },
+    {
+     "s": "Le pregunté por qué llegaba tarde y me ___ que había perdido el autobús.",
+     "a": [
+      "contestó",
+      "dijo",
+      "explicó"
+     ]
+    },
+    {
+     "s": "Los chicos ___ a sus fans que volverían pronto.",
+     "a": [
+      "prometieron"
+     ]
+    },
+    {
+     "s": "Mi madre me ___ que de joven había vivido en Londres.",
+     "a": [
+      "contó",
+      "dijo"
+     ]
+    },
+    {
+     "s": "Me dijo que ___ muy cansada y que se iba a dormir.",
+     "a": [
+      "estaba"
+     ]
+    },
+    {
+     "s": "Dijeron que ___ a llegar tarde por el tráfico.",
+     "a": [
+      "iban"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Mi hermana trabaja como intérprete en eventos de K-pop en España. El mes pasado acompañó a un grupo coreano durante su visita a Madrid.",
+    "Me contó que el primer día estaba muy nerviosa porque tenía que traducir una rueda de prensa en directo. Un periodista le preguntó al líder del grupo qué opinaba de la comida española y él contestó que la tortilla de patatas era «el mejor descubrimiento del viaje».",
+    "Al final, los chicos le dijeron que había hecho un trabajo excelente y le prometieron que la invitarían a su próximo concierto en Seúl. Mi hermana dice que fue el mejor día de su carrera.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿En qué trabaja la hermana del narrador?",
+     "a": "Es intérprete en eventos de K-pop."
+    },
+    {
+     "s": "¿Por qué estaba nerviosa el primer día?",
+     "a": "Porque tenía que traducir una rueda de prensa en directo."
+    },
+    {
+     "s": "¿Qué contestó el líder sobre la comida española?",
+     "a": "Que la tortilla de patatas era el mejor descubrimiento del viaje."
+    },
+    {
+     "s": "¿Qué le prometieron los chicos?",
+     "a": "Que la invitarían a su próximo concierto en Seúl."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "上周你和一位朋友(或家人)聊了关于偶像、梦想或未来的话题。请用西班牙语转述这次谈话,内容包括:<br>(1) 你们在哪里、什么时候聊的;<br>(2) 他/她说了什么、问了你什么(至少四句转述);<br>(3) 你从这次谈话中得到的感受。<br>请正确使用转述引语:dijo que…, me preguntó si…, me pidió que…<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "La semana pasada hablé con…",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "转述的时态变化",
+   "q": "1–3、5、8、14、15、16–26、49–50",
+   "r": "主句现在时：时态不变；主句过去时：现在→未完成过去时，简单过去/现在完成→过去完成，将来→条件式。",
+   "l": []
+  },
+  {
+   "t": "疑问句的转述",
+   "q": "4、5、12、44",
+   "r": "一般疑问句用 si；特殊疑问句保留疑问词：Me preguntó si era fan / dónde lo había comprado。",
+   "l": []
+  },
+  {
+   "t": "命令和请求的转述",
+   "q": "6、11、25、45",
+   "r": "decir / pedir que + 虚拟式（过去转述用虚拟式过去时：que hiciera, que fuera）。",
+   "l": []
+  },
+  {
+   "t": "人称与时间地点的变化",
+   "q": "7、9、10、13",
+   "r": "me → le，aquí → allí，este → ese，mañana → al día siguiente，ayer → el día anterior。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el creador",
+   "n.m.",
+   "创作者",
+   "Un equipo de jóvenes creadores."
+  ],
+  [
+   "componer",
+   "v.",
+   "作曲",
+   "Componen la música."
+  ],
+  [
+   "orgulloso, -a",
+   "adj.",
+   "自豪的",
+   "Estaban muy orgullosos."
+  ],
+  [
+   "romper las reglas",
+   "短语",
+   "打破规则",
+   "Quieren romper las reglas."
+  ],
+  [
+   "el gran premio",
+   "n.m.",
+   "大赏",
+   "Su primer gran premio."
+  ],
+  [
+   "el novato",
+   "n.m.",
+   "新人",
+   "Los llamaban súper novatos."
+  ],
+  [
+   "avanzar",
+   "v.",
+   "前进",
+   "Seguirían avanzando."
+  ],
+  [
+   "la ceremonia",
+   "n.f.",
+   "典礼",
+   "Vio la ceremonia en directo."
+  ],
+  [
+   "la presidenta",
+   "n.f.",
+   "会长；主席",
+   "La presidenta del club."
+  ],
+  [
+   "al oído",
+   "短语",
+   "附耳",
+   "Le dice una frase al oído."
+  ],
+  [
+   "darse cuenta",
+   "短语",
+   "意识到",
+   "Sin darnos cuenta."
+  ],
+  [
+   "la fuente",
+   "n.f.",
+   "来源；喷泉",
+   "Comprobar la fuente original."
+  ],
+  [
+   "la rueda de prensa",
+   "n.f.",
+   "新闻发布会",
+   "Traducir una rueda de prensa."
+  ],
+  [
+   "el estribillo",
+   "n.m.",
+   "副歌",
+   "Se aprendió el estribillo."
+  ]
+ ],
+ "ver": 2,
+ "les": 4,
+ "li": 2
+}

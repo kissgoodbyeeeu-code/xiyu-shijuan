@@ -1,0 +1,637 @@
+{
+ "id": "a1-09",
+ "level": "A1",
+ "no": 14,
+ "title": "CORTIS 的计划",
+ "theme": "男团",
+ "focus": "近将来时与情态表达",
+ "minutes": 50,
+ "units": [
+  "a1-11",
+  "a1-09",
+  "a1-10",
+  "a1-08"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Mañana yo ___ a ver un concierto de CORTIS.",
+     "o": [
+      "vamos",
+      "va",
+      "vas",
+      "voy"
+     ],
+     "a": 3,
+     "e": "yo → voy a + 原形。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "¿Qué ___ a hacer tú este fin de semana?",
+     "o": [
+      "vas",
+      "van",
+      "voy",
+      "va"
+     ],
+     "a": 0,
+     "e": "tú → vas。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Los chicos van ___ grabar un vídeo.",
+     "o": [
+      "de",
+      "—",
+      "a",
+      "en"
+     ],
+     "a": 2,
+     "e": "ir a + 原形，不能漏 a。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Para el examen ___ que estudiar mucho.",
+     "o": [
+      "voy",
+      "quiero",
+      "tengo",
+      "puedo"
+     ],
+     "a": 2,
+     "e": "tener que = 必须。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Nosotros ___ ir a Seúl en verano.",
+     "o": [
+      "quieremos",
+      "quieren",
+      "queremos",
+      "quiero"
+     ],
+     "a": 2,
+     "e": "querer，nosotros 不变：queremos。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "¿___ (yo) pasar? —Sí, claro.",
+     "o": [
+      "Puedo",
+      "Pueden",
+      "Podo",
+      "Puede"
+     ],
+     "a": 0,
+     "e": "poder：puedo。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Para entrar al concierto ___ que llevar la entrada.",
+     "o": [
+      "está",
+      "tiene",
+      "es",
+      "hay"
+     ],
+     "a": 3,
+     "e": "hay que + 原形 = 大家都要。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Esta tarde mis amigos y yo ___ a bailar.",
+     "o": [
+      "vais",
+      "vamos",
+      "van",
+      "voy"
+     ],
+     "a": 1,
+     "e": "nosotros → vamos a。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "—¿Vas a venir? —No, no ___ venir, estoy enfermo.",
+     "o": [
+      "tengo",
+      "quiero ir",
+      "puedo",
+      "voy"
+     ],
+     "a": 2,
+     "e": "因为生病“不能来”：no puedo venir。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Martin ___ que practicar todos los días.",
+     "o": [
+      "tengo",
+      "tiene",
+      "hay",
+      "tienen"
+     ],
+     "a": 1,
+     "e": "él → tiene que。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "CORTIS es un grupo de cinco chicos de BigHit Music. Ellos no solo cantan: también escriben canciones y {0} sus propias coreografías.",
+    "Este sábado el grupo {1} a tener un evento con fans en Seúl. Mi prima vive allí y va a ir. Antes del evento, ella {2} que hacer cola durante muchas horas.",
+    "Yo no {3} ir porque estoy en España, pero voy a {4} el evento en directo por internet. Mi amiga Clara {5} a venir a mi casa. Vamos a {6} palomitas y vamos a cantar todas las canciones. ¡Va a {7} una noche genial!"
+   ],
+   "items": [
+    {
+     "o": [
+      "creo",
+      "crean",
+      "crea",
+      "creamos"
+     ],
+     "a": 1,
+     "e": "ellos → crean。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "vamos",
+      "van",
+      "voy",
+      "va"
+     ],
+     "a": 3,
+     "e": "el grupo（单数）→ va a。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "tiene",
+      "va",
+      "hay",
+      "puede"
+     ],
+     "a": 0,
+     "e": "tener que = 必须。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "podo",
+      "puede",
+      "puedes",
+      "puedo"
+     ],
+     "a": 3,
+     "e": "no puedo ir。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "visto",
+      "viendo",
+      "veo",
+      "ver"
+     ],
+     "a": 3,
+     "e": "voy a + 原形。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "viene",
+      "puede",
+      "va",
+      "tiene"
+     ],
+     "a": 2,
+     "e": "va a venir。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "comido",
+      "comer",
+      "come",
+      "comemos"
+     ],
+     "a": 1,
+     "e": "vamos a + 原形。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "ser",
+      "es",
+      "hay",
+      "estar"
+     ],
+     "a": 0,
+     "e": "va a ser una noche…",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "创作工作室",
+     "imgQuery": "music studio young creators",
+     "body": [
+      "CORTIS debuta en 2025 con BigHit Music, la agencia de BTS. Tiene cinco miembros: Martin, James, Juhoon, Seonghyeon y Keonho.",
+      "El nombre CORTIS viene de «Color Outside the Lines». Los chicos dicen que quieren pensar con libertad. Por eso escriben su música, crean sus bailes y ayudan con sus vídeos.",
+      "Su primer álbum tiene mucho éxito en Corea, en Japón y en Estados Unidos."
+     ],
+     "items": [
+      {
+       "s": "¿Cuántos miembros tiene CORTIS?",
+       "o": [
+        "Cinco.",
+        "Siete.",
+        "Seis.",
+        "Cuatro."
+       ],
+       "a": 0,
+       "e": "Tiene cinco miembros。",
+       "ev": "Tiene cinco miembros",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿De qué agencia es el grupo?",
+       "o": [
+        "De YG.",
+        "De BigHit Music.",
+        "De JYP.",
+        "De SM."
+       ],
+       "a": 1,
+       "e": "con BigHit Music。",
+       "ev": "con BigHit Music",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué quieren los chicos?",
+       "o": [
+        "Dejar la música.",
+        "Vivir en Japón.",
+        "Pensar con libertad.",
+        "Ser actores."
+       ],
+       "a": 2,
+       "e": "quieren pensar con libertad。",
+       "ev": "quieren pensar con libertad",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "¿Dónde tiene éxito su primer álbum?",
+       "o": [
+        "En China.",
+        "En Corea, Japón y Estados Unidos.",
+        "Solo en Corea.",
+        "En España."
+       ],
+       "a": 1,
+       "e": "en Corea, en Japón y en Estados Unidos。",
+       "ev": "en Corea, en Japón y en Estados Unidos",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "假期计划",
+     "imgQuery": "summer holiday plan calendar",
+     "body": [
+      "Mis planes para el verano: en julio voy a ir a la playa con mi familia. Vamos a estar diez días en Málaga.",
+      "En agosto voy a hacer un curso de baile K-pop en Madrid. Tengo que ahorrar dinero para el curso, porque cuesta 150 euros. Por eso voy a trabajar dos semanas en la tienda de mi tío.",
+      "También quiero leer tres libros y aprender a cocinar. ¡Va a ser un verano perfecto!",
+      "<span style=\"float:right\">（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Adónde va a ir en julio?",
+       "o": [
+        "A Corea.",
+        "A Madrid.",
+        "A la montaña.",
+        "A la playa, en Málaga."
+       ],
+       "a": 3,
+       "e": "voy a ir a la playa … Málaga。",
+       "ev": "en Málaga",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué va a hacer en agosto?",
+       "o": [
+        "Un curso de baile.",
+        "Nada.",
+        "Un viaje.",
+        "Un curso de inglés."
+       ],
+       "a": 0,
+       "e": "voy a hacer un curso de baile K-pop。",
+       "ev": "voy a hacer un curso de baile K-pop",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Cuánto cuesta el curso?",
+       "o": [
+        "150 euros.",
+        "200 euros.",
+        "100 euros.",
+        "50 euros."
+       ],
+       "a": 0,
+       "e": "cuesta 150 euros。",
+       "ev": "cuesta 150 euros",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Para qué va a trabajar en la tienda de su tío?",
+       "o": [
+        "Para aprender a cocinar.",
+        "Para ahorrar dinero para el curso.",
+        "Porque le gusta.",
+        "Para comprar libros."
+       ],
+       "a": 1,
+       "e": "Tengo que ahorrar dinero para el curso … Por eso voy a trabajar。",
+       "ev": "Tengo que ahorrar dinero para el curso",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Este fin de semana {0} a hacer muchas cosas. El sábado por la mañana tengo {1} estudiar matemáticas, porque el lunes hay examen.",
+    "Por la tarde voy a ir al cine con mis amigos. {2} ver una película coreana. El domingo mi familia y yo {3} a comer en casa de mis abuelos. Después {4} que hacer los deberes. ¡No {5} descansar mucho!"
+   ],
+   "words": [
+    "voy",
+    "que",
+    "Queremos",
+    "vamos",
+    "tengo",
+    "puedo"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍你这个周末或假期的计划,内容包括:<br>(1) 你打算去哪里、做什么;<br>(2) 你必须做的事;<br>(3) 你想做的事。<br>请使用 ir a + 原形、tener que 和 querer / poder。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Mis planes",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "ir a + 原形",
+   "q": "1、2、3、8、12、15、16、17、18、27、30",
+   "r": "表示打算、将要：voy a ver, va a ser；不能漏掉 a。",
+   "l": []
+  },
+  {
+   "t": "tener que / hay que",
+   "q": "4、7、10、13、28、31",
+   "r": "tener que = 某人必须；hay que = 大家都应该。",
+   "l": []
+  },
+  {
+   "t": "querer / poder + 原形",
+   "q": "5、6、9、14、29、32",
+   "r": "querer 想，poder 能：quiero ir, no puedo venir。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "crear",
+   "v.",
+   "创造",
+   "Crean sus coreografías."
+  ],
+  [
+   "propio, -a",
+   "adj.",
+   "自己的",
+   "Sus propias canciones."
+  ],
+  [
+   "el evento",
+   "n.m.",
+   "活动",
+   "Va a tener un evento."
+  ],
+  [
+   "en directo",
+   "短语",
+   "直播，现场",
+   "Lo veo en directo."
+  ],
+  [
+   "la libertad",
+   "n.f.",
+   "自由",
+   "Piensan con libertad."
+  ],
+  [
+   "el plan",
+   "n.m.",
+   "计划",
+   "Mis planes para el verano."
+  ],
+  [
+   "el curso",
+   "n.m.",
+   "课程",
+   "Voy a hacer un curso."
+  ],
+  [
+   "ahorrar",
+   "v.",
+   "存钱",
+   "Tengo que ahorrar."
+  ],
+  [
+   "costar",
+   "v.",
+   "花费",
+   "Cuesta 150 euros."
+  ],
+  [
+   "descansar",
+   "v.",
+   "休息",
+   "No puedo descansar."
+  ],
+  [
+   "el tío",
+   "n.m.",
+   "叔叔，舅舅",
+   "Trabajo en la tienda de mi tío."
+  ],
+  [
+   "perfecto, -a",
+   "adj.",
+   "完美的",
+   "¡Va a ser perfecto!"
+  ]
+ ],
+ "ver": 2,
+ "les": 5,
+ "li": 2
+}

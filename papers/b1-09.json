@@ -1,0 +1,993 @@
+{
+ "id": "b1-09",
+ "level": "B1",
+ "no": 12,
+ "title": "NMIXX：在马德里开场的世界巡演",
+ "theme": "女团",
+ "focus": "时间从句中的虚拟式（cuando, en cuanto, hasta que, antes de que）",
+ "minutes": 90,
+ "units": [
+  "b1-16",
+  "b1-11",
+  "b1-10",
+  "b1-09"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Cuando NMIXX ___ a Madrid, iremos a verlas.",
+     "o": [
+      "vendrá",
+      "vino",
+      "viene",
+      "venga"
+     ],
+     "a": 3,
+     "e": "cuando 指将来：cuando + 虚拟式现在时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Cuando NMIXX ___ a Madrid en 2026, fuimos a verlas.",
+     "o": [
+      "vino",
+      "venga",
+      "vendrá",
+      "viniera"
+     ],
+     "a": 0,
+     "e": "cuando 指过去已发生的事：陈述式。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Siempre que ___ «Blue Valentine», me pongo a bailar.",
+     "o": [
+      "escucharé",
+      "escucho",
+      "escuche",
+      "escuchara"
+     ],
+     "a": 1,
+     "e": "习惯性动作：陈述式现在时。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "En cuanto ___ las entradas, te aviso.",
+     "o": [
+      "salgan",
+      "salen",
+      "salieron",
+      "saldrán"
+     ],
+     "a": 0,
+     "e": "en cuanto 指将来 + 虚拟式。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "No me iré hasta que me ___ un autógrafo.",
+     "o": [
+      "firmaron",
+      "firman",
+      "firmarán",
+      "firmen"
+     ],
+     "a": 3,
+     "e": "hasta que 指将来 + 虚拟式。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Tenemos que llegar antes de que ___ las puertas.",
+     "o": [
+      "abrieron",
+      "abren",
+      "abrirán",
+      "abran"
+     ],
+     "a": 3,
+     "e": "antes de que 永远 + 虚拟式。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Lávate las manos antes de ___.",
+     "o": [
+      "comes",
+      "comas",
+      "comer",
+      "comerás"
+     ],
+     "a": 2,
+     "e": "主语相同：antes de + 原形。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Después de que ___ el concierto, cenaremos juntas.",
+     "o": [
+      "terminará",
+      "terminó",
+      "termine",
+      "termina"
+     ],
+     "a": 2,
+     "e": "después de que 指将来 + 虚拟式。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "Mientras ___ (tú) aquí, puedes usar mi cuarto.",
+     "o": [
+      "estás",
+      "estuviste",
+      "estés",
+      "estarás"
+     ],
+     "a": 2,
+     "e": "mientras 指将来的一段时间 + 虚拟式。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Cuando ___ mayor, quiero ser bailarina.",
+     "o": [
+      "soy",
+      "fuera",
+      "seré",
+      "sea"
+     ],
+     "a": 3,
+     "e": "cuando 指将来 + 虚拟式：cuando sea mayor。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Te llamaré tan pronto como ___ a casa.",
+     "o": [
+      "llegaré",
+      "llego",
+      "llegue",
+      "llegué"
+     ],
+     "a": 2,
+     "e": "tan pronto como 指将来 + 虚拟式。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Cuando era pequeña, siempre ___ con mis primas.",
+     "o": [
+      "baile",
+      "bailaré",
+      "bailara",
+      "bailaba"
+     ],
+     "a": 3,
+     "e": "过去习惯：未完成过去时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Esperaremos aquí hasta que ___ (vosotros).",
+     "o": [
+      "volváis",
+      "volvisteis",
+      "volveréis",
+      "volvéis"
+     ],
+     "a": 0,
+     "e": "hasta que 指将来 + 虚拟式：volváis。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "¿Qué harás cuando ___ el instituto?",
+     "o": [
+      "terminarás",
+      "termines",
+      "terminaste",
+      "terminas"
+     ],
+     "a": 1,
+     "e": "cuando 指将来 + 虚拟式。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Siempre ensayan hasta que ___ perfectas.",
+     "o": [
+      "saldrán",
+      "salen",
+      "salieron",
+      "salgan"
+     ],
+     "a": 1,
+     "e": "惯常事实（每次都这样）：陈述式。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "NMIXX es un grupo de chicas de JYP Entertainment. En octubre de 2025 publicaron su primer álbum completo, «Blue Valentine», y poco después anunciaron su primera gira mundial, «EPISODE 1: ZERO FRONTIER».",
+    "La gira comenzó en Incheon a finales de 2025. Después, en marzo de 2026, el grupo viajó a Europa, y el primer concierto europeo fue… ¡en Madrid! Mi amiga Carla y yo compramos las entradas en cuanto {0} a la venta.",
+    "El día del concierto llegamos al Palacio Vistalegre cuatro horas antes de que {1} las puertas. Mientras {2}, cantábamos y hacíamos fotos con otros fans. Cuando por fin {3}, el ambiente era increíble.",
+    "Al final del concierto, Carla me dijo: «Cuando {4} a España otra vez, quiero estar en primera fila». Yo le contesté que, en cuanto {5} la fecha, {6} a ahorrar.",
+    "La gira terminó en noviembre de 2026, también en Incheon, con tres conciertos con todas las entradas vendidas. En total, NMIXX visitó diecisiete ciudades. Ahora, cada vez que {7} «Blue Valentine», recuerdo aquella noche. Y no pienso parar hasta que {8} verlas otra vez. ¡Ojalá {9} pronto!"
+   ],
+   "items": [
+    {
+     "o": [
+      "salieron",
+      "saldrán",
+      "salen",
+      "salgan"
+     ],
+     "a": 0,
+     "e": "过去已发生：en cuanto + 陈述式。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "abrieran",
+      "abrirán",
+      "abrieron",
+      "abren"
+     ],
+     "a": 0,
+     "e": "antes de que + 虚拟式（过去语境用虚拟式过去时）。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "esperáramos",
+      "esperábamos",
+      "esperemos",
+      "esperaremos"
+     ],
+     "a": 1,
+     "e": "过去同时进行的动作：未完成过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "entramos",
+      "entremos",
+      "entráramos",
+      "entraremos"
+     ],
+     "a": 0,
+     "e": "过去具体动作：陈述式简单过去时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "vuelvan",
+      "volvieron",
+      "vuelven",
+      "volverán"
+     ],
+     "a": 0,
+     "e": "cuando 指将来 + 虚拟式。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "anunciarán",
+      "anunciaron",
+      "anuncian",
+      "anunciaran"
+     ],
+     "a": 3,
+     "e": "过去转述中的将来：en cuanto + 虚拟式过去时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "empezaré",
+      "empiece",
+      "empezaría",
+      "empezaba"
+     ],
+     "a": 2,
+     "e": "转述中的将来：条件式。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "escuche",
+      "escucharé",
+      "escucho",
+      "escuchara"
+     ],
+     "a": 2,
+     "e": "cada vez que 表示习惯：陈述式。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "podré",
+      "puedo",
+      "pude",
+      "pueda"
+     ],
+     "a": 3,
+     "e": "hasta que 指将来 + 虚拟式。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "fue",
+      "es",
+      "será",
+      "sea"
+     ],
+     "a": 3,
+     "e": "Ojalá + 虚拟式。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "巡演地图",
+     "imgQuery": "world tour map pins",
+     "body": [
+      "La primera gira mundial de NMIXX, «EPISODE 1: ZERO FRONTIER», empezó con dos conciertos con las entradas agotadas en el Inspire Arena de Incheon, los días 29 y 30 de noviembre de 2025.",
+      "En marzo de 2026 el grupo hizo su primera gira por Europa, que comenzó en Madrid el 17 de marzo y continuó en ciudades como Ámsterdam, París y Fráncfort. Después vinieron Norteamérica y, en verano, Asia.",
+      "En total, la gira tuvo 21 conciertos en 17 ciudades. Terminó un año después de empezar, en el mismo lugar: el Inspire Arena, con tres conciertos de despedida."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde empezó la gira?",
+       "o": [
+        "En Incheon.",
+        "En París.",
+        "En Tokio.",
+        "En Madrid."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "en el Inspire Arena de Incheon",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué ciudad europea fue la primera?",
+       "o": [
+        "Ámsterdam.",
+        "París.",
+        "Madrid.",
+        "Londres."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "comenzó en Madrid el 17 de marzo",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿Cuántas ciudades visitó la gira?",
+       "o": [
+        "25.",
+        "21.",
+        "17.",
+        "12."
+       ],
+       "a": 2,
+       "e": "第三段：21 场，17 个城市。",
+       "ev": "21 conciertos en 17 ciudades",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué tiene de especial el final de la gira?",
+       "o": [
+        "Fue en un estadio de fútbol.",
+        "Fue en el mismo lugar donde empezó.",
+        "Fue gratis.",
+        "Fue en Madrid."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "en el mismo lugar: el Inspire Arena",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "粉丝排队",
+     "imgQuery": "fans queue outside arena",
+     "body": [
+      "Guía para tu primer concierto de K-pop: Antes de que llegue el día, comprueba bien la hora de apertura de puertas y cómo llegar al recinto. Cuando estés en la cola, sé amable con los demás: todos estáis allí por la misma razón.",
+      "Mientras esperas, puedes intercambiar «freebies» (pequeños regalos hechos por fans), pero no aceptes comida de desconocidos. Cuando entres, busca tu sitio sin correr.",
+      "Y lo más importante: cuando empiece el concierto, guarda un rato el móvil y disfruta con tus propios ojos. ¡Esos recuerdos son los que duran!",
+      "<span style=\"float:right\">（虚构指南）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué debes comprobar antes del día del concierto?",
+       "o": [
+        "La hora de apertura y cómo llegar.",
+        "La ropa de las artistas.",
+        "El precio del hotel.",
+        "El tiempo en Corea."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "comprueba bien la hora de apertura de puertas y cómo llegar",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué son los «freebies»?",
+       "o": [
+        "Entradas gratis.",
+        "Fotos firmadas.",
+        "Bebidas.",
+        "Pequeños regalos hechos por fans."
+       ],
+       "a": 3,
+       "e": "第二段括号中的解释。",
+       "ev": "pequeños regalos hechos por fans",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué no debes hacer?",
+       "o": [
+        "Aceptar comida de desconocidos.",
+        "Guardar el móvil.",
+        "Buscar tu sitio.",
+        "Ser amable."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "no aceptes comida de desconocidos",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué recomienda hacer cuando empiece el concierto?",
+       "o": [
+        "Grabar todo.",
+        "Guardar el móvil un rato y disfrutar.",
+        "Llamar a tus padres.",
+        "Salir a comprar."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "guarda un rato el móvil y disfruta con tus propios ojos",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "音乐排行",
+     "imgQuery": "music charts headphones",
+     "body": [
+      "Para muchos críticos, 2025 fue el mejor año de NMIXX. Su canción «Spinnin' on It» quedó en primer lugar en la lista de las mejores canciones de K-pop del año de la revista británica NME, y su primer álbum completo recibió muy buenas críticas.",
+      "El grupo es conocido por un estilo que su agencia llama «MIXX pop»: canciones que cambian de género varias veces en pocos minutos. Al principio, algunos oyentes pensaban que era demasiado extraño. Sin embargo, con el tiempo, muchos empezaron a valorar esa originalidad.",
+      "En octubre de 2026 publicaron su sexto mini álbum, «Strange Muse», y en diciembre de ese año debutaron oficialmente en Japón."
+     ],
+     "items": [
+      {
+       "s": "¿Qué consiguió «Spinnin' on It»?",
+       "o": [
+        "Un premio Grammy.",
+        "El primer lugar en la lista de NME.",
+        "Ser la canción más larga.",
+        "Nada."
+       ],
+       "a": 1,
+       "e": "第一段。",
+       "ev": "quedó en primer lugar en la lista … de la revista británica NME",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué es el «MIXX pop»?",
+       "o": [
+        "Canciones lentas.",
+        "Canciones que cambian de género varias veces.",
+        "Música clásica.",
+        "Canciones solo en inglés."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "canciones que cambian de género varias veces en pocos minutos",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué pensaban algunos oyentes al principio?",
+       "o": [
+        "Que era aburrido.",
+        "Que era antiguo.",
+        "Que era demasiado extraño.",
+        "Que era perfecto."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "algunos oyentes pensaban que era demasiado extraño",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué pasó en diciembre de 2026?",
+       "o": [
+        "Dejaron JYP.",
+        "Debutaron oficialmente en Japón.",
+        "Se separaron.",
+        "Ganaron un Oscar."
+       ],
+       "a": 1,
+       "e": "第三段。",
+       "ev": "en diciembre de ese año debutaron oficialmente en Japón",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Querida yo del futuro: Te escribo esta carta hoy, con dieciséis años, para que la leas cuando cumplas veinticinco. {0}",
+    "Espero que, cuando leas esto, sigas bailando. {1} No dejes que nadie te diga que es una pérdida de tiempo.",
+    "Cuando termines la universidad, no tengas miedo de viajar sola. {2}",
+    "Y antes de que se te olvide: llama a la abuela más a menudo. {3}",
+    "Por último, cuando te sientas triste, pon «Blue Valentine» y recuerda esta tarde. {4} Un abrazo enorme, yo."
+   ],
+   "options": [
+    "Mi profesora dice que es un buen ejercicio para conocerse mejor.",
+    "Ahora mismo es lo que más feliz me hace en el mundo.",
+    "Siempre has soñado con ver a NMIXX en Seúl.",
+    "Ella siempre ha creído en nosotras.",
+    "Hoy fue un día perfecto y tú también lo recordarás.",
+    "Odio bailar desde pequeña.",
+    "Las cartas de papel ya no existen."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "解释为什么写这封信。"
+    },
+    {
+     "a": 1,
+     "e": "与“希望你还在跳舞”呼应。"
+    },
+    {
+     "a": 2,
+     "e": "与“独自旅行”呼应。"
+    },
+    {
+     "a": 3,
+     "e": "解释为什么多给奶奶打电话。"
+    },
+    {
+     "a": 4,
+     "e": "与“记住今天下午”呼应。"
+    }
+   ],
+   "p": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    5
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "llegar",
+    "terminar",
+    "ser",
+    "tener",
+    "salir",
+    "volver",
+    "abrir",
+    "empezar",
+    "poder",
+    "saber"
+   ],
+   "items": [
+    {
+     "s": "Te lo contaré cuando ___ más tiempo.",
+     "a": [
+      "tenga"
+     ]
+    },
+    {
+     "s": "No salgas hasta que ___ de llover.",
+     "a": [
+      "termine",
+      "deje"
+     ]
+    },
+    {
+     "s": "Avísame en cuanto ___ (tú) a casa.",
+     "a": [
+      "llegues",
+      "vuelvas"
+     ]
+    },
+    {
+     "s": "Cuando ___ mayor, viviré en Seúl.",
+     "a": [
+      "sea"
+     ]
+    },
+    {
+     "s": "Tenemos que darnos prisa antes de que ___ la película.",
+     "a": [
+      "empiece"
+     ]
+    },
+    {
+     "s": "Cuando ___ algo nuevo, te llamo.",
+     "a": [
+      "sepa"
+     ]
+    },
+    {
+     "s": "Iremos a la playa en cuanto ___ el sol.",
+     "a": [
+      "salga"
+     ]
+    },
+    {
+     "s": "No te preocupes: te ayudaré mientras ___ (yo).",
+     "a": [
+      "pueda"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Mi hermana mayor trabaja como técnica de sonido y el año pasado participó en la gira europea de un grupo de K-pop. Me contó que, antes de que empiece cada concierto, el equipo técnico llega al recinto unas diez horas antes.",
+    "Primero montan el escenario y prueban los micrófonos. Cuando llegan las artistas, hacen una prueba de sonido de una hora. Mientras el público entra, ella revisa por última vez todos los cables.",
+    "Dice que lo más emocionante es el momento en que se apagan las luces y empieza la primera canción: «Hasta que no oigo los gritos del público, no me relajo», me confesó.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿En qué trabaja la hermana de la narradora?",
+     "a": "Es técnica de sonido."
+    },
+    {
+     "s": "¿Cuándo llega el equipo técnico al recinto?",
+     "a": "Unas diez horas antes del concierto."
+    },
+    {
+     "s": "¿Qué hacen cuando llegan las artistas?",
+     "a": "Una prueba de sonido de una hora."
+    },
+    {
+     "s": "¿Cuándo se relaja la hermana?",
+     "a": "Cuando oye los gritos del público (al empezar el concierto)."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 90,
+   "prompt": "请给五年后的自己写一封信,内容包括:<br>(1) 你现在的生活和爱好;<br>(2) 你希望五年后的自己做到的事(至少三件);<br>(3) 给未来的自己的建议。<br>请至少使用四个时间从句(cuando, en cuanto, hasta que, antes de que…),注意何时用虚拟式。<br>注意:(1) 词数 90 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Querido/a yo del futuro:",
+   "closing": "Un abrazo,<br>yo"
+  }
+ ],
+ "points": [
+  {
+   "t": "cuando + 虚拟式 / 陈述式",
+   "q": "1、2、3、10、14、20–21、43、46",
+   "r": "指将来 → 虚拟式（cuando venga）；指过去或习惯 → 陈述式（cuando vino, cuando escucho）。",
+   "l": []
+  },
+  {
+   "t": "其他时间连词",
+   "q": "4、5、8、9、11、13、15、44–45、47、50",
+   "r": "en cuanto, tan pronto como, hasta que, después de que, mientras：规则同 cuando。",
+   "l": []
+  },
+  {
+   "t": "antes de que + 虚拟式",
+   "q": "6、7、17、48",
+   "r": "antes de que 永远接虚拟式；主语相同时用 antes de + 原形。",
+   "l": []
+  },
+  {
+   "t": "过去语境中的时间从句",
+   "q": "16–19、21",
+   "r": "叙述过去：陈述式；过去中的将来：虚拟式过去时（antes de que abrieran）。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la gira",
+   "n.f.",
+   "巡演",
+   "Su primera gira mundial."
+  ],
+  [
+   "agotado, -a",
+   "adj.",
+   "售罄的",
+   "Entradas agotadas."
+  ],
+  [
+   "la despedida",
+   "n.f.",
+   "告别",
+   "Conciertos de despedida."
+  ],
+  [
+   "el recinto",
+   "n.m.",
+   "场地",
+   "Cómo llegar al recinto."
+  ],
+  [
+   "la apertura",
+   "n.f.",
+   "开启",
+   "La hora de apertura de puertas."
+  ],
+  [
+   "intercambiar",
+   "v.",
+   "交换",
+   "Intercambiar regalos."
+  ],
+  [
+   "el desconocido",
+   "n.m.",
+   "陌生人",
+   "No aceptes comida de desconocidos."
+  ],
+  [
+   "la crítica",
+   "n.f.",
+   "评论；批评",
+   "Recibió buenas críticas."
+  ],
+  [
+   "el género",
+   "n.m.",
+   "（音乐）类型",
+   "Cambian de género."
+  ],
+  [
+   "valorar",
+   "v.",
+   "重视，欣赏",
+   "Empezaron a valorar su originalidad."
+  ],
+  [
+   "la pérdida de tiempo",
+   "n.f.",
+   "浪费时间",
+   "No es una pérdida de tiempo."
+  ],
+  [
+   "montar",
+   "v.",
+   "搭建",
+   "Montan el escenario."
+  ],
+  [
+   "la prueba de sonido",
+   "n.f.",
+   "试音",
+   "Hacen una prueba de sonido."
+  ],
+  [
+   "confesar",
+   "v.",
+   "坦白",
+   "Me confesó que…"
+  ]
+ ],
+ "ver": 2,
+ "les": 4,
+ "li": 3
+}

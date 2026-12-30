@@ -1,0 +1,641 @@
+{
+ "id": "a1-14",
+ "level": "A1",
+ "no": 6,
+ "title": "侯明昊与《入青云》",
+ "theme": "明星",
+ "focus": "ser vs estar 入门",
+ "minutes": 50,
+ "units": [
+  "a1-06",
+  "a1-05",
+  "a1-03",
+  "a1-04"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Hou Minghao ___ un actor chino.",
+     "o": [
+      "son",
+      "es",
+      "está",
+      "hay"
+     ],
+     "a": 1,
+     "e": "职业/身份：ser。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Hoy los fans ___ muy contentos.",
+     "o": [
+      "hay",
+      "están",
+      "es",
+      "son"
+     ],
+     "a": 1,
+     "e": "情绪状态：estar。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "El rodaje ___ en Hengdian.",
+     "o": [
+      "son",
+      "está",
+      "es",
+      "hay"
+     ],
+     "a": 1,
+     "e": "位置：estar。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "La serie ___ muy larga: tiene 36 episodios.",
+     "o": [
+      "hay",
+      "es",
+      "son",
+      "está"
+     ],
+     "a": 1,
+     "e": "固有特点：ser。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Lo siento, ahora ___ ocupada.",
+     "o": [
+      "es",
+      "estoy",
+      "soy",
+      "hay"
+     ],
+     "a": 1,
+     "e": "暂时状态：estoy ocupada。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "La protagonista ___ inteligente y valiente.",
+     "o": [
+      "estás",
+      "son",
+      "es",
+      "está"
+     ],
+     "a": 2,
+     "e": "性格：ser。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "¡Qué guapo ___ hoy con ese traje!",
+     "o": [
+      "son",
+      "es",
+      "hay",
+      "está"
+     ],
+     "a": 3,
+     "e": "“今天看起来”：estar guapo。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Mi madre ___ enferma y no puede ver la serie.",
+     "o": [
+      "está",
+      "son",
+      "es",
+      "hay"
+     ],
+     "a": 0,
+     "e": "状态：estar enfermo/a。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Lu Yuxiao y Hou Minghao ___ los protagonistas.",
+     "o": [
+      "es",
+      "hay",
+      "están",
+      "son"
+     ],
+     "a": 3,
+     "e": "身份：ser，复数。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "La ventana ___ abierta.",
+     "o": [
+      "hay",
+      "está",
+      "son",
+      "es"
+     ],
+     "a": 1,
+     "e": "结果状态：estar abierta。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "Hou Minghao {0} un actor chino muy popular. En octubre de 2025 {1} protagonista de la serie «Love in the Clouds» (《入青云》), con Lu Yuxiao.",
+    "La serie {2} una historia de fantasía y amor. Tiene 36 episodios y {3} en la plataforma Youku.",
+    "Mi prima Lin {4} una gran fan de Hou Minghao. Cuando sale un episodio nuevo, ella {5} muy emocionada. Hoy no puede verlo porque {6} en el instituto hasta las cinco. Por eso {7} un poco nerviosa. ¡No quiere spoilers!"
+   ],
+   "items": [
+    {
+     "o": [
+      "está",
+      "son",
+      "hay",
+      "es"
+     ],
+     "a": 3,
+     "e": "职业：ser。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "son",
+      "está",
+      "hay",
+      "es"
+     ],
+     "a": 3,
+     "e": "身份：es protagonista。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "es",
+      "hay",
+      "son",
+      "está"
+     ],
+     "a": 0,
+     "e": "定义：es una historia。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "está",
+      "son",
+      "es",
+      "hay"
+     ],
+     "a": 0,
+     "e": "在平台上：está en。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "son",
+      "está",
+      "es",
+      "hay"
+     ],
+     "a": 2,
+     "e": "身份：es una fan。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "está",
+      "hay",
+      "son",
+      "es"
+     ],
+     "a": 0,
+     "e": "情绪：está emocionada。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "es",
+      "son",
+      "hay",
+      "está"
+     ],
+     "a": 3,
+     "e": "位置：está en el instituto。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "hay",
+      "son",
+      "está",
+      "es"
+     ],
+     "a": 2,
+     "e": "暂时情绪：está nerviosa。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "仙侠风云海",
+     "imgQuery": "fantasy clouds mountains",
+     "body": [
+      "Hou Minghao es un actor chino. En 2025 es el protagonista de «Love in the Clouds» (《入青云》), una serie de fantasía con Lu Yuxiao.",
+      "La serie se estrena el 8 de octubre de 2025 en Youku y tiene 36 episodios. Es una historia romántica con un mundo mágico, trajes antiguos y paisajes preciosos.",
+      "Muchos fans dicen que los dos actores están muy bien juntos en la serie."
+     ],
+     "items": [
+      {
+       "s": "¿Qué tipo de serie es «Love in the Clouds»?",
+       "o": [
+        "De fantasía y amor.",
+        "De médicos.",
+        "De deportes.",
+        "De policías."
+       ],
+       "a": 0,
+       "e": "una serie de fantasía … historia romántica。",
+       "ev": "una serie de fantasía",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Cuándo se estrena?",
+       "o": [
+        "El 8 de octubre de 2025.",
+        "El 18 de mayo de 2025.",
+        "En marzo de 2026.",
+        "En diciembre de 2024."
+       ],
+       "a": 0,
+       "e": "se estrena el 8 de octubre de 2025。",
+       "ev": "se estrena el 8 de octubre de 2025",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿Quién es la protagonista?",
+       "o": [
+        "Lu Yuxiao.",
+        "Tian Xiwei.",
+        "Zhang Jingyi.",
+        "Yang Zi."
+       ],
+       "a": 0,
+       "e": "con Lu Yuxiao。",
+       "ev": "con Lu Yuxiao",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué dicen muchos fans?",
+       "o": [
+        "Que es muy corta.",
+        "Que la serie es aburrida.",
+        "Que los actores están muy bien juntos.",
+        "Que no tiene música."
+       ],
+       "a": 2,
+       "e": "los dos actores están muy bien juntos。",
+       "ev": "los dos actores están muy bien juntos",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "手机聊天",
+     "imgQuery": "phone chat messages",
+     "body": [
+      "Lin: ¡Hola, Mei! ¿Dónde estás?",
+      "Mei: Estoy en casa. Estoy un poco cansada porque hoy tengo mucho trabajo. ¿Y tú?",
+      "Lin: Yo estoy en el autobús. ¡Estoy muy contenta: hoy sale un episodio nuevo de «Love in the Clouds»!",
+      "Mei: ¡Es verdad! Pero mi ordenador está roto. ¿Puedo verlo en tu casa?",
+      "Lin: ¡Claro! Mi casa está cerca de la tuya. Te espero a las ocho.",
+      "<span style=\"float:right\">（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Dónde está Mei?",
+       "o": [
+        "En el instituto.",
+        "En casa.",
+        "En el cine.",
+        "En el autobús."
+       ],
+       "a": 1,
+       "e": "Estoy en casa。",
+       "ev": "Estoy en casa",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Cómo está Lin?",
+       "o": [
+        "Triste.",
+        "Cansada.",
+        "Muy contenta.",
+        "Enferma."
+       ],
+       "a": 2,
+       "e": "Estoy muy contenta。",
+       "ev": "Estoy muy contenta",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿Por qué Mei no puede ver el episodio en su casa?",
+       "o": [
+        "Porque está enferma.",
+        "Porque no tiene tiempo.",
+        "Porque su ordenador está roto.",
+        "Porque no le gusta."
+       ],
+       "a": 2,
+       "e": "mi ordenador está roto。",
+       "ev": "mi ordenador está roto",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿A qué hora quedan?",
+       "o": [
+        "A las seis.",
+        "A las nueve.",
+        "A las siete.",
+        "A las ocho."
+       ],
+       "a": 3,
+       "e": "Te espero a las ocho。",
+       "ev": "Te espero a las ocho",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Mi profesora de español {0} de Granada. Es alta, simpática y muy {1}. Sus clases son divertidas.",
+    "Pero hoy no {2} contenta: está un poco {3} porque está enferma. La clase {4} en el aula 12, en el segundo piso. La puerta está {5} y entran los estudiantes."
+   ],
+   "words": [
+    "es",
+    "paciente",
+    "está",
+    "triste",
+    "está",
+    "abierta"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍一位你喜欢的演员或歌手,内容包括:<br>(1) 他/她是谁、来自哪里、是什么样的人(用 ser);<br>(2) 他/她最近的作品;<br>(3) 你看他/她的作品时的心情(用 estar)。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Mi actor / actriz favorito/a",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "ser vs estar",
+   "q": "1–10、11–18、27–32",
+   "r": "ser：身份、职业、来源、性格、固有特点；estar：位置、情绪、身体状态、暂时状态。",
+   "l": [
+    "es guapo（长得帅）vs está guapo（今天看起来帅）"
+   ]
+  },
+  {
+   "t": "estar en（位置/平台）",
+   "q": "3、14、17",
+   "r": "Está en Youku；Está en el instituto。",
+   "l": []
+  },
+  {
+   "t": "estar + 过去分词",
+   "q": "10、25、32",
+   "r": "Está roto / abierta：表示结果状态。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el rodaje",
+   "n.m.",
+   "拍摄",
+   "El rodaje está en Hengdian."
+  ],
+  [
+   "la fantasía",
+   "n.f.",
+   "奇幻",
+   "Una serie de fantasía."
+  ],
+  [
+   "mágico, -a",
+   "adj.",
+   "魔法的",
+   "Un mundo mágico."
+  ],
+  [
+   "el paisaje",
+   "n.m.",
+   "风景",
+   "Paisajes preciosos."
+  ],
+  [
+   "emocionado, -a",
+   "adj.",
+   "激动的",
+   "Está muy emocionada."
+  ],
+  [
+   "nervioso, -a",
+   "adj.",
+   "紧张的",
+   "Está nerviosa."
+  ],
+  [
+   "ocupado, -a",
+   "adj.",
+   "忙的",
+   "Estoy ocupada."
+  ],
+  [
+   "cansado, -a",
+   "adj.",
+   "累的",
+   "Estoy cansada."
+  ],
+  [
+   "enfermo, -a",
+   "adj.",
+   "生病的",
+   "Está enferma."
+  ],
+  [
+   "roto, -a",
+   "adj.",
+   "坏了的",
+   "Mi ordenador está roto."
+  ],
+  [
+   "abierto, -a",
+   "adj.",
+   "开着的",
+   "La puerta está abierta."
+  ],
+  [
+   "esperar",
+   "v.",
+   "等待",
+   "Te espero a las ocho."
+  ]
+ ],
+ "ver": 2,
+ "les": 2,
+ "li": 3
+}

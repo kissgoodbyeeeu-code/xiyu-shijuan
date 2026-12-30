@@ -1,0 +1,985 @@
+{
+ "id": "b2-01",
+ "level": "B2",
+ "no": 2,
+ "title": "BLACKPINK：个人与团体之间",
+ "theme": "女团",
+ "focus": "虚拟式过去时与过去完成时",
+ "minutes": 90,
+ "units": [
+  "b2-12",
+  "b2-02",
+  "b2-01"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "Los fans temían que el grupo se ___ tras el fin de su primer contrato.",
+     "o": [
+      "separa",
+      "separara",
+      "separará",
+      "haya separado"
+     ],
+     "a": 1,
+     "e": "主句过去时（temían）→ que + 虚拟式过去时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Si no ___ sus carreras en solitario, quizá no habrían crecido tanto como artistas.",
+     "o": [
+      "desarrollarían",
+      "desarrollaran",
+      "hubieran desarrollado",
+      "han desarrollado"
+     ],
+     "a": 2,
+     "e": "与过去事实相反：si + 虚拟式过去完成时。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Me alegró mucho que las cuatro ___ juntas al escenario en 2025.",
+     "o": [
+      "volvían",
+      "volvieran",
+      "volverán",
+      "vuelvan"
+     ],
+     "a": 1,
+     "e": "情感动词过去时 + 虚拟式过去时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Era imprescindible que la agencia ___ un acuerdo con cada miembro.",
+     "o": [
+      "alcanzara",
+      "alcanzará",
+      "alcanzó",
+      "alcanza"
+     ],
+     "a": 0,
+     "e": "无人称评价（过去）+ 虚拟式过去时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Hablaba de la gira como si ___ el último capítulo de una etapa.",
+     "o": [
+      "será",
+      "fuera",
+      "sea",
+      "es"
+     ],
+     "a": 1,
+     "e": "como si + 虚拟式过去时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Ojalá ___ a verlas en Madrid; me quedé sin entradas.",
+     "o": [
+      "iría",
+      "fuera",
+      "hubiera ido",
+      "iba"
+     ],
+     "a": 2,
+     "e": "对过去无法实现的遗憾：ojalá + 虚拟式过去完成时。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "No creía que Rosé ___ un éxito tan global con una sola canción.",
+     "o": [
+      "tenía",
+      "tiene",
+      "tendrá",
+      "tuviera"
+     ],
+     "a": 3,
+     "e": "no creer（过去）+ 虚拟式过去时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Les pidieron que no ___ fotos durante el concierto.",
+     "o": [
+      "harán",
+      "hacen",
+      "hicieron",
+      "hicieran"
+     ],
+     "a": 3,
+     "e": "pedir（过去）+ que + 虚拟式过去时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Aunque la gira ___ meses, las entradas se agotaron en minutos.",
+     "o": [
+      "durará",
+      "duraba",
+      "dure",
+      "durara"
+     ],
+     "a": 1,
+     "e": "这里陈述已知事实，用陈述式（过去）。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Lamento que no ___ (nosotros) a tiempo para el primer concierto.",
+     "o": [
+      "llegamos",
+      "llegaremos",
+      "llegáramos",
+      "lleguemos"
+     ],
+     "a": 2,
+     "e": "对过去事件表示遗憾：虚拟式过去时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Si las entradas ___ más baratas, habría ido a dos conciertos.",
+     "o": [
+      "eran",
+      "serían",
+      "hubieran sido",
+      "fueron"
+     ],
+     "a": 2,
+     "e": "与过去事实相反：si + 虚拟式过去完成时。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Buscaban a alguien que ___ coreano, inglés y tailandés.",
+     "o": [
+      "hablaba",
+      "hablara",
+      "hablará",
+      "habla"
+     ],
+     "a": 1,
+     "e": "先行词不确定（过去）：虚拟式过去时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Me sorprendió que Jennie ___ su propia empresa tan joven.",
+     "o": [
+      "fundará",
+      "funda",
+      "ha fundado",
+      "hubiera fundado"
+     ],
+     "a": 3,
+     "e": "在“惊讶”之前已发生：虚拟式过去完成时。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Era lógico que muchos fans ___ preocupados.",
+     "o": [
+      "están",
+      "estarán",
+      "estaban",
+      "estuvieran"
+     ],
+     "a": 3,
+     "e": "无人称评价 + 虚拟式过去时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Nadie esperaba que la canción ___ tantas semanas en las listas.",
+     "o": [
+      "permaneciera",
+      "permaneció",
+      "permanece",
+      "permanecerá"
+     ],
+     "a": 0,
+     "e": "esperar que（过去）+ 虚拟式过去时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "Durante 2024 y 2025, las cuatro integrantes de BLACKPINK se centraron en sus carreras individuales. Muchos fans temían que esta etapa {0} el final del grupo, sobre todo después de que cada una {1} con una agencia diferente para sus proyectos en solitario.",
+    "Los resultados, sin embargo, superaron todas las expectativas. Rosé lanzó «APT.», una colaboración con Bruno Mars que se convirtió en un fenómeno mundial; Jennie publicó «Ruby», su primer álbum completo; Lisa presentó «Alter Ego», y Jisoo, su mini álbum «AMORTAGE».",
+    "Cuando en julio de 2025 el grupo inició la gira «DEADLINE» en Goyang, fue como si nunca se {2}. Una crítica escribió que, si las cuatro no {3} crecido por separado, quizá el reencuentro no {4} tanta fuerza.",
+    "Mi prima, que asistió al concierto de París, me contó que, cuando sonaron las primeras notas, todo el público lloraba como si {5} a unas viejas amigas. «Ojalá {6} estado allí contigo», le dije. Ella me respondió que ya lo sabía, y que por eso me había grabado un vídeo para que {7} la emoción.",
+    "En febrero de 2026, el grupo publicó por fin el mini álbum «DEADLINE». Para mí, la lección es clara: estar juntos no significa {8} lo mismo, sino respetar que cada uno {9} su propio camino."
+   ],
+   "items": [
+    {
+     "o": [
+      "supusiera",
+      "supone",
+      "ha supuesto",
+      "supondrá"
+     ],
+     "a": 0,
+     "e": "temían que + 虚拟式过去时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "firmara",
+      "firmaba",
+      "firma",
+      "firmará"
+     ],
+     "a": 0,
+     "e": "después de que + 虚拟式（过去语境用虚拟式过去时）。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "hubieran separado",
+      "separarían",
+      "separan",
+      "separaron"
+     ],
+     "a": 0,
+     "e": "como si + 虚拟式过去完成时（好像从未分开过）。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "habrían",
+      "habían",
+      "han",
+      "hubieran"
+     ],
+     "a": 3,
+     "e": "与过去事实相反的条件：si + 虚拟式过去完成时。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "hubiera tenido",
+      "tenía",
+      "tuvo",
+      "habría tenido"
+     ],
+     "a": 3,
+     "e": "主句：条件完成时。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "reencuentra",
+      "reencontró",
+      "reencontrara",
+      "reencontrará"
+     ],
+     "a": 2,
+     "e": "como si + 虚拟式过去时。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "había",
+      "hubiera",
+      "habría",
+      "haya"
+     ],
+     "a": 1,
+     "e": "对过去的遗憾：ojalá + hubiera + 过去分词。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "sintiera",
+      "sentiré",
+      "sentía",
+      "siento"
+     ],
+     "a": 0,
+     "e": "para que（过去语境）+ 虚拟式过去时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "haga",
+      "hacer",
+      "hiciera",
+      "hacemos"
+     ],
+     "a": 1,
+     "e": "significar + 原形（无具体主语）。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "sigue",
+      "siga",
+      "seguirá",
+      "siguió"
+     ],
+     "a": 1,
+     "e": "respetar que + 虚拟式现在时（普遍道理）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "体育场灯海",
+     "imgQuery": "stadium concert lights night",
+     "body": [
+      "La gira «DEADLINE» comenzó el 5 de julio de 2025 en el Goyang Stadium, cerca de Seúl, y fue la primera del grupo formada exclusivamente por conciertos en estadios. En Los Ángeles, BLACKPINK llenó dos noches seguidas el SoFi Stadium, algo que ninguna artista femenina asiática había logrado hasta entonces.",
+      "Tras una etapa europea y un largo recorrido por Asia, la gira concluyó en enero de 2026 con conciertos en el Tokyo Dome y en el Kai Tak Stadium de Hong Kong. Un mes más tarde, el 27 de febrero, vio la luz el mini álbum «DEADLINE», el primer trabajo del grupo en más de tres años.",
+      "Para muchos analistas, el éxito de la gira demostró que las carreras individuales no habían debilitado al grupo, sino que lo habían fortalecido."
+     ],
+     "items": [
+      {
+       "s": "¿Qué tenía de particular la gira «DEADLINE»?",
+       "o": [
+        "Estaba formada solo por conciertos en estadios.",
+        "Era la primera gira del grupo.",
+        "Se celebró solo en Corea.",
+        "Era gratuita."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "la primera del grupo formada exclusivamente por conciertos en estadios",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué logro se menciona en Los Ángeles?",
+       "o": [
+        "Grabaron un documental.",
+        "Ganaron un Grammy.",
+        "Cantaron con Bruno Mars.",
+        "Llenaron dos noches seguidas el SoFi Stadium."
+       ],
+       "a": 3,
+       "e": "第一段。",
+       "ev": "llenó dos noches seguidas el SoFi Stadium",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué significa «vio la luz» en el segundo párrafo?",
+       "o": [
+        "Se retrasó.",
+        "Se publicó.",
+        "Se iluminó.",
+        "Se canceló."
+       ],
+       "a": 1,
+       "e": "ver la luz = 问世、发布。",
+       "ev": "vio la luz el mini álbum",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "Según los analistas, ¿qué efecto tuvieron las carreras individuales?",
+       "o": [
+        "Fortalecieron al grupo.",
+        "No tuvieron efecto.",
+        "Debilitaron al grupo.",
+        "Provocaron la separación."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "no habían debilitado al grupo, sino que lo habían fortalecido",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "录音室合作",
+     "imgQuery": "recording studio collaboration duet",
+     "body": [
+      "Las colaboraciones entre artistas de distintos países no son nuevas, pero en los últimos años se han convertido en una estrategia clave para la música global. Cuando un cantante coreano trabaja con una estrella estadounidense, ambos acceden a públicos que de otro modo difícilmente habrían alcanzado.",
+      "El caso de «APT.», de Rosé y Bruno Mars, es paradigmático: una canción inspirada en un juego de beber coreano acabó sonando en radios y discotecas de todo el mundo. Muchos oyentes que nunca habían escuchado K-pop descubrieron así a la cantante.",
+      "No obstante, algunos críticos advierten de que, si todas las colaboraciones siguieran la misma fórmula, el público acabaría cansándose. La clave, afirman, es que la unión resulte natural y no un simple cálculo comercial."
+     ],
+     "items": [
+      {
+       "s": "¿Por qué son estratégicas las colaboraciones internacionales?",
+       "o": [
+        "Porque permiten llegar a nuevos públicos.",
+        "Porque son más baratas.",
+        "Porque son obligatorias.",
+        "Porque duran más."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "ambos acceden a públicos que de otro modo difícilmente habrían alcanzado",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿En qué se inspiró «APT.»?",
+       "o": [
+        "En una película.",
+        "En una novela.",
+        "En un viaje.",
+        "En un juego coreano."
+       ],
+       "a": 3,
+       "e": "第二段。",
+       "ev": "una canción inspirada en un juego de beber coreano",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "La palabra «paradigmático» significa aquí…",
+       "o": [
+        "aburrido",
+        "antiguo",
+        "ejemplar, representativo",
+        "raro"
+       ],
+       "a": 2,
+       "e": "paradigmático = 典型的、具有代表性的。",
+       "ev": "es paradigmático",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué advierten algunos críticos?",
+       "o": [
+        "Que Bruno Mars no canta bien.",
+        "Que las colaboraciones son ilegales.",
+        "Que el público podría cansarse si todas siguen la misma fórmula.",
+        "Que solo funcionan en Corea."
+       ],
+       "a": 2,
+       "e": "第三段。",
+       "ev": "si todas las colaboraciones siguieran la misma fórmula, el público acabaría cansándose",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "分岔路口",
+     "imgQuery": "crossroads path choice",
+     "body": [
+      "Los psicólogos que estudian los grupos —ya sean equipos deportivos, bandas de música o empresas— coinciden en que la estabilidad no depende de que sus miembros lo hagan todo juntos. Al contrario: los grupos más duraderos son aquellos que dejan espacio para el desarrollo individual.",
+      "«Cuando una persona siente que el grupo le impide crecer, tarde o temprano se marcha», explica una investigadora. «En cambio, si el grupo le permite explorar otros caminos y volver, la relación se refuerza».",
+      "Esta idea, según ella, también puede aplicarse a las amistades: no hace falta que dos amigos compartan todas sus aficiones para que su vínculo sea sólido."
+     ],
+     "items": [
+      {
+       "s": "Según los psicólogos, ¿de qué NO depende la estabilidad de un grupo?",
+       "o": [
+        "Del espacio individual.",
+        "De la comunicación.",
+        "Del respeto.",
+        "De hacerlo todo juntos."
+       ],
+       "a": 3,
+       "e": "第一段。",
+       "ev": "la estabilidad no depende de que sus miembros lo hagan todo juntos",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué ocurre cuando alguien siente que el grupo le impide crecer?",
+       "o": [
+        "Cambia de nombre.",
+        "Se queda para siempre.",
+        "Acaba marchándose.",
+        "Se convierte en líder."
+       ],
+       "a": 2,
+       "e": "第二段引语。",
+       "ev": "tarde o temprano se marcha",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué refuerza la relación, según la investigadora?",
+       "o": [
+        "Ganar más dinero.",
+        "Prohibir otros proyectos.",
+        "Permitir explorar otros caminos y volver.",
+        "Trabajar más horas."
+       ],
+       "a": 2,
+       "e": "第二段。",
+       "ev": "si el grupo le permite explorar otros caminos y volver, la relación se refuerza",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿A qué otro ámbito aplica la idea?",
+       "o": [
+        "A las amistades.",
+        "Al deporte profesional.",
+        "A la economía.",
+        "A la política."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "también puede aplicarse a las amistades",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Muchos jóvenes sueñan con formar parte de un grupo de música. Sin embargo, pocos imaginan lo que supone convivir y trabajar juntos durante años. {0}",
+    "En primer lugar, está la cuestión del protagonismo. {1} Por eso las agencias suelen repartir con cuidado las partes de cada canción.",
+    "En segundo lugar, los intereses de cada miembro cambian con el tiempo. {2}",
+    "Además, la presión pública es enorme. {3}",
+    "Con todo, los grupos que logran superar estas dificultades suelen desarrollar un vínculo muy especial. {4}"
+   ],
+   "options": [
+    "Lo que a los dieciocho años era un sueño compartido puede convertirse, a los veinticinco, en una limitación.",
+    "Como explicó una cantante en una entrevista, «al final, somos familia, aunque no siempre estemos de acuerdo».",
+    "Los grupos de cuatro miembros son siempre los más populares.",
+    "Las agencias nunca permiten que los miembros hablen con la prensa.",
+    "Si un miembro recibe mucha más atención que los demás, pueden surgir tensiones.",
+    "Cualquier gesto o comentario se analiza en las redes y puede convertirse en polémica.",
+    "La experiencia de muchos artistas demuestra que no es tan sencillo como parece."
+   ],
+   "items": [
+    {
+     "a": 6,
+     "e": "总起：并不像看起来那么简单。"
+    },
+    {
+     "a": 4,
+     "e": "解释“主角问题”，并引出 Por eso。"
+    },
+    {
+     "a": 0,
+     "e": "与“兴趣随时间变化”呼应。"
+    },
+    {
+     "a": 5,
+     "e": "解释舆论压力。"
+    },
+    {
+     "a": 1,
+     "e": "与“特殊的纽带”呼应。"
+    }
+   ],
+   "p": [
+    2,
+    4,
+    6,
+    5,
+    1,
+    3,
+    0
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "fuera",
+    "hubiera",
+    "tuviera",
+    "pudiera",
+    "supiera",
+    "dijera",
+    "hiciera",
+    "estuviera",
+    "viniera",
+    "quisiera"
+   ],
+   "items": [
+    {
+     "s": "Si ___ (yo) más tiempo libre, aprendería a tocar la guitarra.",
+     "a": [
+      "tuviera"
+     ]
+    },
+    {
+     "s": "Me habló como si ___ (él) toda la verdad, pero no sabía nada.",
+     "a": [
+      "supiera"
+     ]
+    },
+    {
+     "s": "Ojalá ___ (tú) venido a la fiesta; te echamos de menos.",
+     "a": [
+      "hubieras"
+     ]
+    },
+    {
+     "s": "Le pedí que me ___ la verdad.",
+     "a": [
+      "dijera"
+     ]
+    },
+    {
+     "s": "No había nadie que ___ ayudarnos.",
+     "a": [
+      "pudiera"
+     ]
+    },
+    {
+     "s": "Era necesario que el profesor ___ presente durante el examen.",
+     "a": [
+      "estuviera"
+     ]
+    },
+    {
+     "s": "Me sorprendió que mi hermano ___ la cena sin que nadie se lo pidiera.",
+     "a": [
+      "hiciera"
+     ]
+    },
+    {
+     "s": "Si mi abuela ___ más joven, viajaría por todo el mundo.",
+     "a": [
+      "fuera"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "Cuando Laura tenía quince años, formó un grupo de baile con tres amigas. Ensayaban cada tarde y soñaban con presentarse a un concurso nacional. Sin embargo, dos años después, cada una empezó a tener intereses distintos: una quería estudiar Medicina, otra empezó a trabajar y Laura descubrió el teatro.",
+    "Al principio se sintió culpable, como si estuviera traicionando a sus amigas. Pero un día lo hablaron abiertamente y comprendieron que separarse no significaba dejar de quererse.",
+    "Hoy, cinco años más tarde, se reúnen cada verano para bailar juntas una vez más. «Si no nos hubiéramos dado ese espacio, quizá habríamos terminado enfadadas», reconoce Laura.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Qué formó Laura a los quince años?",
+     "a": "Un grupo de baile con tres amigas."
+    },
+    {
+     "s": "¿Qué descubrió Laura dos años después?",
+     "a": "El teatro."
+    },
+    {
+     "s": "¿Cómo se sintió al principio?",
+     "a": "Culpable, como si estuviera traicionando a sus amigas."
+    },
+    {
+     "s": "Según Laura, ¿qué habría pasado si no se hubieran dado espacio?",
+     "a": "Quizá habrían terminado enfadadas."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "有人认为:“偶像组合成员发展个人事业,会削弱组合。”请写一篇议论文,内容包括:<br>(1) 你的观点;<br>(2) 至少两个论据(可结合具体组合或你身边的例子);<br>(3) 结论。<br>请至少使用三次虚拟式过去时或过去完成时(如 si hubieran…, como si…, era necesario que…)。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "¿Carreras individuales o grupo?",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "虚拟式过去时",
+   "q": "1、3、4、5、7、8、10、12、14、15、16–18、22、24、43–50",
+   "r": "主句为过去时或条件式时，从句用虚拟式过去时：temían que se separara, pidieron que no hicieran fotos。",
+   "l": []
+  },
+  {
+   "t": "虚拟式过去完成时",
+   "q": "2、6、11、13、18、19、21",
+   "r": "hubiera + 过去分词：与过去事实相反的假设（si hubieran desarrollado…）、过去的遗憾（ojalá hubiera ido）、比主句更早发生的事。",
+   "l": []
+  },
+  {
+   "t": "como si",
+   "q": "5、18、21、44",
+   "r": "como si + 虚拟式过去时（同时）/ 过去完成时（更早）：como si nunca se hubieran separado。",
+   "l": []
+  },
+  {
+   "t": "无具体主语用原形",
+   "q": "24",
+   "r": "estar juntos no significa hacer lo mismo。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la integrante",
+   "n.f.",
+   "成员"
+  ],
+  [
+   "centrarse en",
+   "v.",
+   "专注于"
+  ],
+  [
+   "superar las expectativas",
+   "短语",
+   "超出预期"
+  ],
+  [
+   "la colaboración",
+   "n.f.",
+   "合作"
+  ],
+  [
+   "el reencuentro",
+   "n.m.",
+   "重聚"
+  ],
+  [
+   "por separado",
+   "短语",
+   "分别地"
+  ],
+  [
+   "ver la luz",
+   "短语",
+   "问世，发布"
+  ],
+  [
+   "debilitar",
+   "v.",
+   "削弱"
+  ],
+  [
+   "fortalecer",
+   "v.",
+   "加强"
+  ],
+  [
+   "paradigmático, -a",
+   "adj.",
+   "典型的"
+  ],
+  [
+   "no obstante",
+   "短语",
+   "然而"
+  ],
+  [
+   "duradero, -a",
+   "adj.",
+   "持久的"
+  ],
+  [
+   "reforzarse",
+   "v.",
+   "得到加强"
+  ],
+  [
+   "el vínculo",
+   "n.m.",
+   "纽带"
+  ],
+  [
+   "el protagonismo",
+   "n.m.",
+   "主角地位，风头"
+  ],
+  [
+   "culpable",
+   "adj.",
+   "内疚的；有罪的"
+  ]
+ ],
+ "ver": 2,
+ "les": 1,
+ "li": 2
+}

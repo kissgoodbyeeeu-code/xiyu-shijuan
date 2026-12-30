@@ -1,0 +1,642 @@
+{
+ "id": "a1-01",
+ "level": "A1",
+ "no": 1,
+ "title": "MEOVV 特辑",
+ "theme": "女团",
+ "focus": "ser、名词的性数与冠词",
+ "minutes": 50,
+ "units": [
+  "a1-04",
+  "a1-02",
+  "a1-01"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "MEOVV ___ un grupo de chicas.",
+     "o": [
+      "está",
+      "soy",
+      "son",
+      "es"
+     ],
+     "a": 3,
+     "e": "主语 MEOVV 单数，ser → es。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Las chicas ___ de Corea.",
+     "o": [
+      "eres",
+      "es",
+      "somos",
+      "son"
+     ],
+     "a": 3,
+     "e": "主语复数，ser → son。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Yo ___ fan de MEOVV.",
+     "o": [
+      "es",
+      "son",
+      "eres",
+      "soy"
+     ],
+     "a": 3,
+     "e": "yo → soy。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "___ canción «MEOW» es muy bonita.",
+     "o": [
+      "El",
+      "Los",
+      "La",
+      "Un"
+     ],
+     "a": 2,
+     "e": "canción 阴性单数 → la。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Tengo ___ álbum de MEOVV.",
+     "o": [
+      "la",
+      "un",
+      "una",
+      "unos"
+     ],
+     "a": 1,
+     "e": "álbum 阳性单数 → un。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Las chicas son muy ___.",
+     "o": [
+      "guapo",
+      "guapa",
+      "guapas",
+      "guapos"
+     ],
+     "a": 2,
+     "e": "形容词与 las chicas 一致：guapas。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "—¿De dónde ___ tú? —Soy de China.",
+     "o": [
+      "eres",
+      "soy",
+      "son",
+      "es"
+     ],
+     "a": 0,
+     "e": "tú → eres。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "El grupo tiene cinco ___.",
+     "o": [
+      "miembras",
+      "miembros",
+      "miembro",
+      "miembroes"
+     ],
+     "a": 1,
+     "e": "复数：miembros。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Mi amiga y yo ___ estudiantes.",
+     "o": [
+      "somos",
+      "es",
+      "sois",
+      "son"
+     ],
+     "a": 0,
+     "e": "mi amiga y yo = nosotras → somos。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "—¿Cómo se llama la canción? —Se llama «MEOW». Es ___ canción nueva.",
+     "o": [
+      "los",
+      "una",
+      "el",
+      "un"
+     ],
+     "a": 1,
+     "e": "canción 阴性 → una。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "MEOVV {0} un grupo de chicas de Corea del Sur. El grupo {1} de la agencia THEBLACKLABEL. Tiene cinco miembros: Sooin, Gawon, Anna, Narin y Ella.",
+    "La primera canción del grupo se llama «MEOW». Es {2} canción muy divertida. En el vídeo, las chicas llevan ropa {3} y bailan mucho.",
+    "Yo {4} Lucía y soy fan de MEOVV. Mi canción favorita es «MEOW». Mi amiga Carmen también es fan. Nosotras {5} estudiantes y tenemos catorce años. {6} chicas de MEOVV son nuestras {7} favoritas."
+   ],
+   "items": [
+    {
+     "o": [
+      "es",
+      "está",
+      "son",
+      "hay"
+     ],
+     "a": 0,
+     "e": "身份用 ser，单数。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "hay",
+      "son",
+      "está",
+      "es"
+     ],
+     "a": 3,
+     "e": "ser de + 公司。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "unas",
+      "una",
+      "un",
+      "la"
+     ],
+     "a": 1,
+     "e": "canción 阴性单数，不定冠词 una。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "negra",
+      "negras",
+      "negro",
+      "negros"
+     ],
+     "a": 0,
+     "e": "ropa 阴性单数 → negra。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "me llama",
+      "me llamo",
+      "se llama",
+      "llamo"
+     ],
+     "a": 1,
+     "e": "我叫：me llamo。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "somos",
+      "sois",
+      "es",
+      "son"
+     ],
+     "a": 0,
+     "e": "nosotras → somos。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "Unas",
+      "La",
+      "Las",
+      "Los"
+     ],
+     "a": 2,
+     "e": "chicas 阴性复数 → las。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "cantante",
+      "cantantes",
+      "cantantos",
+      "cantantas"
+     ],
+     "a": 1,
+     "e": "cantante 以 -e 结尾，复数加 -s。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "团体照片",
+     "imgQuery": "MEOVV group photo",
+     "body": [
+      "MEOVV es un grupo de K-pop. Debuta en septiembre de 2024 con la canción «MEOW». Es un grupo de la agencia THEBLACKLABEL.",
+      "El grupo tiene cinco miembros. Son jóvenes y bailan muy bien. El nombre del grupo es especial: viene de «meow», el sonido de los gatos.",
+      "Muchos fans dicen que el estilo del grupo es fuerte y elegante."
+     ],
+     "items": [
+      {
+       "s": "¿Cuántos miembros tiene MEOVV?",
+       "o": [
+        "Siete.",
+        "Tres.",
+        "Cuatro.",
+        "Cinco."
+       ],
+       "a": 3,
+       "e": "El grupo tiene cinco miembros。",
+       "ev": "El grupo tiene cinco miembros",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Cuál es su primera canción?",
+       "o": [
+        "«APT.».",
+        "«Magnetic».",
+        "«MEOW».",
+        "«Golden»."
+       ],
+       "a": 2,
+       "e": "con la canción «MEOW»。",
+       "ev": "con la canción «MEOW»",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿De dónde viene el nombre del grupo?",
+       "o": [
+        "De una ciudad.",
+        "De una comida.",
+        "Del sonido de los gatos.",
+        "De un color."
+       ],
+       "a": 2,
+       "e": "el sonido de los gatos。",
+       "ev": "el sonido de los gatos",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Cómo es el estilo del grupo, según los fans?",
+       "o": [
+        "Fuerte y elegante.",
+        "Infantil.",
+        "Triste y lento.",
+        "Aburrido."
+       ],
+       "a": 0,
+       "e": "el estilo del grupo es fuerte y elegante。",
+       "ev": "fuerte y elegante",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "个人资料卡",
+     "imgQuery": "student profile card",
+     "body": [
+      "Hola. Me llamo Lin Yue y soy china. Tengo quince años y vivo en Pekín con mis padres y mi hermano pequeño.",
+      "Soy estudiante de un instituto. Mis asignaturas favoritas son el español y la música. Mi grupo favorito es MEOVV y mi canción favorita es «MEOW».",
+      "Mi hermano tiene diez años. Él no es fan del K-pop: su pasión es el fútbol.",
+      "<span style=\"float:right\">（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿De dónde es Lin Yue?",
+       "o": [
+        "De China.",
+        "De España.",
+        "De Corea.",
+        "De Japón."
+       ],
+       "a": 0,
+       "e": "soy china。",
+       "ev": "soy china",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿Cuántos años tiene?",
+       "o": [
+        "Catorce.",
+        "Quince.",
+        "Diez.",
+        "Dieciséis."
+       ],
+       "a": 1,
+       "e": "Tengo quince años。",
+       "ev": "Tengo quince años",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Cuáles son sus asignaturas favoritas?",
+       "o": [
+        "La historia.",
+        "El inglés y el arte.",
+        "El español y la música.",
+        "Las matemáticas."
+       ],
+       "a": 2,
+       "e": "el español y la música。",
+       "ev": "el español y la música",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué le gusta a su hermano?",
+       "o": [
+        "Los dramas.",
+        "El baile.",
+        "El K-pop.",
+        "El fútbol."
+       ],
+       "a": 3,
+       "e": "su pasión es el fútbol。",
+       "ev": "su pasión es el fútbol",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Hola, me {0} Paula. Soy {1} y vivo en Sevilla. Tengo trece {2}.",
+    "Me gusta mucho la música coreana. Mi grupo {3} es MEOVV. Tengo dos {4} del grupo y un póster en mi {5}."
+   ],
+   "words": [
+    "llamo",
+    "española",
+    "años",
+    "favorito",
+    "álbumes",
+    "habitación"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请用西班牙语写一张自我介绍卡片,内容包括:<br>(1) 姓名、国籍、年龄、住在哪里;<br>(2) 你的家人;<br>(3) 你最喜欢的组合或歌手。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "¡Hola!",
+   "closing": "¡Hasta pronto!"
+  }
+ ],
+ "points": [
+  {
+   "t": "动词 ser",
+   "q": "1、2、3、7、9、11、16",
+   "r": "soy, eres, es, somos, sois, son：身份、国籍、来源。",
+   "l": []
+  },
+  {
+   "t": "名词的性数与冠词",
+   "q": "4、5、8、10、13、17、18、24",
+   "r": "el/la/los/las、un/una；-e 结尾复数加 -s，辅音结尾加 -es（álbum → álbumes）。",
+   "l": []
+  },
+  {
+   "t": "形容词一致",
+   "q": "6、14、26",
+   "r": "guapas, negra, española：与名词性数一致。",
+   "l": []
+  },
+  {
+   "t": "llamarse",
+   "q": "15、25",
+   "r": "me llamo, te llamas, se llama。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el grupo",
+   "n.m.",
+   "组合",
+   "MEOVV es un grupo de chicas."
+  ],
+  [
+   "la agencia",
+   "n.f.",
+   "公司",
+   "Es de la agencia THEBLACKLABEL."
+  ],
+  [
+   "el miembro",
+   "n.m.",
+   "成员",
+   "Tiene cinco miembros."
+  ],
+  [
+   "la canción",
+   "n.f.",
+   "歌曲",
+   "Es una canción divertida."
+  ],
+  [
+   "bailar",
+   "v.",
+   "跳舞",
+   "Bailan muy bien."
+  ],
+  [
+   "la ropa",
+   "n.f.",
+   "衣服",
+   "Llevan ropa negra."
+  ],
+  [
+   "el sonido",
+   "n.m.",
+   "声音",
+   "El sonido de los gatos."
+  ],
+  [
+   "el gato",
+   "n.m.",
+   "猫",
+   "Me gustan los gatos."
+  ],
+  [
+   "la asignatura",
+   "n.f.",
+   "科目",
+   "Mi asignatura favorita es la música."
+  ],
+  [
+   "el instituto",
+   "n.m.",
+   "中学",
+   "Soy estudiante de un instituto."
+  ],
+  [
+   "el hermano pequeño",
+   "n.m.",
+   "弟弟",
+   "Vivo con mi hermano pequeño."
+  ],
+  [
+   "la pasión",
+   "n.f.",
+   "热爱",
+   "Su pasión es el fútbol."
+  ]
+ ],
+ "ver": 2,
+ "les": 1,
+ "li": 1
+}

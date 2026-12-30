@@ -1,0 +1,638 @@
+{
+ "id": "a1-03",
+ "level": "A1",
+ "no": 13,
+ "title": "Rosé 与《APT.》特辑",
+ "theme": "女团",
+ "focus": "gustar 类动词",
+ "minutes": 50,
+ "units": [
+  "a1-11",
+  "a1-09",
+  "a1-10",
+  "a1-08"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Me ___ la canción «APT.».",
+     "o": [
+      "gustas",
+      "gustan",
+      "gusto",
+      "gusta"
+     ],
+     "a": 3,
+     "e": "la canción 单数 → gusta。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "A mi hermano le ___ los videojuegos.",
+     "o": [
+      "gusta",
+      "gustas",
+      "gustan",
+      "gustamos"
+     ],
+     "a": 2,
+     "e": "los videojuegos 复数 → gustan。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "¿Te ___ bailar?",
+     "o": [
+      "gusto",
+      "gusta",
+      "gustas",
+      "gustan"
+     ],
+     "a": 1,
+     "e": "动词原形当主语 → gusta。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "A nosotros ___ encanta el K-pop.",
+     "o": [
+      "nos",
+      "os",
+      "me",
+      "les"
+     ],
+     "a": 0,
+     "e": "a nosotros → nos。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "A Rosé le ___ la guitarra.",
+     "o": [
+      "encanto",
+      "encantan",
+      "encanta",
+      "encantas"
+     ],
+     "a": 2,
+     "e": "la guitarra 单数。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "—Me gusta mucho Rosé. —A mí ___.",
+     "o": [
+      "sí también",
+      "también",
+      "yo también",
+      "tampoco"
+     ],
+     "a": 1,
+     "e": "gustar 句型里回答“我也是”：a mí también。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "A mis amigas ___ gustan las canciones lentas.",
+     "o": [
+      "les",
+      "nos",
+      "le",
+      "me"
+     ],
+     "a": 0,
+     "e": "a mis amigas → les。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "—No me gusta el café. —A mí ___.",
+     "o": [
+      "no también",
+      "sí",
+      "tampoco",
+      "también"
+     ],
+     "a": 2,
+     "e": "否定的“我也不”：a mí tampoco。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Rosé ___ en inglés y en coreano.",
+     "o": [
+      "canta",
+      "canto",
+      "cantan",
+      "cantas"
+     ],
+     "a": 0,
+     "e": "ella → canta。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "¿A ti ___ interesan los idiomas?",
+     "o": [
+      "nos",
+      "te",
+      "le",
+      "me"
+     ],
+     "a": 1,
+     "e": "a ti → te。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "Rosé es una cantante de BLACKPINK. {0} en Nueva Zelanda, pero vive en Australia de pequeña. Le {1} mucho la música desde niña y toca la guitarra muy bien.",
+    "En 2024 canta «APT.» con el cantante estadounidense Bruno Mars. La canción es un éxito enorme. A muchas personas les {2} el ritmo y el baile del vídeo.",
+    "A mí me {3} mucho «APT.». La escucho en el autobús y en casa. A mi madre no le {4} el K-pop, pero esta canción sí le gusta. A mi hermano y a mí nos {5} el baile: ¡lo bailamos en la cocina! Mi padre dice: «A mí no me gusta bailar». Y mi madre contesta: «A mí {6}». Pero al final los cuatro bailamos {7}."
+   ],
+   "items": [
+    {
+     "o": [
+      "Nacen",
+      "Naces",
+      "Nazco",
+      "Nace"
+     ],
+     "a": 3,
+     "e": "nacer 第三人称单数 nace（历史现在时）。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "gusta",
+      "gustan",
+      "gustas",
+      "gusto"
+     ],
+     "a": 0,
+     "e": "la música 单数。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "encanta",
+      "encanto",
+      "encantamos",
+      "encantan"
+     ],
+     "a": 3,
+     "e": "el ritmo y el baile 两样东西 → encantan。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "encantas",
+      "encanta",
+      "encanto",
+      "encantan"
+     ],
+     "a": 1,
+     "e": "«APT.» 单数。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "gustas",
+      "gusto",
+      "gustan",
+      "gusta"
+     ],
+     "a": 3,
+     "e": "el K-pop 单数。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "encantan",
+      "encantas",
+      "encantamos",
+      "encanta"
+     ],
+     "a": 3,
+     "e": "el baile 单数。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "sí",
+      "tampoco",
+      "también",
+      "nunca"
+     ],
+     "a": 1,
+     "e": "回应否定句“我也不喜欢”。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "junta",
+      "junto",
+      "juntos",
+      "juntas"
+     ],
+     "a": 2,
+     "e": "los cuatro（有男有女）→ juntos。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "吉他与麦克风",
+     "imgQuery": "guitar microphone music",
+     "body": [
+      "Rosé es cantante y miembro de BLACKPINK. Nace en Nueva Zelanda y crece en Australia. Habla coreano e inglés.",
+      "En octubre de 2024 sale «APT.», una canción de Rosé con Bruno Mars. El nombre de la canción viene de un juego de beber coreano. La canción tiene mucho éxito en todo el mundo.",
+      "A Rosé le gusta mucho la guitarra. En sus conciertos muchas veces canta y toca la guitarra al mismo tiempo."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde nace Rosé?",
+       "o": [
+        "En Nueva Zelanda.",
+        "En Australia.",
+        "En Estados Unidos.",
+        "En Corea."
+       ],
+       "a": 0,
+       "e": "Nace en Nueva Zelanda。",
+       "ev": "Nace en Nueva Zelanda",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué idiomas habla?",
+       "o": [
+        "Chino y coreano.",
+        "Español e inglés.",
+        "Coreano e inglés.",
+        "Japonés."
+       ],
+       "a": 2,
+       "e": "Habla coreano e inglés。",
+       "ev": "Habla coreano e inglés",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Con quién canta «APT.»?",
+       "o": [
+        "Sola.",
+        "Con Lisa.",
+        "Con Bruno Mars.",
+        "Con Jennie."
+       ],
+       "a": 2,
+       "e": "con Bruno Mars。",
+       "ev": "con Bruno Mars",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué instrumento le gusta a Rosé?",
+       "o": [
+        "El piano.",
+        "La batería.",
+        "El violín.",
+        "La guitarra."
+       ],
+       "a": 3,
+       "e": "le gusta mucho la guitarra。",
+       "ev": "le gusta mucho la guitarra",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "问卷结果",
+     "imgQuery": "class survey chart",
+     "body": [
+      "Encuesta de la clase 3.ºB: ¿Qué te gusta hacer en tu tiempo libre?",
+      "A doce estudiantes les gusta escuchar música. A ocho les gusta hacer deporte. A cinco les gustan los videojuegos. A tres les encanta leer.",
+      "Además, a casi todos les gusta el K-pop. Su canción favorita es «APT.». Solo a dos estudiantes no les gusta nada la música coreana."
+     ],
+     "items": [
+      {
+       "s": "¿Qué es lo que más les gusta a los estudiantes?",
+       "o": [
+        "Leer.",
+        "Escuchar música.",
+        "Hacer deporte.",
+        "Los videojuegos."
+       ],
+       "a": 1,
+       "e": "A doce estudiantes les gusta escuchar música。",
+       "ev": "A doce estudiantes les gusta escuchar música",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿A cuántos estudiantes les gustan los videojuegos?",
+       "o": [
+        "Cinco.",
+        "Ocho.",
+        "Tres.",
+        "Doce."
+       ],
+       "a": 0,
+       "e": "A cinco les gustan los videojuegos。",
+       "ev": "A cinco les gustan los videojuegos",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Cuál es la canción favorita de la clase?",
+       "o": [
+        "«APT.».",
+        "«MEOW».",
+        "«Golden».",
+        "«Dynamite»."
+       ],
+       "a": 0,
+       "e": "Su canción favorita es «APT.»。",
+       "ev": "Su canción favorita es «APT.»",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿A cuántos estudiantes no les gusta la música coreana?",
+       "o": [
+        "A cinco.",
+        "A dos.",
+        "A ninguno.",
+        "A tres."
+       ],
+       "a": 1,
+       "e": "Solo a dos estudiantes no les gusta。",
+       "ev": "Solo a dos estudiantes no les gusta",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Me llamo Óscar. Me {0} mucho la música, sobre todo el K-pop. A mi hermana le {1} los dramas coreanos.",
+    "A mis padres no les {2} el K-pop. Ellos prefieren la música {3}, como el flamenco. Pero a toda la familia nos {4} cantar en el coche. ¡Es muy {5}!"
+   ],
+   "words": [
+    "gusta",
+    "gustan",
+    "gusta",
+    "española",
+    "encanta",
+    "divertido"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍你和家人的爱好,内容包括:<br>(1) 你喜欢和不喜欢什么;<br>(2) 家里其他人喜欢什么;<br>(3) 你们都喜欢的一件事。<br>请至少使用四次 gustar 或 encantar。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Mi familia y nuestros gustos",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "gustar / encantar",
+   "q": "1–8、10、12–16、25–29",
+   "r": "被喜欢的东西是主语：单数或原形用 gusta，复数用 gustan；人用 me/te/le/nos/os/les。",
+   "l": [
+    "a mí también / a mí tampoco"
+   ]
+  },
+  {
+   "t": "现在时（历史现在时）",
+   "q": "9、11",
+   "r": "介绍人物经历时可以用现在时：Nace en Nueva Zelanda。",
+   "l": []
+  },
+  {
+   "t": "形容词一致",
+   "q": "18、28、30",
+   "r": "juntos, española, divertido：与名词一致。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el / la cantante",
+   "n.",
+   "歌手",
+   "Rosé es cantante."
+  ],
+  [
+   "nacer",
+   "v.",
+   "出生",
+   "Nace en Nueva Zelanda."
+  ],
+  [
+   "crecer",
+   "v.",
+   "长大",
+   "Crece en Australia."
+  ],
+  [
+   "tocar la guitarra",
+   "短语",
+   "弹吉他",
+   "Toca la guitarra muy bien."
+  ],
+  [
+   "el ritmo",
+   "n.m.",
+   "节奏",
+   "Me gusta el ritmo."
+  ],
+  [
+   "el juego",
+   "n.m.",
+   "游戏",
+   "Viene de un juego coreano."
+  ],
+  [
+   "al mismo tiempo",
+   "短语",
+   "同时",
+   "Canta y toca al mismo tiempo."
+  ],
+  [
+   "la encuesta",
+   "n.f.",
+   "问卷调查",
+   "Es una encuesta de la clase."
+  ],
+  [
+   "el tiempo libre",
+   "n.m.",
+   "空闲时间",
+   "¿Qué haces en tu tiempo libre?"
+  ],
+  [
+   "hacer deporte",
+   "短语",
+   "做运动",
+   "Me gusta hacer deporte."
+  ],
+  [
+   "leer",
+   "v.",
+   "阅读",
+   "Les encanta leer."
+  ],
+  [
+   "casi",
+   "adv.",
+   "几乎",
+   "A casi todos les gusta."
+  ]
+ ],
+ "ver": 2,
+ "les": 5,
+ "li": 1
+}

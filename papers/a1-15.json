@@ -1,0 +1,639 @@
+{
+ "id": "a1-15",
+ "level": "A1",
+ "no": 3,
+ "title": "LE SSERAFIM 的名字",
+ "theme": "女团",
+ "focus": "名词的性数与冠词",
+ "minutes": 50,
+ "units": [
+  "a1-04",
+  "a1-02",
+  "a1-01"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "LE SSERAFIM es ___ grupo de chicas.",
+     "o": [
+      "el",
+      "unos",
+      "una",
+      "un"
+     ],
+     "a": 3,
+     "e": "grupo 阳性单数，首次提到用不定冠词。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "___ nombre del grupo es especial.",
+     "o": [
+      "El",
+      "Un",
+      "Los",
+      "La"
+     ],
+     "a": 0,
+     "e": "nombre 阳性。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Kazuha es ___ bailarina muy buena.",
+     "o": [
+      "una",
+      "unas",
+      "un",
+      "la"
+     ],
+     "a": 0,
+     "e": "职业名词带形容词时加不定冠词：una bailarina muy buena。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Tienen muchos ___.",
+     "o": [
+      "álbunes",
+      "álbumes",
+      "álbum",
+      "álbums"
+     ],
+     "a": 1,
+     "e": "álbum → álbumes。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "___ canción «ANTIFRAGILE» es muy famosa.",
+     "o": [
+      "El",
+      "Una",
+      "La",
+      "Las"
+     ],
+     "a": 2,
+     "e": "canción 阴性。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Me gustan ___ fotos del concierto.",
+     "o": [
+      "los",
+      "la",
+      "las",
+      "el"
+     ],
+     "a": 2,
+     "e": "fotos 阴性复数（la foto）。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Escribo ___ mensaje a mi amiga.",
+     "o": [
+      "un",
+      "el",
+      "una",
+      "unos"
+     ],
+     "a": 0,
+     "e": "mensaje 阳性。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "En el escenario hay cinco ___.",
+     "o": [
+      "luzes",
+      "luces",
+      "luz",
+      "luzs"
+     ],
+     "a": 1,
+     "e": "luz → luces（z 变 c）。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "___ agua está fría.",
+     "o": [
+      "El",
+      "Los",
+      "Un",
+      "La"
+     ],
+     "a": 0,
+     "e": "agua 是阴性，但重读 a 开头单数前用 el。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "___ días de la semana son siete.",
+     "o": [
+      "El",
+      "Los",
+      "Unos",
+      "Las"
+     ],
+     "a": 1,
+     "e": "día 以 -a 结尾却是阳性：el día → los días。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "LE SSERAFIM es {0} grupo de cinco chicas de Corea. Debutan en 2022 con {1} agencia Source Music, de HYBE.",
+    "{2} nombre del grupo es un anagrama de «I'm fearless», que significa «no tengo miedo». Las miembros son Kim Chaewon, Sakura, Huh Yunjin, Kazuha y Hong Eunchae.",
+    "Sakura es de Japón y tiene mucha experiencia: es {3} veterana del K-pop. Kazuha también es japonesa y antes es bailarina de ballet. Yunjin vive {4} años en Estados Unidos.",
+    "Mi hermana tiene todos {5} álbumes del grupo. En su habitación hay pósteres, fotos y {6} luces de colores. ¡Su habitación es {7} pequeño museo de LE SSERAFIM!"
+   ],
+   "items": [
+    {
+     "o": [
+      "una",
+      "la",
+      "el",
+      "un"
+     ],
+     "a": 3,
+     "e": "grupo 阳性，首次提到。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "una",
+      "un",
+      "el",
+      "la"
+     ],
+     "a": 3,
+     "e": "agencia 阴性，特指。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "Un",
+      "Una",
+      "La",
+      "El"
+     ],
+     "a": 3,
+     "e": "nombre 阳性，特指。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "una",
+      "la",
+      "el",
+      "un"
+     ],
+     "a": 0,
+     "e": "veterana 阴性单数。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "unas",
+      "una",
+      "unos",
+      "un"
+     ],
+     "a": 2,
+     "e": "unos años = 几年。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "los",
+      "el",
+      "las",
+      "unos"
+     ],
+     "a": 0,
+     "e": "todos los álbumes。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "unos",
+      "las",
+      "unas",
+      "una"
+     ],
+     "a": 2,
+     "e": "luces 阴性复数，泛指 → unas。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "un",
+      "la",
+      "una",
+      "el"
+     ],
+     "a": 0,
+     "e": "museo 阳性单数。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "舞台灯光",
+     "imgQuery": "concert stage lights",
+     "body": [
+      "LE SSERAFIM debuta en mayo de 2022. Es un grupo de la agencia Source Music, que forma parte de HYBE.",
+      "El nombre es un anagrama de «I'm fearless». Las chicas quieren decir que no tienen miedo y que no les importan las opiniones negativas.",
+      "Tienen cinco miembros: dos coreanas, dos japonesas y una coreana-estadounidense. Sus canciones son enérgicas y sus bailes son muy fuertes."
+     ],
+     "items": [
+      {
+       "s": "¿Cuándo debuta el grupo?",
+       "o": [
+        "En 2020.",
+        "En 2025.",
+        "En 2024.",
+        "En mayo de 2022."
+       ],
+       "a": 3,
+       "e": "debuta en mayo de 2022。",
+       "ev": "debuta en mayo de 2022",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué significa el nombre?",
+       "o": [
+        "«Somos amigas».",
+        "«Cinco estrellas».",
+        "«No tengo miedo».",
+        "«Me gusta bailar»."
+       ],
+       "a": 2,
+       "e": "«I'm fearless» = 不害怕。",
+       "ev": "un anagrama de «I'm fearless»",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Cuántas miembros son japonesas?",
+       "o": [
+        "Una.",
+        "Tres.",
+        "Dos.",
+        "Ninguna."
+       ],
+       "a": 2,
+       "e": "dos japonesas。",
+       "ev": "dos japonesas",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "¿Cómo son sus canciones?",
+       "o": [
+        "Antiguas.",
+        "Tristes.",
+        "Lentas.",
+        "Enérgicas."
+       ],
+       "a": 3,
+       "e": "Sus canciones son enérgicas。",
+       "ev": "Sus canciones son enérgicas",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "卧室布置",
+     "imgQuery": "teen bedroom posters",
+     "body": [
+      "Mi habitación es pequeña pero me encanta. Hay una cama, un escritorio, una silla y un armario. En las paredes hay muchos pósteres de mis grupos favoritos.",
+      "En el escritorio tengo un ordenador, unos libros y una lámpara. Debajo de la cama hay unas cajas con álbumes y lightsticks.",
+      "La ventana es grande y por la mañana entra mucha luz. ¡Es mi lugar favorito de la casa!",
+      "<span style=\"float:right\">（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Cómo es la habitación?",
+       "o": [
+        "Grande y oscura.",
+        "Pequeña pero le encanta.",
+        "Muy fea.",
+        "Nueva."
+       ],
+       "a": 1,
+       "e": "es pequeña pero me encanta。",
+       "ev": "Mi habitación es pequeña pero me encanta",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué hay en las paredes?",
+       "o": [
+        "Fotos de familia.",
+        "Pósteres de grupos.",
+        "Nada.",
+        "Mapas."
+       ],
+       "a": 1,
+       "e": "hay muchos pósteres。",
+       "ev": "hay muchos pósteres de mis grupos favoritos",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Dónde están las cajas?",
+       "o": [
+        "En el escritorio.",
+        "Debajo de la cama.",
+        "En la ventana.",
+        "En el armario."
+       ],
+       "a": 1,
+       "e": "Debajo de la cama hay unas cajas。",
+       "ev": "Debajo de la cama hay unas cajas",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Por qué entra mucha luz?",
+       "o": [
+        "Porque hay una lámpara.",
+        "Porque la ventana es grande.",
+        "Porque es de noche.",
+        "Porque no hay paredes."
+       ],
+       "a": 1,
+       "e": "La ventana es grande y … entra mucha luz。",
+       "ev": "La ventana es grande",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "En mi mochila hay {0} libro de español, dos cuadernos y un estuche. En {1} estuche tengo tres lápices y {2} goma.",
+    "También llevo {3} botella de {4} y unas galletas para el recreo. ¡Ah! Y siempre llevo {5} llavero de mi grupo favorito."
+   ],
+   "words": [
+    "un",
+    "el",
+    "una",
+    "una",
+    "agua",
+    "un"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍你的房间,内容包括:<br>(1) 房间是什么样的;<br>(2) 房间里有什么(至少六样东西);<br>(3) 你最喜欢房间里的哪样东西、为什么。<br>请正确使用冠词和名词复数。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Mi habitación",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "定冠词与不定冠词",
+   "q": "1、2、3、5、6、7、9、11–18、27–32",
+   "r": "首次提到用 un/una/unos/unas；特指或已知用 el/la/los/las。",
+   "l": [
+    "el agua（重读 a 开头的阴性单数名词前用 el）"
+   ]
+  },
+  {
+   "t": "名词的性",
+   "q": "2、5、6、7",
+   "r": "-o 多为阳性，-a 多为阴性；例外：el día, el mapa, la mano, la foto；-ción 阴性，-aje 阳性（el mensaje）。",
+   "l": []
+  },
+  {
+   "t": "名词复数",
+   "q": "4、8、10",
+   "r": "元音 +s，辅音 +es：álbum → álbumes, luz → luces；el día → los días。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el anagrama",
+   "n.m.",
+   "字母重组词",
+   "Es un anagrama."
+  ],
+  [
+   "significar",
+   "v.",
+   "意思是",
+   "¿Qué significa?"
+  ],
+  [
+   "el miedo",
+   "n.m.",
+   "害怕",
+   "No tengo miedo."
+  ],
+  [
+   "la veterana",
+   "n.f.",
+   "老将，资深者",
+   "Es una veterana del K-pop."
+  ],
+  [
+   "el ballet",
+   "n.m.",
+   "芭蕾",
+   "Es bailarina de ballet."
+  ],
+  [
+   "el museo",
+   "n.m.",
+   "博物馆",
+   "Su habitación es un museo."
+  ],
+  [
+   "enérgico, -a",
+   "adj.",
+   "充满活力的",
+   "Canciones enérgicas."
+  ],
+  [
+   "el escritorio",
+   "n.m.",
+   "书桌",
+   "Hay un escritorio."
+  ],
+  [
+   "el armario",
+   "n.m.",
+   "衣柜",
+   "Hay un armario."
+  ],
+  [
+   "la pared",
+   "n.f.",
+   "墙",
+   "En las paredes hay pósteres."
+  ],
+  [
+   "debajo de",
+   "prep.",
+   "在……下面",
+   "Debajo de la cama."
+  ],
+  [
+   "el estuche",
+   "n.m.",
+   "笔袋",
+   "En el estuche tengo lápices."
+  ]
+ ],
+ "ver": 2,
+ "les": 1,
+ "li": 3
+}

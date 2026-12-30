@@ -1,0 +1,640 @@
+{
+ "id": "a1-13",
+ "level": "A1",
+ "no": 15,
+ "title": "Jisoo 与《AMORTAGE》特辑",
+ "theme": "女团",
+ "focus": "gustar 类动词",
+ "minutes": 50,
+ "units": [
+  "a1-11",
+  "a1-09",
+  "a1-10",
+  "a1-08"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "A Jisoo le ___ actuar.",
+     "o": [
+      "gusta",
+      "gustan",
+      "gusto",
+      "gustas"
+     ],
+     "a": 0,
+     "e": "原形作主语 → gusta。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "A mí me ___ las canciones de «AMORTAGE».",
+     "o": [
+      "gusto",
+      "gusta",
+      "gustan",
+      "gustamos"
+     ],
+     "a": 2,
+     "e": "las canciones 复数 → gustan。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "¿A ti ___ gusta el K-pop?",
+     "o": [
+      "te",
+      "me",
+      "le",
+      "tu"
+     ],
+     "a": 0,
+     "e": "a ti → te。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "A nosotros nos ___ mucho los dramas coreanos.",
+     "o": [
+      "encantan",
+      "encanto",
+      "encantamos",
+      "encanta"
+     ],
+     "a": 0,
+     "e": "los dramas 复数 → encantan。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "A mis padres no ___ gusta la música alta.",
+     "o": [
+      "les",
+      "se",
+      "le",
+      "los"
+     ],
+     "a": 0,
+     "e": "a mis padres → les。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "—Me gusta «earthquake». —A mí ___.",
+     "o": [
+      "no",
+      "también",
+      "sí",
+      "tampoco"
+     ],
+     "a": 1,
+     "e": "肯定附和：también。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "—No me gustan las películas de zombis. —A mí ___.",
+     "o": [
+      "no",
+      "también",
+      "tampoco",
+      "sí"
+     ],
+     "a": 2,
+     "e": "否定附和：tampoco。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "A Rosé y a Jisoo les ___ bailar juntas.",
+     "o": [
+      "gustas",
+      "gusta",
+      "gustan",
+      "gustamos"
+     ],
+     "a": 1,
+     "e": "原形 bailar 作主语 → gusta。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "¿Qué te ___ más, cantar o bailar?",
+     "o": [
+      "gusta",
+      "gustas",
+      "gustan",
+      "gusto"
+     ],
+     "a": 0,
+     "e": "原形作主语 → gusta。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "A vosotros ___ encanta el chocolate, ¿no?",
+     "o": [
+      "vos",
+      "os",
+      "nos",
+      "les"
+     ],
+     "a": 1,
+     "e": "a vosotros → os。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "Jisoo es la miembro mayor de BLACKPINK. A ella le {0} cantar, pero también le gusta mucho actuar.",
+    "En febrero de 2025 saca su mini álbum «AMORTAGE». La canción principal se llama «earthquake». A muchos fans les {1} el vídeo musical porque es divertido y colorido.",
+    "En la misma época, Jisoo es protagonista de la serie «Newtopia», una historia de amor con zombis. A mí no me {2} las películas de miedo, pero esta serie es diferente: ¡me {3} mucho!",
+    "A mi amiga Lucía {4} encanta Jisoo. Su canción favorita es «Hugs & Kisses». A mí {5} gusta más «earthquake». A las dos nos {6} hacer el baile de la canción. ¿Y a ti? ¿Qué canción te gusta {7}?"
+   ],
+   "items": [
+    {
+     "o": [
+      "encanto",
+      "encanta",
+      "encantan",
+      "encantas"
+     ],
+     "a": 1,
+     "e": "原形 cantar 作主语 → encanta。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "gustamos",
+      "gustan",
+      "gusta",
+      "gustas"
+     ],
+     "a": 2,
+     "e": "el vídeo 单数 → gusta。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "gustas",
+      "gusta",
+      "gusto",
+      "gustan"
+     ],
+     "a": 3,
+     "e": "las películas 复数。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "gusto",
+      "gustamos",
+      "gustan",
+      "gusta"
+     ],
+     "a": 3,
+     "e": "esta serie 单数（主语省略）。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "le",
+      "les",
+      "se",
+      "la"
+     ],
+     "a": 0,
+     "e": "a Lucía → le。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "mí",
+      "me",
+      "mi",
+      "yo"
+     ],
+     "a": 1,
+     "e": "a mí me gusta。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "encantamos",
+      "encanta",
+      "encanto",
+      "encantan"
+     ],
+     "a": 1,
+     "e": "原形 hacer 作主语 → encanta。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "mejor",
+      "mucho",
+      "más",
+      "muy"
+     ],
+     "a": 2,
+     "e": "“更喜欢”：te gusta más。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "迷你专辑风格插画",
+     "imgQuery": "mini album purple vinyl",
+     "body": [
+      "Jisoo, de BLACKPINK, saca su mini álbum «AMORTAGE» el 14 de febrero de 2025, el día de San Valentín. El álbum tiene cuatro canciones: «Your Love», «earthquake», «Hugs & Kisses» y «TEARS».",
+      "Es su primer proyecto con su propia agencia, BLISSOO. El vídeo de «earthquake» tiene más de siete millones de visitas en solo doce horas.",
+      "Una semana antes, el 7 de febrero, empieza su serie «Newtopia», con el actor Park Jeong-min."
+     ],
+     "items": [
+      {
+       "s": "¿Qué día sale «AMORTAGE»?",
+       "o": [
+        "El 14 de marzo.",
+        "El 7 de febrero.",
+        "El 1 de enero.",
+        "El 14 de febrero."
+       ],
+       "a": 3,
+       "e": "el 14 de febrero de 2025。",
+       "ev": "el 14 de febrero de 2025",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿Cuántas canciones tiene el álbum?",
+       "o": [
+        "Diez.",
+        "Seis.",
+        "Dos.",
+        "Cuatro."
+       ],
+       "a": 3,
+       "e": "tiene cuatro canciones。",
+       "ev": "El álbum tiene cuatro canciones",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "¿Cómo se llama su agencia?",
+       "o": [
+        "THEBLACKLABEL.",
+        "HYBE.",
+        "YG.",
+        "BLISSOO."
+       ],
+       "a": 3,
+       "e": "su propia agencia, BLISSOO。",
+       "ev": "su propia agencia, BLISSOO",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "¿Con quién actúa en «Newtopia»?",
+       "o": [
+        "Con Kim Seon-ho.",
+        "Con Park Jeong-min.",
+        "Con Lisa.",
+        "Con Rosé."
+       ],
+       "a": 1,
+       "e": "con el actor Park Jeong-min。",
+       "ev": "con el actor Park Jeong-min",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "问卷调查",
+     "imgQuery": "survey results students music",
+     "body": [
+      "Encuesta en el Instituto Goya: ¿Qué os gusta hacer los fines de semana?",
+      "A 12 estudiantes les gusta escuchar música. A 9 les gusta ver series. A 6 les encanta hacer deporte. A solo 3 estudiantes les gusta leer.",
+      "Además, a muchos chicos y chicas les gusta el K-pop: a 15 de los 30 estudiantes de la clase.",
+      "<span style=\"float:right\">（虚构调查）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué es lo más popular?",
+       "o": [
+        "Ver series.",
+        "Leer.",
+        "Escuchar música.",
+        "Hacer deporte."
+       ],
+       "a": 2,
+       "e": "12 人喜欢听音乐，最多。",
+       "ev": "A 12 estudiantes les gusta escuchar música",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿A cuántos estudiantes les encanta hacer deporte?",
+       "o": [
+        "A 6.",
+        "A 3.",
+        "A 12.",
+        "A 9."
+       ],
+       "a": 0,
+       "e": "A 6 les encanta hacer deporte。",
+       "ev": "A 6 les encanta hacer deporte",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Cuántos estudiantes hay en la clase?",
+       "o": [
+        "33.",
+        "20.",
+        "30.",
+        "15."
+       ],
+       "a": 2,
+       "e": "de los 30 estudiantes de la clase。",
+       "ev": "de los 30 estudiantes de la clase",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿A qué parte de la clase le gusta el K-pop?",
+       "o": [
+        "A un tercio.",
+        "A todos.",
+        "A nadie.",
+        "A la mitad."
+       ],
+       "a": 3,
+       "e": "30 人中 15 人 = 一半。",
+       "ev": "a 15 de los 30 estudiantes",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Me llamo Ana y me {0} la música. Mi grupo favorito es BLACKPINK. A mi hermano no le gusta el K-pop; a él le {1} el fútbol.",
+    "A mis padres les gustan las películas {2}. A mí no me gustan {3}: prefiero las series coreanas. Los fines de semana me encanta {4} con mis amigas. ¿Y a ti, qué te gusta {5}?"
+   ],
+   "words": [
+    "encanta",
+    "gusta",
+    "antiguas",
+    "nada",
+    "bailar",
+    "hacer"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍你和你的家人或朋友的爱好,内容包括:<br>(1) 你喜欢和不喜欢的东西;<br>(2) 一位家人或朋友喜欢什么;<br>(3) 你们都喜欢做的事。<br>请使用 gustar、encantar、también、tampoco。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Nuestros gustos",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "gustar 的结构",
+   "q": "1–5、8–10、11–17、27–32",
+   "r": "被喜欢的东西作主语：me gusta + 单数/原形；me gustan + 复数。间接宾语代词 me, te, le, nos, os, les。",
+   "l": [
+    "a mí, a ti, a él… 用于强调"
+   ]
+  },
+  {
+   "t": "también / tampoco",
+   "q": "6、7",
+   "r": "肯定附和 también；否定附和 tampoco。",
+   "l": []
+  },
+  {
+   "t": "gustar más",
+   "q": "9、18",
+   "r": "“更喜欢”：¿Qué te gusta más?",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "mayor",
+   "adj.",
+   "年长的",
+   "Es la miembro mayor."
+  ],
+  [
+   "actuar",
+   "v.",
+   "表演，演戏",
+   "Le gusta actuar."
+  ],
+  [
+   "principal",
+   "adj.",
+   "主要的",
+   "La canción principal."
+  ],
+  [
+   "colorido, -a",
+   "adj.",
+   "色彩丰富的",
+   "El vídeo es colorido."
+  ],
+  [
+   "el miedo",
+   "n.m.",
+   "害怕",
+   "Películas de miedo."
+  ],
+  [
+   "el zombi",
+   "n.m.",
+   "丧尸",
+   "Una historia con zombis."
+  ],
+  [
+   "el proyecto",
+   "n.m.",
+   "项目",
+   "Su primer proyecto."
+  ],
+  [
+   "la visita",
+   "n.f.",
+   "浏览量；访问",
+   "Siete millones de visitas."
+  ],
+  [
+   "la encuesta",
+   "n.f.",
+   "问卷调查",
+   "Una encuesta en el instituto."
+  ],
+  [
+   "además",
+   "adv.",
+   "此外",
+   "Además, les gusta el K-pop."
+  ],
+  [
+   "la mitad",
+   "n.f.",
+   "一半",
+   "A la mitad de la clase."
+  ],
+  [
+   "preferir",
+   "v.",
+   "更喜欢",
+   "Prefiero las series."
+  ]
+ ],
+ "ver": 2,
+ "les": 5,
+ "li": 3
+}

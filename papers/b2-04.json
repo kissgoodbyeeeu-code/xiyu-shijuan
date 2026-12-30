@@ -1,0 +1,993 @@
+{
+ "id": "b2-04",
+ "level": "B2",
+ "no": 15,
+ "title": "《鱿鱼游戏》之后：韩剧如何改变世界",
+ "theme": "韩剧",
+ "focus": "话语标记与正式写作",
+ "minutes": 90,
+ "units": [
+  "b2-10",
+  "b2-07",
+  "b2-09",
+  "b2-05"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 1,
+   "items": [
+    {
+     "s": "La serie tuvo un éxito enorme; ___, generó un intenso debate sobre la desigualdad.",
+     "o": [
+      "asimismo",
+      "a pesar de",
+      "sin embargo",
+      "en cambio"
+     ],
+     "a": 0,
+     "e": "asimismo = 同样地/此外，表示补充。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Muchos esperaban una tercera temporada alegre. ___, el final fue muy duro.",
+     "o": [
+      "No obstante",
+      "Además",
+      "Por lo tanto",
+      "Es decir"
+     ],
+     "a": 0,
+     "e": "转折：No obstante。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "El presupuesto era limitado; ___, el resultado visual fue impresionante.",
+     "o": [
+      "es decir",
+      "por eso",
+      "aun así",
+      "puesto que"
+     ],
+     "a": 2,
+     "e": "让步转折：aun así（尽管如此）。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "La serie se emitió en más de 190 países, ___ demuestra su alcance global.",
+     "o": [
+      "cuyo",
+      "quien",
+      "lo cual",
+      "el cual"
+     ],
+     "a": 2,
+     "e": "指代整句：lo cual。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "___ los datos de la plataforma, fue la serie más vista de su historia.",
+     "o": [
+      "Según",
+      "Mediante",
+      "Hacia",
+      "Tras de"
+     ],
+     "a": 0,
+     "e": "引用来源：según。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Primero, analizaremos el argumento; ___, hablaremos de los personajes.",
+     "o": [
+      "sin embargo",
+      "a continuación",
+      "aunque",
+      "por consiguiente"
+     ],
+     "a": 1,
+     "e": "顺序：a continuación（接下来）。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "La serie critica el sistema económico; ___, muestra cómo la deuda destruye a las personas.",
+     "o": [
+      "no obstante",
+      "por el contrario",
+      "en cambio",
+      "en concreto"
+     ],
+     "a": 3,
+     "e": "具体说明：en concreto。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Muchos espectadores se identificaron con los personajes, ___ eran personas corrientes con problemas reales.",
+     "o": [
+      "sino",
+      "para que",
+      "ya que",
+      "aunque"
+     ],
+     "a": 2,
+     "e": "原因：ya que。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "___, la serie demostró que una producción no inglesa puede triunfar en todo el mundo.",
+     "o": [
+      "Por ejemplo",
+      "En definitiva",
+      "Mientras",
+      "Sin embargo"
+     ],
+     "a": 1,
+     "e": "总结：En definitiva。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "No es solo un thriller, ___ una reflexión sobre la sociedad.",
+     "o": [
+      "sino que",
+      "pero",
+      "sino",
+      "si no"
+     ],
+     "a": 2,
+     "e": "no… sino + 名词短语。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "No se limitó a entretener, ___ abrió un debate social.",
+     "o": [
+      "pero",
+      "sino que",
+      "sino",
+      "si no"
+     ],
+     "a": 1,
+     "e": "no… sino que + 动词变位。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "___ el éxito de la primera temporada, la plataforma aumentó su inversión en Corea.",
+     "o": [
+      "Durante que",
+      "Tras",
+      "Aunque",
+      "Mientras"
+     ],
+     "a": 1,
+     "e": "tras + 名词 = 在……之后。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "Me gustó la serie; ___, el último episodio me decepcionó.",
+     "o": [
+      "ahora bien",
+      "por tanto",
+      "así pues",
+      "es decir"
+     ],
+     "a": 0,
+     "e": "ahora bien = 不过（转折）。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "Las escenas son violentas; ___, no se recomienda para menores.",
+     "o": [
+      "aunque",
+      "por consiguiente",
+      "sin embargo",
+      "es más"
+     ],
+     "a": 1,
+     "e": "结果：por consiguiente。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "El juego parece infantil, ___, sencillo y conocido por todos.",
+     "o": [
+      "aunque",
+      "es decir",
+      "sin embargo",
+      "no obstante"
+     ],
+     "a": 1,
+     "e": "解释：es decir。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 1,
+   "text": [
+    "En septiembre de 2021, una serie coreana sobre un grupo de personas endeudadas que participan en juegos infantiles mortales se convirtió en un fenómeno mundial. {0} los datos de Netflix, «Squid Game» fue durante años la serie más vista de la historia de la plataforma.",
+    "Su éxito no se debió únicamente a la tensión de la trama, {1} a su crítica de la desigualdad. Los personajes no eran héroes, {2} personas corrientes atrapadas por las deudas, {3} explica que espectadores de culturas muy distintas se sintieran identificados.",
+    "Tras la segunda temporada, estrenada en diciembre de 2024, la historia concluyó en junio de 2025 con una tercera y última entrega. {4}, el final dividió a los fans: para unos fue coherente con el tono de la serie; para otros, excesivamente pesimista.",
+    "{5} de las opiniones, lo cierto es que la serie cambió la industria. {6}, demostró que una producción no anglófona podía alcanzar una audiencia global. {7}, impulsó una oleada de inversiones en el contenido coreano y abrió la puerta a muchos otros títulos.",
+    "{8}, «Squid Game» no fue solo una serie de éxito, sino un punto de inflexión. {9} que todavía hoy se estudie en universidades como ejemplo de cómo la ficción puede reflejar los problemas de una época."
+   ],
+   "items": [
+    {
+     "o": [
+      "Según",
+      "Mediante",
+      "Hacia",
+      "Para"
+     ],
+     "a": 0,
+     "e": "引用来源：según。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "sino también",
+      "pero",
+      "sino que",
+      "si no"
+     ],
+     "a": 0,
+     "e": "no únicamente… sino también…",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "pero",
+      "si no",
+      "sino",
+      "sino que"
+     ],
+     "a": 2,
+     "e": "no eran héroes, sino personas…（接名词）。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "cuyo",
+      "el cual",
+      "la cual",
+      "lo cual"
+     ],
+     "a": 3,
+     "e": "指代前面整句：lo cual。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "Es decir",
+      "Por lo tanto",
+      "Por ejemplo",
+      "Sin embargo"
+     ],
+     "a": 3,
+     "e": "转折：然而结局引起分歧。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "En vez",
+      "Debido",
+      "A causa",
+      "Más allá"
+     ],
+     "a": 3,
+     "e": "más allá de = 撇开……不谈。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "Por ejemplo",
+      "Por fin",
+      "Por eso",
+      "Por un lado"
+     ],
+     "a": 3,
+     "e": "列举：Por un lado… Por otro…",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "Por un lado",
+      "En cambio",
+      "Por otro",
+      "Sin embargo"
+     ],
+     "a": 2,
+     "e": "与 Por un lado 呼应：Por otro。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "No obstante",
+      "En definitiva",
+      "A continuación",
+      "Por ejemplo"
+     ],
+     "a": 1,
+     "e": "总结：En definitiva。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "No es extraño de",
+      "No es de extrañar",
+      "Es raro de",
+      "No extraña de"
+     ],
+     "a": 1,
+     "e": "固定表达：No es de extrañar que + 虚拟式（难怪……）。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "流媒体平台界面",
+     "imgQuery": "streaming platform tv screen",
+     "body": [
+      "«Squid Game», creada por Hwang Dong-hyuk, se estrenó en Netflix en septiembre de 2021. En sus primeras cuatro semanas acumuló más de 1.600 millones de horas de visualización, una cifra que ninguna serie había alcanzado hasta entonces.",
+      "En 2022, su protagonista, Lee Jung-jae, ganó el premio Emmy al mejor actor de drama, y se convirtió en el primer actor asiático en conseguirlo en esa categoría con una serie no hablada en inglés.",
+      "La historia continuó con una segunda temporada a finales de 2024 y concluyó con la tercera en junio de 2025. Según muchos analistas, su impacto fue más allá de las cifras: cambió la percepción que el mundo tenía de la ficción coreana."
+     ],
+     "items": [
+      {
+       "s": "¿Qué cifra alcanzó la serie en sus primeras cuatro semanas?",
+       "o": [
+        "Más de 1.600 millones de horas.",
+        "No se dice.",
+        "160 millones de horas.",
+        "16 millones de horas."
+       ],
+       "a": 0,
+       "e": "第一段。",
+       "ev": "más de 1.600 millones de horas de visualización",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué consiguió Lee Jung-jae en 2022?",
+       "o": [
+        "Un Óscar.",
+        "Un premio en Cannes.",
+        "Un Grammy.",
+        "El Emmy al mejor actor de drama."
+       ],
+       "a": 3,
+       "e": "第二段。",
+       "ev": "ganó el premio Emmy al mejor actor de drama",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Cuándo concluyó la historia?",
+       "o": [
+        "En junio de 2025.",
+        "En 2026.",
+        "En 2021.",
+        "En diciembre de 2024."
+       ],
+       "a": 0,
+       "e": "第三段。",
+       "ev": "concluyó con la tercera en junio de 2025",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "Según los analistas, ¿qué cambió la serie?",
+       "o": [
+        "El precio de Netflix.",
+        "Las reglas de los juegos infantiles.",
+        "El idioma de las series.",
+        "La percepción mundial de la ficción coreana."
+       ],
+       "a": 3,
+       "e": "第三段。",
+       "ev": "cambió la percepción que el mundo tenía de la ficción coreana",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "数据图表",
+     "imgQuery": "chart graph growth investment",
+     "body": [
+      "El éxito global de las series coreanas no se explica solo por su calidad. Detrás hay décadas de inversión pública y privada en la industria cultural, iniciada a finales de los años noventa, cuando el gobierno surcoreano decidió apostar por el entretenimiento como motor económico.",
+      "Las plataformas de streaming aceleraron este proceso: al ofrecer subtítulos y doblajes en decenas de idiomas, eliminaron las barreras que antes limitaban la difusión de las producciones asiáticas.",
+      "Ahora bien, algunos profesionales del sector advierten de que el aumento de la demanda ha traído también jornadas de rodaje más largas y una presión creciente por producir éxitos."
+     ],
+     "items": [
+      {
+       "s": "¿Qué hay detrás del éxito de las series coreanas, según el texto?",
+       "o": [
+        "La suerte.",
+        "Un solo director.",
+        "Décadas de inversión en la industria cultural.",
+        "La publicidad en Europa."
+       ],
+       "a": 2,
+       "e": "第一段。",
+       "ev": "décadas de inversión pública y privada en la industria cultural",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué papel tuvieron las plataformas de streaming?",
+       "o": [
+        "Aceleraron el proceso eliminando barreras lingüísticas.",
+        "Prohibieron los subtítulos.",
+        "Frenaron el proceso.",
+        "No tuvieron ningún papel."
+       ],
+       "a": 0,
+       "e": "第二段。",
+       "ev": "Las plataformas de streaming aceleraron este proceso",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Qué función tiene «Ahora bien» en el tercer párrafo?",
+       "o": [
+        "Introducir un matiz o contraste.",
+        "Expresar una causa.",
+        "Dar un ejemplo.",
+        "Introducir una conclusión."
+       ],
+       "a": 0,
+       "e": "ahora bien 引出补充性的转折。",
+       "ev": "Ahora bien, algunos profesionales del sector advierten",
+       "p": [
+        1,
+        3,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué advierten algunos profesionales?",
+       "o": [
+        "Que las series son peores.",
+        "Que ya no hay demanda.",
+        "Que hay jornadas más largas y más presión.",
+        "Que los subtítulos son malos."
+       ],
+       "a": 2,
+       "e": "第三段。",
+       "ev": "jornadas de rodaje más largas y una presión creciente",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "pic": "债务与社会",
+     "imgQuery": "debt society crowd city",
+     "body": [
+      "Una de las razones por las que «Squid Game» conectó con tantas personas es que abordaba un problema universal: el endeudamiento. En muchos países, los jóvenes se enfrentan a alquileres elevados, salarios bajos y una creciente sensación de que el esfuerzo no siempre se ve recompensado.",
+      "Algunos sociólogos sostienen que las ficciones distópicas funcionan como un espejo deformado de la realidad: exageran los problemas para que el espectador los reconozca con más claridad.",
+      "No obstante, otros advierten del riesgo de convertir el sufrimiento en espectáculo, y recuerdan que la ficción puede invitar a la reflexión, pero no sustituye a las políticas reales."
+     ],
+     "items": [
+      {
+       "s": "¿Qué problema universal abordaba la serie?",
+       "o": [
+        "El cambio climático.",
+        "La educación.",
+        "El deporte.",
+        "El endeudamiento."
+       ],
+       "a": 3,
+       "e": "第一段。",
+       "ev": "abordaba un problema universal: el endeudamiento",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿A qué se enfrentan muchos jóvenes, según el texto?",
+       "o": [
+        "A demasiado tiempo libre.",
+        "A precios bajos.",
+        "A pocos estudios.",
+        "A alquileres elevados y salarios bajos."
+       ],
+       "a": 3,
+       "e": "第一段。",
+       "ev": "alquileres elevados, salarios bajos",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Cómo funcionan las ficciones distópicas para algunos sociólogos?",
+       "o": [
+        "Como documentales.",
+        "Como un espejo deformado de la realidad.",
+        "Como publicidad.",
+        "Como un simple entretenimiento."
+       ],
+       "a": 1,
+       "e": "第二段。",
+       "ev": "funcionan como un espejo deformado de la realidad",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué riesgo señalan otros?",
+       "o": [
+        "Que no haya subtítulos.",
+        "Que las series sean demasiado caras.",
+        "Convertir el sufrimiento en espectáculo.",
+        "Que la gente deje de ver series."
+       ],
+       "a": 2,
+       "e": "第三段。",
+       "ev": "convertir el sufrimiento en espectáculo",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "seven",
+   "title": "阅读理解（七选五）",
+   "instr": "阅读下面短文,从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+   "pts": 2,
+   "text": [
+    "Escribir una reseña de una serie no consiste simplemente en decir si nos ha gustado o no. {0}",
+    "En primer lugar, conviene presentar brevemente la obra: título, género, año y plataforma. {1}",
+    "A continuación, se resume el argumento sin desvelar el final. {2}",
+    "Después llega la parte más personal: la valoración. {3} Por ejemplo, se puede comentar la actuación, el guion, la fotografía o la música.",
+    "Por último, se cierra con una recomendación clara. {4}"
+   ],
+   "options": [
+    "Una buena reseña ayuda al lector a decidir si le interesa ver la obra.",
+    "Nunca se debe dar una opinión personal en una reseña.",
+    "Lo ideal es justificar cada opinión con ejemplos concretos.",
+    "Las reseñas deben tener al menos diez páginas.",
+    "Revelar el desenlace es uno de los errores más graves que puede cometer un crítico.",
+    "De este modo, el lector se sitúa desde la primera línea.",
+    "Conviene indicar a qué tipo de público puede gustarle y a quién no."
+   ],
+   "items": [
+    {
+     "a": 0,
+     "e": "总起：好的影评帮读者做决定。"
+    },
+    {
+     "a": 5,
+     "e": "“简要介绍作品”的作用。"
+    },
+    {
+     "a": 4,
+     "e": "与“不剧透结局”呼应。"
+    },
+    {
+     "a": 2,
+     "e": "引出“举具体例子”，后接 Por ejemplo。"
+    },
+    {
+     "a": 6,
+     "e": "与“明确推荐”呼应。"
+    }
+   ],
+   "p": [
+    0,
+    6,
+    3,
+    5,
+    2,
+    1,
+    4
+   ]
+  },
+  {
+   "type": "wordbank",
+   "title": "选词填空",
+   "instr": "从方框中选择恰当的词并用其正确形式填空,每个词只能用一次。",
+   "pts": 1,
+   "bank": [
+    "sin embargo",
+    "por lo tanto",
+    "además",
+    "es decir",
+    "en primer lugar",
+    "por ejemplo",
+    "en definitiva",
+    "ya que",
+    "sino",
+    "aun así"
+   ],
+   "items": [
+    {
+     "s": "___, quiero agradecer a todos su presencia.",
+     "a": [
+      "En primer lugar"
+     ]
+    },
+    {
+     "s": "La película es larga; ___, no se hace pesada.",
+     "a": [
+      "sin embargo",
+      "aun así"
+     ]
+    },
+    {
+     "s": "Ha llovido mucho; ___, el partido se ha suspendido.",
+     "a": [
+      "por lo tanto"
+     ]
+    },
+    {
+     "s": "Habla tres idiomas; ___, toca el piano.",
+     "a": [
+      "además"
+     ]
+    },
+    {
+     "s": "Es bilingüe, ___, habla dos idiomas con fluidez.",
+     "a": [
+      "es decir"
+     ]
+    },
+    {
+     "s": "Hay muchas series coreanas famosas, ___, «Squid Game».",
+     "a": [
+      "por ejemplo"
+     ]
+    },
+    {
+     "s": "No lo hizo por dinero, ___ por amor al arte.",
+     "a": [
+      "sino"
+     ]
+    },
+    {
+     "s": "___, fue una experiencia inolvidable.",
+     "a": [
+      "En definitiva"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "title": "阅读表达",
+   "instr": "阅读下面短文,根据短文内容用西班牙语回答问题,每题不超过 10 个单词。",
+   "pts": 2,
+   "body": [
+    "En el instituto de Daniel, el profesor de Lengua propuso un trabajo diferente: escribir una reseña crítica de una serie extranjera siguiendo la estructura de un texto formal. Daniel eligió «Squid Game».",
+    "Al principio pensó que bastaría con contar la historia, pero el profesor le explicó que una reseña debía argumentar. Así que Daniel investigó el contexto económico de Corea, leyó opiniones de críticos y comparó la serie con otras obras distópicas.",
+    "Su texto fue elegido para publicarse en la revista del instituto. «Aprendí que una opinión vale más cuando está bien justificada», reconoce Daniel.",
+    "<span style=\"float:right\">（虚构人物）</span>"
+   ],
+   "items": [
+    {
+     "s": "¿Qué trabajo propuso el profesor de Lengua?",
+     "a": "Escribir una reseña crítica de una serie extranjera con estructura formal."
+    },
+    {
+     "s": "¿Qué pensó Daniel al principio?",
+     "a": "Que bastaría con contar la historia."
+    },
+    {
+     "s": "¿Qué hizo Daniel para mejorar su reseña?",
+     "a": "Investigó el contexto económico de Corea, leyó opiniones de críticos y comparó la serie con otras obras."
+    },
+    {
+     "s": "¿Qué aprendió Daniel?",
+     "a": "Que una opinión vale más cuando está bien justificada."
+    }
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 25,
+   "words": 120,
+   "prompt": "请为校刊写一篇剧评,评论一部你看过的韩剧或中国剧,内容包括:<br>(1) 作品简介(片名、类型、平台、年份);<br>(2) 剧情概述(不剧透);<br>(3) 优点和不足(用具体例子说明);<br>(4) 推荐意见。<br>请合理使用话语标记(en primer lugar, a continuación, sin embargo, además, en definitiva…)。<br>注意:(1) 词数 120 左右,开头和结尾已给出,不计入总词数;<br>(2) 内容完整,语句通顺,时态正确。",
+   "opening": "Reseña: …",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "补充与列举",
+   "q": "1、6、22、23、43、46",
+   "r": "además, asimismo, por un lado… por otro, en primer lugar, a continuación。",
+   "l": []
+  },
+  {
+   "t": "转折与让步",
+   "q": "2、3、13、20、44",
+   "r": "sin embargo, no obstante, aun así, ahora bien。",
+   "l": []
+  },
+  {
+   "t": "因果与解释",
+   "q": "4、8、14、15、19、45、47",
+   "r": "ya que, por consiguiente, por lo tanto, lo cual, es decir。",
+   "l": []
+  },
+  {
+   "t": "no… sino / sino que",
+   "q": "10、11、17、18、49",
+   "r": "sino + 名词/形容词；sino que + 变位动词；no solo… sino también。",
+   "l": []
+  },
+  {
+   "t": "总结",
+   "q": "9、24、25、50",
+   "r": "en definitiva；No es de extrañar que + 虚拟式。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "endeudado, -a",
+   "adj.",
+   "负债的"
+  ],
+  [
+   "mortal",
+   "adj.",
+   "致命的"
+  ],
+  [
+   "deberse a",
+   "v.",
+   "归因于"
+  ],
+  [
+   "la desigualdad",
+   "n.f.",
+   "不平等"
+  ],
+  [
+   "atrapado, -a",
+   "adj.",
+   "被困的"
+  ],
+  [
+   "la entrega",
+   "n.f.",
+   "（系列的）一部"
+  ],
+  [
+   "coherente",
+   "adj.",
+   "一致的"
+  ],
+  [
+   "anglófono, -a",
+   "adj.",
+   "英语的"
+  ],
+  [
+   "la oleada",
+   "n.f.",
+   "浪潮"
+  ],
+  [
+   "el punto de inflexión",
+   "n.m.",
+   "转折点"
+  ],
+  [
+   "la visualización",
+   "n.f.",
+   "观看"
+  ],
+  [
+   "la percepción",
+   "n.f.",
+   "认知，看法"
+  ],
+  [
+   "el doblaje",
+   "n.m.",
+   "配音"
+  ],
+  [
+   "abordar",
+   "v.",
+   "涉及，探讨"
+  ],
+  [
+   "distópico, -a",
+   "adj.",
+   "反乌托邦的"
+  ],
+  [
+   "desvelar",
+   "v.",
+   "揭露"
+  ]
+ ],
+ "ver": 2,
+ "les": 5,
+ "li": 3
+}

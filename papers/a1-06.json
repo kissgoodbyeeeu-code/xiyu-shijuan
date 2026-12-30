@@ -1,0 +1,639 @@
+{
+ "id": "a1-06",
+ "level": "A1",
+ "no": 10,
+ "title": "Jennie 与《Ruby》特辑",
+ "theme": "女团",
+ "focus": "一般现在时：不规则与词根变化动词",
+ "minutes": 50,
+ "units": [
+  "a1-10",
+  "a1-08",
+  "a1-07",
+  "a1-13"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Jennie ___ un álbum nuevo.",
+     "o": [
+      "tene",
+      "tiene",
+      "tengo",
+      "tienes"
+     ],
+     "a": 1,
+     "e": "tener e→ie：tiene。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "Yo ___ ir al concierto con mis amigas.",
+     "o": [
+      "quiero",
+      "quiere",
+      "queremos",
+      "quero"
+     ],
+     "a": 0,
+     "e": "querer e→ie：quiero。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "¿Tú ___ cantar en inglés?",
+     "o": [
+      "podes",
+      "puede",
+      "puedo",
+      "puedes"
+     ],
+     "a": 3,
+     "e": "poder o→ue：puedes。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Nosotros ___ cantar en coreano.",
+     "o": [
+      "puedo",
+      "pueden",
+      "podemos",
+      "puedemos"
+     ],
+     "a": 2,
+     "e": "nosotros 不变：podemos。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "Yo ___ los deberes por la tarde.",
+     "o": [
+      "hago",
+      "haco",
+      "hacemos",
+      "hace"
+     ],
+     "a": 0,
+     "e": "hacer 第一人称不规则：hago。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "Mi hermana ___ a casa a las nueve.",
+     "o": [
+      "vuelve",
+      "volvemos",
+      "volve",
+      "vuelvo"
+     ],
+     "a": 0,
+     "e": "volver o→ue：vuelve。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "El concierto ___ a las ocho.",
+     "o": [
+      "empiezan",
+      "empeza",
+      "empieza",
+      "empiezo"
+     ],
+     "a": 2,
+     "e": "empezar e→ie：empieza。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "¿Adónde ___ (vosotros) este sábado?",
+     "o": [
+      "van",
+      "vais",
+      "vamos",
+      "vas"
+     ],
+     "a": 1,
+     "e": "ir：voy, vas, va, vamos, vais, van。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Yo ___ de casa a las siete y media.",
+     "o": [
+      "salimos",
+      "sale",
+      "salo",
+      "salgo"
+     ],
+     "a": 3,
+     "e": "salir 第一人称 salgo。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "En el restaurante, yo siempre ___ arroz.",
+     "o": [
+      "pedo",
+      "pide",
+      "pido",
+      "pedimos"
+     ],
+     "a": 2,
+     "e": "pedir e→i：pido。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "Jennie es una cantante de BLACKPINK. También {0} una carrera en solitario. En marzo de 2025 saca su primer álbum completo, «Ruby».",
+    "En el álbum {1} canciones con otros artistas famosos. Muchos fans {2} que es un álbum muy personal.",
+    "Yo {3} el álbum todos los días. Mi canción favorita {4} «like JENNIE». Cuando la escucho, {5} bailar. Mi hermano no {6} entender la letra porque está en inglés, pero le gusta el ritmo. Esta noche nosotros {7} a ver un vídeo de Jennie juntos."
+   ],
+   "items": [
+    {
+     "o": [
+      "tengo",
+      "tene",
+      "tienen",
+      "tiene"
+     ],
+     "a": 3,
+     "e": "tener → tiene。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "están",
+      "es",
+      "son",
+      "hay"
+     ],
+     "a": 3,
+     "e": "“有……歌”：hay。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "dicemos",
+      "decimos",
+      "dicen",
+      "dice"
+     ],
+     "a": 2,
+     "e": "decir：dicen（e→i）。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "escuchas",
+      "escucho",
+      "escuchan",
+      "escucha"
+     ],
+     "a": 1,
+     "e": "yo → escucho。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "hay",
+      "está",
+      "son",
+      "es"
+     ],
+     "a": 3,
+     "e": "ser 单数。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "quiero",
+      "quero",
+      "querer",
+      "quiere"
+     ],
+     "a": 0,
+     "e": "querer → quiero。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "puede",
+      "pode",
+      "puedo",
+      "pueden"
+     ],
+     "a": 0,
+     "e": "poder → puede。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "van",
+      "vamos",
+      "vais",
+      "voy"
+     ],
+     "a": 1,
+     "e": "nosotros → vamos。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "专辑封面风格插画",
+     "imgQuery": "Jennie Ruby album",
+     "body": [
+      "Jennie es miembro de BLACKPINK. Nace en Corea, pero estudia unos años en Nueva Zelanda. Habla coreano, inglés y un poco de japonés.",
+      "En 2025 saca «Ruby», su primer álbum completo en solitario. El álbum tiene canciones con artistas como Dua Lipa y Doechii.",
+      "Jennie tiene también su propia empresa. Muchas personas la llaman «la reina del K-pop»."
+     ],
+     "items": [
+      {
+       "s": "¿Dónde estudia Jennie unos años?",
+       "o": [
+        "En Japón.",
+        "En Nueva Zelanda.",
+        "En Estados Unidos.",
+        "En Australia."
+       ],
+       "a": 1,
+       "e": "estudia unos años en Nueva Zelanda。",
+       "ev": "estudia unos años en Nueva Zelanda",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué es «Ruby»?",
+       "o": [
+        "Su primer álbum completo en solitario.",
+        "Una canción de BLACKPINK.",
+        "Una película.",
+        "Su perro."
+       ],
+       "a": 0,
+       "e": "su primer álbum completo en solitario。",
+       "ev": "su primer álbum completo en solitario",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Con quién canta en el álbum?",
+       "o": [
+        "Con Rosé.",
+        "Con Dua Lipa y Doechii.",
+        "Con Bruno Mars.",
+        "Con BTS."
+       ],
+       "a": 1,
+       "e": "con artistas como Dua Lipa y Doechii。",
+       "ev": "con artistas como Dua Lipa y Doechii",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Cómo la llaman muchas personas?",
+       "o": [
+        "«La princesa de Corea».",
+        "«La chica del año».",
+        "«La reina del K-pop».",
+        "«La mejor bailarina»."
+       ],
+       "a": 2,
+       "e": "«la reina del K-pop»。",
+       "ev": "«la reina del K-pop»",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "周末计划聊天",
+     "imgQuery": "chat messages friends weekend",
+     "body": [
+      "Marina: ¡Hola, Sara! ¿Qué haces el sábado? Yo quiero ir a la tienda de K-pop del centro. Hoy llega el nuevo álbum de Jennie.",
+      "Sara: ¡Qué bien! Pero el sábado por la mañana no puedo: tengo clase de piano. ¿Puedes ir por la tarde?",
+      "Marina: Sí, claro. La tienda cierra a las ocho. ¿Quedamos a las cinco en la plaza? Después podemos tomar un helado.",
+      "Sara: ¡Perfecto! Hasta el sábado."
+     ],
+     "items": [
+      {
+       "s": "¿Qué quiere hacer Marina el sábado?",
+       "o": [
+        "Ir a clase de piano.",
+        "Ir a una tienda de K-pop.",
+        "Ir a un concierto.",
+        "Ir al cine."
+       ],
+       "a": 1,
+       "e": "quiero ir a la tienda de K-pop。",
+       "ev": "quiero ir a la tienda de K-pop",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Por qué Sara no puede ir por la mañana?",
+       "o": [
+        "Tiene clase de piano.",
+        "Trabaja.",
+        "Visita a su abuela.",
+        "Está enferma."
+       ],
+       "a": 0,
+       "e": "tengo clase de piano。",
+       "ev": "tengo clase de piano",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿A qué hora cierra la tienda?",
+       "o": [
+        "A las seis.",
+        "A las cinco.",
+        "A las ocho.",
+        "A las diez."
+       ],
+       "a": 2,
+       "e": "La tienda cierra a las ocho。",
+       "ev": "La tienda cierra a las ocho",
+       "p": [
+        1,
+        0,
+        2,
+        3
+       ]
+      },
+      {
+       "s": "¿Dónde quedan?",
+       "o": [
+        "En la heladería.",
+        "En la tienda.",
+        "En casa de Sara.",
+        "En la plaza."
+       ],
+       "a": 3,
+       "e": "¿Quedamos a las cinco en la plaza?",
+       "ev": "en la plaza",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Los fines de semana yo me {0} tarde, a las diez. Después {1} el desayuno con mi madre.",
+    "Por la tarde {2} a casa de mi amiga. Ella {3} un perro muy simpático. Nosotras {4} música y bailamos. A las ocho yo {5} a casa para cenar."
+   ],
+   "words": [
+    "despierto",
+    "hago",
+    "voy",
+    "tiene",
+    "escuchamos",
+    "vuelvo"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请给西班牙朋友写一条消息,约他/她周末一起做一件事,内容包括:<br>(1) 你想做什么、在哪里;<br>(2) 几点见面;<br>(3) 之后可以一起做什么。<br>请至少使用三个不规则动词(querer, poder, ir, tener…)。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "¡Hola!",
+   "closing": "¡Hasta el sábado!"
+  }
+ ],
+ "points": [
+  {
+   "t": "不规则现在时",
+   "q": "1–10、11、13、16–18、27–32",
+   "r": "tener→tiene, querer→quiero, poder→puedes, hacer→hago, salir→salgo, ir→voy/vamos。",
+   "l": [
+    "词根变化 nosotros / vosotros 不变：podemos, queréis"
+   ]
+  },
+  {
+   "t": "hay",
+   "q": "12",
+   "r": "“有”：En el álbum hay canciones…",
+   "l": []
+  },
+  {
+   "t": "约定时间地点",
+   "q": "24–26",
+   "r": "¿Quedamos a las cinco en la plaza?",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la carrera",
+   "n.f.",
+   "事业；职业生涯",
+   "Tiene una carrera en solitario."
+  ],
+  [
+   "completo, -a",
+   "adj.",
+   "完整的",
+   "Es su primer álbum completo."
+  ],
+  [
+   "personal",
+   "adj.",
+   "个人的",
+   "Es un álbum muy personal."
+  ],
+  [
+   "la empresa",
+   "n.f.",
+   "公司",
+   "Tiene su propia empresa."
+  ],
+  [
+   "la reina",
+   "n.f.",
+   "女王",
+   "La llaman la reina del K-pop."
+  ],
+  [
+   "llegar",
+   "v.",
+   "到达",
+   "Hoy llega el álbum."
+  ],
+  [
+   "cerrar",
+   "v.",
+   "关门",
+   "La tienda cierra a las ocho."
+  ],
+  [
+   "quedar",
+   "v.",
+   "约见",
+   "¿Quedamos a las cinco?"
+  ],
+  [
+   "la plaza",
+   "n.f.",
+   "广场",
+   "Quedamos en la plaza."
+  ],
+  [
+   "el helado",
+   "n.m.",
+   "冰淇淋",
+   "Podemos tomar un helado."
+  ],
+  [
+   "volver",
+   "v.",
+   "回来",
+   "Vuelvo a casa a las ocho."
+  ],
+  [
+   "pedir",
+   "v.",
+   "点（餐）；要求",
+   "Siempre pido arroz."
+  ]
+ ],
+ "ver": 2,
+ "les": 4,
+ "li": 1
+}

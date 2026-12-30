@@ -1,0 +1,612 @@
+{
+ "id": "a2-09",
+ "level": "A2",
+ "no": 8,
+ "title": "CORTIS 特辑",
+ "theme": "男团",
+ "focus": "现在完成时与比较级",
+ "minutes": 60,
+ "units": [
+  "a2-06",
+  "a2-05",
+  "a2-04",
+  "a2-03"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "CORTIS ___ en agosto de 2025.",
+     "o": [
+      "debuta",
+      "debutó",
+      "debutaba",
+      "ha debutado"
+     ],
+     "a": 1,
+     "e": "具体时间用简单过去时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "¿___ alguna vez su canción «GO!»?",
+     "o": [
+      "Escuchas",
+      "Escuchabas",
+      "Escuchaste ya",
+      "Has escuchado"
+     ],
+     "a": 3,
+     "e": "alguna vez 问经历，现在完成时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Este año los cinco miembros ___ muchas canciones.",
+     "o": [
+      "han escrito",
+      "han escribido",
+      "escribían",
+      "escriben ya"
+     ],
+     "a": 0,
+     "e": "escribir 的过去分词不规则：escrito。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Martin es mayor ___ Keonho.",
+     "o": [
+      "que",
+      "como",
+      "de",
+      "tan"
+     ],
+     "a": 0,
+     "e": "mayor que：比……大。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Es el grupo ___ joven de su agencia.",
+     "o": [
+      "tan",
+      "muy",
+      "menos de",
+      "más"
+     ],
+     "a": 3,
+     "e": "最高级：el grupo más joven de…",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Todavía no ___ (yo) su concierto en directo.",
+     "o": [
+      "veía",
+      "vi",
+      "he visto",
+      "he vido"
+     ],
+     "a": 2,
+     "e": "todavía no + 现在完成时；ver → visto。",
+     "p": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    {
+     "s": "Los miembros ___ a la creación de sus vídeos.",
+     "o": [
+      "dedican",
+      "se dedican",
+      "dedicándose",
+      "se dedica"
+     ],
+     "a": 1,
+     "e": "dedicarse a，主语复数。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "Su álbum se vendió ___ rápido que el de otros grupos nuevos.",
+     "o": [
+      "más",
+      "tan",
+      "mejor",
+      "muy"
+     ],
+     "a": 0,
+     "e": "más + 副词 + que。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "CORTIS es un grupo de cinco chicos de BigHit Music: Martin, James, Juhoon, Seonghyeon y Keonho. Es el primer grupo masculino de la agencia desde TXT, que {0} en 2019.",
+    "El nombre viene de «Color Outside the Lines» (在线条之外涂色), que también es el título de su primer álbum. La idea es pensar con libertad y no {1} las reglas de siempre.",
+    "Lo más especial de CORTIS es que los miembros no solo cantan y bailan: también {2} canciones, crean coreografías y ayudan a dirigir sus vídeos. Por eso la agencia los llama un «equipo de jóvenes creadores».",
+    "Desde su debut, el grupo {3} muchos récords para un grupo nuevo. Su álbum {4} en el puesto 15 de la lista Billboard 200. Este año yo {5} su música casi todos los días. Mi hermano dice que su estilo es {6} original que el de otros grupos. ¡Yo {7} de acuerdo!"
+   ],
+   "items": [
+    {
+     "o": [
+      "debutaba",
+      "debutó",
+      "debuta",
+      "ha debutado"
+     ],
+     "a": 1,
+     "e": "en 2019，简单过去时。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "seguido",
+      "sigue",
+      "siguiendo",
+      "seguir"
+     ],
+     "a": 3,
+     "e": "no + 原形，与 pensar 并列。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "escriben",
+      "escrito",
+      "escribían",
+      "escribieron"
+     ],
+     "a": 0,
+     "e": "现在的情况，现在时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "batirá",
+      "bate",
+      "batía",
+      "ha batido"
+     ],
+     "a": 3,
+     "e": "desde su debut（到现在为止），现在完成时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "entró",
+      "entraba",
+      "ha entrado",
+      "entra"
+     ],
+     "a": 0,
+     "e": "某一次的具体成绩，简单过去时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "escucho a",
+      "he escuchado",
+      "escuchaba",
+      "escuché"
+     ],
+     "a": 1,
+     "e": "este año 未结束，现在完成时。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "mejor",
+      "muy",
+      "más",
+      "tan"
+     ],
+     "a": 2,
+     "e": "más … que 比较。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "tengo",
+      "hay",
+      "estoy",
+      "soy"
+     ],
+     "a": 2,
+     "e": "estar de acuerdo = 同意。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "出道活动照",
+     "imgQuery": "CORTIS debut showcase",
+     "body": [
+      "CORTIS debutó en agosto de 2025 con BigHit Music, la misma agencia de BTS. Todos los miembros eran adolescentes cuando debutaron.",
+      "Antes de su debut, los chicos viajaron a Los Ángeles para trabajar en su primer álbum. Cada miembro aparece en los créditos del disco, algo poco común en grupos que acaban de empezar.",
+      "Su álbum «Color Outside the Lines» tuvo un gran éxito: entró en la lista Billboard 200 en el puesto 15 y vendió más de dos millones de copias físicas. Keonho, uno de los miembros, era nadador de competición antes de entrar en la agencia."
+     ],
+     "items": [
+      {
+       "s": "¿Qué otro grupo es de la misma agencia?",
+       "o": [
+        "aespa.",
+        "BLACKPINK.",
+        "ITZY.",
+        "BTS."
+       ],
+       "a": 3,
+       "e": "la misma agencia de BTS。",
+       "ev": "la misma agencia de BTS",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿Para qué viajaron a Los Ángeles?",
+       "o": [
+        "Para trabajar en su primer álbum.",
+        "Para estudiar inglés.",
+        "Para grabar una serie.",
+        "Para dar un concierto."
+       ],
+       "a": 0,
+       "e": "para trabajar en su primer álbum。",
+       "ev": "para trabajar en su primer álbum",
+       "p": [
+        1,
+        2,
+        3,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué es «poco común» según el texto?",
+       "o": [
+        "Vender discos.",
+        "Viajar a Estados Unidos.",
+        "Que todos los miembros aparezcan en los créditos.",
+        "Tener cinco miembros."
+       ],
+       "a": 2,
+       "e": "Cada miembro aparece en los créditos del disco, algo poco común。",
+       "ev": "algo poco común",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué hacía Keonho antes?",
+       "o": [
+        "Era bailarín de ballet.",
+        "Era actor.",
+        "Era nadador de competición.",
+        "Era profesor."
+       ],
+       "a": 2,
+       "e": "era nadador de competición。",
+       "ev": "era nadador de competición",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "学生作文",
+     "imgQuery": "student notebook essay",
+     "body": [
+      "Mi sueño: hacer música con mis amigos. Este año he descubierto a CORTIS y he cambiado mi forma de ver la música.",
+      "Antes yo pensaba que los cantantes solo cantaban las canciones que otros escribían. Pero los chicos de CORTIS lo hacen todo: escriben, bailan, graban vídeos con el móvil… Por eso he empezado a escribir canciones con mis compañeros de clase.",
+      "Hasta ahora hemos escrito tres canciones. Todavía no son muy buenas, pero cada una es mejor que la anterior. El mes que viene vamos a tocar una en la fiesta del instituto. ¡Estoy nerviosísimo!",
+      "<span style=\"float:right\">—Javier, 15 años（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué pensaba Javier antes?",
+       "o": [
+        "Que la música era aburrida.",
+        "Que no podía cantar.",
+        "Que los cantantes solo cantaban canciones de otros.",
+        "Que CORTIS era de Japón."
+       ],
+       "a": 2,
+       "e": "solo cantaban las canciones que otros escribían。",
+       "ev": "solo cantaban las canciones que otros escribían",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Cuántas canciones han escrito hasta ahora?",
+       "o": [
+        "Una.",
+        "Cinco.",
+        "Dos.",
+        "Tres."
+       ],
+       "a": 3,
+       "e": "hemos escrito tres canciones。",
+       "ev": "hemos escrito tres canciones",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Cómo son sus canciones?",
+       "o": [
+        "Muy largas.",
+        "Cada una mejor que la anterior.",
+        "Todas iguales.",
+        "Perfectas."
+       ],
+       "a": 1,
+       "e": "cada una es mejor que la anterior。",
+       "ev": "cada una es mejor que la anterior",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Cómo se siente Javier?",
+       "o": [
+        "Enfadado.",
+        "Nerviosísimo.",
+        "Triste.",
+        "Aburrido."
+       ],
+       "a": 1,
+       "e": "¡Estoy nerviosísimo!",
+       "ev": "Estoy nerviosísimo",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Este año ha sido el {0} año de mi vida. He conocido a gente nueva y he {1} a tocar la guitarra.",
+    "Mis amigos y yo hemos formado una banda. Al principio éramos {2} malos, pero ahora tocamos mucho mejor. Esta semana hemos {3} nuestro primer vídeo y lo hemos subido a internet. Ya tiene más {4} que el vídeo de mi prima. ¡Nunca me he sentido tan {5}!"
+   ],
+   "words": [
+    "mejor",
+    "aprendido",
+    "bastante",
+    "grabado",
+    "visitas",
+    "feliz"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "学校西语杂志的栏目“Mi año”征稿。请写一篇短文,介绍你今年的变化,内容包括:<br>(1) 今年你做过哪些新的事情;<br>(2) 和去年相比你有什么不同;<br>(3) 你对明年的计划。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用现在完成时和比较级。",
+   "opening": "Mi año",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "现在完成时",
+   "q": "2、3、6、12、13、14、25、26、28",
+   "r": "haber + 过去分词：este año, hasta ahora, todavía no, alguna vez, desde…",
+   "l": [
+    "escribir → escrito, ver → visto, hacer → hecho"
+   ]
+  },
+  {
+   "t": "现在完成时 vs 简单过去时",
+   "q": "1、9、13",
+   "r": "en 2019, en agosto de 2025 → 简单过去时；desde su debut, este año → 现在完成时。",
+   "l": []
+  },
+  {
+   "t": "比较级与最高级",
+   "q": "4、5、8、15、23、27",
+   "r": "mayor que, más … que, mejor que la anterior, el más joven de…",
+   "l": []
+  },
+  {
+   "t": "-ísimo",
+   "q": "24",
+   "r": "nervioso → nerviosísimo（非常紧张）。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "el / la creador, -a",
+   "n.",
+   "创作者",
+   "Son un equipo de jóvenes creadores."
+  ],
+  [
+   "la libertad",
+   "n.f.",
+   "自由",
+   "Piensan con libertad."
+  ],
+  [
+   "la regla",
+   "n.f.",
+   "规则",
+   "No siguen las reglas de siempre."
+  ],
+  [
+   "dirigir",
+   "v.",
+   "导演；指导",
+   "Ayudan a dirigir sus vídeos."
+  ],
+  [
+   "batir un récord",
+   "短语",
+   "打破纪录",
+   "Han batido muchos récords."
+  ],
+  [
+   "la lista",
+   "n.f.",
+   "榜单",
+   "Entró en la lista Billboard 200."
+  ],
+  [
+   "los créditos",
+   "n.m.pl.",
+   "制作名单",
+   "Aparecen en los créditos."
+  ],
+  [
+   "la copia",
+   "n.f.",
+   "（唱片）份，张",
+   "Vendió dos millones de copias."
+  ],
+  [
+   "el / la adolescente",
+   "n.",
+   "青少年",
+   "Eran adolescentes."
+  ],
+  [
+   "estar de acuerdo",
+   "短语",
+   "同意",
+   "¡Estoy de acuerdo!"
+  ],
+  [
+   "descubrir",
+   "v.",
+   "发现",
+   "He descubierto a CORTIS."
+  ],
+  [
+   "formar una banda",
+   "短语",
+   "组乐队",
+   "Hemos formado una banda."
+  ]
+ ],
+ "ver": 2,
+ "les": 3,
+ "li": 2
+}

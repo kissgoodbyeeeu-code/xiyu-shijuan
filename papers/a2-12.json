@@ -1,0 +1,612 @@
+{
+ "id": "a2-12",
+ "level": "A2",
+ "no": 17,
+ "title": "《鱿鱼游戏》特辑",
+ "theme": "韩剧",
+ "focus": "现在完成时与 por / para",
+ "minutes": 60,
+ "units": [
+  "a2-11",
+  "a2-08",
+  "a2-12",
+  "a2-10"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "¿___ alguna vez «Squid Game»?",
+     "o": [
+      "Has vido",
+      "Veías",
+      "Has visto",
+      "Viste ayer"
+     ],
+     "a": 2,
+     "e": "alguna vez + 现在完成时；ver → visto。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "Los jugadores participan ___ dinero.",
+     "o": [
+      "hasta",
+      "para",
+      "por",
+      "de"
+     ],
+     "a": 2,
+     "e": "为了钱（原因/交换）：por dinero。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "El protagonista entra en el juego ___ pagar sus deudas.",
+     "o": [
+      "en",
+      "para",
+      "desde",
+      "por"
+     ],
+     "a": 1,
+     "e": "目的：para + 原形。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "La última temporada ___ en junio de 2025.",
+     "o": [
+      "ha salido",
+      "salió",
+      "salía",
+      "sale"
+     ],
+     "a": 1,
+     "e": "具体时间，简单过去时。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "s": "Esta semana ___ (nosotros) los seis episodios de la temporada 3.",
+     "o": [
+      "hemos visto",
+      "vimos ayer",
+      "vemos",
+      "veíamos"
+     ],
+     "a": 0,
+     "e": "esta semana，现在完成时。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "Todavía no ___ (yo) el final. ¡No me lo digas!",
+     "o": [
+      "he visto",
+      "veía",
+      "veré",
+      "vi"
+     ],
+     "a": 0,
+     "e": "todavía no + 现在完成时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "—¿Has comprado la camiseta verde? —Sí, ___ he comprado.",
+     "o": [
+      "las",
+      "lo",
+      "le",
+      "la"
+     ],
+     "a": 3,
+     "e": "la camiseta → la。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Los juegos son infantiles, ___ son muy peligrosos.",
+     "o": [
+      "por eso",
+      "para",
+      "porque",
+      "pero"
+     ],
+     "a": 3,
+     "e": "转折：pero。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "«Squid Game» es una serie surcoreana de Netflix. La primera temporada {0} en 2021 y fue un fenómeno en todo el mundo. La segunda llegó en diciembre de 2024 y la tercera, la última, en junio de 2025.",
+    "La historia trata de personas que tienen muchas deudas. Aceptan participar en unos juegos {1} ganar un premio enorme. Los juegos parecen infantiles, {2} quien pierde, muere.",
+    "El protagonista, Seong Gi-hun, es el jugador número 456. Lo {3} el actor Lee Jung-jae, que ganó un premio Emmy por este papel.",
+    "Mi hermano y yo {4} las tres temporadas. A él le gusta más la primera; yo prefiero la última. Esta semana {5} discutido mucho sobre el final. Él dice que es triste; yo digo que es justo. ¿Y tú? ¿Ya {6} viste? Si no, mírala {7} el fin de semana, ¡pero no la veas de noche!"
+   ],
+   "items": [
+    {
+     "o": [
+      "sale",
+      "salió",
+      "ha salido",
+      "salía"
+     ],
+     "a": 1,
+     "e": "en 2021，简单过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "de",
+      "por",
+      "a",
+      "para"
+     ],
+     "a": 3,
+     "e": "目的：para ganar。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "o": [
+      "pero",
+      "y",
+      "así que",
+      "porque"
+     ],
+     "a": 0,
+     "e": "转折：pero。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "interpreta",
+      "interpretaba",
+      "interpretó a",
+      "interpretando"
+     ],
+     "a": 0,
+     "e": "介绍演员饰演角色，用现在时。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "hemos visto",
+      "veíamos",
+      "vimos ayer",
+      "veremos"
+     ],
+     "a": 0,
+     "e": "到现在为止的经历，现在完成时。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "hayamos",
+      "habemos",
+      "hemos",
+      "hemos de"
+     ],
+     "a": 2,
+     "e": "haber 的 nosotros 形式 hemos。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "lo",
+      "le",
+      "la",
+      "las"
+     ],
+     "a": 2,
+     "e": "la 指 la serie。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "hasta",
+      "desde",
+      "durante",
+      "hace"
+     ],
+     "a": 2,
+     "e": "在周末期间：durante el fin de semana。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "游戏场景插画",
+     "imgQuery": "Squid Game green tracksuit",
+     "body": [
+      "«Squid Game» se estrenó en Netflix en septiembre de 2021 y se convirtió en una de las series más vistas de la historia de la plataforma.",
+      "En la serie, 456 personas con problemas de dinero juegan a juegos infantiles coreanos, como «Luz roja, luz verde». El ganador recibe 45.600 millones de wones. Los jugadores llevan chándales verdes y los guardias, monos rosas.",
+      "Lee Jung-jae, el actor principal, ganó el premio Emmy al mejor actor de drama en 2022. Fue el primer actor asiático en ganar ese premio en esa categoría."
+     ],
+     "items": [
+      {
+       "s": "¿Cuándo se estrenó la serie?",
+       "o": [
+        "En 2021.",
+        "En 2019.",
+        "En 2025.",
+        "En 2024."
+       ],
+       "a": 0,
+       "e": "se estrenó en Netflix en septiembre de 2021。",
+       "ev": "en septiembre de 2021",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué tienen en común los jugadores?",
+       "o": [
+        "Son niños.",
+        "Tienen problemas de dinero.",
+        "Son famosos.",
+        "Son actores."
+       ],
+       "a": 1,
+       "e": "456 personas con problemas de dinero。",
+       "ev": "456 personas con problemas de dinero",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿De qué color es la ropa de los guardias?",
+       "o": [
+        "Verde.",
+        "Negra.",
+        "Blanca.",
+        "Rosa."
+       ],
+       "a": 3,
+       "e": "los guardias, monos rosas。",
+       "ev": "los guardias, monos rosas",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué consiguió Lee Jung-jae en 2022?",
+       "o": [
+        "Un Óscar.",
+        "Un premio Emmy.",
+        "Un récord de ventas.",
+        "Un papel en Hollywood."
+       ],
+       "a": 1,
+       "e": "ganó el premio Emmy al mejor actor de drama en 2022。",
+       "ev": "ganó el premio Emmy",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "万圣节派对",
+     "imgQuery": "halloween party costumes",
+     "body": [
+      "Este año hemos organizado una fiesta de Halloween en el instituto. Mi clase ha elegido el tema de «Squid Game». Hemos preparado juegos como en la serie, pero sin peligro, claro.",
+      "Para el juego «Luz roja, luz verde» hemos hecho una muñeca enorme de cartón. Nos ha costado tres semanas. También hemos comprado galletas para el juego del panal (椪糖).",
+      "La fiesta ha sido un éxito: han venido más de cien estudiantes. El director ha jugado con nosotros y ha perdido en el primer juego. ¡Todos nos hemos reído mucho!",
+      "<span style=\"float:right\">—Óscar（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Qué tema ha elegido la clase de Óscar?",
+       "o": [
+        "Los zombis.",
+        "Harry Potter.",
+        "Los superhéroes.",
+        "«Squid Game»."
+       ],
+       "a": 3,
+       "e": "el tema de «Squid Game»。",
+       "ev": "Mi clase ha elegido el tema de «Squid Game»",
+       "p": [
+        2,
+        0,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿Cuánto tiempo les ha costado hacer la muñeca?",
+       "o": [
+        "Un día.",
+        "Tres semanas.",
+        "Una semana.",
+        "Un mes."
+       ],
+       "a": 1,
+       "e": "Nos ha costado tres semanas。",
+       "ev": "Nos ha costado tres semanas",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "¿Cuántos estudiantes han venido?",
+       "o": [
+        "Trescientos.",
+        "Menos de cincuenta.",
+        "Unos cien.",
+        "Más de cien."
+       ],
+       "a": 3,
+       "e": "han venido más de cien estudiantes。",
+       "ev": "han venido más de cien estudiantes",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué le ha pasado al director?",
+       "o": [
+        "Se ha enfadado.",
+        "Ha ganado.",
+        "Ha perdido en el primer juego.",
+        "No ha venido."
+       ],
+       "a": 2,
+       "e": "ha perdido en el primer juego。",
+       "ev": "ha perdido en el primer juego",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Hoy ha sido un día muy raro. Esta mañana me he {0} tarde y he perdido el autobús. He {1} corriendo al instituto y he llegado diez minutos tarde.",
+    "En clase de historia hemos tenido un examen sorpresa y yo no había {2}. Por la tarde he {3} mi móvil en el parque. Por suerte, una señora lo ha encontrado y me lo ha {4}. ¡Gracias {5} todo, señora!"
+   ],
+   "words": [
+    "levantado",
+    "ido",
+    "estudiado",
+    "perdido",
+    "devuelto",
+    "por"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "今天是星期五。请给西班牙朋友 Nerea 写一封邮件,讲讲你这一周过得怎么样,内容包括:<br>(1) 这周你做了哪些事(学习、娱乐、追剧等);<br>(2) 有什么特别的事发生;<br>(3) 周末你打算做什么。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 主要使用现在完成时,并至少正确使用两次 por 或 para。",
+   "opening": "Hola, Nerea:",
+   "closing": "¡Buen fin de semana!<br>(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "现在完成时",
+   "q": "1、5、6、7、13、14、15、21–30",
+   "r": "hoy, esta semana, este año, todavía no, alguna vez：he visto, hemos hecho, ha sido。",
+   "l": [
+    "不规则分词：visto, hecho, ido（规则）, devuelto, dicho, puesto"
+   ]
+  },
+  {
+   "t": "por 和 para",
+   "q": "2、3、10、30",
+   "r": "por dinero（原因/交换）、gracias por；para + 原形（目的）。",
+   "l": []
+  },
+  {
+   "t": "现在完成时 vs 简单过去时",
+   "q": "4、9",
+   "r": "en 2021, en junio de 2025 → 简单过去时。",
+   "l": []
+  },
+  {
+   "t": "pero 表示转折",
+   "q": "8、11",
+   "r": "Parecen infantiles, pero son peligrosos。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la deuda",
+   "n.f.",
+   "债务",
+   "Tiene muchas deudas."
+  ],
+  [
+   "el / la jugador, -a",
+   "n.",
+   "玩家，选手",
+   "Es el jugador 456."
+  ],
+  [
+   "infantil",
+   "adj.",
+   "儿童的",
+   "Son juegos infantiles."
+  ],
+  [
+   "peligroso, -a",
+   "adj.",
+   "危险的",
+   "Los juegos son peligrosos."
+  ],
+  [
+   "el fenómeno",
+   "n.m.",
+   "现象级作品",
+   "Fue un fenómeno mundial."
+  ],
+  [
+   "la temporada",
+   "n.f.",
+   "季",
+   "La tercera temporada salió en 2025."
+  ],
+  [
+   "el chándal",
+   "n.m.",
+   "运动服",
+   "Llevan chándales verdes."
+  ],
+  [
+   "el guardia",
+   "n.",
+   "守卫",
+   "Los guardias llevan rosa."
+  ],
+  [
+   "discutir",
+   "v.",
+   "争论",
+   "Hemos discutido sobre el final."
+  ],
+  [
+   "justo, -a",
+   "adj.",
+   "公平的",
+   "El final es justo."
+  ],
+  [
+   "la muñeca",
+   "n.f.",
+   "娃娃",
+   "Hicimos una muñeca de cartón."
+  ],
+  [
+   "devolver",
+   "v.",
+   "归还",
+   "Me lo ha devuelto."
+  ]
+ ],
+ "ver": 2,
+ "les": 6,
+ "li": 2
+}

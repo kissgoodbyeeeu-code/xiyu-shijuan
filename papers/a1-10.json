@@ -1,0 +1,640 @@
+{
+ "id": "a1-10",
+ "level": "A1",
+ "no": 4,
+ "title": "《飞到我心上》特辑",
+ "theme": "国剧",
+ "focus": "形容词的性数一致",
+ "minutes": 50,
+ "units": [
+  "a1-06",
+  "a1-05",
+  "a1-03",
+  "a1-04"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Ruan Sixian es una chica muy ___.",
+     "o": [
+      "valiente",
+      "valiento",
+      "valientes",
+      "valienta"
+     ],
+     "a": 0,
+     "e": "-e 结尾形容词单数阴阳同形。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Los pilotos son muy ___.",
+     "o": [
+      "trabajadores",
+      "trabajadoras",
+      "trabajador",
+      "trabajadora"
+     ],
+     "a": 0,
+     "e": "los pilotos 阳性复数；-or 结尾加 -es。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Fu Mingyu es un hombre ___.",
+     "o": [
+      "serios",
+      "serias",
+      "seria",
+      "serio"
+     ],
+     "a": 3,
+     "e": "hombre 阳性单数。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Las azafatas llevan uniformes ___.",
+     "o": [
+      "azul",
+      "azulas",
+      "azules",
+      "azula"
+     ],
+     "a": 2,
+     "e": "辅音结尾复数 +es；修饰 uniformes。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Es una serie ___.",
+     "o": [
+      "románticos",
+      "románticas",
+      "romántica",
+      "romántico"
+     ],
+     "a": 2,
+     "e": "serie 阴性单数。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "El avión es muy ___.",
+     "o": [
+      "grande",
+      "grando",
+      "granda",
+      "grandes"
+     ],
+     "a": 0,
+     "e": "单数 grande。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Es un ___ piloto.",
+     "o": [
+      "buenos",
+      "buen",
+      "bueno",
+      "buena"
+     ],
+     "a": 1,
+     "e": "bueno 在阳性单数名词前 → buen。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Mis amigas son ___.",
+     "o": [
+      "simpática",
+      "simpáticas",
+      "simpático",
+      "simpáticos"
+     ],
+     "a": 1,
+     "e": "阴性复数。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "La protagonista es ___.",
+     "o": [
+      "inteligento",
+      "inteligente",
+      "inteligenta",
+      "inteligentes"
+     ],
+     "a": 1,
+     "e": "-e 结尾单数阴阳同形。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Los actores son ___.",
+     "o": [
+      "china",
+      "chinos",
+      "chino",
+      "chinas"
+     ],
+     "a": 1,
+     "e": "actores 阳性复数。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "«Blossom through the Cloud» (《飞到我心上》) es una serie {0} de 2026. Los protagonistas son Wei Zheming y Liu Xiening.",
+    "Liu Xiening es Ruan Sixian, una azafata muy {1}. Su sueño es ser piloto. Wei Zheming es Fu Mingyu, el vicepresidente de una compañía aérea. Es un hombre {2} y un poco frío.",
+    "Ruan Sixian estudia en una escuela de pilotos. Las clases son muy {3}, pero ella es la {4} de su clase.",
+    "Me gusta mucho la serie porque los aviones son {5} y las escenas en el cielo son {6}. Mi hermano y yo vemos un episodio cada noche. ¡Estamos muy {7}!"
+   ],
+   "items": [
+    {
+     "o": [
+      "chino",
+      "chinas",
+      "china",
+      "chinos"
+     ],
+     "a": 2,
+     "e": "serie 阴性单数。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "trabajadora",
+      "trabajador",
+      "trabajadores",
+      "trabajadoras"
+     ],
+     "a": 0,
+     "e": "azafata 阴性单数：-or → -ora。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "serio",
+      "serios",
+      "serias",
+      "seria"
+     ],
+     "a": 0,
+     "e": "hombre 阳性单数。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "difícila",
+      "difíciles",
+      "difícil",
+      "difíciles de"
+     ],
+     "a": 1,
+     "e": "clases 复数：difícil → difíciles。",
+     "p": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "buena",
+      "más buena",
+      "bien",
+      "mejor"
+     ],
+     "a": 3,
+     "e": "“最好的”：la mejor。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "enormes",
+      "enormas",
+      "enormos",
+      "enorme"
+     ],
+     "a": 0,
+     "e": "aviones 复数。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "preciosos",
+      "precioso",
+      "preciosa",
+      "preciosas"
+     ],
+     "a": 3,
+     "e": "escenas 阴性复数。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "enganchada",
+      "enganchado",
+      "enganchadas",
+      "enganchados"
+     ],
+     "a": 3,
+     "e": "mi hermano y yo（一男一女）→ 阳性复数。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "机场与客机",
+     "imgQuery": "airplane runway pilot",
+     "body": [
+      "«Blossom through the Cloud» (《飞到我心上》) es una serie china de 2026. Tiene 24 episodios y se estrena en agosto en Hunan TV y Mango TV.",
+      "La protagonista, Ruan Sixian, es azafata, pero quiere ser piloto. Deja su trabajo y estudia en una escuela de vuelo. Tres años después, termina los estudios con la nota más alta de su clase.",
+      "La serie es una historia de amor, pero también habla de sueños, de trabajo y de mujeres fuertes."
+     ],
+     "items": [
+      {
+       "s": "¿Cuántos episodios tiene la serie?",
+       "o": [
+        "40.",
+        "24.",
+        "36.",
+        "12."
+       ],
+       "a": 1,
+       "e": "Tiene 24 episodios。",
+       "ev": "Tiene 24 episodios",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué quiere ser Ruan Sixian?",
+       "o": [
+        "Médica.",
+        "Azafata.",
+        "Piloto.",
+        "Profesora."
+       ],
+       "a": 2,
+       "e": "quiere ser piloto。",
+       "ev": "quiere ser piloto",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "¿Cuánto tiempo estudia en la escuela de vuelo?",
+       "o": [
+        "Un año.",
+        "Dos años.",
+        "Cinco años.",
+        "Tres años."
+       ],
+       "a": 3,
+       "e": "Tres años después, termina los estudios。",
+       "ev": "Tres años después",
+       "p": [
+        0,
+        1,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿De qué habla también la serie?",
+       "o": [
+        "De deportes.",
+        "De historia antigua.",
+        "De sueños, trabajo y mujeres fuertes.",
+        "De comida."
+       ],
+       "a": 2,
+       "e": "habla de sueños, de trabajo y de mujeres fuertes。",
+       "ev": "habla de sueños, de trabajo y de mujeres fuertes",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "职业介绍卡片",
+     "imgQuery": "jobs icons flight attendant",
+     "body": [
+      "Profesiones del aeropuerto:",
+      "El piloto: conduce el avión. Tiene que ser tranquilo y responsable. Estudia muchos años.",
+      "La azafata o el azafato: ayuda a los pasajeros en el avión. Tiene que ser amable y paciente. Habla dos o tres idiomas.",
+      "El controlador aéreo: trabaja en la torre de control. Habla con los pilotos por radio. Tiene que ser muy rápido y atento."
+     ],
+     "items": [
+      {
+       "s": "¿Qué hace el piloto?",
+       "o": [
+        "Conduce el avión.",
+        "Ayuda a los pasajeros.",
+        "Vende billetes.",
+        "Trabaja en la torre."
+       ],
+       "a": 0,
+       "e": "conduce el avión。",
+       "ev": "conduce el avión",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
+      },
+      {
+       "s": "¿Cómo tiene que ser una azafata?",
+       "o": [
+        "Alto y fuerte.",
+        "Serio y frío.",
+        "Rápido y nervioso.",
+        "Amable y paciente."
+       ],
+       "a": 3,
+       "e": "Tiene que ser amable y paciente。",
+       "ev": "Tiene que ser amable y paciente",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Dónde trabaja el controlador aéreo?",
+       "o": [
+        "En la tienda.",
+        "En el hotel.",
+        "En la torre de control.",
+        "En el avión."
+       ],
+       "a": 2,
+       "e": "trabaja en la torre de control。",
+       "ev": "trabaja en la torre de control",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Cómo habla el controlador con los pilotos?",
+       "o": [
+        "Por carta.",
+        "Por radio.",
+        "En persona.",
+        "Por correo."
+       ],
+       "a": 1,
+       "e": "Habla con los pilotos por radio。",
+       "ev": "por radio",
+       "p": [
+        1,
+        0,
+        3,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Mi tía es piloto. Es {0} y delgada, y tiene el pelo corto y {1}. Es una mujer muy {2}: nunca está nerviosa.",
+    "Sus compañeros dicen que es muy {3} y simpática. Ella vuela a ciudades {4} como París y Tokio. Para mí, es una persona {5}. ¡Yo también quiero ser piloto!"
+   ],
+   "words": [
+    "alta",
+    "negro",
+    "tranquila",
+    "amable",
+    "grandes",
+    "especial"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍一个你梦想的职业,内容包括:<br>(1) 这个职业做什么、在哪里工作;<br>(2) 做这份工作需要什么样的性格(至少三个形容词);<br>(3) 你为什么喜欢它。<br>请注意形容词的性数一致。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Mi trabajo ideal",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "形容词的性数一致",
+   "q": "1–10、11–18、27–32",
+   "r": "-o/-a 四种形式；-e 与辅音结尾只变单复数：azul/azules, difícil/difíciles；-or → -ora, -ores。",
+   "l": [
+    "buen piloto（阳性单数名词前）"
+   ]
+  },
+  {
+   "t": "混合性别用阳性复数",
+   "q": "18",
+   "r": "mi hermano y yo → enganchados。",
+   "l": []
+  },
+  {
+   "t": "tener que + 原形",
+   "q": "23–26",
+   "r": "Tiene que ser amable：表示职业要求。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "la azafata / el azafato",
+   "n.",
+   "空乘",
+   "Es azafata."
+  ],
+  [
+   "el / la piloto",
+   "n.",
+   "飞行员",
+   "Quiere ser piloto."
+  ],
+  [
+   "el sueño",
+   "n.m.",
+   "梦想",
+   "Su sueño es volar."
+  ],
+  [
+   "la compañía aérea",
+   "n.f.",
+   "航空公司",
+   "Trabaja en una compañía aérea."
+  ],
+  [
+   "frío, -a",
+   "adj.",
+   "冷淡的",
+   "Es un poco frío."
+  ],
+  [
+   "la escuela de vuelo",
+   "n.f.",
+   "飞行学校",
+   "Estudia en una escuela de vuelo."
+  ],
+  [
+   "la nota",
+   "n.f.",
+   "分数",
+   "Tiene la nota más alta."
+  ],
+  [
+   "el pasajero",
+   "n.m.",
+   "乘客",
+   "Ayuda a los pasajeros."
+  ],
+  [
+   "responsable",
+   "adj.",
+   "负责任的",
+   "Tiene que ser responsable."
+  ],
+  [
+   "paciente",
+   "adj.",
+   "有耐心的",
+   "Es paciente."
+  ],
+  [
+   "volar",
+   "v.",
+   "飞",
+   "Vuela a París."
+  ],
+  [
+   "el cielo",
+   "n.m.",
+   "天空",
+   "Escenas en el cielo."
+  ]
+ ],
+ "ver": 2,
+ "les": 2,
+ "li": 1
+}

@@ -1,0 +1,1032 @@
+{
+ "id": "a2-01",
+ "level": "A2",
+ "no": 5,
+ "title": "BLACKPINK 特辑",
+ "theme": "女团",
+ "focus": "简单过去时与未完成过去时",
+ "minutes": 60,
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Ayer Jennie ___ una foto nueva en Instagram.",
+     "o": [
+      "publica",
+      "publicará",
+      "publicaba",
+      "publicó"
+     ],
+     "a": 3,
+     "e": "有 ayer，一次性完成的动作，用简单过去时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Cuando ___ pequeña, Rosé vivía en Australia.",
+     "o": [
+      "fue",
+      "es",
+      "era",
+      "sería"
+     ],
+     "a": 2,
+     "e": "描述过去的背景状态，用未完成过去时 era。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Lisa es ___ Tailandia.",
+     "o": [
+      "en",
+      "a",
+      "por",
+      "de"
+     ],
+     "a": 3,
+     "e": "ser de + 国家，表示来自哪里。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "El primer concierto de la gira ___ en el estadio de Goyang.",
+     "o": [
+      "estaba",
+      "estuvo",
+      "fue",
+      "era"
+     ],
+     "a": 2,
+     "e": "活动在哪里举行用 ser，一次性事件用 fue。",
+     "p": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "A mí me ___ mucho las canciones de BLACKPINK.",
+     "o": [
+      "gustas",
+      "gusta",
+      "gusto",
+      "gustan"
+     ],
+     "a": 3,
+     "e": "gustar 与 las canciones 一致，用复数 gustan。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Las fans esperaron ___ cinco horas en la cola.",
+     "o": [
+      "hasta",
+      "durante",
+      "hace",
+      "desde"
+     ],
+     "a": 1,
+     "e": "durante + 一段时间，表示持续。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "—¿___ vas a ir al concierto? —Con mi hermana.",
+     "o": [
+      "Con quién",
+      "Cuándo",
+      "Dónde",
+      "Quién"
+     ],
+     "a": 0,
+     "e": "答句是 Con mi hermana，问句要带介词 con。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Mientras el grupo ___, el público cantaba con ellas.",
+     "o": [
+      "bailará",
+      "bailó",
+      "baila",
+      "bailaba"
+     ],
+     "a": 3,
+     "e": "mientras 连接两个同时进行的过去动作，用未完成过去时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "BLACKPINK {0} un grupo femenino de Corea del Sur. El grupo {1} el 8 de agosto de 2016 con cuatro chicas: Jisoo, Jennie, Rosé y Lisa. En 2022 {2} el álbum <i>Born Pink</i> y después hizo una gran gira (巡演) mundial.",
+    "Más tarde, las cuatro {3} a proyectos en solitario durante casi dos años. Muchos fans {4} tristes porque no había música nueva del grupo.",
+    "Por fin, en julio de 2025, BLACKPINK volvió {5} la canción «JUMP». Ese mismo mes empezó la gira <i>Deadline</i> {6} el estadio de Goyang. Para muchas Blinks, fue un verano {7}."
+   ],
+   "items": [
+    {
+     "o": [
+      "es",
+      "era",
+      "está",
+      "hay"
+     ],
+     "a": 0,
+     "e": "介绍身份性质用 ser，现在仍是女团，用 es。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "debutaba",
+      "debutó",
+      "debutará",
+      "debuta"
+     ],
+     "a": 1,
+     "e": "具体日期的一次性事件，用简单过去时。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "sacó",
+      "sacará",
+      "saca",
+      "sacaba"
+     ],
+     "a": 0,
+     "e": "主语是单数 el grupo，完成的动作用 sacó。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "se dedicarán",
+      "se dedican",
+      "dedicaron",
+      "se dedicaron"
+     ],
+     "a": 3,
+     "e": "dedicarse a 不能丢 se；有明确时段，用简单过去时。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "están",
+      "estaban",
+      "eran",
+      "estarán"
+     ],
+     "a": 1,
+     "e": "暂时的情绪用 estar，背景状态用未完成过去时。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "de",
+      "por",
+      "con",
+      "en"
+     ],
+     "a": 2,
+     "e": "volver con + 作品：带着……回归。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "en",
+      "a",
+      "por",
+      "de"
+     ],
+     "a": 0,
+     "e": "在某地开始，用 en。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "olvidado",
+      "olvidando",
+      "inolvidable",
+      "olvidar"
+     ],
+     "a": 2,
+     "e": "修饰名词 verano 要用形容词 inolvidable。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "演唱会现场照",
+     "imgQuery": "BLACKPINK Wembley concert",
+     "body": [
+      "Querido diario: en julio fui a Londres para ver a BLACKPINK en el estadio de Wembley. Viajé con mi prima Marta. Salimos de Madrid muy temprano y llegamos al estadio a las tres de la tarde. Había muchísima gente de todo el mundo con lightsticks en forma de martillo (锤子).",
+      "El concierto empezó a las ocho. Cuando las cuatro salieron al escenario (舞台), todo el estadio gritó. Mi canción favorita fue «Pink Venom», pero Marta prefirió «JUMP» porque es más nueva. En la última canción encendimos los lightsticks y el estadio parecía un cielo rosa.",
+      "Volvimos al hotel a la una de la mañana. Estaba cansadísima, pero muy feliz. ¡Fue el mejor día del año!",
+      "<span style=\"float:right\">—Lucía（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Con quién fue Lucía al concierto?",
+       "o": [
+        "Con su prima.",
+        "Con una amiga.",
+        "Con su hermana.",
+        "Sola."
+       ],
+       "a": 0,
+       "e": "Viajé con mi prima Marta。",
+       "ev": "Viajé con mi prima Marta",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿A qué hora empezó el concierto?",
+       "o": [
+        "A las doce.",
+        "A las ocho.",
+        "A la una.",
+        "A las tres."
+       ],
+       "a": 1,
+       "e": "三点是到场时间，八点开始。",
+       "ev": "El concierto empezó a las ocho",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Por qué Marta prefirió «JUMP»?",
+       "o": [
+        "Es en español.",
+        "Es más larga.",
+        "Es más nueva.",
+        "La canta Lisa sola."
+       ],
+       "a": 2,
+       "e": "porque es más nueva。",
+       "ev": "porque es más nueva",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "s": "¿Cómo estaba Lucía al volver al hotel?",
+       "o": [
+        "Triste y aburrida.",
+        "Enfadada.",
+        "Cansada pero feliz.",
+        "Nerviosa."
+       ],
+       "a": 2,
+       "e": "-ísima 表示“非常”。",
+       "ev": "Estaba cansadísima, pero muy feliz",
+       "p": [
+        0,
+        2,
+        1,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "专辑封面",
+     "imgQuery": "BLACKPINK Deadline mini album",
+     "body": [
+      "El 27 de febrero de 2026, BLACKPINK publicó <i>Deadline</i>, su tercer mini álbum. Es el primer disco del grupo desde <i>Born Pink</i> (2022). El álbum tiene cinco canciones: entre ellas están «JUMP», que salió en julio de 2025, y la canción principal (主打歌), «GO».",
+      "El nombre del álbum es el mismo que el de su gira mundial. La gira empezó en julio de 2025 en Goyang (Corea del Sur) y terminó en enero de 2026 en Hong Kong. En total, el grupo dio 33 conciertos en 16 ciudades. En Londres, BLACKPINK fue el primer grupo femenino de K-pop en encabezar un concierto en el estadio de Wembley.",
+      "Además, 2026 fue un año especial para las Blinks: el 8 de agosto, el grupo cumplió diez años."
+     ],
+     "items": [
+      {
+       "s": "¿Cuántas canciones tiene <i>Deadline</i>?",
+       "o": [
+        "Cinco.",
+        "Diez.",
+        "Cuatro.",
+        "Dieciséis."
+       ],
+       "a": 0,
+       "e": "16 是城市数，干扰项。",
+       "ev": "El álbum tiene cinco canciones",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Dónde terminó la gira?",
+       "o": [
+        "En Seúl.",
+        "En Londres.",
+        "En Goyang.",
+        "En Hong Kong."
+       ],
+       "a": 3,
+       "e": "terminó en enero de 2026 en Hong Kong。",
+       "ev": "terminó en enero de 2026 en Hong Kong",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "En el texto, «encabezar un concierto» significa ___.",
+       "o": [
+        "ver el concierto en casa",
+        "ser el artista principal",
+        "comprar las entradas",
+        "cancelar el concierto"
+       ],
+       "a": 1,
+       "e": "encabezar 来自 cabeza（头），指担任头牌主演。",
+       "ev": "encabezar un concierto",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué frase es VERDADERA?",
+       "o": [
+        "<i>Deadline</i> es el primer álbum del grupo.",
+        "«JUMP» salió antes que el álbum.",
+        "La gira empezó en Hong Kong.",
+        "El grupo cumplió diez años en 2016."
+       ],
+       "a": 1,
+       "e": "JUMP 2025 年 7 月，专辑 2026 年 2 月。",
+       "ev": "que salió en julio de 2025",
+       "p": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Hoy en día, el K-pop es muy popular en España. Muchos jóvenes escuchan sus canciones todos los {0}. Algunos incluso estudian coreano para {1} las letras sin traducción.",
+    "Los fans también aprenden las coreografías y bailan en grupo en la {2} o en los parques. Antes de un concierto, muchas personas hacen cola durante horas para {3} las entradas. Cuando por fin ven a sus ídolos en el {4}, gritan y cantan muy {5}."
+   ],
+   "words": [
+    "días",
+    "entender",
+    "calle",
+    "comprar",
+    "escenario",
+    "fuerte"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "假如你叫 Ana,上个月你去看了一场 K-pop 演唱会(或在线观看)。请给你的西班牙朋友 Sara 写一封邮件,内容包括:<br>(1) 时间、地点和同伴;<br>(2) 现场的情况;<br>(3) 你的感受。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用简单过去时和未完成过去时。",
+   "opening": "Hola, Sara:",
+   "closing": "Un beso,<br>Ana",
+   "sample": "El mes pasado yo fui a un concierto de BLACKPINK en Londres. ¡Fue increíble! Cuando llegué al estadio, había mucho gente en la puerta. Estaba muy nerviosa porque es mi primer concierto. Cuando las chicas cantaban «JUMP», todo el público saltó. Después compré un lightstick y una camiseta, pero era muy caro. Para mí, Lisa bailó mejor que todas. ¿Quieres venir conmigo la próxima vez?"
+  }
+ ],
+ "points": [
+  {
+   "t": "简单过去时 vs 未完成过去时",
+   "q": "1、2、8、10、11、12、13、作文",
+   "r": "本卷核心。简单过去时：一次性、已完成、有明确时间点或时段（ayer, en 2016, durante dos años）。未完成过去时：背景、状态、年龄、习惯、同时进行（cuando era pequeña, mientras, estaban tristes）。",
+   "l": [
+    "ser 的未完成过去时不规则：era, eras, era, éramos, erais, eran",
+    "“当时是什么样” → 未完成；“发生了什么” → 简单过去"
+   ]
+  },
+  {
+   "t": "ser 与 estar",
+   "q": "3、4、9、13",
+   "r": "ser：身份、来源、事件举行的地点；estar：位置、暂时状态和情绪。",
+   "l": [
+    "ser de + 国家 = 来自",
+    "El concierto fue en Goyang（事件用 ser）",
+    "estar triste / nervioso（情绪用 estar）"
+   ]
+  },
+  {
+   "t": "gustar 句型",
+   "q": "5",
+   "r": "被喜欢的东西作主语，人用 me / te / le。东西是复数就用 gustan。",
+   "l": [
+    "Me gustan las canciones.",
+    "A Lisa le gusta bailar."
+   ]
+  },
+  {
+   "t": "介词",
+   "q": "6、7、14、15",
+   "r": "时间介词 durante / desde / hace；疑问词前的介词（¿Con quién…?）；固定搭配 volver con；地点 en。",
+   "l": [
+    "介词永远不放在句尾"
+   ]
+  },
+  {
+   "t": "代词式动词",
+   "q": "12",
+   "r": "dedicarse a 必须带 se，并随主语变化。",
+   "l": [
+    "me dedico / se dedicaron"
+   ]
+  },
+  {
+   "t": "构词与词性",
+   "q": "16、20、23",
+   "r": "-ble 构成形容词（inolvidable）；-ísimo 表示“非常”（cansadísima）；en- + 名词 + -ar 构成动词（encabezar）。",
+   "l": [
+    "先判断空格需要什么词性"
+   ]
+  },
+  {
+   "t": "阅读技巧",
+   "q": "17–24",
+   "r": "细节题回原文定位；数字题核对搭配的名词；词义题拆词根；判断题逐项找依据。",
+   "l": []
+  },
+  {
+   "t": "词汇运用",
+   "q": "25–30",
+   "r": "看冠词判断名词的性；介词后面接动词原形；根据上下文和首字母锁定词义。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "debutar",
+   "v.",
+   "出道",
+   "El grupo debutó el 8 de agosto de 2016."
+  ],
+  [
+   "la gira",
+   "n.f.",
+   "巡演",
+   "La gira empezó en julio de 2025."
+  ],
+  [
+   "sacar un álbum",
+   "短语",
+   "推出专辑",
+   "En 2022 sacó el álbum Born Pink."
+  ],
+  [
+   "dedicarse a",
+   "v.",
+   "从事，专注于",
+   "Se dedicaron a proyectos en solitario."
+  ],
+  [
+   "el escenario",
+   "n.m.",
+   "舞台",
+   "Las cuatro salieron al escenario."
+  ],
+  [
+   "encabezar",
+   "v.",
+   "担任头牌，排第一",
+   "Fue el primer grupo en encabezar Wembley."
+  ],
+  [
+   "la canción principal",
+   "n.f.",
+   "主打歌",
+   "La canción principal es «GO»."
+  ],
+  [
+   "inolvidable",
+   "adj.",
+   "难忘的",
+   "Fue un verano inolvidable."
+  ],
+  [
+   "cansadísimo, -a",
+   "adj.",
+   "累极了",
+   "Estaba cansadísima, pero muy feliz."
+  ],
+  [
+   "el primo / la prima",
+   "n.",
+   "表/堂兄弟姐妹",
+   "Viajé con mi prima Marta."
+  ],
+  [
+   "la entrada",
+   "n.f.",
+   "门票",
+   "Hacen cola para comprar las entradas."
+  ],
+  [
+   "hacer cola",
+   "短语",
+   "排队",
+   "Las fans hicieron cola cinco horas."
+  ],
+  [
+   "la letra",
+   "n.f.",
+   "歌词",
+   "Estudian coreano para entender las letras."
+  ],
+  [
+   "la coreografía",
+   "n.f.",
+   "编舞",
+   "Los fans aprenden las coreografías."
+  ],
+  [
+   "cumplir … años",
+   "短语",
+   "满……周年 / 岁",
+   "El grupo cumplió diez años."
+  ],
+  [
+   "el martillo",
+   "n.m.",
+   "锤子",
+   "Lightsticks en forma de martillo."
+  ]
+ ],
+ "explain": {
+  "0-0": {
+   "kp": [
+    "简单过去时",
+    "时间标志词"
+   ],
+   "t": "ayer、anoche、el año pasado、en 2016 这类词指向过去一个已经结束的时间点，动作在那时一次完成，用简单过去时。publicar 是规则 -ar 动词：publiqué, publicaste, publicó…",
+   "eg": [
+    "Anoche Jisoo subió un vídeo nuevo.",
+    "昨晚 Jisoo 上传了一个新视频。"
+   ],
+   "tip": "publicaba 表示过去经常、反复地发，和 ayer 这种单次时间点冲突。"
+  },
+  "0-1": {
+   "kp": [
+    "未完成过去时",
+    "背景描写"
+   ],
+   "t": "描述过去的年龄、状态、习惯（“小时候……”）用未完成过去时。cuando era pequeña / niña 是固定说法。ser 的未完成过去时不规则：era, eras, era, éramos, erais, eran。",
+   "eg": [
+    "Cuando era niño, Jungkook vivía en Busan.",
+    "Jungkook 小时候住在釜山。"
+   ],
+   "tip": "fue 是一次性事件；“当时是什么样子”一律用 era。"
+  },
+  "0-2": {
+   "kp": [
+    "ser de + 地点",
+    "介词"
+   ],
+   "t": "ser de + 国家/城市 表示来自哪里、籍贯；estar en 才表示“此刻在某地”。",
+   "eg": [
+    "Mi amiga es de Sevilla, pero ahora está en Seúl.",
+    "我朋友是塞维利亚人，但现在在首尔。"
+   ],
+   "tip": "es en Tailandia 是错的。"
+  },
+  "0-3": {
+   "kp": [
+    "ser vs estar",
+    "ser 表示事件地点"
+   ],
+   "t": "位置一般用 estar，但“活动、事件（concierto, fiesta, examen）在哪里举行”用 ser。又是一次性的过去事件，所以用 fue。",
+   "eg": [
+    "La fiesta fue en casa de Marta.",
+    "派对是在 Marta 家办的。"
+   ],
+   "tip": "问演唱会在哪：¿Dónde es el concierto?，不是 ¿Dónde está?"
+  },
+  "0-4": {
+   "kp": [
+    "gustar 句型",
+    "主谓一致"
+   ],
+   "t": "gustar 的语法主语是“被喜欢的东西”，人用 me / te / le 表示。东西是复数就用 gustan。a mí 起强调作用，可省。",
+   "eg": [
+    "Me gustan las coreografías de ITZY.",
+    "我喜欢 ITZY 的编舞。"
+   ],
+   "tip": "别写成 Yo gusto…，意思会变成“我讨人喜欢”。"
+  },
+  "0-5": {
+   "kp": [
+    "时间介词"
+   ],
+   "t": "durante + 时段：持续了多久；desde + 起点：从……起；hace + 时段：……之前；hasta：直到。",
+   "eg": [
+    "Estudié durante dos años. / Estudio desde 2024.",
+    "我学了两年。/ 我从 2024 年开始学。"
+   ],
+   "tip": "esperar durante cinco horas，等了五个小时。"
+  },
+  "0-6": {
+   "kp": [
+    "疑问词前的介词"
+   ],
+   "t": "西语介词不能放到句尾，要放在疑问词前面：¿Con quién…? ¿De dónde…? ¿Para qué…? 看答句里的介词（con mi hermana）就能反推问句。",
+   "eg": [
+    "—¿De dónde es Yuna? —Es de Corea.",
+    "—Yuna 是哪里人？—韩国人。"
+   ],
+   "tip": "英语能说 Who are you going with?，西语不能把 con 放句尾。"
+  },
+  "0-7": {
+   "kp": [
+    "未完成过去时",
+    "mientras"
+   ],
+   "t": "mientras 连接两个同时持续的过去动作，两边都用未完成过去时。如果一个是背景、另一个是突然发生的动作，背景用未完成、动作用简单过去时。",
+   "eg": [
+    "Mientras yo estudiaba, mi hermana veía un drama.",
+    "我学习的时候，姐姐在看剧。"
+   ],
+   "tip": "Mientras bailaban, se cayó un micrófono.（跳舞时话筒突然掉了）"
+  },
+  "1-0": {
+   "kp": [
+    "ser vs estar",
+    "ser 表示身份"
+   ],
+   "t": "“是一个女团”是身份、本质，用 ser。hay 表示“有”，后面不能接 BLACKPINK 作主语。这句说的是现在仍成立的事实，用现在时。",
+   "eg": [
+    "NMIXX es un grupo de JYP.",
+    "NMIXX 是 JYP 旗下的团。"
+   ],
+   "tip": "era 会暗示“以前是，现在不是”。"
+  },
+  "1-1": {
+   "kp": [
+    "简单过去时",
+    "时间标志词"
+   ],
+   "t": "el 8 de agosto de 2016 是具体日期，出道是一次完成的事件。debutar 的第三人称单数是 debutó，重音在 ó。",
+   "eg": [
+    "IVE debutó en 2021.",
+    "IVE 2021 年出道。"
+   ],
+   "tip": "debutaba 表示过去反复出道，不合逻辑。"
+  },
+  "1-2": {
+   "kp": [
+    "简单过去时",
+    "主谓一致"
+   ],
+   "t": "En 2022 是过去的具体年份，发专辑是完成的动作。主语承接上文的 el grupo，单数，所以是 sacó。sacar un álbum = 推出专辑，也可以说 lanzar / publicar。",
+   "eg": [
+    "LE SSERAFIM sacó su primer mini álbum en 2022.",
+    "LE SSERAFIM 2022 年推出首张迷你专辑。"
+   ],
+   "tip": "看清主语是 el grupo（单数）还是 las chicas（复数）。"
+  },
+  "1-3": {
+   "kp": [
+    "代词式动词",
+    "简单过去时"
+   ],
+   "t": "dedicarse a algo（从事、专注于）必须带 se，并随主语变：me dedico, se dedicaron…。durante casi dos años 是一段已经结束的时间，整体看待，用简单过去时。",
+   "eg": [
+    "Mi hermana se dedica a la música.",
+    "我姐姐从事音乐工作。"
+   ],
+   "tip": "不带 se 的 dedicar 意思是“把……献给”。"
+  },
+  "1-4": {
+   "kp": [
+    "ser vs estar",
+    "未完成过去时"
+   ],
+   "t": "triste、contento、nervioso 这类暂时情绪用 estar；这里描述那段时间粉丝的状态，是背景，用未完成过去时 estaban。",
+   "eg": [
+    "Estábamos muy nerviosos antes del concierto.",
+    "演唱会前我们都很紧张。"
+   ],
+   "tip": "eran tristes 是“天生性格忧郁”。"
+  },
+  "1-5": {
+   "kp": [
+    "介词搭配"
+   ],
+   "t": "volver con + 作品：带着……回归。K-pop 新闻常说 «X vuelve con un nuevo single»。",
+   "eg": [
+    "ILLIT vuelve con una canción nueva.",
+    "ILLIT 带着新歌回归。"
+   ],
+   "tip": "volver a + 动词原形 = 再次做某事，和这里不同。"
+  },
+  "1-6": {
+   "kp": [
+    "介词",
+    "en + 地点"
+   ],
+   "t": "在某地发生、开始用 en；a 表示方向（ir a Goyang）。",
+   "eg": [
+    "Nos conocimos en un concierto.",
+    "我们是在一场演唱会上认识的。"
+   ],
+   "tip": "empezar a 后面接动词原形，不接地点。"
+  },
+  "1-7": {
+   "kp": [
+    "词性判断",
+    "构词法"
+   ],
+   "t": "空格修饰名词 verano，需要形容词。后缀 -ble = “可……的”：inolvidable（难忘的）、increíble（难以置信的）。olvidado 是“被遗忘的”，意思相反。",
+   "eg": [
+    "Fue una noche increíble e inolvidable.",
+    "那是难以置信又难忘的一晚。"
+   ],
+   "tip": "olvidando 是副动词，olvidar 是原形，都不能直接修饰名词。"
+  },
+  "2-0-0": {
+   "kp": [
+    "细节理解",
+    "亲属词汇"
+   ],
+   "t": "定位题干 con quién → 原文 Viajé con mi prima Marta。prima 是表/堂姐妹，hermana 是亲姐妹。",
+   "eg": [
+    "primo / prima　tío / tía",
+    "表兄弟 / 表姐妹　叔叔 / 阿姨"
+   ],
+   "tip": "细节题先找题干关键词，再回原文定位。"
+  },
+  "2-0-1": {
+   "kp": [
+    "细节理解",
+    "干扰项排除"
+   ],
+   "t": "题干问 empezó（开始），原文 El concierto empezó a las ocho。三点是到达时间，是故意设的干扰项。",
+   "eg": [
+    "—¿A qué hora empieza? —A las siete y media.",
+    "—几点开始？—七点半。"
+   ],
+   "tip": "文中出现多个时间时，盯住题干的动词。"
+  },
+  "2-0-2": {
+   "kp": [
+    "细节理解",
+    "比较级"
+   ],
+   "t": "porque es más nueva：más + 形容词 = 更……。题干的 prefirió 是 preferir 的简单过去时，第三人称 e 变 i。",
+   "eg": [
+    "Esta canción es más pegadiza que la otra.",
+    "这首歌比那首更洗脑。"
+   ],
+   "tip": "preferir: preferí, preferiste, prefirió…"
+  },
+  "2-0-3": {
+   "kp": [
+    "细节理解",
+    "绝对最高级"
+   ],
+   "t": "cansadísima = muy cansada。形容词去掉词尾加 -ísimo/a 表示“非常”：guapísima, buenísimo。estaba 描述当时的状态。",
+   "eg": [
+    "El concierto fue larguísimo.",
+    "演唱会超级长。"
+   ],
+   "tip": "largo → larguísimo，要加 u 保持发音。"
+  },
+  "2-1-0": {
+   "kp": [
+    "细节理解",
+    "数字表达"
+   ],
+   "t": "原文 El álbum tiene cinco canciones。文中还有 33 场、16 座城市、十周年，要找和题干 canciones 搭配的那个数字。",
+   "eg": [
+    "treinta y tres conciertos / dieciséis ciudades",
+    "33 场演唱会 / 16 座城市"
+   ],
+   "tip": "数字题最容易张冠李戴，回原文核对名词。"
+  },
+  "2-1-1": {
+   "kp": [
+    "细节理解",
+    "反义词"
+   ],
+   "t": "定位 terminó → en enero de 2026 en Hong Kong。Goyang 是起点（empezó）。",
+   "eg": [
+    "La gira empezó en julio y terminó en enero.",
+    "巡演七月开始，一月结束。"
+   ],
+   "tip": "empezar / terminar，salir / llegar 常一起考。"
+  },
+  "2-1-2": {
+   "kp": [
+    "词义猜测",
+    "构词法"
+   ],
+   "t": "encabezar = en + cabeza（头）+ -ar，“走在最前头”→担任主演、排第一。猜词方法：拆词根，再看上下文（“第一个……的女团”）。",
+   "eg": [
+    "El grupo encabeza la lista de ventas.",
+    "这个团在销量榜上排第一。"
+   ],
+   "tip": "同类词：embarcar（上船）、enfriar（变冷）。"
+  },
+  "2-1-3": {
+   "kp": [
+    "判断正误",
+    "时间顺序"
+   ],
+   "t": "逐项核对：A 错，原文是第三张迷你专辑；B 对，JUMP 2025 年 7 月发行，早于 2026 年 2 月的专辑；C 错，巡演从高阳开始；D 错，2016 年是出道，十周年是 2026 年。",
+   "eg": [
+    "antes que / después de",
+    "比……早 / 在……之后"
+   ],
+   "tip": "判断题逐项回原文找依据，不凭印象。"
+  },
+  "3-0": {
+   "kp": [
+    "名词复数",
+    "固定搭配"
+   ],
+   "t": "todos los + 复数名词 = 每……：todos los días 每天。día 虽然以 -a 结尾，却是阳性；复数 días 保留重音。",
+   "eg": [
+    "todos los días / todas las semanas",
+    "每天 / 每周"
+   ],
+   "tip": "首字母 d + “每天听歌”。"
+  },
+  "3-1": {
+   "kp": [
+    "para + 动词原形",
+    "目的表达"
+   ],
+   "t": "para 后接动词原形表示目的：para entender（为了听懂）。首字母 e + “不靠翻译理解歌词” → entender。",
+   "eg": [
+    "Estudio coreano para ver dramas sin subtítulos.",
+    "我学韩语是为了不看字幕追剧。"
+   ],
+   "tip": "介词后面的动词永远用原形。"
+  },
+  "3-2": {
+   "kp": [
+    "阴性名词",
+    "地点词汇"
+   ],
+   "t": "la ___ 前是阴性冠词，和“公园”并列的公共场所 → calle（街道），阴性。",
+   "eg": [
+    "Bailamos K-pop en la calle.",
+    "我们在街头跳 K-pop。"
+   ],
+   "tip": "看冠词判断名词的性。"
+  },
+  "3-3": {
+   "kp": [
+    "para + 动词原形",
+    "购物词汇"
+   ],
+   "t": "hacer cola（排队）是为了 comprar las entradas（买票）。entrada = 门票，taquilla = 售票处。",
+   "eg": [
+    "Compré las entradas por internet.",
+    "我在网上买的票。"
+   ],
+   "tip": "hacer cola = 排队，固定搭配。"
+  },
+  "3-4": {
+   "kp": [
+    "阳性名词",
+    "演出词汇"
+   ],
+   "t": "el ___ 是阳性，偶像所在的地方 → escenario（舞台）。这个词阅读 A 里也出现过。",
+   "eg": [
+    "Las chicas salieron al escenario.",
+    "女孩们登上了舞台。"
+   ],
+   "tip": "a + el 要缩合成 al。"
+  },
+  "3-5": {
+   "kp": [
+    "副词"
+   ],
+   "t": "cantar muy ___ 修饰动词，用 fuerte（大声地）。fuerte 在这里作副词，不变性数。也可以说 cantar alto。",
+   "eg": [
+    "¡Habla más fuerte, por favor!",
+    "请大点声说！"
+   ],
+   "tip": "形容词作副词时不变化。"
+  }
+ },
+ "units": [
+  "a2-05",
+  "a2-04",
+  "a2-03",
+  "a2-07"
+ ],
+ "ver": 2,
+ "les": 2,
+ "li": 2
+}

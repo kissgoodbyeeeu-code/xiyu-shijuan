@@ -1,0 +1,650 @@
+{
+ "id": "a1-18",
+ "level": "A1",
+ "no": 18,
+ "title": "《今天是太阳雨》（A1 综合复习）",
+ "theme": "国剧",
+ "focus": "A1 综合复习：现在时与常用结构",
+ "minutes": 50,
+ "units": [
+  "a1-12",
+  "a1-11",
+  "a1-09",
+  "a1-10"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Zheng Yu ___ biología en la universidad.",
+     "o": [
+      "estudias",
+      "estudian",
+      "estudio",
+      "estudia"
+     ],
+     "a": 3,
+     "e": "规则 -ar：ella estudia。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Ella ___ tres trabajos para pagar sus estudios.",
+     "o": [
+      "tiene",
+      "tengo",
+      "tienen",
+      "tene"
+     ],
+     "a": 0,
+     "e": "tener e→ie：tiene。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Chen Yanzhou ___ un chico serio y tranquilo.",
+     "o": [
+      "son",
+      "es",
+      "está",
+      "hay"
+     ],
+     "a": 1,
+     "e": "性格：ser。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Hoy Zheng Yu ___ muy cansada.",
+     "o": [
+      "hay",
+      "está",
+      "son",
+      "es"
+     ],
+     "a": 1,
+     "e": "状态：estar。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "En la universidad ___ un premio muy importante.",
+     "o": [
+      "es",
+      "son",
+      "está",
+      "hay"
+     ],
+     "a": 3,
+     "e": "引出新事物：hay。",
+     "p": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "A los fans les ___ mucho la pareja.",
+     "o": [
+      "gusto",
+      "gustas",
+      "gustan",
+      "gusta"
+     ],
+     "a": 3,
+     "e": "la pareja 单数 → gusta。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "Zheng Yu ___ muy temprano todos los días.",
+     "o": [
+      "se levanta",
+      "me levanto",
+      "se levantan",
+      "levanta"
+     ],
+     "a": 0,
+     "e": "反身动词：se levanta。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "¿___ es el actor principal? —Dong Sicheng.",
+     "o": [
+      "Cuál",
+      "Cómo",
+      "Quién",
+      "Qué"
+     ],
+     "a": 2,
+     "e": "问人：quién。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "s": "Esta noche ___ a ver dos episodios.",
+     "o": [
+      "van",
+      "voy",
+      "va",
+      "vas"
+     ],
+     "a": 1,
+     "e": "yo → voy a + 原形。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Ellos no ___ ganar el premio los dos: solo hay uno.",
+     "o": [
+      "podemos",
+      "puede",
+      "poden",
+      "pueden"
+     ],
+     "a": 3,
+     "e": "poder o→ue：pueden。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "«It's Sunny and Rainy Today» (《今天是太阳雨》) es una serie juvenil china con Yang Chaoyue y Dong Sicheng. Dong Sicheng también {0} WinWin, cantante de NCT y WayV.",
+    "Zheng Yu {1} una estudiante de biología. Es muy trabajadora: estudia mucho y {2} en una tienda por la noche. Siempre {3} muy temprano y nunca tiene tiempo para descansar.",
+    "Chen Yanzhou es un estudiante brillante. {4} a la universidad después de un año fuera. Al principio, los dos {5} rivales: quieren ganar el mismo premio.",
+    "Poco a poco, ellos se conocen mejor y se ayudan. A mí me {6} esta serie porque es tierna y realista. ¡Y la música {7} preciosa!"
+   ],
+   "items": [
+    {
+     "o": [
+      "es",
+      "se llama",
+      "hay",
+      "está"
+     ],
+     "a": 0,
+     "e": "Dong Sicheng 也就是 WinWin：es WinWin。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "son",
+      "está",
+      "es",
+      "hay"
+     ],
+     "a": 2,
+     "e": "身份：es una estudiante。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "trabajan",
+      "trabajo",
+      "trabaja",
+      "trabajas"
+     ],
+     "a": 2,
+     "e": "ella → trabaja。",
+     "p": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    {
+     "o": [
+      "me levanto",
+      "levanta",
+      "se levantan",
+      "se levanta"
+     ],
+     "a": 3,
+     "e": "反身：se levanta。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "Vuelvo",
+      "Vuelve",
+      "Vuelven",
+      "Volve"
+     ],
+     "a": 1,
+     "e": "volver o→ue：vuelve。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "es",
+      "hay",
+      "son",
+      "están"
+     ],
+     "a": 2,
+     "e": "身份/关系：son rivales。",
+     "p": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    {
+     "o": [
+      "encanta",
+      "encanto",
+      "encantas",
+      "encantan"
+     ],
+     "a": 0,
+     "e": "esta serie 单数 → encanta。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "es",
+      "hay",
+      "está",
+      "son"
+     ],
+     "a": 0,
+     "e": "特点：es preciosa。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "雨中晴天",
+     "imgQuery": "sun shower rain sunlight",
+     "body": [
+      "«It's Sunny and Rainy Today» (《今天是太阳雨》) es una serie juvenil de Mango TV. Los protagonistas son Yang Chaoyue y Dong Sicheng.",
+      "Zheng Yu, la protagonista, estudia biología. Su familia tiene problemas de dinero, por eso ella estudia con una beca y tiene varios trabajos a tiempo parcial.",
+      "Chen Yanzhou es un chico inteligente pero muy cerrado. Los dos compiten por una beca, pero con el tiempo se ayudan y se entienden."
+     ],
+     "items": [
+      {
+       "s": "¿En qué plataforma está la serie?",
+       "o": [
+        "En iQiyi.",
+        "En Mango TV.",
+        "En Youku.",
+        "En Netflix."
+       ],
+       "a": 1,
+       "e": "una serie juvenil de Mango TV。",
+       "ev": "una serie juvenil de Mango TV",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué estudia Zheng Yu?",
+       "o": [
+        "Música.",
+        "Biología.",
+        "Medicina.",
+        "Historia."
+       ],
+       "a": 1,
+       "e": "estudia biología。",
+       "ev": "estudia biología",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Por qué tiene varios trabajos?",
+       "o": [
+        "Para comprar ropa.",
+        "Porque su familia tiene problemas de dinero.",
+        "Porque le gusta trabajar.",
+        "Para viajar."
+       ],
+       "a": 1,
+       "e": "Su familia tiene problemas de dinero, por eso…",
+       "ev": "Su familia tiene problemas de dinero",
+       "p": [
+        2,
+        1,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Cómo es Chen Yanzhou al principio?",
+       "o": [
+        "Perezoso.",
+        "Hablador y divertido.",
+        "Muy pobre.",
+        "Inteligente pero muy cerrado."
+       ],
+       "a": 3,
+       "e": "inteligente pero muy cerrado。",
+       "ev": "es un chico inteligente pero muy cerrado",
+       "p": [
+        2,
+        1,
+        3,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "兼职招聘",
+     "imgQuery": "part time job poster cafe",
+     "body": [
+      "Se busca estudiante para trabajar en la cafetería «Sol y Lluvia».",
+      "Horario: viernes, sábados y domingos, de 17:00 a 21:00. Sueldo: 9 euros la hora.",
+      "Buscamos una persona simpática, responsable y puntual. Es necesario hablar español e inglés. Si hablas chino, ¡mucho mejor!",
+      "Envía tu currículum a trabajo@solylluvia.es antes del 30 de enero."
+     ],
+     "items": [
+      {
+       "s": "¿Qué días es el trabajo?",
+       "o": [
+        "Viernes, sábados y domingos.",
+        "Todos los días.",
+        "De lunes a viernes.",
+        "Solo los domingos."
+       ],
+       "a": 0,
+       "e": "viernes, sábados y domingos。",
+       "ev": "viernes, sábados y domingos",
+       "p": [
+        1,
+        3,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Cuántas horas trabaja cada día?",
+       "o": [
+        "Cuatro.",
+        "Ocho.",
+        "Tres.",
+        "Dos."
+       ],
+       "a": 0,
+       "e": "17:00 a 21:00 = 4 小时。",
+       "ev": "de 17:00 a 21:00",
+       "p": [
+        2,
+        3,
+        1,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué idiomas son necesarios?",
+       "o": [
+        "Solo español.",
+        "Chino y coreano.",
+        "Español e inglés.",
+        "Francés."
+       ],
+       "a": 2,
+       "e": "Es necesario hablar español e inglés。",
+       "ev": "Es necesario hablar español e inglés",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Hasta cuándo puedes enviar el currículum?",
+       "o": [
+        "Hasta el 30 de junio.",
+        "Hasta el viernes.",
+        "Hasta el 30 de enero.",
+        "No hay fecha."
+       ],
+       "a": 2,
+       "e": "antes del 30 de enero。",
+       "ev": "antes del 30 de enero",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Me llamo Lucas y {0} estudiante de primero en la universidad. Vivo en una residencia con otros estudiantes. Mi habitación {1} en el tercer piso.",
+    "Todos los días me levanto a las ocho y voy a clase. Por la tarde {2} en una librería porque necesito dinero. Me {3} mucho mi trabajo: ¡hay libros por todas partes! Este fin de semana {4} a visitar a mi familia. {5} muchas ganas de verlos."
+   ],
+   "words": [
+    "soy",
+    "está",
+    "trabajo",
+    "gusta",
+    "voy",
+    "Tengo"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 20,
+   "words": 50,
+   "prompt": "请写一篇短文,介绍你的学习和生活,内容包括:<br>(1) 你是谁、在哪里学习、性格怎么样;<br>(2) 你平时的一天;<br>(3) 你喜欢什么,以及这个周末的计划。<br>请综合使用 ser / estar / hay、gustar、反身动词和 ir a + 原形。<br>注意:(1) 词数 50 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用一般现在时。",
+   "opening": "Mi vida de estudiante",
+   "closing": "(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "ser / estar / hay",
+   "q": "3、4、5、11、12、16、18、27–28",
+   "r": "ser：身份、性格；estar：状态、位置；hay：引出新事物。",
+   "l": []
+  },
+  {
+   "t": "规则与不规则现在时",
+   "q": "1、2、10、13、15、29、32",
+   "r": "estudia, trabaja；tiene, vuelve, pueden（词根变化）。",
+   "l": []
+  },
+  {
+   "t": "gustar / encantar",
+   "q": "6、17、30",
+   "r": "被喜欢的东西作主语：me encanta esta serie。",
+   "l": []
+  },
+  {
+   "t": "反身动词与 ir a",
+   "q": "7、9、14、31",
+   "r": "se levanta；voy a ver。",
+   "l": []
+  },
+  {
+   "t": "疑问词",
+   "q": "8",
+   "r": "¿Quién es el actor principal?",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "juvenil",
+   "adj.",
+   "青春的",
+   "Una serie juvenil."
+  ],
+  [
+   "la biología",
+   "n.f.",
+   "生物学",
+   "Estudia biología."
+  ],
+  [
+   "brillante",
+   "adj.",
+   "优秀的；耀眼的",
+   "Es un estudiante brillante."
+  ],
+  [
+   "el / la rival",
+   "n.",
+   "对手",
+   "Son rivales."
+  ],
+  [
+   "el premio",
+   "n.m.",
+   "奖",
+   "Quieren ganar el premio."
+  ],
+  [
+   "la beca",
+   "n.f.",
+   "奖学金",
+   "Estudia con una beca."
+  ],
+  [
+   "a tiempo parcial",
+   "短语",
+   "兼职的",
+   "Un trabajo a tiempo parcial."
+  ],
+  [
+   "cerrado, -a",
+   "adj.",
+   "封闭的，内向的",
+   "Es muy cerrado."
+  ],
+  [
+   "tierno, -a",
+   "adj.",
+   "温柔的；动人的",
+   "La serie es tierna."
+  ],
+  [
+   "el sueldo",
+   "n.m.",
+   "工资",
+   "Sueldo: 9 euros la hora."
+  ],
+  [
+   "puntual",
+   "adj.",
+   "守时的",
+   "Buscamos una persona puntual."
+  ],
+  [
+   "el currículum",
+   "n.m.",
+   "简历",
+   "Envía tu currículum."
+  ]
+ ],
+ "ver": 2,
+ "les": 6,
+ "li": 3
+}

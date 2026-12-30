@@ -1,0 +1,611 @@
+{
+ "id": "a2-10",
+ "level": "A2",
+ "no": 15,
+ "title": "《骄阳似我》特辑",
+ "theme": "国剧",
+ "focus": "未完成过去时与进行时",
+ "minutes": 60,
+ "units": [
+  "a2-11",
+  "a2-08",
+  "a2-12",
+  "a2-10"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "Cuando estaba en el instituto, ___ (yo) todos los días a las seis.",
+     "o": [
+      "me levanté",
+      "me levantaba",
+      "levantaba",
+      "me he levantado"
+     ],
+     "a": 1,
+     "e": "过去的习惯，反身动词。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "s": "Mientras ___ el drama, mi gato dormía a mi lado.",
+     "o": [
+      "vi",
+      "he visto",
+      "veo",
+      "veía"
+     ],
+     "a": 3,
+     "e": "mientras + 未完成过去时。",
+     "p": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "—¿Qué estás haciendo? —___ la tarea de español.",
+     "o": [
+      "Hago estando",
+      "Estaba hacer",
+      "Estoy hecho",
+      "Estoy haciendo"
+     ],
+     "a": 3,
+     "e": "estar + haciendo。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "s": "De pequeña, Zhao Jinmai ya ___ en series de televisión.",
+     "o": [
+      "actuaba",
+      "actúa",
+      "actuó",
+      "ha actuado"
+     ],
+     "a": 0,
+     "e": "de pequeña 描述过去持续的情况。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "Anoche no ___ dormir porque el final era muy triste.",
+     "o": [
+      "pude",
+      "podré",
+      "podía",
+      "he podido"
+     ],
+     "a": 0,
+     "e": "anoche 的一次性结果，用 pude。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "s": "Mis padres ___ en la universidad cuando se conocieron.",
+     "o": [
+      "estudiaban",
+      "han estudiado",
+      "estudian",
+      "estudiaron"
+     ],
+     "a": 0,
+     "e": "背景：当时在上大学。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "s": "Cuando sonó el teléfono, yo ___ .",
+     "o": [
+      "me he duchado",
+      "me duché",
+      "me estaba duchando",
+      "me ducho"
+     ],
+     "a": 2,
+     "e": "电话响时正在进行：estaba + 副动词。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Antes no me ___ las series románticas, pero ahora sí.",
+     "o": [
+      "gustaron",
+      "gustaban",
+      "gusta",
+      "gustó"
+     ],
+     "a": 1,
+     "e": "过去的状态，主语复数 las series。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "Cuando {0} quince años, no me gustaban nada las series románticas. Pensaba que todas {1} iguales. Pero en diciembre de 2025 mi madre empezó a ver «骄阳似我», con Zhao Jinmai y Song Weilong, y yo la veía desde el sofá.",
+    "Al principio {2} mi móvil y no prestaba atención. Pero un día, mientras mi madre {3} la cena, la protagonista dijo algo que me hizo llorar. Desde ese momento, {4} el móvil y me senté a su lado.",
+    "Todas las noches, a las ocho, las dos {5} un episodio. Mi madre comentaba la ropa de los actores y yo buscaba información sobre ellos. Ahora mismo {6} un álbum de fotos de la serie y mi madre me está {7} a escribir los títulos en chino."
+   ],
+   "items": [
+    {
+     "o": [
+      "he tenido",
+      "tengo",
+      "tuve",
+      "tenía"
+     ],
+     "a": 3,
+     "e": "过去的年龄，用未完成过去时。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "eran",
+      "estaban",
+      "fueron",
+      "son"
+     ],
+     "a": 0,
+     "e": "过去的看法、背景。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "miraba",
+      "miré",
+      "he mirado",
+      "miro"
+     ],
+     "a": 0,
+     "e": "起初持续的动作，背景。",
+     "p": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "prepara",
+      "ha preparado",
+      "preparó",
+      "preparaba"
+     ],
+     "a": 3,
+     "e": "mientras 后的持续动作。",
+     "p": [
+      3,
+      2,
+      1,
+      0
+     ]
+    },
+    {
+     "o": [
+      "dejaba",
+      "dejé",
+      "he dejado",
+      "dejo"
+     ],
+     "a": 1,
+     "e": "那一刻的一次性动作：放下手机。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    {
+     "o": [
+      "vemos",
+      "veíamos",
+      "hemos visto",
+      "vimos"
+     ],
+     "a": 1,
+     "e": "todas las noches 过去的习惯。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "o": [
+      "estoy haciendo",
+      "he hecho",
+      "hago estando",
+      "estaba haciendo"
+     ],
+     "a": 0,
+     "e": "ahora mismo + 进行时。",
+     "p": [
+      0,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "ayudado",
+      "ayuda",
+      "ayudando",
+      "ayudar"
+     ],
+     "a": 2,
+     "e": "está + 副动词 ayudando。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "剧集海报",
+     "imgQuery": "Zhao Jinmai Song Weilong drama",
+     "body": [
+      "«骄阳似我» es una serie china de 2025 protagonizada por Zhao Jinmai y Song Weilong. Se estrenó en diciembre en Tencent Video y tuvo muchísimo éxito: batió el récord de popularidad de la plataforma para series modernas desde 2024.",
+      "Es una serie urbana y romántica: la historia pasa en la ciudad, en nuestros días, y no en la antigüedad como muchos dramas chinos.",
+      "Muchos espectadores jóvenes dicen que les gusta porque los personajes tienen problemas reales: estudios, trabajo, familia y amistad."
+     ],
+     "items": [
+      {
+       "s": "¿Quiénes son los protagonistas?",
+       "o": [
+        "Hou Minghao y Lu Yuxiao.",
+        "Yang Zi y Li Xian.",
+        "Zhao Jinmai y Song Weilong.",
+        "Zhang Linghe y Tian Xiwei."
+       ],
+       "a": 2,
+       "e": "protagonizada por Zhao Jinmai y Song Weilong。",
+       "ev": "protagonizada por Zhao Jinmai y Song Weilong",
+       "p": [
+        2,
+        3,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "¿En qué plataforma se estrenó?",
+       "o": [
+        "Mango TV.",
+        "Youku.",
+        "Tencent Video.",
+        "iQIYI."
+       ],
+       "a": 2,
+       "e": "Se estrenó en diciembre en Tencent Video。",
+       "ev": "Se estrenó en diciembre en Tencent Video",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué tipo de serie es?",
+       "o": [
+        "Histórica.",
+        "Urbana y romántica.",
+        "De terror.",
+        "De fantasía."
+       ],
+       "a": 1,
+       "e": "Es una serie urbana y romántica。",
+       "ev": "Es una serie urbana y romántica",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      },
+      {
+       "s": "¿Por qué les gusta a muchos jóvenes?",
+       "o": [
+        "Porque es corta.",
+        "Porque es de risa.",
+        "Porque es en inglés.",
+        "Porque los personajes tienen problemas reales."
+       ],
+       "a": 3,
+       "e": "los personajes tienen problemas reales。",
+       "ev": "los personajes tienen problemas reales",
+       "p": [
+        0,
+        2,
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "旧日记本",
+     "imgQuery": "old diary notebook",
+     "body": [
+      "Ayer encontré mi diario de cuando tenía catorce años. Era rosa y tenía stickers de mis actores favoritos. Lo leí mientras mi hermano jugaba a los videojuegos.",
+      "En aquella época escribía todos los días. Contaba qué series veía, qué canciones escuchaba y cuánto quería a mis amigas. También escribía mis sueños: quería ser actriz, vivir en Shanghái y tener un perro.",
+      "Ahora tengo veinte años. No soy actriz, pero estoy estudiando cine y tengo un perro que se llama Sol. Mientras escribo esto, Sol está durmiendo a mis pies.",
+      "<span style=\"float:right\">—Yolanda（虚构人物）</span>"
+     ],
+     "items": [
+      {
+       "s": "¿Cómo era el diario?",
+       "o": [
+        "Digital.",
+        "Azul y pequeño.",
+        "Rosa y con stickers.",
+        "Negro y viejo."
+       ],
+       "a": 2,
+       "e": "Era rosa y tenía stickers。",
+       "ev": "Era rosa y tenía stickers",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué hacía su hermano mientras ella leía?",
+       "o": [
+        "Escribía.",
+        "Jugaba a los videojuegos.",
+        "Dormía.",
+        "Veía una serie."
+       ],
+       "a": 1,
+       "e": "mientras mi hermano jugaba a los videojuegos。",
+       "ev": "mientras mi hermano jugaba a los videojuegos",
+       "p": [
+        3,
+        1,
+        0,
+        2
+       ]
+      },
+      {
+       "s": "¿Cuál de sus sueños ha cumplido?",
+       "o": [
+        "Ser cantante.",
+        "Ser actriz.",
+        "Tener un perro.",
+        "Vivir en Shanghái."
+       ],
+       "a": 2,
+       "e": "tengo un perro que se llama Sol。",
+       "ev": "tengo un perro que se llama Sol",
+       "p": [
+        3,
+        0,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Qué está haciendo Sol ahora?",
+       "o": [
+        "Comiendo.",
+        "Ladrando.",
+        "Jugando.",
+        "Durmiendo."
+       ],
+       "a": 3,
+       "e": "Sol está durmiendo a mis pies。",
+       "ev": "Sol está durmiendo a mis pies",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Cuando era pequeña, {0} en un pueblo con mis abuelos. Por las tardes mi abuela {1} la radio mientras cocinaba.",
+    "Yo me {2} a su lado y escuchaba las canciones antiguas. Ahora vivo en la ciudad. Ahora mismo estoy {3} esas canciones en mi móvil y me acuerdo de ella. Mañana voy a {4} para contarle que las he encontrado. ¡Seguro que se pone muy {5}!"
+   ],
+   "words": [
+    "vivía",
+    "escuchaba",
+    "sentaba",
+    "escuchando",
+    "llamarla",
+    "contenta"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "请给西班牙笔友 Ramón 写一封邮件,对比你小时候和现在,内容包括:<br>(1) 小时候你住在哪里、常做什么、喜欢什么;<br>(2) 现在你的生活怎么样;<br>(3) 此刻你正在做什么。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用未完成过去时和进行时。",
+   "opening": "Querido Ramón:",
+   "closing": "Un saludo,<br>(tu nombre)"
+  }
+ ],
+ "points": [
+  {
+   "t": "未完成过去时",
+   "q": "1、2、4、6、8、9、10、11、12、14、25、26、27",
+   "r": "过去的年龄、习惯、看法、背景：cuando tenía quince años, todas las noches veíamos…",
+   "l": [
+    "ser: era, ir: iba, ver: veía"
+   ]
+  },
+  {
+   "t": "进行时",
+   "q": "3、7、15、16、28",
+   "r": "estar + 副动词：estoy haciendo, me estaba duchando。代词可以放前面或连写：estoy duchándome。",
+   "l": []
+  },
+  {
+   "t": "背景 vs 事件",
+   "q": "5、13",
+   "r": "“那一刻”的一次性动作用简单过去时：dejé el móvil, no pude dormir。",
+   "l": []
+  },
+  {
+   "t": "反身动词",
+   "q": "1、7、27",
+   "r": "levantarse, ducharse, sentarse 的代词随主语变。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "urbano, -a",
+   "adj.",
+   "都市的",
+   "Es una serie urbana."
+  ],
+  [
+   "la antigüedad",
+   "n.f.",
+   "古代",
+   "No pasa en la antigüedad."
+  ],
+  [
+   "prestar atención",
+   "短语",
+   "注意",
+   "No prestaba atención."
+  ],
+  [
+   "comentar",
+   "v.",
+   "评论",
+   "Mi madre comentaba la ropa."
+  ],
+  [
+   "el diario",
+   "n.m.",
+   "日记",
+   "Encontré mi diario."
+  ],
+  [
+   "en aquella época",
+   "短语",
+   "在那个时候",
+   "En aquella época escribía mucho."
+  ],
+  [
+   "cumplir un sueño",
+   "短语",
+   "实现梦想",
+   "He cumplido un sueño."
+  ],
+  [
+   "acordarse de",
+   "v.",
+   "想起，记得",
+   "Me acuerdo de ella."
+  ],
+  [
+   "el pueblo",
+   "n.m.",
+   "村子，小镇",
+   "Vivía en un pueblo."
+  ],
+  [
+   "sentarse",
+   "v.",
+   "坐下",
+   "Me sentaba a su lado."
+  ],
+  [
+   "la plataforma",
+   "n.f.",
+   "平台",
+   "Batió el récord de la plataforma."
+  ],
+  [
+   "la popularidad",
+   "n.f.",
+   "人气",
+   "Tiene mucha popularidad."
+  ]
+ ],
+ "ver": 2,
+ "les": 5,
+ "li": 3
+}

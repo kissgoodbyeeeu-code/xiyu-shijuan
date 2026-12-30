@@ -1,0 +1,611 @@
+{
+ "id": "a2-17",
+ "level": "A2",
+ "no": 10,
+ "title": "NMIXX 特辑",
+ "theme": "女团",
+ "focus": "进行时与 por / para",
+ "minutes": 60,
+ "units": [
+  "a2-12",
+  "a2-10",
+  "a2-06",
+  "a2-05"
+ ],
+ "sections": [
+  {
+   "type": "mc",
+   "title": "单项选择",
+   "instr": "从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+   "pts": 2,
+   "items": [
+    {
+     "s": "En este momento NMIXX ___ un concierto en Seúl.",
+     "o": [
+      "estaba dar",
+      "está dado",
+      "es dando",
+      "está dando"
+     ],
+     "a": 3,
+     "e": "此刻正在进行：estar + 副动词。",
+     "p": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    {
+     "s": "Cuando la llamé, Haewon ___ en el estudio.",
+     "o": [
+      "ensayó",
+      "estaba ensayando",
+      "ha ensayado",
+      "está ensayando"
+     ],
+     "a": 1,
+     "e": "过去某时正在进行：estaba + 副动词。",
+     "p": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "NMIXX debutó ___ JYP Entertainment en 2022.",
+     "o": [
+      "por",
+      "desde",
+      "con",
+      "para"
+     ],
+     "a": 2,
+     "e": "debutar con + 公司。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Este peluche es ___ mi hermana pequeña.",
+     "o": [
+      "hasta",
+      "por",
+      "para",
+      "de para"
+     ],
+     "a": 2,
+     "e": "对象：para。",
+     "p": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    {
+     "s": "Las chicas se hicieron famosas ___ su forma de mezclar estilos.",
+     "o": [
+      "desde",
+      "por",
+      "para",
+      "con para"
+     ],
+     "a": 1,
+     "e": "原因：por。",
+     "p": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "s": "—¿Qué estás haciendo? —Estoy ___ la letra en español.",
+     "o": [
+      "traduciendo a",
+      "traducido",
+      "traducir",
+      "traduciendo"
+     ],
+     "a": 3,
+     "e": "traducir → traduciendo。",
+     "p": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    {
+     "s": "Mi tía nació en Australia y ___ allí hasta los quince años.",
+     "o": [
+      "vivió",
+      "vive",
+      "ha vivido",
+      "vivía ya"
+     ],
+     "a": 0,
+     "e": "有明确终点的时段，简单过去时。",
+     "p": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    {
+     "s": "—¿Me prestas tus auriculares? —Sí, ___ los presto.",
+     "o": [
+      "se",
+      "te",
+      "me",
+      "le"
+     ],
+     "a": 1,
+     "e": "借给你：te los presto。",
+     "p": [
+      1,
+      0,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "title": "完形填空",
+   "instr": "阅读下面短文,掌握其大意,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 2,
+   "text": [
+    "NMIXX es un grupo de JYP Entertainment que debutó el 22 de febrero de 2022 con «O.O». Su estilo se llama «MIXX pop» porque {0} diferentes géneros en una misma canción.",
+    "Ahora el grupo tiene seis miembros: Lily, Haewon, Sullyoon, Bae, Jiwoo y Kyujin. Haewon es la líder. Lily {1} en Australia y canta con una voz muy potente.",
+    "Ahora mismo yo {2} su último álbum mientras escribo esto. Mi madre me está {3} desde la cocina: «¡Baja el volumen!». Pero no puedo, ¡la canción es demasiado buena!",
+    "El mes pasado mi amiga y yo fuimos a una tienda de K-pop {4} comprar su álbum. Lo pagamos {5} tarjeta y, al salir, vimos un cartel: «Concurso de baile de NMIXX». Nos inscribimos y ahora estamos {6} cada tarde {7} el concurso."
+   ],
+   "items": [
+    {
+     "o": [
+      "mezcla",
+      "mezcló",
+      "mezclaba",
+      "mezclar"
+     ],
+     "a": 0,
+     "e": "现在的特点，现在时单数（主语 su estilo）。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "creció",
+      "crecido",
+      "crecía",
+      "crece"
+     ],
+     "a": 0,
+     "e": "成长经历（已结束），简单过去时。",
+     "p": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "o": [
+      "estoy escuchando",
+      "escuché",
+      "estaba escuchando",
+      "he escuchado"
+     ],
+     "a": 0,
+     "e": "ahora mismo + 进行时。",
+     "p": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    {
+     "o": [
+      "gritado",
+      "gritando",
+      "gritar",
+      "grita"
+     ],
+     "a": 1,
+     "e": "está + gritando。",
+     "p": [
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "o": [
+      "por",
+      "hasta",
+      "para",
+      "de"
+     ],
+     "a": 2,
+     "e": "目的：para + 原形。",
+     "p": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    {
+     "o": [
+      "de",
+      "con",
+      "para",
+      "por"
+     ],
+     "a": 1,
+     "e": "用卡付款：pagar con tarjeta。",
+     "p": [
+      3,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "o": [
+      "ensayado",
+      "ensaya",
+      "ensayar",
+      "ensayando"
+     ],
+     "a": 3,
+     "e": "estamos + ensayando。",
+     "p": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    {
+     "o": [
+      "para",
+      "por",
+      "hasta",
+      "desde"
+     ],
+     "a": 0,
+     "e": "为了比赛（目的、期限）：para el concurso。",
+     "p": [
+      0,
+      1,
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "阅读理解",
+   "instr": "阅读下面短文,从每题所给的 A、B、C、D 四个选项中,选出最佳选项。",
+   "pts": 4,
+   "passages": [
+    {
+     "label": "A",
+     "pic": "舞台照",
+     "imgQuery": "NMIXX stage performance",
+     "body": [
+      "NMIXX es conocido como un grupo de «voces fuertes». Sus miembros cantan en directo notas muy altas mientras bailan, algo que no es nada fácil.",
+      "El nombre mezcla «N» (nuevo) y «MIX» (mezcla). Sus canciones cambian de ritmo varias veces: empiezan con un estilo y de repente pasan a otro completamente diferente. Por eso, algunas personas dicen que al principio sus canciones son difíciles de escuchar, pero que después «enganchan».",
+      "Sus fans se llaman NSWER, porque para el grupo los fans son la «respuesta»."
+     ],
+     "items": [
+      {
+       "s": "¿Por qué es conocido NMIXX?",
+       "o": [
+        "Por sus fotos.",
+        "Por sus películas.",
+        "Por sus voces fuertes.",
+        "Por sus programas de cocina."
+       ],
+       "a": 2,
+       "e": "un grupo de «voces fuertes»。",
+       "ev": "un grupo de «voces fuertes»",
+       "p": [
+        3,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué significa «MIX» en el nombre?",
+       "o": [
+        "Mujer.",
+        "Mezcla.",
+        "Música.",
+        "Nuevo."
+       ],
+       "a": 1,
+       "e": "«MIX» (mezcla)。",
+       "ev": "«MIX» (mezcla)",
+       "p": [
+        3,
+        1,
+        2,
+        0
+       ]
+      },
+      {
+       "s": "¿Qué dicen algunas personas de sus canciones?",
+       "o": [
+        "Al principio son difíciles, pero después enganchan.",
+        "Son muy cortas.",
+        "Son aburridas.",
+        "Son todas iguales."
+       ],
+       "a": 0,
+       "e": "al principio sus canciones son difíciles … después «enganchan»。",
+       "ev": "después «enganchan»",
+       "p": [
+        1,
+        2,
+        0,
+        3
+       ]
+      },
+      {
+       "s": "¿Por qué los fans se llaman NSWER?",
+       "o": [
+        "Porque bailan.",
+        "Porque son nuevos.",
+        "Porque es una palabra coreana.",
+        "Porque son la «respuesta» para el grupo."
+       ],
+       "a": 3,
+       "e": "los fans son la «respuesta»。",
+       "ev": "los fans son la «respuesta»",
+       "p": [
+        3,
+        2,
+        1,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "pic": "学校广播通知",
+     "imgQuery": "school announcement",
+     "body": [
+      "Atención, estudiantes: el club de K-pop está buscando nuevos miembros. Si te gusta bailar o cantar, esta es tu oportunidad.",
+      "Nos reunimos los martes y los jueves, de cinco a siete, en el gimnasio. No necesitas experiencia: los miembros mayores te van a enseñar. En este momento estamos preparando una actuación para la fiesta de fin de curso.",
+      "Para apuntarte, habla con la profesora Ruiz o escríbenos un mensaje por la web del instituto. ¡Te esperamos!"
+     ],
+     "items": [
+      {
+       "s": "¿Qué está buscando el club?",
+       "o": [
+        "Un profesor.",
+        "Un gimnasio.",
+        "Dinero.",
+        "Nuevos miembros."
+       ],
+       "a": 3,
+       "e": "el club de K-pop está buscando nuevos miembros。",
+       "ev": "está buscando nuevos miembros",
+       "p": [
+        0,
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "s": "¿Cuándo se reúnen?",
+       "o": [
+        "Lunes y miércoles.",
+        "Los sábados.",
+        "Martes y jueves.",
+        "Todos los días."
+       ],
+       "a": 2,
+       "e": "los martes y los jueves。",
+       "ev": "los martes y los jueves",
+       "p": [
+        0,
+        3,
+        1,
+        2
+       ]
+      },
+      {
+       "s": "¿Qué están preparando ahora?",
+       "o": [
+        "Un vídeo musical.",
+        "Un examen.",
+        "Un viaje.",
+        "Una actuación para la fiesta de fin de curso."
+       ],
+       "a": 3,
+       "e": "estamos preparando una actuación para la fiesta de fin de curso。",
+       "ev": "estamos preparando una actuación",
+       "p": [
+        3,
+        2,
+        0,
+        1
+       ]
+      },
+      {
+       "s": "¿Cómo puedes apuntarte?",
+       "o": [
+        "Pagando 10 euros.",
+        "Por teléfono.",
+        "Hablando con la profesora Ruiz o por la web.",
+        "Haciendo un examen."
+       ],
+       "a": 2,
+       "e": "habla con la profesora Ruiz o escríbenos un mensaje por la web。",
+       "ev": "habla con la profesora Ruiz",
+       "p": [
+        2,
+        0,
+        1,
+        3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "词汇运用",
+   "instr": "根据短文意思和首字母提示,写出一个完整正确的单词。",
+   "pts": 2,
+   "text": [
+    "Hola, Ana: te escribo {0} contarte una noticia. ¡Me he apuntado al club de K-pop del instituto! Ahora mismo estoy {1} en el gimnasio, esperando a mis compañeros.",
+    "Estamos {2} una coreografía de NMIXX {3} la fiesta de fin de curso. Es muy difícil, pero la profesora nos está {4} mucho. Gracias {5} animarme a apuntarme. ¡Eres la mejor!"
+   ],
+   "words": [
+    "para",
+    "sentada",
+    "preparando",
+    "para",
+    "ayudando",
+    "por"
+   ]
+  },
+  {
+   "type": "essay",
+   "title": "书面表达",
+   "pts": 24,
+   "words": 80,
+   "prompt": "学校要成立一个新的兴趣社团(K-pop、追剧、语言交换等任选)。请用西班牙语写一则招新通知,内容包括:<br>(1) 社团名称和活动内容;<br>(2) 活动时间、地点;<br>(3) 社团现在正在准备的活动和报名方式。<br>注意:(1) 词数 80 左右,开头和结尾已给出,不计入总词数;<br>(2) 使用进行时,并正确使用 por 和 para。",
+   "opening": "¡Atención, estudiantes!",
+   "closing": "¡Te esperamos!"
+  }
+ ],
+ "points": [
+  {
+   "t": "进行时",
+   "q": "1、2、6、11、12、22、23、24、26、27、29",
+   "r": "estar + 副动词：estoy escuchando, está gritando, estamos ensayando；过去：estaba ensayando。",
+   "l": [
+    "traducir → traduciendo，leer → leyendo"
+   ]
+  },
+  {
+   "t": "por 和 para",
+   "q": "3、4、5、13、14、16、25、28、30",
+   "r": "para：目的、对象、期限；por：原因（por su forma de…）、gracias por；pagar con tarjeta。",
+   "l": []
+  },
+  {
+   "t": "简单过去时（有终点的时段）",
+   "q": "7、10",
+   "r": "vivió allí hasta los quince años, creció en Australia。",
+   "l": []
+  },
+  {
+   "t": "间接 + 直接宾语",
+   "q": "8",
+   "r": "te los presto（我把它们借给你）。",
+   "l": []
+  }
+ ],
+ "vocab": [
+  [
+   "mezclar",
+   "v.",
+   "混合",
+   "Mezcla diferentes géneros."
+  ],
+  [
+   "el género",
+   "n.m.",
+   "（音乐）类型",
+   "Une varios géneros."
+  ],
+  [
+   "en directo",
+   "短语",
+   "现场",
+   "Cantan en directo."
+  ],
+  [
+   "el ritmo",
+   "n.m.",
+   "节奏",
+   "Cambian de ritmo."
+  ],
+  [
+   "de repente",
+   "短语",
+   "突然",
+   "De repente pasan a otro estilo."
+  ],
+  [
+   "enganchar",
+   "v.",
+   "让人上瘾",
+   "Sus canciones enganchan."
+  ],
+  [
+   "la respuesta",
+   "n.f.",
+   "回答",
+   "Los fans son la respuesta."
+  ],
+  [
+   "apuntarse",
+   "v.",
+   "报名",
+   "Me he apuntado al club."
+  ],
+  [
+   "reunirse",
+   "v.",
+   "聚会，集合",
+   "Nos reunimos los martes."
+  ],
+  [
+   "la actuación",
+   "n.f.",
+   "表演",
+   "Preparamos una actuación."
+  ],
+  [
+   "prestar",
+   "v.",
+   "借给",
+   "Te los presto."
+  ],
+  [
+   "animar",
+   "v.",
+   "鼓励",
+   "Gracias por animarme."
+  ]
+ ],
+ "ver": 2,
+ "les": 4,
+ "li": 1
+}
