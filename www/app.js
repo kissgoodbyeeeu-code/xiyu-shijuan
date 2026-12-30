@@ -120,8 +120,37 @@ async function ai(messages) {
 let P = null, R = null, K = [], KM = {}, uz = 1, tick = null, t0 = 0, ft = 0, fi = 0, xf = 'bad', xk = null, aiBusy = false, armed = false;
 window.addEventListener('hashchange', route);
 let booted = false;
+/* page transitions: the old page is pinned in place until the new one is ready, then they cross over */
+const TABV = { home: 0, learn: 1, teach: 2, vocab: 3, ck: 4, settings: 5 };
+const vDepth = v => v in TABV ? 0 : ['paper', 'study', 'vlist', 'ckb', 'ckp', 'ckc', 'unit', 'wu', 'vt', 'tprac', 'trev'].includes(v) ? 2 : 1;
+let lastHash = null, navSt = [], navMO = null; const navY = {}; history.scrollRestoration = 'manual';
+function navDir(prev, cur) {
+  const v = h => h.slice(1).split('/')[0], a = prev && v(prev), b = v(cur);
+  if (!prev) { navSt = [cur]; return 'boot'; }
+  if (b in TABV) { navSt = [cur]; return a in TABV ? (TABV[b] > TABV[a] ? 'tabr' : 'tabl') : 'back'; }
+  if (navSt[navSt.length - 2] === cur) { navSt.pop(); return 'back'; }
+  const back = vDepth(b) < vDepth(a); if (back) navSt.length = Math.max(1, navSt.length - 1); navSt.push(cur);
+  return back ? 'back' : b === 'paper' ? 'zoom' : 'fwd';
+}
+function pinOld(el) {
+  if (!el || el.dataset.pin) return; const r = el.getBoundingClientRect(), hd = el.querySelector(':scope>.top'), h0 = hd?.getBoundingClientRect().top;
+  Object.assign(el.style, { position: 'fixed', top: r.top + 'px', left: r.left + 'px', width: r.width + 'px', margin: 0 }); el.dataset.pin = 1;
+  if (hd) { const d = h0 - hd.getBoundingClientRect().top; if (d) { hd.style.position = 'relative'; hd.style.top = d + 'px'; } }
+}
+function enterView(old, dir, gv) {
+  const nw = app.firstElementChild; applyAp(); if (!nw || nw === old) return;
+  const flat = document.body.matches('.inchat,.inpaper') || !nw.classList.contains('view');
+  if (dir !== 'fwd' && dir !== 'back' && dir !== 'zoom') { if (dir !== 'boot') nw.classList.add('quick'); } else nw.classList.add('nost');
+  if (dir === 'boot') return;
+  if (old && old.classList.contains('view') && !old.classList.contains('paperload')) { document.querySelectorAll('.ghost').forEach(x => x.remove()); const g = document.createElement('div'); g.className = 'ghost out-' + dir; g.style.cssText = gv; g.appendChild(old); app.after(g); setTimeout(() => g.remove(), 240); }
+  const c = 'go-' + (flat ? 'fade' : dir); nw.classList.add('go', c); const end = e => { if (e.target !== nw) return; nw.classList.remove('go', c); nw.removeEventListener('animationend', end); }; nw.addEventListener('animationend', end); setTimeout(() => nw.classList.remove('go', c), 700);
+}
 async function route() {
-  const [v, arg] = (location.hash.slice(1) || 'home').split('/');
+  const [v, arg] = (location.hash.slice(1) || 'home').split('/'), hash = location.hash || '#home', same = hash === lastHash, dir = same ? '' : navDir(lastHash, hash), old = app.firstElementChild; if (!same && lastHash) navY[lastHash] = scrollY; lastHash = hash;
+  apHome = v === 'home';
+  const cs = getComputedStyle(document.documentElement), gv = `--glass:${cs.getPropertyValue('--glass')};--glass2:${cs.getPropertyValue('--glass2')};--mute:${cs.getPropertyValue('--mute')}`;
+  navMO?.disconnect(); navMO = new MutationObserver(() => { navMO.disconnect(); if (same) app.firstElementChild?.classList.add('still'); else { enterView(old, dir, gv); if (dir === 'back' && navY[hash]) scrollTo(0, navY[hash]); } }); navMO.observe(app, { childList: true });
+  if (!same) pinOld(old);
   leavePaper();
   document.body.classList.toggle('inpaper', v === 'paper');
   if (document.body.classList.contains('inchat')) tRemember();
@@ -130,7 +159,7 @@ async function route() {
   const tv = v === 'paper' ? 'home' : (v === 'unit' || v === 'vt' || v === 'wu' || v === 'les') ? 'learn' : v === 'wall' ? 'settings' : ['vocab', 'vlib', 'vlist', 'study'].includes(v) ? 'words' : ['ck', 'cku', 'ckme', 'ckb', 'ckp', 'ckc'].includes(v) ? 'ck' : ['teach', 'tchat', 'tprac', 'trev', 'tclass', 'tscene', 'tplan', 'tme', 'tnotes'].includes(v) ? 'wrong' : v, tn = { home: 0, learn: 1, wrong: 2, words: 3, settings: 4 }[tv] ?? 0;
   document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.t === tv));
   $('#tind').style.transform = `translateX(${tn * 100}%)`;
-  scrollTo(0, 0);
+  if (!same) scrollTo(0, 0);
   try {
     if (v === 'paper') await openPaper(arg);
     else if (v === 'learn') await vLearn();
@@ -163,6 +192,26 @@ async function route() {
   } catch (e) { app.innerHTML = `<div class="empty view">加载失败：${esc(e.message)}</div>`; }
   if (!booted) { booted = true; setTimeout(() => $('#splash').classList.add('out'), RM ? 0 : Math.max(0, 1500 - performance.now())); }
 }
+/* press feedback. iOS only fires :active when a touch listener exists, and a quick tap is too short to see, so hold it a moment */
+document.addEventListener('touchstart', () => {}, { passive: true });
+const PRS = 'button,a[href],summary,label.wt,[data-go],[data-open],.press,.vrow,.book,.pnode,.tsay';
+let pdn = null;
+document.addEventListener('pointerdown', e => { const el = e.target.closest?.(PRS); if (!el || el.disabled) return; const x = pdn = { el, on: 0 }; x.tm = setTimeout(() => { x.on = performance.now(); el.classList.add('dn'); }, e.pointerType === 'touch' ? 35 : 0); }, { passive: true, capture: true });
+const pUp = cancel => () => { const x = pdn; pdn = null; if (!x) return; clearTimeout(x.tm); if (!x.on) { if (cancel) return; x.on = performance.now(); x.el.classList.add('dn'); } setTimeout(() => x.el.classList.remove('dn'), cancel ? 0 : Math.max(0, 120 - (performance.now() - x.on))); };
+document.addEventListener('pointerup', pUp(false), { passive: true, capture: true }); document.addEventListener('pointercancel', pUp(true), { passive: true, capture: true });
+/* segmented controls: slide the pill, even when the page is redrawn by the click */
+const SGS = '.seg3,.tseg,.seg2', sgOn = g => g?.querySelector('[aria-pressed=true],.on');
+document.addEventListener('click', e => {
+  const b = e.target.closest?.('button'), g = b?.closest(SGS); if (!g || RM) return; const all = [...document.querySelectorAll(SGS)], i = all.indexOf(g), o = sgOn(g); if (!o || o === b) return;
+  const gr = g.getBoundingClientRect(), r = o.getBoundingClientRect(), x0 = r.left - gr.left, w0 = r.width, tx = o.textContent; let n = 0;
+  const f = () => {
+    const g2 = document.querySelectorAll(SGS)[i], c = sgOn(g2); if (!c || c.textContent === tx) { if (n++ < 30) requestAnimationFrame(f); return; }
+    const q = g2.getBoundingClientRect(), z = c.getBoundingClientRect(), p = document.createElement('span'); p.className = 'segp'; Object.assign(p.style, { left: z.left - q.left + 'px', top: z.top - q.top + 'px', width: z.width + 'px', height: z.height + 'px', borderRadius: getComputedStyle(c).borderRadius });
+    g2.classList.add('flip'); g2.prepend(p); const an = p.animate([{ transform: `translateX(${x0 - (z.left - q.left)}px) scaleX(${w0 / z.width})` }, { transform: 'none' }], { duration: 300, easing: 'cubic-bezier(.3,1.25,.45,1)' });
+    an.onfinish = an.oncancel = () => { p.remove(); g2.classList.remove('flip'); };
+  };
+  requestAnimationFrame(f);
+}, true);
 const setLv = l => document.documentElement.style.setProperty('--lv', `var(--${l})`);
 
 /* ---------- icons, motion, appearance ---------- */
@@ -183,7 +232,11 @@ const I = {
 const ic = (n, cls = 'i') => `<svg class="${cls}" viewBox="0 0 24 24">${I[n]}</svg>`;
 const hap = (s = 'LIGHT') => { try { window.Capacitor?.Plugins?.Haptics?.impact({ style: s }); } catch {} };
 const hapOk = () => { try { window.Capacitor?.Plugins?.Haptics?.notification({ type: 'SUCCESS' }); } catch {} };
-const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rmq = matchMedia('(prefers-reduced-motion: reduce)');
+let RM = false;
+S.set.motion ??= 'auto';
+function applyMotion() { RM = S.set.motion === 'less' || (S.set.motion === 'auto' && rmq.matches); document.documentElement.dataset.motion = RM ? 'less' : 'full'; }
+applyMotion(); rmq.addEventListener?.('change', applyMotion);
 const pad2 = n => String(n).padStart(2, '0');
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`; };
 S.days ??= {};
@@ -199,7 +252,7 @@ function countUp(root) {
   root.querySelectorAll('[data-count]').forEach(el => {
     const to = +el.dataset.count; if (RM || !to) { el.textContent = el.dataset.count; return; }
     const st = performance.now();
-    const f = t => { const p = Math.min(1, (t - st) / 900); el.textContent = Math.round(to * (1 - (1 - p) ** 3)); if (p < 1) requestAnimationFrame(f); };
+    const f = t => { const p = Math.max(0, Math.min(1, (t - st) / 900)); el.textContent = Math.round(to * (1 - (1 - p) ** 3)); if (p < 1) requestAnimationFrame(f); };
     requestAnimationFrame(f);
   });
 }
@@ -230,21 +283,25 @@ const BG = {
   ink: { n: '墨黑', s: 'dark', v: 'radial-gradient(at 85% 0%,#2c2a40 0,transparent 50%),radial-gradient(at 0% 100%,#1f2a3a 0,transparent 50%),#111116' }
 };
 S.ap ??= { bg: 'cloud', blur: 0, dim: 20, theme: 'auto', desk: true };
-S.ap.ui ??= 'glass';
+S.ap.ui ??= 'glass'; S.ap.where ??= 'home';
+let apHome = !/^#(?!home)./.test(location.hash);
+const wallOn = () => S.ap.where === 'all' || apHome;
+{ const b = document.createElement('div'); b.id = 'bgb'; document.body.prepend(b); }
 if (S.ap.photo) { try { localStorage.setItem('sxbg', S.ap.photo); delete S.ap.photo; save(); } catch {} }
 let PHOTO = null; try { PHOTO = localStorage.getItem('sxbg'); } catch {}
 let apLast = '';
 function applyAp() {
   const a = S.ap, b = BG[a.bg] || BG.cloud, photo = a.bg === 'photo' && PHOTO, el = $('#bgl');
-  const bgv = photo ? 'photo' : a.bg;
+  const on = wallOn(), bgv = photo ? 'photo' : a.bg; el.style.opacity = on ? '' : 0; $('#bgv').style.opacity = on ? '' : 0;
   if (bgv !== apLast) { el.style.background = photo ? `center / cover no-repeat url("${PHOTO}")` : b.v; apLast = bgv; }
   const bl = photo ? +a.blur || 0 : 0; el.style.setProperty('--blur', bl + 'px'); el.classList.toggle('blr', bl > 0);
   $('#bgv').style.setProperty('--dim', photo ? a.dim / 100 : 0);
   const th = a.theme !== 'auto' ? a.theme : photo ? null : b.s;
   const root = document.documentElement;
   if (th) { if (root.dataset.theme !== th) root.dataset.theme = th; } else delete root.dataset.theme;
-  root.dataset.ui = a.ui;
-  root.dataset.photo = photo ? '1' : '';
+  root.dataset.ui = on ? a.ui : 'glass';
+  root.dataset.photo = photo && on ? '1' : '';
+  root.dataset.plain = on ? '' : '1';
   document.body.classList.toggle('nodesk', !a.desk);
 }
 const PHR = [['¡Ánimo!', '加油！'], ['Poco a poco se va lejos.', '一步一步，走得更远。'], ['Más vale tarde que nunca.', '迟做总比不做好。'], ['El que la sigue, la consigue.', '坚持就能成功。'], ['Querer es poder.', '有志者事竟成。'], ['La práctica hace al maestro.', '熟能生巧。'], ['Cada día un poco mejor.', '每天进步一点点。'], ['A mal tiempo, buena cara.', '坏天气也要笑脸相迎。'], ['Sueña en grande.', '把梦做大。'], ['Paso a paso.', '一步一步来。'], ['Hoy es un buen día para aprender.', '今天是学习的好日子。'], ['Donde hay ganas, hay camino.', '有心就有路。'], ['El saber no ocupa lugar.', '知识不占地方，多学无妨。'], ['Nunca es tarde para aprender.', '学习永远不嫌晚。'], ['Mañana será otro día.', '明天又是新的一天。'], ['Vísteme despacio, que tengo prisa.', '欲速则不达。'], ['Hablando se entiende la gente.', '有话好好说。'], ['Con paciencia se gana el cielo.', '有耐心就能成功。'], ['No hay mal que por bien no venga.', '塞翁失马，焉知非福。'], ['Quien no arriesga, no gana.', '不入虎穴，焉得虎子。']];
@@ -645,37 +702,52 @@ function vWords() {
 }
 
 /* ---------- settings ---------- */
+const setOpen = {};
 function vSettings(still) {
   setLv(S.lv);
-  const y = scrollY;
-  const seg = (attr, cur, opts) => `<div class="seg3">${opts.map(([k, n]) => `<button ${attr}="${k}" aria-pressed="${cur === k}">${n}</button>`).join('')}</div>`;
+  const y = scrollY, m = S.tch.me, done = Object.values(S.rec).filter(r => r.done), avg = done.length ? Math.round(done.reduce((n, r) => n + (r.sc?.tot || 0), 0) / done.length) : 0, lrn = Object.keys(S.srs).length + Object.keys(S.ck.srs).length;
+  const seg = (k, cur, opts) => `<div class="seg3">${opts.map(([v, n]) => `<button data-sset="${k}|${v}" aria-pressed="${String(cur) === String(v)}">${n}</button>`).join('')}</div>`;
+  const row = (icn, col, t, sub, right, o = {}) => `<${o.go ? `a href="${o.go}"` : 'div'} class="srow${o.col ? ' col' : ''}">${icn ? `<span class="sic" style="--c:${col}">${ic(icn)}</span>` : ''}<span class="slb"><b>${t}</b>${sub ? `<small>${sub}</small>` : ''}</span>${right || ''}${o.go ? ic('chev', 'i sgo') : ''}</${o.go ? 'a' : 'div'}>`;
+  const grp = (t, rows, note) => `<section class="sgrp st"><h2>${t}</h2><div class="glass slist">${rows}</div>${note ? `<p>${note}</p>` : ''}</section>`;
+  const fold = (id, icn, col, t, sub, ok, body) => `<details class="sfold" data-fold="${id}" ${setOpen[id] ?? !ok ? 'open' : ''}><summary class="srow"><span class="sic" style="--c:${col}">${ic(icn)}</span><span class="slb"><b>${t}</b><small>${sub}</small></span><span class="sst ${ok ? 'ok' : ''}">${ok ? '已开启' : '未设置'}</span>${ic('down', 'i sgo')}</summary><div class="sin">${body}</div></details>`;
+  const key = !!S.set.key, th = PHOTO && S.ap.bg === 'photo';
   app.innerHTML = `<div class="view setv${still ? ' still' : ''}"><header class="ph"><div class="tt"><small>Ajustes</small><h1>设置</h1></div></header><div class="wrapc">
-  <p class="grp">个性化</p>
-  <div class="glass list st" style="--i:0">
-    <button class="row rowbtn" data-go="#wall"><span class="wthumb" style="background:${bgCss()}"></span><span class="lb">壁纸与外观<small>${S.ap.bg === 'photo' ? '我的照片' : (BG[S.ap.bg] || BG.cream).n} · ${S.ap.ui === 'clear' ? '全透明' : '毛玻璃'} · ${{ auto: '自动', light: '浅色', dark: '深色' }[S.ap.theme]}</small></span>${ic('chev')}</button>
-  </div>
-  <p class="grp">AI 批改与讲解</p>
-  <div class="glass list st" style="--i:2">
-    <div class="row"><span class="ic" style="background:#3a8dff">${ic('key')}</span><span class="lb">API key</span><input id="k" type="password" value="${esc(S.set.key || '')}" placeholder="sk-…" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
-    <div class="row"><span class="ic" style="background:#af52de">${ic('cpu')}</span><span class="lb">模型</span><input id="md" type="text" value="${esc(S.set.model || 'deepseek-flash')}" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
-    <div class="row"><span class="ic" style="background:#ff9f0a">${ic('plug')}</span><span class="lb">测试连接</span><button class="lnk" id="testai">测试</button></div>
-    <p class="msg" id="msg"></p>
-  </div>
-  <p class="grp">语音朗读</p>
-  ${voiceHtml()}
-  <p class="grp">多端同步</p>
-  ${syncHtml()}
-  <p class="grp">更新</p>
-  ${updateHtml()}
-  <p class="grp">数据</p>
-  <div class="glass list st" style="--i:3">
-    <div class="row"><span class="ic" style="background:#30b0c7">${ic('copy')}</span><span class="lb">复制备份<small>做题记录、学习进度、错题、生词</small></span><button class="lnk" id="copyback">复制</button></div>
-    <div class="row"><span class="ic" style="background:#ff3b30">${ic('trash')}</span><span class="lb">清空做题记录</span><button class="lnk danger" id="clearrec">清空</button></div>
-  </div>
-  <p class="about">西语试卷 v1.7 · ${SY.token ? '已开启同步，手机和电脑数据一致' : '未开启同步，数据只保存在本机'}</p></div></div>`;
+  <div class="glass scardp st"><div class="sp1"><span class="sava">${esc((m.nick || 'Ñ').slice(0, 1))}</span><span class="slb"><b>${esc(m.nick || '你好')}</b><small>正在学 ${S.lv} ${LVN[S.lv]}</small></span><a class="sbtn" href="#tme">编辑</a></div>
+    <div class="sp3"><div><b>${streak()}</b><small>连续天数</small></div><div><b>${done.length}</b><small>做完的卷子</small></div><div><b>${avg || '–'}</b><small>平均分</small></div><div><b>${lrn}</b><small>词和句块</small></div></div></div>
+  ${grp('学习', row('cap', '#22b58a', '当前等级', '', seg('lv', S.lv, LV.map(l => [l, l])))
+    + row('star', '#e0a400', '每天新单词', '', seg('daily', S.vset.daily, [5, 10, 20, 30].map(n => [n, n])))
+    + row('swap', '#3a8dff', '每天新搭配', '', seg('ck', S.ck.daily, [3, 5, 10].map(n => [n, n])))
+    + row('cal', '#ff6a4d', '学习计划', S.tch.plan ? `${tDay(tFromIso(S.tch.plan.end))} 前学完 ${S.tch.plan.goal}` : '还没有排', '', { go: '#tplan' })
+    + row('tune', '#8b5cf6', '老师设置', [m.style, m.len].filter(Boolean).join(' · ') || '语气、讲法和记忆', '', { go: '#tme' }))}
+  ${grp('外观', row('image', '#ff4f9a', '壁纸', S.ap.bg === 'photo' ? '我的照片' : (BG[S.ap.bg] || BG.cloud).n, `<span class="wthumb" id="sth"></span>`, { go: '#wall' })
+    + row('layers', '#30b0c7', '壁纸显示在', '', seg('where', S.ap.where, [['home', '只在主页'], ['all', '所有页面']]))
+    + row('moon', '#5856d6', '深浅色', '', seg('theme', S.ap.theme, [['auto', '自动'], ['light', '浅色'], ['dark', '深色']]))
+    + row('spark', '#ff9f0a', '动画效果', '', seg('motion', S.set.motion, [['auto', '跟随系统'], ['full', '开'], ['less', '减弱']])), rmq.matches && S.set.motion === 'auto' ? '你的手机开了「减弱动态效果」，所以现在动画是减弱的。想看完整动画就选「开」。' : '')}
+  ${grp('朗读', row('vol', '#34c759', '语速', '', `<div class="seg3">${[[0.75, '慢'], [1, '正常'], [1.25, '快']].map(([k, n]) => `<button data-spd2="${k}" aria-pressed="${S.set.spd === k}">${n}</button>`).join('')}</div>`)
+    + row('play', '#0a84ff', '点句子朗读', '点课文里的任意一句就读出来', `<input type="checkbox" class="sw" id="saytap" ${S.set.tap ? 'checked' : ''} aria-label="点句子朗读">`)
+    + row('book', '#af52de', '点词查词', '点课文和阅读里的词，弹出释义', `<input type="checkbox" class="sw" id="vlook" ${S.set.look ? 'checked' : ''} aria-label="点词查词">`))}
+  ${grp('服务', fold('ai', 'key', '#3a8dff', 'DeepSeek', key ? '批改、讲解和老师都在用' : '填写后才能批改和问老师', key,
+      `<label class="sfd"><span>API key</span><input id="k" type="password" value="${esc(S.set.key || '')}" placeholder="sk-…" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+       <label class="sfd"><span>模型</span><input id="md" type="text" value="${esc(S.set.model || 'deepseek-flash')}" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+       <button class="sbtn swide" id="testai">测试连接</button><p class="msg" id="msg"></p>`)
+    + (SY.token ? fold('sync', 'sync', '#34c759', '手机和电脑同步', `<span id="sstate">${syncState()}</span>`, true,
+      `<p class="snote">同步做题记录、错题、单词、句块、老师的记忆和计划。壁纸、外观和 API key 每台设备单独设置。</p><div class="s2"><button class="sbtn pri" id="ghnow">立即同步</button><button class="sbtn sred" id="ghoff">关闭同步</button></div>`)
+    : fold('sync', 'sync', '#8e8e93', '手机和电脑同步', '用 GitHub 令牌，两边填同一个', false,
+      `<label class="sfd"><span>令牌</span><input id="ghtok" type="password" placeholder="ghp_…" autocomplete="off" autocapitalize="off" spellcheck="false"></label><div class="s2"><button class="sbtn" id="ghurl">复制获取链接</button><button class="sbtn pri" id="ghgo">连接</button></div><p class="snote">在浏览器登录 GitHub，打开链接，拉到底点 Generate token，把生成的令牌粘贴到上面。只勾选 <b>gist</b> 一项。</p><p class="msg" id="smsg"></p>`)))}
+  ${grp('App', row('again', '#5856d6', '版本', '<span id="upst"></span>', `<button class="sbtn" id="upnow">检查更新</button>`)
+    + row('copy', '#30b0c7', '备份数据', '复制后粘贴到备忘录保存', `<button class="sbtn" id="copyback">复制</button>`)
+    + row('trash', '#ff3b30', '清空做题记录', '分数、错题和打卡，清空后找不回来', `<button class="sbtn sred" id="clearrec">清空</button>`))}
+  <p class="about">西语试卷 · 新内容和修复会自动更新</p></div></div>`;
+  const t = $('#sth'); if (t) t.style.background = bgCss();
   paintUp();
   if (still) scrollTo(0, y);
 }
+document.addEventListener('toggle', e => { const d = e.target; if (d.dataset?.fold && d.isConnected) setOpen[d.dataset.fold] = d.open; }, true);
+document.addEventListener('click', e => {
+  const b = e.target.closest?.('[data-sset]'); if (!b) return; const [k, v] = b.dataset.sset.split('|'); hap();
+  if (k === 'lv') { S.lv = v; S.vset.lv = v; } else if (k === 'daily') S.vset.daily = +v; else if (k === 'ck') S.ck.daily = +v; else if (k === 'motion') { S.set.motion = v; applyMotion(); } else S.ap[k] = v;
+  save(); applyAp(); if (location.hash === '#wall') vWall(true); else vSettings(true);
+});
 
 /* ---------- wallpapers ---------- */
 const idb = (() => {
@@ -708,7 +780,7 @@ let wtab = null, wSaveT;
 const wallSaveSoon = w => { clearTimeout(wSaveT); wSaveT = setTimeout(() => idb.put(w).catch(() => {}), 400); };
 function prevPaint() {
   const p = $('#wprev'); if (!p) return;
-  const photo = S.ap.bg === 'photo' && PHOTO;
+  const photo = S.ap.bg === 'photo' && PHOTO; p.classList.toggle('clear', S.ap.ui === 'clear'); p.classList.toggle('glassy', S.ap.ui !== 'clear');
   p.querySelector('.wpb').style.background = bgCss();
   p.querySelector('.wpb').style.filter = `blur(${photo ? S.ap.blur * .55 : 0}px)`;
   p.querySelector('.wpv').style.setProperty('--dim', photo ? S.ap.dim / 100 : 0);
@@ -740,7 +812,8 @@ async function vWall(still) {
     <div class="glass list st" style="--i:4">
       <div class="row"><span class="ic" style="background:#0a84ff">${ic('layers')}</span><span class="lb">卡片风格<small>${a.ui === 'clear' ? '完整看到壁纸' : '文字更清楚'}</small></span>${seg('data-uis', a.ui, [['glass', '毛玻璃'], ['clear', '全透明']])}</div>
       <div class="row"><span class="ic" style="background:#5856d6">${ic('moon')}</span><span class="lb">外观</span>${seg('data-th', a.theme, [['auto', '自动'], ['light', '浅色'], ['dark', '深色']])}</div>
-      <div class="row"><span class="ic" style="background:#34c759">${ic('desk')}</span><span class="lb">做题时也显示壁纸<small>只在试卷纸外面</small></span><input type="checkbox" class="sw" data-desk ${a.desk ? 'checked' : ''}></div>
+      <div class="row"><span class="ic" style="background:#30b0c7">${ic('image')}</span><span class="lb">壁纸显示在</span><div class="seg3">${[['home', '只在主页'], ['all', '所有页面']].map(([k, n]) => `<button data-sset="where|${k}" aria-pressed="${a.where === k}">${n}</button>`).join('')}</div></div>
+      ${a.where === 'all' ? `<div class="row"><span class="ic" style="background:#34c759">${ic('desk')}</span><span class="lb">做题时也显示壁纸<small>只在试卷纸外面</small></span><input type="checkbox" class="sw" data-desk ${a.desk ? 'checked' : ''}></div>` : ''}
     </div>
   </div></div>`;
   prevPaint();
@@ -1578,7 +1651,7 @@ async function checkUpdate(manual) {
     UP.msg = `已更新到第 ${rv.v} 版`;
     if (codeChanged) { UP.ready = true; showUpBanner(); }
     else { if (!P) { const y = scrollY; await route(); scrollTo(0, y); } toast(n ? '内容已自动更新' : '已是最新版本'); }
-  } catch (e) { UP.msg = e.message; if (manual) toast(e.message); }
+  } catch (e) { UP.msg = /fetch|network|load failed|abort/i.test(e.message) ? '连不上更新服务器，等会儿再试' : e.message; if (manual) toast(UP.msg); }
   finally { UP.busy = false; paintUp(); }
 }
 function showUpBanner() {
@@ -1735,6 +1808,7 @@ async function vList(key) {
 }
 
 /* ----- study session ----- */
+let progL = 0; const progBar = w => { const p = Math.min(progL, w); progL = w; return `<div class="sprog"><i style="--w:${w}%;--w0:${p}%"></i></div>`; };
 let SQ = null;
 async function vStudy(arg) {
   const D = await getDict();
@@ -1781,7 +1855,7 @@ function renderStudy(D) {
       if (it.type === 'lis' || it.type === 'c2z') setTimeout(() => sayText(SAY.wordSay(e.w)), 250);
     }
   }
-  app.innerHTML = `<div class="view still"><header class="top"><div class="row"><button class="back" data-go="#vocab" aria-label="退出">${ic('x')}</button><div class="sprog"><i style="--w:${prog}%"></i></div><span class="scount">${SQ.done}/${SQ.total}</span></div></header><div class="wrapc study">${body}</div></div>`;
+  app.innerHTML = `<div class="view still"><header class="top"><div class="row"><button class="back" data-go="#vocab" aria-label="退出">${ic('x')}</button>${progBar(prog)}<span class="scount">${SQ.done}/${SQ.total}</span></div></header><div class="wrapc study">${body}</div></div>`;
   $('#spin')?.focus();
 }
 function studyAnswer(ok, D) {
@@ -1790,7 +1864,7 @@ function studyAnswer(ok, D) {
   else if (!ok) srsGrade(e.k, false);
   if (ok) { SQ.done++; SQ.ok += it.tries ? 0 : 1; hapOk(); }
   else { it.tries++; hap(); SQ.q.push({ ...it, type: undefined, opts: undefined }); }
-  save();
+  $('.scard')?.classList.add(ok ? 'okp' : 'badp'); save();
   $('#sfb').innerHTML = `<div class="sfb ${ok ? 'ok' : 'bad'}">${ok ? ic('check') + '正确' : ic('x') + '正确答案：' + esc(e.w) + ' · ' + esc(e.z)}<div class="wex"><p>${esc(e.e[0])}</p>${sayW(e.e[0])}<i>${esc(e.e[1])}</i></div><button class="sbtn pri" data-snext2>继续</button></div>`;
   document.querySelectorAll('[data-sopt],[data-scheck]').forEach(b => b.disabled = true);
   if (ok) sayText(SAY.wordSay(e.w));
@@ -1829,7 +1903,7 @@ document.addEventListener('click', async ev => {
 });
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id === 'spin') $('[data-scheck]')?.click(); });
 document.addEventListener('change', e => {
-  if (e.target.id === 'vext') { S.vset.ext = e.target.checked; save(); vVocab(true); }
+  if (e.target.id === 'vext') { S.vset.ext = e.target.checked; save(); setTimeout(() => location.hash === '#vocab' && vVocab(true), 320); }
   if (e.target.id === 'vlook') { S.set.look = e.target.checked; save(); }
 });
 /* the 生词本 tab becomes 单词 */
@@ -2722,7 +2796,7 @@ function ckTiles(D, T) {
 function ckRender(D) {
   const it = CQ.q[CQ.i], back = CQ.want.split('|')[1] ? `#cku/${CQ.kind === 'p' ? `${CQ.q[0].p.l}-${CQ.q[0].p.u}` : CQ.want.split('|')[1]}` : '#ck', ttl = { b: '固定搭配', p: '句型替换', c: '组合成句' }[CQ.kind];
   if (!it) return ckEnd(D, back);
-  const hd = `<header class="top"><div class="row"><button class="back" data-ckx="${back}" aria-label="退出">${ic('x')}</button><div class="sprog"><i style="--w:${CQ.done / CQ.total * 100}%"></i></div><span class="scount">${CQ.done}/${CQ.total}</span></div></header>`;
+  const hd = `<header class="top"><div class="row"><button class="back" data-ckx="${back}" aria-label="退出">${ic('x')}</button>${progBar(CQ.done / CQ.total * 100)}<span class="scount">${CQ.done}/${CQ.total}</span></div></header>`;
   let body;
   if (it.step === 'intro') {
     body = `<div class="glass scard intro"><span class="stag">新的${CKT[it.b.t]}</span>${ckCard(it.b)}</div><div class="sbar"><button class="sbtn" data-ckknow>${ic('check')}已经会用</button><button class="sbtn pri" data-cknext>跟读一遍，下一个</button></div>`;
@@ -2745,6 +2819,7 @@ function ckRender(D) {
 }
 const ckKeys = () => `<div class="acc">${'áéíóúñ¿¡'.split('').map(c => `<button data-ckkey="${c}">${c}</button>`).join('')}</div>`;
 const ckChain = D => CQ.chain.length ? `<div class="ckch">${CQ.chain.slice(-3).map((c, i, a) => `<p>${ckDiff(D, c[0], c[1], 'n')}</p>`).join('')}</div>` : '';
+function flipFrom(el, r0) { if (!el || RM) return; const r = el.getBoundingClientRect(); el.animate([{ transform: `translate(${r0.left - r.left}px,${r0.top - r.top}px)` }, { transform: 'none' }], { duration: 260, easing: 'cubic-bezier(.2,.9,.3,1.1)' }); }
 function ckPaint(it) {
   $('#ckline').innerHTML = it.pk.map((i, j) => `<button data-ckun="${j}">${esc(it.tl[i])}</button>`).join('') || '<span>点下面的词块，拼成句子</span>';
   $('#cktl').innerHTML = it.tl.map((w, i) => `<button data-ckpk="${i}" ${it.pk.includes(i) ? 'disabled' : ''}>${esc(w)}</button>`).join('');
@@ -2754,6 +2829,7 @@ function ckAnswer(D, sc, mine) {
   if (CQ.kind !== 'p') { if (!CQ.graded.has(id)) { CQ.graded.add(id); const nw = !S.ck[box][id]?.n && !S.ck[box][id]?.last; ckGrade(box, id, ok); if (nw || CQ.kind === 'c') ckLog(CQ.kind); } else if (!ok) ckGrade(box, id, false); }
   if (ok) { CQ.done++; if (!it.tries) CQ.first++; hapOk(); if (CQ.kind === 'p') CQ.chain.push([T.full, T.prev]); }
   else { hap(); const nx = { ...it, tries: it.tries + 1, pm: T.m, m: undefined, x: undefined, tl: undefined, pk: undefined, lock: 0, T: undefined }; if (CQ.kind === 'p') CQ.q.splice(CQ.i + 1, 0, nx); else CQ.q.splice(Math.min(CQ.i + 3, CQ.q.length), 0, nx); it.nx = nx; }
+  $('.ckq')?.classList.add(ok ? 'okp' : 'badp');
   markDay(); save();
   const others = T.ans.slice(1, 3).filter(a => ckBare(a) !== ckBare(T.full));
   $('#ckfb').innerHTML = `<div class="sfb ${ok ? 'ok' : 'bad'}">${ok ? ic('check') + (sc === 1 ? '对了' : '对了，注意重音') : ic('x') + '再看一眼'}
@@ -2806,8 +2882,8 @@ document.addEventListener('click', async e => {
   if (c('[data-ckknow]')) { const d = vday(); S.ck.srs[it.b.k] = { n: 3, iv: 10, ef: 2.4, due: d + 10, last: d }; ckLog('b'); CQ.done++; CQ.i++; save(); ckRender(D); return; }
   if (c('[data-cknext]')) { S.ck.srs[it.b.k] ??= { n: 0, iv: 0, ef: 2.4, due: vday() }; CQ.q.splice(CQ.i, 1); CQ.q.splice(Math.min(CQ.i + 2, CQ.q.length), 0, { ...it, step: 'quiz' }); save(); ckRender(D); return; }
   if ((el = c('[data-cksw]'))) { it.m = el.dataset.cksw; it.tl = it.pk = undefined; ckRender(D); return; }
-  if ((el = c('[data-ckpk]'))) { it.pk.push(+el.dataset.ckpk); hap(); ckPaint(it); return; }
-  if ((el = c('[data-ckun]'))) { it.pk.splice(+el.dataset.ckun, 1); hap(); ckPaint(it); return; }
+  if ((el = c('[data-ckpk]'))) { const r = el.getBoundingClientRect(); it.pk.push(+el.dataset.ckpk); hap(); ckPaint(it); flipFrom($('#ckline').lastElementChild, r); return; }
+  if ((el = c('[data-ckun]'))) { const r = el.getBoundingClientRect(), k = it.pk[+el.dataset.ckun]; it.pk.splice(+el.dataset.ckun, 1); hap(); ckPaint(it); flipFrom(document.querySelector(`[data-ckpk="${k}"]`), r); return; }
   if (c('[data-ckcheck]')) { if (it.lock) return; const v = it.T.m === 'tile' ? it.pk.map(i => it.tl[i]).join(' ') : $('#ckin').value.trim(); if (!v) return it.T.m === 'tile' ? toast('先点词块拼句子') : $('#ckin').focus(); ckAnswer(D, ckCmp(v, it.T.gap ? [...it.T.ans, it.T.full] : it.T.ans, it.T.key), v); return; }
   if (c('[data-ckshow]')) { tMicStop(); const T = it.T; $('#ckfb').innerHTML = `<div class="sfb"><p class="ckans"><span>${CQ.kind === 'p' ? ckDiff(D, T.full, T.prev, 'n') : esc(T.full)}</span><button class="sayw" data-tsay="${esc(T.full)}" aria-label="朗读">${ic('vol')}</button></p>${T.ans.length > 1 ? `<small>也可以说：${T.ans.slice(1, 3).map(esc).join('　')}</small>` : ''}<div class="sbar"><button class="sbtn" data-ckself="0">没说对</button><button class="sbtn pri" data-ckself="1">说对了</button></div></div>`; document.querySelectorAll('[data-ckshow],.ckalt').forEach(b => b.remove()); sayAny(T.full); return; }
   if ((el = c('[data-ckself]'))) { if (it.lock) return; ckAnswer(D, +el.dataset.ckself, ''); if (+el.dataset.ckself) { sayStop(); CQ.i++; ckRender(D); } return; }
